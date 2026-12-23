@@ -14,6 +14,15 @@ def run(cmd):
     return subprocess.run(cmd, capture_output=True, text=True)
 
 
+def duration(path):
+    """Container duration in seconds, or None when it cannot be read."""
+    r = run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", path])
+    try:
+        return float(r.stdout.strip())
+    except ValueError:
+        return None
+
+
 def measure(path):
     r = run(["ffmpeg", "-hide_banner", "-nostats", "-i", path, "-af", "ebur128=peak=true", "-f", "null", "-"])
     tail = r.stderr.split("Summary:")[-1]
@@ -47,11 +56,19 @@ def main():
     print(f"raw {I:.1f} LUFS -> gain {gain:+.2f} dB -> final {I2:.1f} LUFS, LRA {LRA:.1f} LU, peak {TP:.1f} dBFS "
           f"(target {lufs:.1f} LUFS from {src}, limit {limit:g})")
     if a.video and a.out_video:
+        vdur, adur = duration(a.video), duration(a.out_wav)
+        if vdur and adur:
+            if adur < vdur - 0.02:
+                print(f"sound {adur:.2f}s, picture {vdur:.2f}s -> audio padded with silence; the picture is not cut")
+            elif adur > vdur + 0.02:
+                print(f"sound {adur:.2f}s, picture {vdur:.2f}s -> audio trimmed to the picture")
+        # apad: the sound keeps running as silence past its own end, so -shortest ends on the PICTURE.
+        # Without it a sound sheet shorter than the clip cut the video down to the length of the sound.
         r = run(["ffmpeg", "-hide_banner", "-v", "error", "-y", "-i", a.video, "-i", a.out_wav, "-map", "0:v", "-map", "1:a",
-                 "-c:v", "copy", "-c:a", "aac", "-b:a", "256k", "-ar", "48000", "-shortest", "-movflags", "+faststart", a.out_video])
+                 "-c:v", "copy", "-c:a", "aac", "-b:a", "256k", "-ar", "48000", "-af", "apad", "-shortest",
+                 "-movflags", "+faststart", a.out_video])
         if r.returncode: sys.exit(r.stderr)
         print("muxed ->", a.out_video, "(video stream copied, original audio replaced)")
 
 
-if __name__ == "__main__":
-    main()
+main()

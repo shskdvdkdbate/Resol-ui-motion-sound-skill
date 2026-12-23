@@ -3,6 +3,9 @@ All notable changes to this project are documented here. Format: [Keep a Changel
 
 ## Unreleased
 - Skill: new `references/craft.md` (client understanding, finishing) and `references/sources.md`; the Arabic theory guide moved to `docs/guides/`.
+- `master_mux.py`: the muxed video keeps its full length. A sound sheet shorter than the clip used to cut the
+  picture down to the length of the sound (`-shortest`); the audio is now padded with silence instead, and the
+  run says whether it padded or trimmed.
 - Docs grouped by type (`start/`, `guides/`, `project/`), one folder per language under `docs/i18n/`; getting started translated into all languages.
 - Website rebuilt as pre-rendered static pages: faster first paint, scroll-adaptive background without blur filters, seamless before/after player, grouped docs sidebar, highlighted code.
 - `analyze_video.py`: the motion pass streams frames from `ffmpeg` instead of buffering the clip, so peak memory
