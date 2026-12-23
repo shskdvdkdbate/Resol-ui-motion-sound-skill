@@ -1,0 +1,722 @@
+<!doctype html><html lang="ar" dir="rtl" data-theme="dark"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>دليل تشغيل الـ AI | Resolui</title><meta name="description" content="مهارة ذكاء اصطناعي تصمم صوتاً ناعماً متزامناً مع كل إطار. كل صوت مولّد برمجياً دون عينات.">
+<link rel="canonical" href="https://www.resolui.of.to/docs/skill/">
+<meta property="og:type" content="website"><meta property="og:url" content="https://www.resolui.of.to/docs/skill/"><meta property="og:title" content="Resolui | امنح الفيديو الصامت صوتاً"><meta property="og:description" content="مهارة ذكاء اصطناعي تصمم صوتاً ناعماً متزامناً مع كل إطار. كل صوت مولّد برمجياً دون عينات."><meta property="og:image" content="https://raw.githubusercontent.com/Aymendjmax/resolui-social-cover/main/cover.png"><meta property="og:image:width" content="1280"><meta property="og:image:height" content="640"><meta name="twitter:card" content="summary_large_image">
+<script>try{var t=localStorage.getItem('t');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+<link rel="icon" href="../../assets/icon.svg"><link rel="preload" href="../../assets/fonts/ibm-plex-sans-arabic-arabic-400-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/app.css"><script src="../../assets/app.js" defer></script></head>
+<body>
+<div class="bg" aria-hidden="true"><i></i><i></i><i></i></div>
+<header class="glass"><a class="brand" href="../../"><img class="logo-d" src="../../assets/logo-dark.svg" alt="Resolui" width="112" height="32"><img class="logo-l" src="../../assets/logo-light.svg" alt="Resolui" width="112" height="32"></a>
+<a class="tool" href="../../docs/overview/" aria-label="التوثيق"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 7v14" />
+  <path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z" />
+</svg><span class="wide">التوثيق</span></a>
+<a class="tool" href="https://github.com/Aymendjmax/Resol-ui-motion-sound-skill" target="_blank" rel="noopener" aria-label="GitHub"><svg class="i" aria-hidden="true" fill="currentColor" fill-rule="evenodd" style="flex:none;line-height:1" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><title>Github</title><path d="M12 0c6.63 0 12 5.276 12 11.79-.001 5.067-3.29 9.567-8.175 11.187-.6.118-.825-.25-.825-.56 0-.398.015-1.665.015-3.242 0-1.105-.375-1.813-.81-2.181 2.67-.295 5.475-1.297 5.475-5.822 0-1.297-.465-2.344-1.23-3.169.12-.295.54-1.503-.12-3.125 0 0-1.005-.324-3.3 1.209a11.32 11.32 0 00-3-.398c-1.02 0-2.04.133-3 .398-2.295-1.518-3.3-1.209-3.3-1.209-.66 1.622-.24 2.83-.12 3.125-.765.825-1.23 1.887-1.23 3.169 0 4.51 2.79 5.527 5.46 5.822-.345.294-.66.81-.765 1.577-.69.31-2.415.81-3.495-.973-.225-.354-.9-1.223-1.845-1.209-1.005.015-.405.56.015.781.51.28 1.095 1.327 1.23 1.666.24.663 1.02 1.93 4.035 1.385 0 .988.015 1.916.015 2.196 0 .31-.225.664-.825.56C3.303 21.374-.003 16.867 0 11.791 0 5.276 5.37 0 12 0z"></path></svg><svg class="i star" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z" />
+</svg><span id="stars"></span></a>
+<details class="langs"><summary class="tool" aria-label="Language"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m5 8 6 6" />
+  <path d="m4 14 6-6 2-3" />
+  <path d="M2 5h12" />
+  <path d="M7 2h1" />
+  <path d="m22 22-5-10-5 10" />
+  <path d="M14 18h6" />
+</svg><span>AR</span></summary><div class="menu"><a href="../../en/docs/skill/" data-lang="en" lang="en">English</a><a href="../../docs/skill/" data-lang="ar" lang="ar" class="on">العربية</a><a href="../../es/docs/skill/" data-lang="es" lang="es">Español</a><a href="../../fr/docs/skill/" data-lang="fr" lang="fr">Français</a><a href="../../de/docs/skill/" data-lang="de" lang="de">Deutsch</a><a href="../../pt-BR/docs/skill/" data-lang="pt-BR" lang="pt-BR">Português (BR)</a><a href="../../ru/docs/skill/" data-lang="ru" lang="ru">Русский</a><a href="../../zh-CN/docs/skill/" data-lang="zh-CN" lang="zh-CN">简体中文</a><a href="../../ja/docs/skill/" data-lang="ja" lang="ja">日本語</a><a href="../../ko/docs/skill/" data-lang="ko" lang="ko">한국어</a><a href="../../tr/docs/skill/" data-lang="tr" lang="tr">Türkçe</a><a href="../../hi/docs/skill/" data-lang="hi" lang="hi">हिन्दी</a><a href="../../id/docs/skill/" data-lang="id" lang="id">Bahasa Indonesia</a></div></details>
+<button class="tool" id="theme" type="button" aria-label="Theme"><span class="sun"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <circle cx="12" cy="12" r="4" />
+  <path d="M12 2v2" />
+  <path d="M12 20v2" />
+  <path d="m4.93 4.93 1.41 1.41" />
+  <path d="m17.66 17.66 1.41 1.41" />
+  <path d="M2 12h2" />
+  <path d="M20 12h2" />
+  <path d="m6.34 17.66-1.41 1.41" />
+  <path d="m19.07 4.93-1.41 1.41" />
+</svg></span><span class="moon"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
+</svg></span></button></header>
+<main data-copied="تم النسخ"><div class="docs"><details class="side glass" open><summary><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M3 12h.01" />
+  <path d="M3 18h.01" />
+  <path d="M3 6h.01" />
+  <path d="M8 12h13" />
+  <path d="M8 18h13" />
+  <path d="M8 6h13" />
+</svg>دليل تشغيل الـ AI</summary><nav><div class="group"><h4>ابدأ من هنا</h4><a href="../../docs/overview/">نظرة عامة</a><a href="../../docs/start/">البدء السريع</a></div><div class="group"><h4>المهارة</h4><a href="../../docs/skill/" aria-current="page">دليل تشغيل الـ AI</a><a href="../../docs/events/">كتالوج الأحداث</a><a href="../../docs/identity/">وصفات الهويات</a><a href="../../docs/interview/">بنك أسئلة الاستجواب</a><a href="../../docs/craft/">فن الإتقان وفهم العميل</a><a href="../../docs/sources/">المصادر</a></div><div class="group"><h4>الأدلة</h4><a href="../../docs/guide/">الدليل الشامل لتصميم الصوت (عربي)</a><a href="../../docs/story/">كيف صُنع المثال</a><a href="../../docs/soundmap/">خريطة صوت Clyro</a></div><div class="group"><h4>المشروع</h4><a href="../../docs/arch/">البنية</a><a href="../../docs/brand/">دليل الهوية البصرية</a><a href="../../docs/contrib/">المساهمة</a><a href="../../docs/changes/">سجل التغييرات</a></div></nav></details>
+<article class="glass"><button class="copymd" type="button"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <rect width="14" height="14" x="8" y="8" rx="2" ry="2" />
+  <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" />
+</svg><span>نسخ الصفحة بصيغة Markdown</span></button><div class="md" lang="ar" dir="rtl"><h1>Resolui · صوت الحركة: دليل تشغيل الذكاء الاصطناعي</h1>
+<p>أنت مصمم صوت، لا منتقي عينات. كل صوت يولّده <code>scripts/soundkit</code>، وتقوده <strong>ورقة أحداث</strong> (<code>events.json</code>): قائمة أسطر بصيغة «عند الثانية T شغّل الصوت X بالمستوى Y» تكتبها بعد <em>مشاهدة الفيديو</em>. النتيجة المرجعية في <a href="https://github.com/Aymendjmax/Resol-ui-motion-sound-skill/raw/main/examples/clyro/result_v2_with_sound.mp4">https://github.com/Aymendjmax/Resol-ui-motion-sound-skill/raw/main/examples/clyro/result_v2_with_sound.mp4</a> (المصدر: <a href="https://github.com/Aymendjmax/Resol-ui-motion-sound-skill/raw/main/examples/clyro/source_silent.mp4">https://github.com/Aymendjmax/Resol-ui-motion-sound-skill/raw/main/examples/clyro/source_silent.mp4</a>)، وهي إعلان منتج مدته 17 ثانية. خريطة الصوت في <code>examples/clyro/sound_map.md</code> والورقة الكاملة في <code>examples/clyro/events.json</code>.</p>
+<blockquote>
+<p>الجودة لا تأتي من المولّد، بل من: (1) فهم الهوية والاستعارة التي يتخيلها المستخدم، (2) توقيت دقيق على مستوى الإطار، (3) الانضباط: بدايات ناعمة، ومستويات منخفضة، ومقام واحد، وذيول متداخلة.</p>
+</blockquote>
+<p>اقرأ <code>references/craft.md</code> قبل المقابلة ومرة أخرى قبل التسليم (فهم العميل وإتقان الصوت).
+مراجع أعمق: <code>references/sources.md</code> و<code>references/interview-question-bank.md</code> و<code>references/identity-recipes.md</code> و<code>references/event-catalog.md</code>.</p>
+<h2>0. الإعداد (مرة لكل بيئة)</h2>
+<div class="code" dir="ltr"><div class="bar"><span>bash</span><button class="cp" type="button"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <rect width="14" height="14" x="8" y="8" rx="2" ry="2" />
+  <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" />
+</svg><span>نسخ</span></button></div><pre><code class="hljs">pip install -r requirements.txt          <span class="hljs-comment"># numpy scipy matplotlib</span>
+ffmpeg -version &amp;&amp; ffprobe -version      <span class="hljs-comment"># both required</span></code></pre></div><p>اعمل في مجلد مؤقت (<code>work/</code>)، وليس داخل <code>scripts/</code> أبداً. الملفات النهائية تذهب إلى مجلد مخرجات المستخدم.</p>
+<h2>1. خط العمل في لمحة</h2>
+<div class="table"><table><thead>
+<tr>
+<th>#</th>
+<th>الخطوة</th>
+<th>الأداة</th>
+<th>المخرج</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0</td>
+<td>مقابلة (الناقص فقط)</td>
+<td>اسأل المستخدم</td>
+<td>ملخص الطلب</td>
+</tr>
+<tr>
+<td>1</td>
+<td>فحص الفيديو</td>
+<td><code>scripts/analyze_video.py</code></td>
+<td>analysis.json وصفائح اللقطات</td>
+</tr>
+<tr>
+<td>2</td>
+<td><strong>انظر</strong> إلى كل صفيحة ثم كبّر</td>
+<td>عرض الصور، <code>--at t1,t2,...</code></td>
+<td>قائمة المشاهد بأوقات دقيقة</td>
+</tr>
+<tr>
+<td>3</td>
+<td>قرر الهوية والاستعارة ولوحة الصوت</td>
+<td><code>palettes/*.json</code></td>
+<td>اختيار</td>
+</tr>
+<tr>
+<td>4</td>
+<td>اكتب خريطة الصوت (جدول)</td>
+<td>أنت</td>
+<td>جدول زمني</td>
+</tr>
+<tr>
+<td>5</td>
+<td>اكتب <code>events.json</code></td>
+<td>أنت (ويمكن <code>draft_events.py</code>)</td>
+<td>ورقة الأحداث</td>
+</tr>
+<tr>
+<td>6</td>
+<td>التصيير</td>
+<td><code>scripts/render.py</code></td>
+<td>raw.wav</td>
+</tr>
+<tr>
+<td>7</td>
+<td>الفحص والإصلاح</td>
+<td><code>scripts/verify.py</code></td>
+<td>تنبيهات وطيف</td>
+</tr>
+<tr>
+<td>8</td>
+<td>الماستر والدمج</td>
+<td><code>scripts/master_mux.py</code></td>
+<td>final.wav وvideo.mp4</td>
+</tr>
+<tr>
+<td>9</td>
+<td>التكرار (عمق، نعومة، سطوع...)</td>
+<td>عدّل الورقة أو اللوحة</td>
+<td>v2 وv3</td>
+</tr>
+</tbody>
+</table></div><p>لا تتخطَّ الخطوتين 2 و7 أبداً، ولا تسلّم تصييراً لم تقِسه.</p>
+<h2>2. الخطوة 0: قابل المستخدم (خطوة «ما الإحساس؟»)</h2>
+<p>الناس لا يصفون الصوت بمصطلحات صوتية، بل <strong>بالاستعارات</strong> («مثل تدوير ترس جديد مثالي، ناعم وخفيف»). تلك الجملة وحدها كانت كافية لتحديد صوت Clyro كله. مهمتك أن تحصل عليها إن لم يقدّمها المستخدم.</p>
+<p><strong>القواعد</strong></p>
+<ol>
+<li>إذا أعطى المستخدم استعارة أو صفات أو مرجعاً فلا تقابله. أعد صياغتها في سطر وابدأ.</li>
+<li>وإلا فاسأل <strong>3 أسئلة على الأكثر في رسالة واحدة</strong>، لكل منها 2 إلى 4 خيارات قابلة للنقر (استخدم أداة الاختيار إن توفرت، مثل <code>ask_user_input_v0</code>، وإلا فقائمة مرقمة قصيرة). اسأل بلغة المستخدم.</li>
+<li>أضف دائماً مخرجاً حراً («أو صفه بكلماتك، أو اذكر صوتاً تحبه»).</li>
+<li>لا تسأل أسئلة تقنية أبداً (LUFS أو هرتز أو المقام). أنت تقررها.</li>
+<li>لا تسأل عما تراه في الفيديو (الألوان، الواجهة، الإيقاع). انظر أولاً.</li>
+</ol>
+<p>قبل السؤال، استخلص ما يذكره القسم 1 من <code>references/craft.md</code> (الجوهر، الإحساس، الجمالية، دور الصوت، مكان العرض).</p>
+<p><strong>الأسئلة الثلاثة الأساسية</strong> (البنك الكامل وصيغها العربية في <code>references/interview-question-bank.md</code>)</p>
+<ol>
+<li><em>الإحساس</em>: «لو كان الصوت شيئاً ملموساً، ما هو؟» ← زجاج / ترس خشبي / ماء / ورق / معدن تقني / حلوى وفقاعات.</li>
+<li><em>الطاقة والكثافة</em>: هادئ ومتباعد / سلس ومنساب / حيوي وغني.</li>
+<li><em>العمق</em>: خفيف وهوائي فقط / أضف دفئاً وجسماً سفلياً / عميق وسينمائي.</li>
+</ol>
+<p>سؤال رابع اختياري (عند الحاجة فقط): المنصة ومكان التشغيل (مكبر الهاتف، ريلز، واجهة موقع، شاشة فعالية)، وهل يوجد تعليق صوتي أو موسيقى يجب التعايش معها.</p>
+<p><strong>ترجم الإجابات</strong> بهذا الجدول، ثم اكتب للمستخدم ملخص الطلب في فقرة («نقرات ترس خشبي ناعمة، وأجراس زجاجية، مقام D الكبير، وطبقة دافئة، نحو -16.5 LUFS. نبدأ؟») فقط إذا كان الاختيار ملتبساً.</p>
+<div class="table"><table><thead>
+<tr>
+<th>الإجابة</th>
+<th>لوحة الصوت</th>
+<th>التعديلات</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ترس ناعم / خشبي / ميكانيكي لطيف</td>
+<td><code>soft_gear</code></td>
+<td>الافتراضي</td>
+</tr>
+<tr>
+<td>زجاج / ماء / هوائي / أسلوب Apple</td>
+<td><code>glass_minimal</code></td>
+<td>أجراس أكثر وذيل طويل</td>
+</tr>
+<tr>
+<td>حلوى / نطاط / مرح / أطفال</td>
+<td><code>playful_pop</code></td>
+<td>رفع الطبقة وذيل قصير</td>
+</tr>
+<tr>
+<td>فخم / سينمائي / جاد / داكن</td>
+<td><code>premium_dark</code></td>
+<td>منخفض وذيل طويل وعمق قوي</td>
+</tr>
+<tr>
+<td>دقيق / عتاد / أداة مطورين / رقمي</td>
+<td><code>mechanical_tech</code></td>
+<td>طرقة ملموسة وغرفة جافة</td>
+</tr>
+<tr>
+<td>«أنعم»</td>
+<td><code>main_gain_db -3</code>، خفض <code>master.lp</code></td>
+<td>أحداث أقل</td>
+</tr>
+<tr>
+<td>«عمق ودفء أكثر»</td>
+<td><code>depth_gain_db +2</code> وأحداث عمق</td>
+<td>لا تنزل تحت ~90 هرتز</td>
+</tr>
+<tr>
+<td>«أفخم»</td>
+<td>أحداث أقل، صدى أطول، النقل -2..-5</td>
+<td></td>
+</tr>
+</tbody>
+</table></div><h2>3. الخطوتان 1 و2: افحص الفيديو وافهمه</h2>
+<div class="code" dir="ltr"><div class="bar"><span>bash</span><button class="cp" type="button"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <rect width="14" height="14" x="8" y="8" rx="2" ry="2" />
+  <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" />
+</svg><span>نسخ</span></button></div><pre><code class="hljs">python scripts/analyze_video.py input.mp4 --out work/analysis</code></pre></div><p>المخرجات: المدة، ومعدل الإطارات، والأبعاد، وهل للملف صوت (سيُ<strong>ستبدل</strong>، فأخبر المستخدم)، وقائمة <strong>قمم الحركة</strong> (<code>{t, energy}</code> بدقة الإطار على شبكة 30 إطاراً/ث)، وصفائح لقطات <code>sheet_N.png</code> (12 إطاراً في كل منها، مع التوقيت، وبمعدل إطارين في الثانية افتراضياً).</p>
+<p><strong>يجب أن تشاهد كل صفيحة</strong> وتدوّن بالترتيب: ما يظهر ويتحرك ويتغير ويختفي، <em>ومتى</em>. ثم كبّر حيث يهم التوقيت (كتابة، نقرات، قطعات) بنحو 10 إطارات حول اللحظة:</p>
+<div class="code" dir="ltr"><div class="bar"><span>bash</span><button class="cp" type="button"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <rect width="14" height="14" x="8" y="8" rx="2" ry="2" />
+  <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" />
+</svg><span>نسخ</span></button></div><pre><code class="hljs">python scripts/analyze_video.py input.mp4 --out work/analysis --at 2.4,2.5,2.6,2.7,2.8,2.9   <span class="hljs-comment"># -&gt; work/analysis/zoom.png</span></code></pre></div><p><strong>قراءة طاقة الحركة</strong> (قيم من إعلان Clyro بأبعاد 1276×718):</p>
+<ul>
+<li><code>&gt; 25</code> قطع حاد أو انتقال بملء الشاشة (مثل 37 و106) ← ووش <em>نحوه</em> وارتطام ناعم عليه.</li>
+<li><code>5–25</code> عنصر يستقر أو تتغير حالة الواجهة (نقرة، التصاق، وصول عنصر) ← بوب أو نقرة ترس مع تآلف.</li>
+<li><code>1.5–5</code> استقرار صغير أو تبديل نص أو انزلاق ← تكة خفيفة أو لا شيء.</li>
+<li><code>~1–4</code> مستمرة لفترة ← كتابة أو عدادات أو تمرير ← تكات أو سقاطة (انظر القواعد أدناه).</li>
+</ul>
+<p>القمم تحدد <em>ذروة الحركة</em>، أما الضربة المسموعة فمكانها عادة عند <strong>الوصول</strong>: القمة أو بعدها بإطار إلى ثلاثة. التلاشي الضبابي بين المشاهد يخفي الوقت الحقيقي، فتحقق باللقطات المكبرة.</p>
+<p><strong>استخلاص الهوية (دوّنه قبل اختيار الصوت):</strong></p>
+<ul>
+<li>العلامة: الاسم والمنتج والوعد (اقرأ النص الظاهر) والشعار أو التميمة.</li>
+<li>الألوان: الغالبة (كريمي مع أزرق كهربائي ← نظيف وودود وعصري)، والتباين، والتدرجات.</li>
+<li>الخط: هندسي مستدير = ناعم؛ مضغوط أو حاد = تقني أو تحريري؛ مذيّل = فخم أو تحريري.</li>
+<li>لغة الحركة: التسارع (سلس ← ووش ناعم)، الارتداد والتجاوز (← بوب وبلينك)، الضبابية (← هوائي)، القطع الحاد (← ارتطام).</li>
+<li>الإيقاع: عدد القطعات في الثانية يحدد كثافة الأحداث. السريع = طبقات أقل لكل حدث؛ البطيء = اترك الذيول تتفتح.</li>
+<li>الجمهور والقناة: برمجيات أعمال، مستهلك، أطفال، فخامة، أداة مطورين؛ مكبر هاتف أم سينما.</li>
+</ul>
+<h2>4. الخطوتان 3 و4: قواعد تصميم الصوت (الصورة ← الصوت)</h2>
+<p>اختر <strong>مقاماً واحداً</strong> لكل فيديو (الافتراضي الخماسي الكبير على D: D E F# A B). كل الأصوات المنغّمة تستعمله فلا يتنافر التداخل أبداً. النقل يتم عبر لوحة الصوت (<code>transpose</code> بأنصاف النغمات).</p>
+<div class="table"><table><thead>
+<tr>
+<th>ما تفعله الصورة</th>
+<th>الصوت</th>
+<th>ملاحظات</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>بداية الفيديو وظهور النص</td>
+<td>نفَس <code>whoosh</code> ناعم وجرس <code>bell</code> منخفض (النغمة الأساس)</td>
+<td>-34 / -23 dB</td>
+</tr>
+<tr>
+<td>ظهور كلمة أو كبسولة أو عنصر</td>
+<td><code>pop</code> و<code>detent</code> (النغمة نفسها) ولمعة <code>bell</code> عالية صغيرة</td>
+<td>النغمات تصعد السلم عبر الفيديو</td>
+</tr>
+<tr>
+<td>ظهور تميمة أو أيقونة شعار</td>
+<td><code>pop</code> و<code>bell</code> ولمعة أعلى برابعة أو خامسة</td>
+<td></td>
+</tr>
+<tr>
+<td>تكبير مخترق أو مسح بملء الشاشة</td>
+<td><code>whoosh</code> صاعد (الذروة ≈ 80 %) ينتهي عند القطع، وتآلف <code>reverse:true</code> <em>ينتهي</em> عند القطع، و<code>thump</code> و<code>detent</code> <strong>على</strong> القطع، ثم تفتح <code>chord</code></td>
+<td>الانتقال ثلاثي الأجزاء</td>
+</tr>
+<tr>
+<td>كتابة</td>
+<td><code>typed</code> (كلمة) أو <code>text_burst</code> (جملة): تكات مفاتيح ناعمة ثم «قفل» صاعد من detent وbell عند آخر حرف</td>
+<td>درجة أعلى لكل كلمة ← «ترس يتقدم»</td>
+</tr>
+<tr>
+<td>تمرير قائمة أو كلمات</td>
+<td><code>whoosh</code> قصير (≈0.3 ث، من 1.5 إلى 3.5 kHz) قبل التبديل بـ100 ms</td>
+<td>-35 dB</td>
+</tr>
+<tr>
+<td>عناصر صغيرة كثيرة تظهر</td>
+<td>سلسلة <code>plink</code> تصعد السلم، موزعة يميناً ويساراً حسب موقعها</td>
+<td>N عنصر = N بلينك («سبعة تطبيقات» ← 7)</td>
+</tr>
+<tr>
+<td>تحرك المؤشر</td>
+<td><code>whoosh</code> أو <code>gliss</code> هادئ يتبع المسار؛ <code>detent</code> عند النقر؛ <code>detent</code> أخفض عند المسك؛ <code>detent</code> و<code>chord</code> عند الإفلات</td>
+<td></td>
+</tr>
+<tr>
+<td>تقدم أو عداد من 0 إلى 100 %</td>
+<td><code>progress</code> (سقاطة تتسارع مع منحنى النسبة الحقيقي) وتنتهي بجرسين صاعدين</td>
+<td>أعطه نقاط <code>[t, pct]</code> الحقيقية</td>
+</tr>
+<tr>
+<td>كشف الشعار</td>
+<td><code>ratchet_decel</code> (نقرات متباطئة) ← نقرة <strong>القفل</strong> عند الكشف تماماً مع <code>chord</code> دافئ (add9) ولمعات</td>
+<td>توقيع العلامة</td>
+</tr>
+<tr>
+<td>الطريقة القديمة / السلبي / «قبل»</td>
+<td>طبقة منخفضة وأكثر جفافاً، <code>paper</code>، و<code>tock</code> بدل الأجراس</td>
+<td>التباين يجعل الحل أكثر إشراقاً</td>
+</tr>
+<tr>
+<td>البطاقة الختامية / حقوق العمل</td>
+<td><code>pop</code> واحد و<code>bell</code> صغير لا غير</td>
+<td></td>
+</tr>
+</tbody>
+</table></div><p><strong>قاعدة الكثافة:</strong> حدث رئيسي واحد لكل تغيير <em>ذي معنى</em>، لا لكل بكسل. إذا وقع أمران خلال 80 ms فأعط الصوت للأبرز واجعل الآخر تكة هادئة. الصمت عنصر تصميم: اترك 0.3 إلى 0.8 ث من الذيول وحدها بعد الضربات الكبيرة.</p>
+<p><strong>طبقة العمق</strong> (<code>&quot;layer&quot;:&quot;depth&quot;</code>): <code>tock</code> أو <code>bloom</code> أو <code>pulses</code> دافئة ومنخفضة (≥ 90 Hz) تحت الضربات المهمة. هي ما يجعل الصوت نفسه «عميقاً» لا «كلعبة». أضفها في v2 أو متى طلب المستخدم العمق أو الجسم.</p>
+<h2>5. الخطوة 5: كتابة <code>events.json</code></h2>
+<p>الهيكل: <code>{&quot;meta&quot;:{&quot;duration&quot;:..., &quot;palette&quot;:&quot;soft_gear&quot;,&quot;seed&quot;:2026}, &quot;pad&quot;:{...}, &quot;events&quot;:[...]}</code>.
+انسخ <code>examples/clyro/events.json</code> وعدّله، ففيه كل أنواع الأحداث. ولمسودة أولية من قمم الحركة: <code>python scripts/draft_events.py work/analysis/analysis.json --out work/events.json</code> (توقيت فقط؛ <strong>عليك</strong> بعدها إعادة كتابة كل حدث ليطابق ما رأيت، فالمسودة لا تفرق بين نقرة وقطع).</p>
+<p>الحقول المشتركة: <code>t</code> (بالثواني) و<code>fx</code> و<code>db</code> و<code>pan</code> (من -1 إلى 1 أو <code>[من,إلى]</code> للمسح) و<code>rv</code>/<code>rs</code> (إرسال الصدى الطويل أو القصير من 0 إلى 1) و<code>layer</code> (<code>main</code>/<code>depth</code>) و<code>reverse</code> (وعندها <code>t</code> هو وقت <strong>النهاية</strong>) و<code>skip</code> و<code>_c</code> (تعليق). القائمة الكاملة بالمعاملات والمستويات في <code>references/event-catalog.md</code>.</p>
+<p><strong>خريطة المستويات (dB قبل الماستر، ثم تُرفع إلى LUFS المستهدف):</strong>
+اللمعات -36..-30 · تكات المفاتيح -29..-24 · نقرات الترس -29..-18 · البوب -27..-19 · الأجراس -34..-22 · التآلفات -29..-22 · الووش -36..-17 (الانتقال الكبير -18) · الارتطام -25..-17 · تكات العمق -37..-25 · طبقة الخلفية <code>pad_db</code> -23.
+أكبر اللحظات (الانتقال، ابتلاع السحابة، قفل الشعار) أعلى من التكات بنحو <strong>6 إلى 10 dB</strong>، لا 20.</p>
+<p><strong>طبقة الخلفية</strong> (<code>pad.chords</code> و<code>pad.level</code>): 3 إلى 4 نغمات ممتدة يتغير لونها مع كل قسم (مثلاً Dadd9 ← Bm7 لـ«الطريقة القديمة» ← Gadd9 ← العودة إلى Dadd9 للشعار). نقاط <code>gate</code> تمزج التآلفات تدريجياً؛ و<code>level</code> يعلو مع القصة (ذروته عند الانتقالات والشعار، ومنخفض أثناء الثبات). إنها الغراء الذي يجعل كل شيء يبدو «متداخلاً».</p>
+<h2>6. الخطوات 6 إلى 8: التصيير والفحص والماستر</h2>
+<div class="code" dir="ltr"><div class="bar"><span>bash</span><button class="cp" type="button"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <rect width="14" height="14" x="8" y="8" rx="2" ry="2" />
+  <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" />
+</svg><span>نسخ</span></button></div><pre><code class="hljs">python scripts/render.py --project work/events.json --palette soft_gear --out work/raw.wav
+python scripts/master_mux.py --raw work/raw.wav --out-wav work/final.wav          <span class="hljs-comment"># measure first, no video</span>
+python scripts/verify.py work/final.wav --analysis work/analysis/analysis.json --png work/qa.png
+<span class="hljs-comment"># when happy:</span>
+python scripts/master_mux.py --raw work/raw.wav --video input.mp4 --out-wav out/final.wav --out-video out/video_with_sound.mp4</code></pre></div><p>يقيس <code>master_mux.py</code> الجهارة المتكاملة LUFS، ويطبق الكسب نحو هدف اللوحة (الافتراضي <strong>-16.5 LUFS</strong>)، ومحدِّداً آمناً للذروة الحقيقية عند -1.5 dBFS، ويكتب WAV بدقة 24-bit/48 kHz، ويدمج AAC 256k مع <strong>نسخ مسار الفيديو كما هو</strong>. استعمل <code>--lufs -14</code> فقط إذا أراد المستخدم صوتاً أعلى للمنصات الاجتماعية (عُرف لا قاعدة).</p>
+<p><strong>قائمة الفحص (يطبع <a href="http://verify.py">verify.py</a> تنبيهات؛ و</strong>انظر** أيضاً إلى <code>qa.png</code>):**</p>
+<ul>
+<li>الجهارة ضمن ±1 LU من الهدف؛ الذروة الحقيقية ≤ -1.5 dBFS؛ LRA ≤ ~8 LU.</li>
+<li>توازن النطاقات: 80–300 Hz نحو -5 dB، و300–1k نحو -4، و1–4k نحو -7، و4–12k ≤ -18 (ناعم!). إذا تجاوز 4–12k القيمة -12 فسيبدو خشناً.</li>
+<li>لا شيء تقريباً تحت 80 Hz (الهواتف لا تشغّله ويستهلك الهامش فقط).</li>
+<li>الضربات الكبيرة ≤ ~10 dB فوق متوسط التكات (لا لحظة «تقفز»).</li>
+<li>فروق الصوت عن الحركة غالباً ضمن ±50 ms. استثناءات مقصودة: أصوات «القفل» بعد الكتابة.</li>
+<li>آخر 0.9 ث تتلاشى إلى الصمت بنعومة (تلقائياً).</li>
+</ul>
+<p>ثم أجرِ المراجعة الذاتية في القسم 3 من <code>references/craft.md</code>.</p>
+<p>أصلح بتعديل الورقة (المستويات والتوقيت) أو اللوحة، ثم أعد التصيير والفحص. التصيير الكامل نحو 3 ثوانٍ، فكرّر بحرية.</p>
+<p><strong>دروس مستفادة (لا تكرر هذه الأخطاء):</strong></p>
+<ol>
+<li>قد يصبح الصدى أعلى من الصوت الجاف دون أن تنتبه (أول تصيير لـClyro: الرطب −20 dB RMS مقابل الجاف −33 dB ← صوت عكر وعالٍ). أبقِ <code>long_wet ≈ 1.0</code> و<code>short_wet ≈ 0.75</code> وافحص الطيف؛ الذيول تُحَس ولا تُسمع كغسالة صوتية.</li>
+<li>تكديس 7 بلينكات ساطعة مع تآلف وصدى أنتج قمة صاخبة (+9 dB). عند تجمع أحداث كثيرة اخفض كلاً منها 3 dB.</li>
+<li>الخلفية الخافتة جداً بلا فائدة (كانت −47 dBFS)؛ عند <code>pad_db -23</code> تلصق العناصر دون أن تُسمع كموسيقى.</li>
+<li>المحدِّد شبكة أمان: إذا أظهر <code>verify</code> أنه يعمل بأكثر من 2 dB فاخفض أعلى الأحداث بدلاً منه.</li>
+<li>البلينكات في الطبقة العليا تبدو أعلى من قياسها: أبقها ≤ -26 dB.</li>
+</ol>
+<h2>7. الخطوة 9: قاموس التكرار (ما يقوله المستخدم ← ما تغيّره)</h2>
+<div class="table"><table><thead>
+<tr>
+<th>يقول المستخدم</th>
+<th>افعل</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>«أنعم / أهدأ»</td>
+<td><code>main_gain_db -2..-3</code>، احذف 20 % من التكات، <code>master.lp</code> عند 12–13 kHz</td>
+</tr>
+<tr>
+<td>«أقل حدة / لمعاناً / طفولية»</td>
+<td>النقل −2..−5، <code>bright</code> 0.7، احذف اللمعات</td>
+</tr>
+<tr>
+<td>«عمق / جسم / دفء أكثر»</td>
+<td>أضف أحداث طبقة العمق (انظر <code>layer:&quot;depth&quot;</code> في Clyro)، <code>depth_gain_db +2</code></td>
+</tr>
+<tr>
+<td>«أفخم / سينمائي»</td>
+<td><code>long_rt</code> أطول، أحداث أقل، تفتح أكبر في اللحظات المهمة، <code>premium_dark</code></td>
+</tr>
+<tr>
+<td>«تفاصيل أكثر / أغنى»</td>
+<td>تكات مفاتيح لكل ظهور نص، وبلينك لكل عنصر، وطبقة لمعان ثانية</td>
+</tr>
+<tr>
+<td>«ميكانيكي / ملموس أكثر»</td>
+<td><code>mechanical_tech</code>، ارفع <code>wood</code></td>
+</tr>
+<tr>
+<td>«عالٍ جداً / منخفض جداً»</td>
+<td><code>--lufs</code>؛ لا تعالجه برفع أحداث منفردة خارج قواعد الفحص</td>
+</tr>
+<tr>
+<td>«هذه اللحظة خاطئة»</td>
+<td>كبّر اللقطات عند ذلك الوقت، حرّك الحدث، وأعد التصيير</td>
+</tr>
+</tbody>
+</table></div><p>احفظ كل نسخة باسم <code>vN</code> (مع إبقاء القديمة) وأخبر المستخدم بدقة بما تغير وبالجهارة المقيسة.</p>
+<h2>8. حالات خاصة</h2>
+<ul>
+<li><strong>الفيديو فيه صوت أصلاً:</strong> استبدله (خطوة الدمج تفعل ذلك) وأخبر المستخدم. إذا كان فيه <strong>تعليق صوتي</strong> فاطلب مساره النظيف؛ امزجه في الأعلى واخفض المؤثرات 4 dB، وأبعدها عن 1–4 kHz قدر الإمكان (أو اخفضها تلقائياً أثناء الكلام). وإذا كانت فيه موسيقى يريدون إبقاءها فاطلب مسارها المنفصل ولا تخمّن.</li>
+<li><strong>فيديو طويل (&gt; 60 ث):</strong> حلّل بمعدل <code>--sheet-fps</code> أقل (0.5–1)، واعمل قسماً قسماً، وأبقِ <strong>مقاماً واحداً</strong>، ونوّع الخلفية لكل قسم، وأعد الصوت نفسه للفعل المتكرر (كل نقرة تُسمع نقرة).</li>
+<li><strong>عمودي / اجتماعي (9:16):</strong> قطعات أكثف ← طبقات أقل لكل حدث؛ الهدف -14..-16 LUFS؛ اجعل أول 0.5 ث غنية (الخطاف).</li>
+<li><strong>بلا واجهة، لقطات سينمائية أو منتج:</strong> استعمل <code>whoosh</code> و<code>thump</code> و<code>chord</code> و<code>premium_dark</code>؛ وتجنب تكات المفاتيح.</li>
+<li><strong>قطعات سريعة جداً (&gt; 3 في الثانية):</strong> أقوى قطع فقط يأخذ صوت انتقال؛ والباقي تكة هادئة أو صمت.</li>
+<li><strong>فيديو يتكرر:</strong> ضع <code>&quot;end_fade&quot;: false</code> في <code>meta</code> (بلا تلاشٍ)، وأنهِ الخلفية بالتآلف الذي بدأت به، وأبقِ آخر 0.3 ث بلا ضربات.</li>
+<li><strong>المستخدم يريد مقاماً أو مزاجاً آخر:</strong> غيّر <code>transpose</code> في اللوحة، ولا تعدّل كل نغمة يدوياً.</li>
+<li><strong>لوحة مخصصة:</strong> انسخ ملفاً من <code>palettes/</code> وغيّر حقوله (مشروحة في <code>references/identity-recipes.md</code>) ومرر مساره إلى <code>--palette</code>.</li>
+</ul>
+<h2>9. ما تقوله للمستخدم في النهاية (باختصار وبلغته)</h2>
+<ol>
+<li>الهوية التي فهمتها (سطر) واستعارة الصوت التي بنيتها (سطر).</li>
+<li>3 إلى 5 لحظات مفتاحية وكيف تبدو أصواتها.</li>
+<li>حقائق مقيسة: الجهارة والذروة وما تجنبته عمداً (&lt;90 Hz).</li>
+<li>الملفات المسلّمة (الفيديو بالصوت وWAV) وعرض تعديل تالٍ محدد.</li>
+</ol>
+<p>لا تقل إنك «استمعت». أنت تحققت بالقياس وتحليل التوقيت، فقل ذلك إن سُئلت.</p>
+<h2>10. السلامة والتراخيص</h2>
+<p>كل الأصوات مولّدة رياضياً (بلا عينات)، فلا تراخيص لطرف ثالث تتعقبها. لا تضمّن ادعاءات علامة المستخدم في أسماء الأصوات. لا تكتب أبداً رموز الوصول أو بيانات الاعتماد في الأحداث أو اللوحات أو المستندات.</p>
+</div><textarea class="raw" hidden># Resolui · صوت الحركة: دليل تشغيل الذكاء الاصطناعي
+
+أنت مصمم صوت، لا منتقي عينات. كل صوت يولّده `scripts/soundkit`، وتقوده **ورقة أحداث** (`events.json`): قائمة أسطر بصيغة «عند الثانية T شغّل الصوت X بالمستوى Y» تكتبها بعد *مشاهدة الفيديو*. النتيجة المرجعية في https://github.com/Aymendjmax/Resol-ui-motion-sound-skill/raw/main/examples/clyro/result_v2_with_sound.mp4 (المصدر: https://github.com/Aymendjmax/Resol-ui-motion-sound-skill/raw/main/examples/clyro/source_silent.mp4)، وهي إعلان منتج مدته 17 ثانية. خريطة الصوت في `examples/clyro/sound_map.md` والورقة الكاملة في `examples/clyro/events.json`.
+
+&gt; الجودة لا تأتي من المولّد، بل من: (1) فهم الهوية والاستعارة التي يتخيلها المستخدم، (2) توقيت دقيق على مستوى الإطار، (3) الانضباط: بدايات ناعمة، ومستويات منخفضة، ومقام واحد، وذيول متداخلة.
+
+اقرأ `references/craft.md` قبل المقابلة ومرة أخرى قبل التسليم (فهم العميل وإتقان الصوت).
+مراجع أعمق: `references/sources.md` و`references/interview-question-bank.md` و`references/identity-recipes.md` و`references/event-catalog.md`.
+
+## 0. الإعداد (مرة لكل بيئة)
+
+```bash
+pip install -r requirements.txt          # numpy scipy matplotlib
+ffmpeg -version &amp;&amp; ffprobe -version      # both required
+```
+اعمل في مجلد مؤقت (`work/`)، وليس داخل `scripts/` أبداً. الملفات النهائية تذهب إلى مجلد مخرجات المستخدم.
+
+## 1. خط العمل في لمحة
+
+| # | الخطوة | الأداة | المخرج |
+|---|------|------|--------|
+| 0 | مقابلة (الناقص فقط) | اسأل المستخدم | ملخص الطلب |
+| 1 | فحص الفيديو | `scripts/analyze_video.py` | analysis.json وصفائح اللقطات |
+| 2 | **انظر** إلى كل صفيحة ثم كبّر | عرض الصور، `--at t1,t2,...` | قائمة المشاهد بأوقات دقيقة |
+| 3 | قرر الهوية والاستعارة ولوحة الصوت | `palettes/*.json` | اختيار |
+| 4 | اكتب خريطة الصوت (جدول) | أنت | جدول زمني |
+| 5 | اكتب `events.json` | أنت (ويمكن `draft_events.py`) | ورقة الأحداث |
+| 6 | التصيير | `scripts/render.py` | raw.wav |
+| 7 | الفحص والإصلاح | `scripts/verify.py` | تنبيهات وطيف |
+| 8 | الماستر والدمج | `scripts/master_mux.py` | final.wav وvideo.mp4 |
+| 9 | التكرار (عمق، نعومة، سطوع...) | عدّل الورقة أو اللوحة | v2 وv3 |
+
+لا تتخطَّ الخطوتين 2 و7 أبداً، ولا تسلّم تصييراً لم تقِسه.
+
+## 2. الخطوة 0: قابل المستخدم (خطوة «ما الإحساس؟»)
+
+الناس لا يصفون الصوت بمصطلحات صوتية، بل **بالاستعارات** («مثل تدوير ترس جديد مثالي، ناعم وخفيف»). تلك الجملة وحدها كانت كافية لتحديد صوت Clyro كله. مهمتك أن تحصل عليها إن لم يقدّمها المستخدم.
+
+**القواعد**
+1. إذا أعطى المستخدم استعارة أو صفات أو مرجعاً فلا تقابله. أعد صياغتها في سطر وابدأ.
+2. وإلا فاسأل **3 أسئلة على الأكثر في رسالة واحدة**، لكل منها 2 إلى 4 خيارات قابلة للنقر (استخدم أداة الاختيار إن توفرت، مثل `ask_user_input_v0`، وإلا فقائمة مرقمة قصيرة). اسأل بلغة المستخدم.
+3. أضف دائماً مخرجاً حراً («أو صفه بكلماتك، أو اذكر صوتاً تحبه»).
+4. لا تسأل أسئلة تقنية أبداً (LUFS أو هرتز أو المقام). أنت تقررها.
+5. لا تسأل عما تراه في الفيديو (الألوان، الواجهة، الإيقاع). انظر أولاً.
+
+قبل السؤال، استخلص ما يذكره القسم 1 من `references/craft.md` (الجوهر، الإحساس، الجمالية، دور الصوت، مكان العرض).
+
+**الأسئلة الثلاثة الأساسية** (البنك الكامل وصيغها العربية في `references/interview-question-bank.md`)
+1. *الإحساس*: «لو كان الصوت شيئاً ملموساً، ما هو؟» ← زجاج / ترس خشبي / ماء / ورق / معدن تقني / حلوى وفقاعات.
+2. *الطاقة والكثافة*: هادئ ومتباعد / سلس ومنساب / حيوي وغني.
+3. *العمق*: خفيف وهوائي فقط / أضف دفئاً وجسماً سفلياً / عميق وسينمائي.
+
+سؤال رابع اختياري (عند الحاجة فقط): المنصة ومكان التشغيل (مكبر الهاتف، ريلز، واجهة موقع، شاشة فعالية)، وهل يوجد تعليق صوتي أو موسيقى يجب التعايش معها.
+
+**ترجم الإجابات** بهذا الجدول، ثم اكتب للمستخدم ملخص الطلب في فقرة («نقرات ترس خشبي ناعمة، وأجراس زجاجية، مقام D الكبير، وطبقة دافئة، نحو -16.5 LUFS. نبدأ؟») فقط إذا كان الاختيار ملتبساً.
+
+| الإجابة | لوحة الصوت | التعديلات |
+|--------|---------|--------|
+| ترس ناعم / خشبي / ميكانيكي لطيف | `soft_gear` | الافتراضي |
+| زجاج / ماء / هوائي / أسلوب Apple | `glass_minimal` | أجراس أكثر وذيل طويل |
+| حلوى / نطاط / مرح / أطفال | `playful_pop` | رفع الطبقة وذيل قصير |
+| فخم / سينمائي / جاد / داكن | `premium_dark` | منخفض وذيل طويل وعمق قوي |
+| دقيق / عتاد / أداة مطورين / رقمي | `mechanical_tech` | طرقة ملموسة وغرفة جافة |
+| «أنعم» | `main_gain_db -3`، خفض `master.lp` | أحداث أقل |
+| «عمق ودفء أكثر» | `depth_gain_db +2` وأحداث عمق | لا تنزل تحت ~90 هرتز |
+| «أفخم» | أحداث أقل، صدى أطول، النقل -2..-5 | |
+
+## 3. الخطوتان 1 و2: افحص الفيديو وافهمه
+
+```bash
+python scripts/analyze_video.py input.mp4 --out work/analysis
+```
+المخرجات: المدة، ومعدل الإطارات، والأبعاد، وهل للملف صوت (سيُ**ستبدل**، فأخبر المستخدم)، وقائمة **قمم الحركة** (`{t, energy}` بدقة الإطار على شبكة 30 إطاراً/ث)، وصفائح لقطات `sheet_N.png` (12 إطاراً في كل منها، مع التوقيت، وبمعدل إطارين في الثانية افتراضياً).
+
+**يجب أن تشاهد كل صفيحة** وتدوّن بالترتيب: ما يظهر ويتحرك ويتغير ويختفي، *ومتى*. ثم كبّر حيث يهم التوقيت (كتابة، نقرات، قطعات) بنحو 10 إطارات حول اللحظة:
+
+```bash
+python scripts/analyze_video.py input.mp4 --out work/analysis --at 2.4,2.5,2.6,2.7,2.8,2.9   # -&gt; work/analysis/zoom.png
+```
+**قراءة طاقة الحركة** (قيم من إعلان Clyro بأبعاد 1276×718):
+- `&gt; 25` قطع حاد أو انتقال بملء الشاشة (مثل 37 و106) ← ووش *نحوه* وارتطام ناعم عليه.
+- `5–25` عنصر يستقر أو تتغير حالة الواجهة (نقرة، التصاق، وصول عنصر) ← بوب أو نقرة ترس مع تآلف.
+- `1.5–5` استقرار صغير أو تبديل نص أو انزلاق ← تكة خفيفة أو لا شيء.
+- `~1–4` مستمرة لفترة ← كتابة أو عدادات أو تمرير ← تكات أو سقاطة (انظر القواعد أدناه).
+
+القمم تحدد *ذروة الحركة*، أما الضربة المسموعة فمكانها عادة عند **الوصول**: القمة أو بعدها بإطار إلى ثلاثة. التلاشي الضبابي بين المشاهد يخفي الوقت الحقيقي، فتحقق باللقطات المكبرة.
+
+**استخلاص الهوية (دوّنه قبل اختيار الصوت):**
+- العلامة: الاسم والمنتج والوعد (اقرأ النص الظاهر) والشعار أو التميمة.
+- الألوان: الغالبة (كريمي مع أزرق كهربائي ← نظيف وودود وعصري)، والتباين، والتدرجات.
+- الخط: هندسي مستدير = ناعم؛ مضغوط أو حاد = تقني أو تحريري؛ مذيّل = فخم أو تحريري.
+- لغة الحركة: التسارع (سلس ← ووش ناعم)، الارتداد والتجاوز (← بوب وبلينك)، الضبابية (← هوائي)، القطع الحاد (← ارتطام).
+- الإيقاع: عدد القطعات في الثانية يحدد كثافة الأحداث. السريع = طبقات أقل لكل حدث؛ البطيء = اترك الذيول تتفتح.
+- الجمهور والقناة: برمجيات أعمال، مستهلك، أطفال، فخامة، أداة مطورين؛ مكبر هاتف أم سينما.
+
+## 4. الخطوتان 3 و4: قواعد تصميم الصوت (الصورة ← الصوت)
+
+اختر **مقاماً واحداً** لكل فيديو (الافتراضي الخماسي الكبير على D: D E F# A B). كل الأصوات المنغّمة تستعمله فلا يتنافر التداخل أبداً. النقل يتم عبر لوحة الصوت (`transpose` بأنصاف النغمات).
+
+| ما تفعله الصورة | الصوت | ملاحظات |
+|----------------------|-------|-------|
+| بداية الفيديو وظهور النص | نفَس `whoosh` ناعم وجرس `bell` منخفض (النغمة الأساس) | -34 / -23 dB |
+| ظهور كلمة أو كبسولة أو عنصر | `pop` و`detent` (النغمة نفسها) ولمعة `bell` عالية صغيرة | النغمات تصعد السلم عبر الفيديو |
+| ظهور تميمة أو أيقونة شعار | `pop` و`bell` ولمعة أعلى برابعة أو خامسة | |
+| تكبير مخترق أو مسح بملء الشاشة | `whoosh` صاعد (الذروة ≈ 80 %) ينتهي عند القطع، وتآلف `reverse:true` *ينتهي* عند القطع، و`thump` و`detent` **على** القطع، ثم تفتح `chord` | الانتقال ثلاثي الأجزاء |
+| كتابة | `typed` (كلمة) أو `text_burst` (جملة): تكات مفاتيح ناعمة ثم «قفل» صاعد من detent وbell عند آخر حرف | درجة أعلى لكل كلمة ← «ترس يتقدم» |
+| تمرير قائمة أو كلمات | `whoosh` قصير (≈0.3 ث، من 1.5 إلى 3.5 kHz) قبل التبديل بـ100 ms | -35 dB |
+| عناصر صغيرة كثيرة تظهر | سلسلة `plink` تصعد السلم، موزعة يميناً ويساراً حسب موقعها | N عنصر = N بلينك («سبعة تطبيقات» ← 7) |
+| تحرك المؤشر | `whoosh` أو `gliss` هادئ يتبع المسار؛ `detent` عند النقر؛ `detent` أخفض عند المسك؛ `detent` و`chord` عند الإفلات | |
+| تقدم أو عداد من 0 إلى 100 % | `progress` (سقاطة تتسارع مع منحنى النسبة الحقيقي) وتنتهي بجرسين صاعدين | أعطه نقاط `[t, pct]` الحقيقية |
+| كشف الشعار | `ratchet_decel` (نقرات متباطئة) ← نقرة **القفل** عند الكشف تماماً مع `chord` دافئ (add9) ولمعات | توقيع العلامة |
+| الطريقة القديمة / السلبي / «قبل» | طبقة منخفضة وأكثر جفافاً، `paper`، و`tock` بدل الأجراس | التباين يجعل الحل أكثر إشراقاً |
+| البطاقة الختامية / حقوق العمل | `pop` واحد و`bell` صغير لا غير | |
+
+**قاعدة الكثافة:** حدث رئيسي واحد لكل تغيير *ذي معنى*، لا لكل بكسل. إذا وقع أمران خلال 80 ms فأعط الصوت للأبرز واجعل الآخر تكة هادئة. الصمت عنصر تصميم: اترك 0.3 إلى 0.8 ث من الذيول وحدها بعد الضربات الكبيرة.
+
+**طبقة العمق** (`&quot;layer&quot;:&quot;depth&quot;`): `tock` أو `bloom` أو `pulses` دافئة ومنخفضة (≥ 90 Hz) تحت الضربات المهمة. هي ما يجعل الصوت نفسه «عميقاً» لا «كلعبة». أضفها في v2 أو متى طلب المستخدم العمق أو الجسم.
+
+## 5. الخطوة 5: كتابة `events.json`
+
+الهيكل: `{&quot;meta&quot;:{&quot;duration&quot;:..., &quot;palette&quot;:&quot;soft_gear&quot;,&quot;seed&quot;:2026}, &quot;pad&quot;:{...}, &quot;events&quot;:[...]}`.
+انسخ `examples/clyro/events.json` وعدّله، ففيه كل أنواع الأحداث. ولمسودة أولية من قمم الحركة: `python scripts/draft_events.py work/analysis/analysis.json --out work/events.json` (توقيت فقط؛ **عليك** بعدها إعادة كتابة كل حدث ليطابق ما رأيت، فالمسودة لا تفرق بين نقرة وقطع).
+
+الحقول المشتركة: `t` (بالثواني) و`fx` و`db` و`pan` (من -1 إلى 1 أو `[من,إلى]` للمسح) و`rv`/`rs` (إرسال الصدى الطويل أو القصير من 0 إلى 1) و`layer` (`main`/`depth`) و`reverse` (وعندها `t` هو وقت **النهاية**) و`skip` و`_c` (تعليق). القائمة الكاملة بالمعاملات والمستويات في `references/event-catalog.md`.
+
+**خريطة المستويات (dB قبل الماستر، ثم تُرفع إلى LUFS المستهدف):**
+اللمعات -36..-30 · تكات المفاتيح -29..-24 · نقرات الترس -29..-18 · البوب -27..-19 · الأجراس -34..-22 · التآلفات -29..-22 · الووش -36..-17 (الانتقال الكبير -18) · الارتطام -25..-17 · تكات العمق -37..-25 · طبقة الخلفية `pad_db` -23.
+أكبر اللحظات (الانتقال، ابتلاع السحابة، قفل الشعار) أعلى من التكات بنحو **6 إلى 10 dB**، لا 20.
+
+**طبقة الخلفية** (`pad.chords` و`pad.level`): 3 إلى 4 نغمات ممتدة يتغير لونها مع كل قسم (مثلاً Dadd9 ← Bm7 لـ«الطريقة القديمة» ← Gadd9 ← العودة إلى Dadd9 للشعار). نقاط `gate` تمزج التآلفات تدريجياً؛ و`level` يعلو مع القصة (ذروته عند الانتقالات والشعار، ومنخفض أثناء الثبات). إنها الغراء الذي يجعل كل شيء يبدو «متداخلاً».
+
+## 6. الخطوات 6 إلى 8: التصيير والفحص والماستر
+
+```bash
+python scripts/render.py --project work/events.json --palette soft_gear --out work/raw.wav
+python scripts/master_mux.py --raw work/raw.wav --out-wav work/final.wav          # measure first, no video
+python scripts/verify.py work/final.wav --analysis work/analysis/analysis.json --png work/qa.png
+# when happy:
+python scripts/master_mux.py --raw work/raw.wav --video input.mp4 --out-wav out/final.wav --out-video out/video_with_sound.mp4
+```
+يقيس `master_mux.py` الجهارة المتكاملة LUFS، ويطبق الكسب نحو هدف اللوحة (الافتراضي **-16.5 LUFS**)، ومحدِّداً آمناً للذروة الحقيقية عند -1.5 dBFS، ويكتب WAV بدقة 24-bit/48 kHz، ويدمج AAC 256k مع **نسخ مسار الفيديو كما هو**. استعمل `--lufs -14` فقط إذا أراد المستخدم صوتاً أعلى للمنصات الاجتماعية (عُرف لا قاعدة).
+
+**قائمة الفحص (يطبع verify.py تنبيهات؛ و**انظر** أيضاً إلى `qa.png`):**
+- الجهارة ضمن ±1 LU من الهدف؛ الذروة الحقيقية ≤ -1.5 dBFS؛ LRA ≤ ~8 LU.
+- توازن النطاقات: 80–300 Hz نحو -5 dB، و300–1k نحو -4، و1–4k نحو -7، و4–12k ≤ -18 (ناعم!). إذا تجاوز 4–12k القيمة -12 فسيبدو خشناً.
+- لا شيء تقريباً تحت 80 Hz (الهواتف لا تشغّله ويستهلك الهامش فقط).
+- الضربات الكبيرة ≤ ~10 dB فوق متوسط التكات (لا لحظة «تقفز»).
+- فروق الصوت عن الحركة غالباً ضمن ±50 ms. استثناءات مقصودة: أصوات «القفل» بعد الكتابة.
+- آخر 0.9 ث تتلاشى إلى الصمت بنعومة (تلقائياً).
+
+ثم أجرِ المراجعة الذاتية في القسم 3 من `references/craft.md`.
+
+أصلح بتعديل الورقة (المستويات والتوقيت) أو اللوحة، ثم أعد التصيير والفحص. التصيير الكامل نحو 3 ثوانٍ، فكرّر بحرية.
+
+**دروس مستفادة (لا تكرر هذه الأخطاء):**
+1. قد يصبح الصدى أعلى من الصوت الجاف دون أن تنتبه (أول تصيير لـClyro: الرطب −20 dB RMS مقابل الجاف −33 dB ← صوت عكر وعالٍ). أبقِ `long_wet ≈ 1.0` و`short_wet ≈ 0.75` وافحص الطيف؛ الذيول تُحَس ولا تُسمع كغسالة صوتية.
+2. تكديس 7 بلينكات ساطعة مع تآلف وصدى أنتج قمة صاخبة (+9 dB). عند تجمع أحداث كثيرة اخفض كلاً منها 3 dB.
+3. الخلفية الخافتة جداً بلا فائدة (كانت −47 dBFS)؛ عند `pad_db -23` تلصق العناصر دون أن تُسمع كموسيقى.
+4. المحدِّد شبكة أمان: إذا أظهر `verify` أنه يعمل بأكثر من 2 dB فاخفض أعلى الأحداث بدلاً منه.
+5. البلينكات في الطبقة العليا تبدو أعلى من قياسها: أبقها ≤ -26 dB.
+
+## 7. الخطوة 9: قاموس التكرار (ما يقوله المستخدم ← ما تغيّره)
+
+| يقول المستخدم | افعل |
+|-----------|----|
+| «أنعم / أهدأ» | `main_gain_db -2..-3`، احذف 20 % من التكات، `master.lp` عند 12–13 kHz |
+| «أقل حدة / لمعاناً / طفولية» | النقل −2..−5، `bright` 0.7، احذف اللمعات |
+| «عمق / جسم / دفء أكثر» | أضف أحداث طبقة العمق (انظر `layer:&quot;depth&quot;` في Clyro)، `depth_gain_db +2` |
+| «أفخم / سينمائي» | `long_rt` أطول، أحداث أقل، تفتح أكبر في اللحظات المهمة، `premium_dark` |
+| «تفاصيل أكثر / أغنى» | تكات مفاتيح لكل ظهور نص، وبلينك لكل عنصر، وطبقة لمعان ثانية |
+| «ميكانيكي / ملموس أكثر» | `mechanical_tech`، ارفع `wood` |
+| «عالٍ جداً / منخفض جداً» | `--lufs`؛ لا تعالجه برفع أحداث منفردة خارج قواعد الفحص |
+| «هذه اللحظة خاطئة» | كبّر اللقطات عند ذلك الوقت، حرّك الحدث، وأعد التصيير |
+
+احفظ كل نسخة باسم `vN` (مع إبقاء القديمة) وأخبر المستخدم بدقة بما تغير وبالجهارة المقيسة.
+
+## 8. حالات خاصة
+
+- **الفيديو فيه صوت أصلاً:** استبدله (خطوة الدمج تفعل ذلك) وأخبر المستخدم. إذا كان فيه **تعليق صوتي** فاطلب مساره النظيف؛ امزجه في الأعلى واخفض المؤثرات 4 dB، وأبعدها عن 1–4 kHz قدر الإمكان (أو اخفضها تلقائياً أثناء الكلام). وإذا كانت فيه موسيقى يريدون إبقاءها فاطلب مسارها المنفصل ولا تخمّن.
+- **فيديو طويل (&gt; 60 ث):** حلّل بمعدل `--sheet-fps` أقل (0.5–1)، واعمل قسماً قسماً، وأبقِ **مقاماً واحداً**، ونوّع الخلفية لكل قسم، وأعد الصوت نفسه للفعل المتكرر (كل نقرة تُسمع نقرة).
+- **عمودي / اجتماعي (9:16):** قطعات أكثف ← طبقات أقل لكل حدث؛ الهدف -14..-16 LUFS؛ اجعل أول 0.5 ث غنية (الخطاف).
+- **بلا واجهة، لقطات سينمائية أو منتج:** استعمل `whoosh` و`thump` و`chord` و`premium_dark`؛ وتجنب تكات المفاتيح.
+- **قطعات سريعة جداً (&gt; 3 في الثانية):** أقوى قطع فقط يأخذ صوت انتقال؛ والباقي تكة هادئة أو صمت.
+- **فيديو يتكرر:** ضع `&quot;end_fade&quot;: false` في `meta` (بلا تلاشٍ)، وأنهِ الخلفية بالتآلف الذي بدأت به، وأبقِ آخر 0.3 ث بلا ضربات.
+- **المستخدم يريد مقاماً أو مزاجاً آخر:** غيّر `transpose` في اللوحة، ولا تعدّل كل نغمة يدوياً.
+- **لوحة مخصصة:** انسخ ملفاً من `palettes/` وغيّر حقوله (مشروحة في `references/identity-recipes.md`) ومرر مساره إلى `--palette`.
+
+## 9. ما تقوله للمستخدم في النهاية (باختصار وبلغته)
+1. الهوية التي فهمتها (سطر) واستعارة الصوت التي بنيتها (سطر).
+2. 3 إلى 5 لحظات مفتاحية وكيف تبدو أصواتها.
+3. حقائق مقيسة: الجهارة والذروة وما تجنبته عمداً (&lt;90 Hz).
+4. الملفات المسلّمة (الفيديو بالصوت وWAV) وعرض تعديل تالٍ محدد.
+
+لا تقل إنك «استمعت». أنت تحققت بالقياس وتحليل التوقيت، فقل ذلك إن سُئلت.
+
+## 10. السلامة والتراخيص
+كل الأصوات مولّدة رياضياً (بلا عينات)، فلا تراخيص لطرف ثالث تتعقبها. لا تضمّن ادعاءات علامة المستخدم في أسماء الأصوات. لا تكتب أبداً رموز الوصول أو بيانات الاعتماد في الأحداث أو اللوحات أو المستندات.
+</textarea></article></div></main>
+<footer>Resolui, MIT License</footer>
+
+</body></html>

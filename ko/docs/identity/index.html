@@ -1,0 +1,482 @@
+<!doctype html><html lang="ko" dir="ltr" data-theme="dark"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>아이덴티티 레시피 | Resolui</title><meta name="description" content="프레임에 맞춘 부드러운 사운드를 합성하는 AI 스킬.">
+<link rel="canonical" href="https://www.resolui.of.to/ko/docs/identity/">
+<meta property="og:type" content="website"><meta property="og:url" content="https://www.resolui.of.to/ko/docs/identity/"><meta property="og:title" content="Resolui | 무음 영상에 소리를"><meta property="og:description" content="프레임에 맞춘 부드러운 사운드를 합성하는 AI 스킬."><meta property="og:image" content="https://raw.githubusercontent.com/Aymendjmax/resolui-social-cover/main/cover.png"><meta property="og:image:width" content="1280"><meta property="og:image:height" content="640"><meta name="twitter:card" content="summary_large_image">
+<script>try{var t=localStorage.getItem('t');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+<link rel="icon" href="../../../assets/icon.svg"><link rel="preload" href="../../../assets/fonts/sora-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../../assets/app.css"><script src="../../../assets/app.js" defer></script></head>
+<body>
+<div class="bg" aria-hidden="true"><i></i><i></i><i></i></div>
+<header class="glass"><a class="brand" href="../../../ko/"><img class="logo-d" src="../../../assets/logo-dark.svg" alt="Resolui" width="112" height="32"><img class="logo-l" src="../../../assets/logo-light.svg" alt="Resolui" width="112" height="32"></a>
+<a class="tool" href="../../../ko/docs/overview/" aria-label="문서"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 7v14" />
+  <path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z" />
+</svg><span class="wide">문서</span></a>
+<a class="tool" href="https://github.com/Aymendjmax/Resol-ui-motion-sound-skill" target="_blank" rel="noopener" aria-label="GitHub"><svg class="i" aria-hidden="true" fill="currentColor" fill-rule="evenodd" style="flex:none;line-height:1" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><title>Github</title><path d="M12 0c6.63 0 12 5.276 12 11.79-.001 5.067-3.29 9.567-8.175 11.187-.6.118-.825-.25-.825-.56 0-.398.015-1.665.015-3.242 0-1.105-.375-1.813-.81-2.181 2.67-.295 5.475-1.297 5.475-5.822 0-1.297-.465-2.344-1.23-3.169.12-.295.54-1.503-.12-3.125 0 0-1.005-.324-3.3 1.209a11.32 11.32 0 00-3-.398c-1.02 0-2.04.133-3 .398-2.295-1.518-3.3-1.209-3.3-1.209-.66 1.622-.24 2.83-.12 3.125-.765.825-1.23 1.887-1.23 3.169 0 4.51 2.79 5.527 5.46 5.822-.345.294-.66.81-.765 1.577-.69.31-2.415.81-3.495-.973-.225-.354-.9-1.223-1.845-1.209-1.005.015-.405.56.015.781.51.28 1.095 1.327 1.23 1.666.24.663 1.02 1.93 4.035 1.385 0 .988.015 1.916.015 2.196 0 .31-.225.664-.825.56C3.303 21.374-.003 16.867 0 11.791 0 5.276 5.37 0 12 0z"></path></svg><svg class="i star" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z" />
+</svg><span id="stars"></span></a>
+<details class="langs"><summary class="tool" aria-label="Language"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m5 8 6 6" />
+  <path d="m4 14 6-6 2-3" />
+  <path d="M2 5h12" />
+  <path d="M7 2h1" />
+  <path d="m22 22-5-10-5 10" />
+  <path d="M14 18h6" />
+</svg><span>KO</span></summary><div class="menu"><a href="../../../en/docs/identity/" data-lang="en" lang="en">English</a><a href="../../../docs/identity/" data-lang="ar" lang="ar">العربية</a><a href="../../../es/docs/identity/" data-lang="es" lang="es">Español</a><a href="../../../fr/docs/identity/" data-lang="fr" lang="fr">Français</a><a href="../../../de/docs/identity/" data-lang="de" lang="de">Deutsch</a><a href="../../../pt-BR/docs/identity/" data-lang="pt-BR" lang="pt-BR">Português (BR)</a><a href="../../../ru/docs/identity/" data-lang="ru" lang="ru">Русский</a><a href="../../../zh-CN/docs/identity/" data-lang="zh-CN" lang="zh-CN">简体中文</a><a href="../../../ja/docs/identity/" data-lang="ja" lang="ja">日本語</a><a href="../../../ko/docs/identity/" data-lang="ko" lang="ko" class="on">한국어</a><a href="../../../tr/docs/identity/" data-lang="tr" lang="tr">Türkçe</a><a href="../../../hi/docs/identity/" data-lang="hi" lang="hi">हिन्दी</a><a href="../../../id/docs/identity/" data-lang="id" lang="id">Bahasa Indonesia</a></div></details>
+<button class="tool" id="theme" type="button" aria-label="Theme"><span class="sun"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <circle cx="12" cy="12" r="4" />
+  <path d="M12 2v2" />
+  <path d="M12 20v2" />
+  <path d="m4.93 4.93 1.41 1.41" />
+  <path d="m17.66 17.66 1.41 1.41" />
+  <path d="M2 12h2" />
+  <path d="M20 12h2" />
+  <path d="m6.34 17.66-1.41 1.41" />
+  <path d="m19.07 4.93-1.41 1.41" />
+</svg></span><span class="moon"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
+</svg></span></button></header>
+<main data-copied="복사됨"><div class="docs"><details class="side glass" open><summary><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M3 12h.01" />
+  <path d="M3 18h.01" />
+  <path d="M3 6h.01" />
+  <path d="M8 12h13" />
+  <path d="M8 18h13" />
+  <path d="M8 6h13" />
+</svg>아이덴티티 레시피</summary><nav><div class="group"><h4>시작하기</h4><a href="../../../ko/docs/overview/">개요</a><a href="../../../ko/docs/start/">시작하기</a></div><div class="group"><h4>스킬</h4><a href="../../../ko/docs/skill/">AI 운영 매뉴얼</a><a href="../../../ko/docs/events/">이벤트 카탈로그</a><a href="../../../ko/docs/identity/" aria-current="page">아이덴티티 레시피</a><a href="../../../ko/docs/interview/">인터뷰 질문 은행</a><a href="../../../ko/docs/craft/">제작 가이드</a><a href="../../../ko/docs/sources/">출처</a></div><div class="group"><h4>가이드</h4><a href="../../../ko/docs/guide/">사운드 디자인 이론 가이드(아랍어)</a><a href="../../../ko/docs/story/">예제는 이렇게 만들어졌습니다</a><a href="../../../ko/docs/soundmap/">Clyro 사운드 맵</a></div><div class="group"><h4>프로젝트</h4><a href="../../../ko/docs/arch/">아키텍처</a><a href="../../../ko/docs/brand/">브랜드 가이드라인</a><a href="../../../ko/docs/contrib/">기여하기</a><a href="../../../ko/docs/changes/">변경 기록</a></div></nav></details>
+<article class="glass"><button class="copymd" type="button"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <rect width="14" height="14" x="8" y="8" rx="2" ry="2" />
+  <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" />
+</svg><span>Markdown으로 복사</span></button><div class="md" lang="ko" dir="ltr"><h1>아이덴티티 레시피 — 브랜드에서 사운드까지</h1>
+<p>동영상을 <em>살펴본</em> 후에 이를 사용하세요. 가장 가까운 행을 선택하고, 해당 색상 팔레트로 시작한 다음 사용자가 제공한 세부 정보(비유, 밀도, 깊이)에 맞게 조정하세요.
+각 행은 시작점일 뿐, 규칙은 아닙니다.</p>
+<h2>1. 빠른 매트릭스</h2>
+<div class="table"><table><thead>
+<tr>
+<th>정체성 (보이는 것 / 어떤 브랜드인지)</th>
+<th>팔레트</th>
+<th>조성 (D에서 조옮김)</th>
+<th>밀도</th>
+<th>패드 코드</th>
+<th>시그니처 순간</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>친근한 AI/SaaS, 크림색/파란색, 둥근 서체 (Clyro 레퍼런스)</td>
+<td><code>soft_gear</code></td>
+<td>D (0)</td>
+<td>흐름감 있음</td>
+<td>Dadd9 → Bm7 → Gadd9 → Dadd9</td>
+<td>입력된 단어가 올라가고, 로고는 래칫 잠금</td>
+</tr>
+<tr>
+<td>핀테크 / 뱅킹 / 신뢰</td>
+<td><code>glass_minimal</code></td>
+<td>F (+3)</td>
+<td>차분함</td>
+<td>Fadd9 → Dm7</td>
+<td>거래 성공 = 상승하는 벨 소리 두 번</td>
+</tr>
+<tr>
+<td>생산성 / 메모 / 캘린더</td>
+<td><code>glass_minimal</code></td>
+<td>E (+2)</td>
+<td>차분하면서 흐름감 있음</td>
+<td>Eadd9 → C#m7</td>
+<td>체크박스 = 부드러운 디텐트+반짝임 한 번</td>
+</tr>
+<tr>
+<td>건강 / 웰니스 / 명상</td>
+<td><code>glass_minimal</code> + <code>master.lp 11000</code></td>
+<td>C (−2)</td>
+<td>차분함</td>
+<td>Cadd9 → Am7</td>
+<td>긴 패드, 틱 소리는 거의 없음</td>
+</tr>
+<tr>
+<td>소비자 앱 / 소셜 / 키즈</td>
+<td><code>playful_pop</code></td>
+<td>G (+5)</td>
+<td>풍성함</td>
+<td>Gadd9 → Em7</td>
+<td>위로 미끄러지듯 올라가는 팝 사운드, 플링크 연속음</td>
+</tr>
+<tr>
+<td>게임 / 크리에이티브 도구 / 음악 앱</td>
+<td><code>playful_pop</code> + <code>wood 1.0</code></td>
+<td>A (+7)</td>
+<td>풍성함</td>
+<td>Aadd9 → F#m7</td>
+<td>공개 순간에 임팩트가 피어남</td>
+</tr>
+<tr>
+<td>이커머스 / 마켓플레이스</td>
+<td><code>soft_gear</code> (+2 plinks)</td>
+<td>D / E</td>
+<td>흐름감 있음</td>
+<td>Dadd9</td>
+<td>&quot;장바구니에 담기&quot; = 디텐트+코드, 아이템 = 플링크 연속음</td>
+</tr>
+<tr>
+<td>개발 도구 / CLI / API / 인프라</td>
+<td><code>mechanical_tech</code></td>
+<td>D (0)</td>
+<td>흐름감 있고 정밀함</td>
+<td>Dsus2</td>
+<td>타이핑 = text_burst, 배포 = 진행 래칫</td>
+</tr>
+<tr>
+<td>AI 에이전트 / 자동화 / 미래지향</td>
+<td><code>mechanical_tech</code> + gliss risers</td>
+<td>D (0)</td>
+<td>흐름감 있음</td>
+<td>Dadd9</td>
+<td>공개할 때마다 <code>gliss</code> 반짝이는 상승음</td>
+</tr>
+<tr>
+<td>럭셔리 / 자동차 / 시네마틱 SaaS</td>
+<td><code>premium_dark</code></td>
+<td>A (−5)</td>
+<td>차분함</td>
+<td>Am(add9) → Fmaj7</td>
+<td>장면마다 느리고 거대한 블룸 한 번</td>
+</tr>
+<tr>
+<td>부동산 / 여행 / 라이프스타일</td>
+<td><code>glass_minimal</code></td>
+<td>F (+3)</td>
+<td>차분함</td>
+<td>Fmaj7</td>
+<td>장면 전환마다 휙 소리 + 부드러운 코드</td>
+</tr>
+<tr>
+<td>이벤트 / 컨퍼런스 화면</td>
+<td>아무 팔레트나, <code>lufs −18</code></td>
+<td>브랜드에 맞춤</td>
+<td>차분함</td>
+<td>브랜드에 맞춤</td>
+<td>&lt;90 Hz 붐 사운드 방지; 공간 잔향이 두 배로 들릴 수 있음</td>
+</tr>
+<tr>
+<td>뉴스 / 에디토리얼 / 데이터 시각화</td>
+<td><code>mechanical_tech</code> (드라이)</td>
+<td>D</td>
+<td>차분함</td>
+<td>없음 또는 매우 낮은 패드</td>
+<td>카운터 = <code>progress</code>, 차트 = 막대마다 플링크</td>
+</tr>
+</tbody>
+</table></div><h2>2. identity를 읽어 매개변수로 변환하는 방법</h2>
+<div class="table"><table><thead>
+<tr>
+<th>시각적 증거</th>
+<th>의미</th>
+<th>매개변수</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>둥글고 기하학적인 글꼴, 파스텔 / 크림색 배경</td>
+<td>친근하고 부드러운 느낌</td>
+<td><code>bright 0.9–1.0</code>, <code>wood 0.5–0.7</code>, 약간 긴 여운</td>
+</tr>
+<tr>
+<td>채도가 높은 일렉트릭 블루 / 퍼플</td>
+<td>현대적이고 활기찬 느낌</td>
+<td>펜타토닉 장조를 유지하고, 반짝이는 소리 사용 가능</td>
+</tr>
+<tr>
+<td>검정/금색, 세리프체, 느린 페이드</td>
+<td>고급스러운 느낌</td>
+<td>−3…−6으로 이조, <code>bright 0.5–0.7</code>, <code>long_rt 3</code>, 이벤트 수 줄이기</td>
+</tr>
+<tr>
+<td>고정폭 글꼴, 터미널 UI</td>
+<td>개발자</td>
+<td>입력 시 <code>mechanical_tech</code>, <code>text_burst</code> 사용</td>
+</tr>
+<tr>
+<td>통통 튀는 오버슈트, 스티커, 이모지</td>
+<td>장난스러운 느낌</td>
+<td><code>playful_pop</code>, 플링크 연속음, 짧은 여운</td>
+</tr>
+<tr>
+<td>강한 블러 / 피사계 심도</td>
+<td>공기처럼 가벼운 느낌</td>
+<td><code>whoosh</code>(부드러운 소리) 더 많이 사용, 리버브 높이기</td>
+</tr>
+<tr>
+<td>급격한 컷 / 글리치</td>
+<td>강렬한 느낌</td>
+<td>쿵 소리+디텐트, <code>long_wet</code> ↓, 짧은 역재생</td>
+</tr>
+<tr>
+<td>마스코트 / 캐릭터</td>
+<td>개성</td>
+<td><em>목소리</em> 부여: 등장할 때마다 재사용하는 독특한 2음 모티프(팝 소리 + 완전5도 위의 벨 소리)</td>
+</tr>
+<tr>
+<td>긴 카운터 / 대시보드</td>
+<td>데이터</td>
+<td><code>progress</code>; KPI가 표시될 때마다 소리 하나</td>
+</tr>
+</tbody>
+</table></div><h2>3. 사용자 지정 팔레트 만들기</h2>
+<p><code>palettes/soft_gear.json</code>를 복사하고 다음을 변경합니다:</p>
+<div class="table"><table><thead>
+<tr>
+<th>필드</th>
+<th>효과</th>
+<th>범위 / 권장값</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>transpose</code></td>
+<td>반음 단위로 조정하여 전체 음조 세계를 이동</td>
+<td>−7…+7 (D가 기준 조)</td>
+</tr>
+<tr>
+<td><code>main_gain_db</code> / <code>depth_gain_db</code></td>
+<td>고음 레이어와 저음 레이어의 밸런스</td>
+<td>−6…+3</td>
+</tr>
+<tr>
+<td><code>depth_enabled</code></td>
+<td>저음 레이어 제거</td>
+<td>false = 공기감만 남김</td>
+</tr>
+<tr>
+<td><code>reverb.long_rt</code> / <code>long_wet</code></td>
+<td>잔향 길이 및 양</td>
+<td>rt 0.6–3.2 s, wet 0.5–1.2 (≥1.3이면 탁해짐)</td>
+</tr>
+<tr>
+<td><code>reverb.short_rt</code> / <code>short_wet</code></td>
+<td>틱 소리 주변의 공간감</td>
+<td>0.15–0.35 / 0.5–0.9</td>
+</tr>
+<tr>
+<td><code>pad_db</code>, <code>pad_lowpass</code></td>
+<td>배경음의 음량 / 어두운 정도</td>
+<td>−30…−20, 900–2200 Hz</td>
+</tr>
+<tr>
+<td><code>voice.wood</code></td>
+<td>디텐트의 노크 소리</td>
+<td>0.2 (유리) … 1.0 (촉각적)</td>
+</tr>
+<tr>
+<td><code>voice.bright</code></td>
+<td>벨/틱 소리의 고음 성분</td>
+<td>0.6 (어두움) … 1.4 (밝음)</td>
+</tr>
+<tr>
+<td><code>voice.bell_detune</code></td>
+<td>벨 소리의 스테레오 폭</td>
+<td>0.0015…0.004</td>
+</tr>
+<tr>
+<td><code>master.hp / lp</code></td>
+<td>필터링</td>
+<td>hp 50–60, lp 9.5–16 kHz</td>
+</tr>
+<tr>
+<td><code>master.lufs</code></td>
+<td>목표 음량</td>
+<td>−18 (영화) … −14 (소셜)</td>
+</tr>
+</tbody>
+</table></div><p><code>--palette path/to/my.json</code>와 함께 전달합니다. 생략한 필드는 <code>soft_gear</code>의 기본값을 사용합니다.</p>
+<h2>4. 스케일 (시트에서 음표 이름을 편집해 피치 풀을 바꾸거나, 그냥 <code>transpose</code> 사용)</h2>
+<div class="table"><table><thead>
+<tr>
+<th>분위기</th>
+<th>음계 (토닉에서 시작)</th>
+<th>패드 코드</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>따뜻하고 친근하며 낙관적인 (기본값)</td>
+<td>D E F</td>
+<td></td>
+</tr>
+</tbody>
+</table></div><h2>A B (메이저 펜타토닉) | Dadd9, Gadd9, Bm7 |</h2>
+<p>| 공기처럼 가볍고 몽환적인 | D E F</p>
+<h2>G</h2>
+<p>| 차분하고 약간 우울한 | D E F A (마이너에 가까운 펜타토닉) → B 마이너 펜타토닉 B D E F
+| 긴장감 있고 세련된 (시네마틱) | A C D E G (마이너 펜타토닉) | Am(add9), Fmaj7 |
+한 영상에서 두 개의 조를 절대 섞지 마세요. 대비되는 섹션(“이전 방식”)에서는 조가 아니라 <em>패드 코드와 음역</em>을 바꿉니다.</p>
+<p><strong>A. &quot;핀테크 앱 데모, 신뢰감 있고 차분하며 Apple 같은 느낌.&quot;</strong> 팔레트 <code>glass_minimal</code> (F). 이벤트: 잔액 표시 시 부드러운 코드,
+각 확인 시 단일 디텐트+반짝임, &quot;결제 완료&quot; 시 상승하는 벨소리 2회, 틱 소리 없음, <code>depth_gain_db −4</code>. ~-16.5 LUFS.</p>
+<p><strong>B. &quot;게임 런처 트레일러 릴, 재미있고 활기찬, Instagram용.&quot;</strong> <code>playful_pop</code> (+5), <code>master.lufs −14</code>, 각 카드 뒤집기마다 플링크 연속음,
+제목 고정 시 ratchet_decel, <code>main_gain_db +1</code>, 9:16 → 0.3 s에 후킹 사운드.</p>
+<p><strong>C. &quot;럭셔리 EV 구성 도구, 깊이 있고 영화 같은 느낌.&quot;</strong> <code>premium_dark</code>, 총 6–8개 이벤트, 각 색상 변경 시 3 s 블룸,
+<code>depth_gain_db +2</code>, <code>long_rt 3.0</code>, A5보다 높은 반짝임은 없음.</p>
+<p><strong>D. &quot;개발자 CLI 출시, 정밀하고 타이핑이 많은 느낌.&quot;</strong> <code>mechanical_tech</code>, 각 명령줄마다 <code>text_burst</code>, 설치에는 <code>progress</code>,
+로고에서 마지막 잠금+코드 한 번, 리버브는 거의 없음.</p>
+<p>모든 움직임마다 알림음 같은 딩 소리 · 서로 다른 키 3개 이상 · 리버브가 원음보다 더 크게 들림 · 4 kHz를 넘는 고음이 −18 dB보다 큰 비중을 차지함
+· 80 Hz 미만의 모든 소리 · 동작이 달라도 같은 샘플/음색 사용 · 블러의 모든 프레임에 히트음 삽입 · 소리를 <em>움직임</em>이 아닌 <em>텍스트의 의미</em>에 맞춤 · 측정 없이 전달함.</p>
+</div><textarea class="raw" hidden>
+# 아이덴티티 레시피 — 브랜드에서 사운드까지
+
+동영상을 *살펴본* 후에 이를 사용하세요. 가장 가까운 행을 선택하고, 해당 색상 팔레트로 시작한 다음 사용자가 제공한 세부 정보(비유, 밀도, 깊이)에 맞게 조정하세요.
+각 행은 시작점일 뿐, 규칙은 아닙니다.
+
+## 1. 빠른 매트릭스
+| 정체성 (보이는 것 / 어떤 브랜드인지) | 팔레트 | 조성 (D에서 조옮김) | 밀도 | 패드 코드 | 시그니처 순간 |
+|---|---|---|---|---|---|
+| 친근한 AI/SaaS, 크림색/파란색, 둥근 서체 (Clyro 레퍼런스) | `soft_gear` | D (0) | 흐름감 있음 | Dadd9 → Bm7 → Gadd9 → Dadd9 | 입력된 단어가 올라가고, 로고는 래칫 잠금 |
+| 핀테크 / 뱅킹 / 신뢰 | `glass_minimal` | F (+3) | 차분함 | Fadd9 → Dm7 | 거래 성공 = 상승하는 벨 소리 두 번 |
+| 생산성 / 메모 / 캘린더 | `glass_minimal` | E (+2) | 차분하면서 흐름감 있음 | Eadd9 → C#m7 | 체크박스 = 부드러운 디텐트+반짝임 한 번 |
+| 건강 / 웰니스 / 명상 | `glass_minimal` + `master.lp 11000` | C (−2) | 차분함 | Cadd9 → Am7 | 긴 패드, 틱 소리는 거의 없음 |
+| 소비자 앱 / 소셜 / 키즈 | `playful_pop` | G (+5) | 풍성함 | Gadd9 → Em7 | 위로 미끄러지듯 올라가는 팝 사운드, 플링크 연속음 |
+| 게임 / 크리에이티브 도구 / 음악 앱 | `playful_pop` + `wood 1.0` | A (+7) | 풍성함 | Aadd9 → F#m7 | 공개 순간에 임팩트가 피어남 |
+| 이커머스 / 마켓플레이스 | `soft_gear` (+2 plinks) | D / E | 흐름감 있음 | Dadd9 | &quot;장바구니에 담기&quot; = 디텐트+코드, 아이템 = 플링크 연속음 |
+| 개발 도구 / CLI / API / 인프라 | `mechanical_tech` | D (0) | 흐름감 있고 정밀함 | Dsus2 | 타이핑 = text_burst, 배포 = 진행 래칫 |
+| AI 에이전트 / 자동화 / 미래지향 | `mechanical_tech` + gliss risers | D (0) | 흐름감 있음 | Dadd9 | 공개할 때마다 `gliss` 반짝이는 상승음 |
+| 럭셔리 / 자동차 / 시네마틱 SaaS | `premium_dark` | A (−5) | 차분함 | Am(add9) → Fmaj7 | 장면마다 느리고 거대한 블룸 한 번 |
+| 부동산 / 여행 / 라이프스타일 | `glass_minimal` | F (+3) | 차분함 | Fmaj7 | 장면 전환마다 휙 소리 + 부드러운 코드 |
+| 이벤트 / 컨퍼런스 화면 | 아무 팔레트나, `lufs −18` | 브랜드에 맞춤 | 차분함 | 브랜드에 맞춤 | &lt;90 Hz 붐 사운드 방지; 공간 잔향이 두 배로 들릴 수 있음 |
+| 뉴스 / 에디토리얼 / 데이터 시각화 | `mechanical_tech` (드라이) | D | 차분함 | 없음 또는 매우 낮은 패드 | 카운터 = `progress`, 차트 = 막대마다 플링크 |
+
+## 2. identity를 읽어 매개변수로 변환하는 방법
+| 시각적 증거 | 의미 | 매개변수 |
+|---|---|---|
+| 둥글고 기하학적인 글꼴, 파스텔 / 크림색 배경 | 친근하고 부드러운 느낌 | `bright 0.9–1.0`, `wood 0.5–0.7`, 약간 긴 여운 |
+| 채도가 높은 일렉트릭 블루 / 퍼플 | 현대적이고 활기찬 느낌 | 펜타토닉 장조를 유지하고, 반짝이는 소리 사용 가능 |
+| 검정/금색, 세리프체, 느린 페이드 | 고급스러운 느낌 | −3…−6으로 이조, `bright 0.5–0.7`, `long_rt 3`, 이벤트 수 줄이기 |
+| 고정폭 글꼴, 터미널 UI | 개발자 | 입력 시 `mechanical_tech`, `text_burst` 사용 |
+| 통통 튀는 오버슈트, 스티커, 이모지 | 장난스러운 느낌 | `playful_pop`, 플링크 연속음, 짧은 여운 |
+| 강한 블러 / 피사계 심도 | 공기처럼 가벼운 느낌 | `whoosh`(부드러운 소리) 더 많이 사용, 리버브 높이기 |
+| 급격한 컷 / 글리치 | 강렬한 느낌 | 쿵 소리+디텐트, `long_wet` ↓, 짧은 역재생 |
+| 마스코트 / 캐릭터 | 개성 | *목소리* 부여: 등장할 때마다 재사용하는 독특한 2음 모티프(팝 소리 + 완전5도 위의 벨 소리) |
+| 긴 카운터 / 대시보드 | 데이터 | `progress`; KPI가 표시될 때마다 소리 하나 |
+
+## 3. 사용자 지정 팔레트 만들기
+`palettes/soft_gear.json`를 복사하고 다음을 변경합니다:
+| 필드 | 효과 | 범위 / 권장값 |
+|---|---|---|
+| `transpose` | 반음 단위로 조정하여 전체 음조 세계를 이동 | −7…+7 (D가 기준 조) |
+| `main_gain_db` / `depth_gain_db` | 고음 레이어와 저음 레이어의 밸런스 | −6…+3 |
+| `depth_enabled` | 저음 레이어 제거 | false = 공기감만 남김 |
+| `reverb.long_rt` / `long_wet` | 잔향 길이 및 양 | rt 0.6–3.2 s, wet 0.5–1.2 (≥1.3이면 탁해짐) |
+| `reverb.short_rt` / `short_wet` | 틱 소리 주변의 공간감 | 0.15–0.35 / 0.5–0.9 |
+| `pad_db`, `pad_lowpass` | 배경음의 음량 / 어두운 정도 | −30…−20, 900–2200 Hz |
+| `voice.wood` | 디텐트의 노크 소리 | 0.2 (유리) … 1.0 (촉각적) |
+| `voice.bright` | 벨/틱 소리의 고음 성분 | 0.6 (어두움) … 1.4 (밝음) |
+| `voice.bell_detune` | 벨 소리의 스테레오 폭 | 0.0015…0.004 |
+| `master.hp / lp` | 필터링 | hp 50–60, lp 9.5–16 kHz |
+| `master.lufs` | 목표 음량 | −18 (영화) … −14 (소셜) |
+
+`--palette path/to/my.json`와 함께 전달합니다. 생략한 필드는 `soft_gear`의 기본값을 사용합니다.
+
+## 4. 스케일 (시트에서 음표 이름을 편집해 피치 풀을 바꾸거나, 그냥 `transpose` 사용)
+| 분위기 | 음계 (토닉에서 시작) | 패드 코드 |
+|---|---|---|
+| 따뜻하고 친근하며 낙관적인 (기본값) | D E F
+## A B (메이저 펜타토닉) | Dadd9, Gadd9, Bm7 |
+| 공기처럼 가볍고 몽환적인 | D E F
+## G
+| 차분하고 약간 우울한 | D E F A (마이너에 가까운 펜타토닉) → B 마이너 펜타토닉 B D E F
+| 긴장감 있고 세련된 (시네마틱) | A C D E G (마이너 펜타토닉) | Am(add9), Fmaj7 |
+한 영상에서 두 개의 조를 절대 섞지 마세요. 대비되는 섹션(“이전 방식”)에서는 조가 아니라 *패드 코드와 음역*을 바꿉니다.
+
+**A. &quot;핀테크 앱 데모, 신뢰감 있고 차분하며 Apple 같은 느낌.&quot;** 팔레트 `glass_minimal` (F). 이벤트: 잔액 표시 시 부드러운 코드,
+각 확인 시 단일 디텐트+반짝임, &quot;결제 완료&quot; 시 상승하는 벨소리 2회, 틱 소리 없음, `depth_gain_db −4`. ~-16.5 LUFS.
+
+**B. &quot;게임 런처 트레일러 릴, 재미있고 활기찬, Instagram용.&quot;** `playful_pop` (+5), `master.lufs −14`, 각 카드 뒤집기마다 플링크 연속음,
+제목 고정 시 ratchet_decel, `main_gain_db +1`, 9:16 → 0.3 s에 후킹 사운드.
+
+**C. &quot;럭셔리 EV 구성 도구, 깊이 있고 영화 같은 느낌.&quot;** `premium_dark`, 총 6–8개 이벤트, 각 색상 변경 시 3 s 블룸,
+`depth_gain_db +2`, `long_rt 3.0`, A5보다 높은 반짝임은 없음.
+
+**D. &quot;개발자 CLI 출시, 정밀하고 타이핑이 많은 느낌.&quot;** `mechanical_tech`, 각 명령줄마다 `text_burst`, 설치에는 `progress`,
+로고에서 마지막 잠금+코드 한 번, 리버브는 거의 없음.
+
+모든 움직임마다 알림음 같은 딩 소리 · 서로 다른 키 3개 이상 · 리버브가 원음보다 더 크게 들림 · 4 kHz를 넘는 고음이 −18 dB보다 큰 비중을 차지함
+· 80 Hz 미만의 모든 소리 · 동작이 달라도 같은 샘플/음색 사용 · 블러의 모든 프레임에 히트음 삽입 · 소리를 *움직임*이 아닌 *텍스트의 의미*에 맞춤 · 측정 없이 전달함.
+</textarea></article></div></main>
+<footer>Resolui, MIT License</footer>
+
+</body></html>

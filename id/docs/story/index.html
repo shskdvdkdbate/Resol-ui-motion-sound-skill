@@ -1,0 +1,363 @@
+<!doctype html><html lang="id" dir="ltr" data-theme="dark"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Bagaimana contoh ini dibuat | Resolui</title><meta name="description" content="Skill AI untuk suara lembut yang sinkron per frame, sepenuhnya disintesis.">
+<link rel="canonical" href="https://www.resolui.of.to/id/docs/story/">
+<meta property="og:type" content="website"><meta property="og:url" content="https://www.resolui.of.to/id/docs/story/"><meta property="og:title" content="Resolui | Beri suara pada video bisu"><meta property="og:description" content="Skill AI untuk suara lembut yang sinkron per frame, sepenuhnya disintesis."><meta property="og:image" content="https://raw.githubusercontent.com/Aymendjmax/resolui-social-cover/main/cover.png"><meta property="og:image:width" content="1280"><meta property="og:image:height" content="640"><meta name="twitter:card" content="summary_large_image">
+<script>try{var t=localStorage.getItem('t');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+<link rel="icon" href="../../../assets/icon.svg"><link rel="preload" href="../../../assets/fonts/sora-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../../assets/app.css"><script src="../../../assets/app.js" defer></script></head>
+<body>
+<div class="bg" aria-hidden="true"><i></i><i></i><i></i></div>
+<header class="glass"><a class="brand" href="../../../id/"><img class="logo-d" src="../../../assets/logo-dark.svg" alt="Resolui" width="112" height="32"><img class="logo-l" src="../../../assets/logo-light.svg" alt="Resolui" width="112" height="32"></a>
+<a class="tool" href="../../../id/docs/overview/" aria-label="Dokumen"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 7v14" />
+  <path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z" />
+</svg><span class="wide">Dokumen</span></a>
+<a class="tool" href="https://github.com/Aymendjmax/Resol-ui-motion-sound-skill" target="_blank" rel="noopener" aria-label="GitHub"><svg class="i" aria-hidden="true" fill="currentColor" fill-rule="evenodd" style="flex:none;line-height:1" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><title>Github</title><path d="M12 0c6.63 0 12 5.276 12 11.79-.001 5.067-3.29 9.567-8.175 11.187-.6.118-.825-.25-.825-.56 0-.398.015-1.665.015-3.242 0-1.105-.375-1.813-.81-2.181 2.67-.295 5.475-1.297 5.475-5.822 0-1.297-.465-2.344-1.23-3.169.12-.295.54-1.503-.12-3.125 0 0-1.005-.324-3.3 1.209a11.32 11.32 0 00-3-.398c-1.02 0-2.04.133-3 .398-2.295-1.518-3.3-1.209-3.3-1.209-.66 1.622-.24 2.83-.12 3.125-.765.825-1.23 1.887-1.23 3.169 0 4.51 2.79 5.527 5.46 5.822-.345.294-.66.81-.765 1.577-.69.31-2.415.81-3.495-.973-.225-.354-.9-1.223-1.845-1.209-1.005.015-.405.56.015.781.51.28 1.095 1.327 1.23 1.666.24.663 1.02 1.93 4.035 1.385 0 .988.015 1.916.015 2.196 0 .31-.225.664-.825.56C3.303 21.374-.003 16.867 0 11.791 0 5.276 5.37 0 12 0z"></path></svg><svg class="i star" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z" />
+</svg><span id="stars"></span></a>
+<details class="langs"><summary class="tool" aria-label="Language"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m5 8 6 6" />
+  <path d="m4 14 6-6 2-3" />
+  <path d="M2 5h12" />
+  <path d="M7 2h1" />
+  <path d="m22 22-5-10-5 10" />
+  <path d="M14 18h6" />
+</svg><span>ID</span></summary><div class="menu"><a href="../../../en/docs/story/" data-lang="en" lang="en">English</a><a href="../../../docs/story/" data-lang="ar" lang="ar">العربية</a><a href="../../../es/docs/story/" data-lang="es" lang="es">Español</a><a href="../../../fr/docs/story/" data-lang="fr" lang="fr">Français</a><a href="../../../de/docs/story/" data-lang="de" lang="de">Deutsch</a><a href="../../../pt-BR/docs/story/" data-lang="pt-BR" lang="pt-BR">Português (BR)</a><a href="../../../ru/docs/story/" data-lang="ru" lang="ru">Русский</a><a href="../../../zh-CN/docs/story/" data-lang="zh-CN" lang="zh-CN">简体中文</a><a href="../../../ja/docs/story/" data-lang="ja" lang="ja">日本語</a><a href="../../../ko/docs/story/" data-lang="ko" lang="ko">한국어</a><a href="../../../tr/docs/story/" data-lang="tr" lang="tr">Türkçe</a><a href="../../../hi/docs/story/" data-lang="hi" lang="hi">हिन्दी</a><a href="../../../id/docs/story/" data-lang="id" lang="id" class="on">Bahasa Indonesia</a></div></details>
+<button class="tool" id="theme" type="button" aria-label="Theme"><span class="sun"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <circle cx="12" cy="12" r="4" />
+  <path d="M12 2v2" />
+  <path d="M12 20v2" />
+  <path d="m4.93 4.93 1.41 1.41" />
+  <path d="m17.66 17.66 1.41 1.41" />
+  <path d="M2 12h2" />
+  <path d="M20 12h2" />
+  <path d="m6.34 17.66-1.41 1.41" />
+  <path d="m19.07 4.93-1.41 1.41" />
+</svg></span><span class="moon"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
+</svg></span></button></header>
+<main data-copied="Tersalin"><div class="docs"><details class="side glass" open><summary><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M3 12h.01" />
+  <path d="M3 18h.01" />
+  <path d="M3 6h.01" />
+  <path d="M8 12h13" />
+  <path d="M8 18h13" />
+  <path d="M8 6h13" />
+</svg>Bagaimana contoh ini dibuat</summary><nav><div class="group"><h4>Mulai di sini</h4><a href="../../../id/docs/overview/">Ringkasan</a><a href="../../../id/docs/start/">Memulai</a></div><div class="group"><h4>Skill</h4><a href="../../../id/docs/skill/">Panduan operasi untuk AI</a><a href="../../../id/docs/events/">Katalog peristiwa</a><a href="../../../id/docs/identity/">Resep identitas</a><a href="../../../id/docs/interview/">Bank pertanyaan wawancara</a><a href="../../../id/docs/craft/">Panduan kriya</a><a href="../../../id/docs/sources/">Sumber</a></div><div class="group"><h4>Panduan</h4><a href="../../../id/docs/guide/">Panduan teori desain suara (Arab)</a><a href="../../../id/docs/story/" aria-current="page">Bagaimana contoh ini dibuat</a><a href="../../../id/docs/soundmap/">Peta suara Clyro</a></div><div class="group"><h4>Proyek</h4><a href="../../../id/docs/arch/">Arsitektur</a><a href="../../../id/docs/brand/">Pedoman merek</a><a href="../../../id/docs/contrib/">Kontribusi</a><a href="../../../id/docs/changes/">Catatan perubahan</a></div></nav></details>
+<article class="glass"><button class="copymd" type="button"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <rect width="14" height="14" x="8" y="8" rx="2" ry="2" />
+  <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" />
+</svg><span>Salin sebagai Markdown</span></button><div class="md" lang="id" dir="ltr"><hr>
+<h2>Hasil dalam angka</h2>
+<div class="table"><table><thead>
+<tr>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Sumber</td>
+<td>17.48 s · 1276×718 · iklan produk 30 fps, tanpa audio yang berguna (<a href="https://github.com/Aymendjmax/Resol-ui-motion-sound-skill/blob/main/examples/clyro/source_silent.mp4"><code>source_silent.mp4</code></a>)</td>
+</tr>
+<tr>
+<td>Hasil</td>
+<td><a href="https://github.com/Aymendjmax/Resol-ui-motion-sound-skill/blob/main/examples/clyro/result_v2_with_sound.mp4"><code>result_v2_with_sound.mp4</code></a> — stream video disalin tanpa perubahan, audio baru</td>
+</tr>
+<tr>
+<td>Peristiwa</td>
+<td>110 peristiwa suara (≈ 75 lapisan utama + 35 lapisan kedalaman), satu nada kunci, satu lapisan pad</td>
+</tr>
+<tr>
+<td>Kenyaringan</td>
+<td>−16.5 LUFS terintegrasi · LRA ≈ 6 LU · true-peak −1.7 dBFS</td>
+</tr>
+<tr>
+<td>Sinkronisasi</td>
+<td>transien audio jatuh dalam rentang ±50 ms dari puncak gerakan yang diukur (penguncian setelah mengetik sengaja dibuat lebih lambat)</td>
+</tr>
+<tr>
+<td>Waktu render</td>
+<td>≈ 3 detik pada CPU laptop</td>
+</tr>
+</tbody>
+</table></div><h2>Perjalanan dalam tujuh langkah</h2>
+<h3>1 · Mulai dari teori, bukan preset</h3>
+<p>Sesi dimulai dengan panduan desain suara yang panjang (<a href="../../../id/docs/guide/"><code>sound-design-guide-ar.md</code></a>)
+dan satu instruksi: <em>pahami idenya, lalu teliti lebih lanjut hal-hal yang dibahas panduan ini.</em> Riset tambahan menghasilkan
+tiga hal yang membentuk semua hal selanjutnya: prinsip <strong>&quot;rancang suara berdasarkan gerakan&quot;</strong> dari ceramah <em>Designing Sound</em>
+Apple (jarang, lembut, terkait dengan interaksi), <strong>pengaturan waktu audio berbasis frame</strong> seperti yang dilakukan Remotion, dan <strong>praktik tingkat kenyaringan</strong> untuk
+video pendek (−14…−16 LUFS, true-peak ≤ −1 dBFS; sebuah konvensi, bukan aturan).</p>
+<h3>2 · Pahami metaforanya, bukan spesifikasinya</h3>
+<p>Pengguna tidak menjelaskan frekuensi. Intinya, mereka mengatakan: <em>pahami dulu mereknya, lalu buat suara bergaya 2026 yang sangat lembut dan nyaman — halus, saling bertumpang tindih, &quot;seolah-olah Anda sedang memutar roda gigi baru yang sempurna secara mekanis, dengan suara ringan dan lembut.&quot;</em>
+Kalimat tunggal itu menjadi arahan desain dan asal mula <strong>langkah wawancara</strong> dalam skill: orang mendeskripsikan suara melalui <em>benda dan perasaan</em>, jadi AI harus menanyakan bendanya.</p>
+<h3>3 · Baca video seperti membaca partitur</h3>
+<p>Tanpa mendengar apa pun, AI menyusun &quot;skor&quot; visual:</p>
+<ol>
+<li>lembar kontak setiap 0.5 s untuk memahami ceritanya (toko yang membangun dirinya sendiri → &quot;hire a developer&quot; → &quot;seven apps&quot; → prompt → transfer → logo);</li>
+<li><strong>energi gerak per bingkai</strong> untuk menemukan momen yang tepat (potongan keras ~100, elemen yang mendarat ~10, pergantian teks ~3);</li>
+<li>montase zoom (10 bingkai di sekitar satu detik) untuk memastikan momen yang ambigu — misalnya pil biru yang <em>membesar hingga memenuhi</em> layar, bukan potongan.</li>
+</ol>
+<p>Identitas yang terbaca dari bingkai: krem + biru elektrik, jenis huruf grotesk membulat, maskot awan yang ramah, kartu UI berkaca → <em>ramah, modern, tenang</em>.</p>
+<h3>4 · Merancang bahasa suara sederhana</h3>
+<p>Satu kunci (pentatonik D mayor), sehingga setiap tumpang tindih terdengar konsonan, dan satu tata bahasa:</p>
+<div class="table"><table><thead>
+<tr>
+<th>Gambar</th>
+<th>Suara</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>elemen muncul</td>
+<td>letupan lembut + detent kayu + kilau kaca mungil</td>
+</tr>
+<tr>
+<td>kata diketik</td>
+<td>bunyi ketukan tombol yang pelan → klik &quot;terkunci&quot; yang meninggi (satu langkah tangga nada lebih tinggi untuk setiap kata)</td>
+</tr>
+<tr>
+<td>transisi layar penuh</td>
+<td>desiran udara yang meninggi → akor terbalik yang <em>berakhir</em> tepat saat potongan terjadi → bunyi gedebuk bantal</td>
+</tr>
+<tr>
+<td>pemuat 0→100 %</td>
+<td>bunyi ratchet yang semakin cepat persis seperti penghitung persentase</td>
+</tr>
+<tr>
+<td>logo</td>
+<td>bunyi ratchet yang melambat → <strong>terkunci</strong> pada bingkai saat logo muncul → akor Dadd9 yang hangat</td>
+</tr>
+<tr>
+<td>&quot;cara lama&quot; (faktur)</td>
+<td>lebih rendah, lebih kering, gemerisik kertas — kontras membuat solusi terasa lebih cerah</td>
+</tr>
+<tr>
+<td>perekat</td>
+<td>lapisan pad yang berganti akor di setiap bagian dan mengembang saat transisi terjadi</td>
+</tr>
+</tbody>
+</table></div><h3>5 · Render → ukur → perbaiki</h3>
+<p>Semuanya disintesis dengan NumPy/SciPy (tanpa sampel, tanpa lisensi). Render pertama terdengar bagus di atas kertas, tetapi gagal
+dalam pengukuran — itulah sebabnya verifikasi menjadi bagian dari keterampilan:</p>
+<div class="table"><table><thead>
+<tr>
+<th>Temuan</th>
+<th>Perbaikan</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>reverb <em>lebih keras daripada suara kering</em> (−20 vs −33 dB RMS) → keruh</td>
+<td>wet diskalakan ke ≈ −8 dB</td>
+</tr>
+<tr>
+<td>momen &quot;tujuh aplikasi&quot; dengan 7 plink melonjak +9 dB</td>
+<td>setiap plink −3 dB, akor −2 dB</td>
+</tr>
+<tr>
+<td>pad pada −47 dBFS tidak terdengar</td>
+<td>dinaikkan ke −23 dB di bawah event</td>
+</tr>
+<tr>
+<td>limiter bekerja &gt; 2 dB</td>
+<td>event paling keras diturunkan alih-alih mengandalkan limiter</td>
+</tr>
+</tbody>
+</table></div><p>Master akhir: gain ke −16.5 LUFS, limiter pada −1.5 dBFS, WAV 24-bit/48 kHz, AAC 256k yang dimux dengan stream video tanpa perubahan.</p>
+<h3>6 · Satu kalimat umpan balik menghasilkan v2</h3>
+<p>Reaksi pengguna terhadap v1 adalah <em>&quot;excellent&quot;</em> ditambah permintaan spesifik: <em>tambahkan suara lembut kecil, berbeda dari nada yang sedikit tinggi,
+yang mengubah kedalaman.</em> → <strong>lapisan kedalaman</strong> (<code>tock</code> rendah yang hangat, <code>bloom</code> dan denyut ≥ 90 Hz) di bawah momen-momen penting:
+munculnya pil, penguncian setiap kata yang diketik, maskot yang naik, hentakan Shopify, detak loader, penguncian logo.
+Keseimbangan pita berubah dari −6.3 → −4.4 dB pada pita 80–300 Hz, dengan frekuensi tinggi sedikit lebih rendah — lebih hangat, bukan lebih keras.</p>
+<h3>7 · Jadikan ini sebuah produk</h3>
+<p>Skrip sekali jalan berkembang menjadi <strong>mesin lembar peristiwa</strong>: <code>events.json</code> (apa yang terjadi kapan) + <strong>palet</strong> (seperti apa suara mereknya) → render. Kemudian panduan, pertanyaan wawancara, resep identitas, dan manual operasional ditulis agar AI lain dapat mengulangi proses ini pada <em>video sunyi</em> apa pun. Akhirnya proyek ini mendapatkan identitasnya: <strong>Resolui</strong> — dua nada kosong
+(<em>Re</em>, <em>Sol</em>) yang menunggu dan satu nada penuh (<em>Do</em>) yang telah menetap, perasaan yang diciptakan keterampilan ini untuk sebuah video.</p>
+<h2>Apa yang perlu disalin dari sesi ini</h2>
+<ol>
+<li><strong>Minta metafora</strong>, bukan parameter.</li>
+<li><strong>Lihat dahulu</strong>: puncak gerakan + bingkai sebelum suara apa pun.</li>
+<li><strong>Satu kunci, satu tata bahasa</strong>, jumlah suara sedikit, serangan lembut.</li>
+<li><strong>Ukur semuanya</strong> (LUFS, spektrum, offset onset) — jangan pernah menyerahkan audio yang belum diukur.</li>
+<li><strong>Lakukan iterasi dengan satu kalimat konkret</strong> (&quot;lebih dalam&quot;, &quot;nada tinggi lebih lembut&quot;) dan simpan versinya.</li>
+</ol>
+<h3>Templat prompt yang mereproduksi alur kerja ini</h3>
+<blockquote>
+<p><em>Berikut video tanpa suara dan panduan desain suara kami. Pertama, pahami identitas merek dari bingkainya. Lalu rancang suara yang lembut, nyaman, kekinian — halus dan saling bertumpang tindih — seperti <strong>[your metaphor]</strong>. Sinkronkan dengan gerakannya, lakukan mastering hingga −16.5 LUFS, lalu berikan video dengan suara beserta WAV-nya.</em></p>
+</blockquote>
+</div><textarea class="raw" hidden>&lt;div align=&quot;center&quot;&gt;
+&lt;picture&gt;
+  &lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;../../assets/brand/resolui-logo-dark.svg&quot;&gt;
+  &lt;img alt=&quot;Resolui&quot; src=&quot;../../assets/brand/resolui-logo-light.svg&quot; width=&quot;300&quot;&gt;
+&lt;/picture&gt;
+
+# Bagaimana contoh tersebut dibuat
+
+**Dari panduan teori 63 KB dan iklan 17 detik tanpa suara hingga skill AI yang dapat digunakan kembali — ringkasan sesi kerja nyata.**
+
+[← Kembali ke README](../README.md) · [العربية](../../ar/guides/how-we-built-it.md)
+&lt;/div&gt;
+
+---
+
+## Hasil dalam angka
+
+| | |
+|---|---|
+| Sumber | 17.48 s · 1276×718 · iklan produk 30 fps, tanpa audio yang berguna ([`source_silent.mp4`](../../../../examples/clyro/source_silent.mp4)) |
+| Hasil | [`result_v2_with_sound.mp4`](../../../../examples/clyro/result_v2_with_sound.mp4) — stream video disalin tanpa perubahan, audio baru |
+| Peristiwa | 110 peristiwa suara (≈ 75 lapisan utama + 35 lapisan kedalaman), satu nada kunci, satu lapisan pad |
+| Kenyaringan | −16.5 LUFS terintegrasi · LRA ≈ 6 LU · true-peak −1.7 dBFS |
+| Sinkronisasi | transien audio jatuh dalam rentang ±50 ms dari puncak gerakan yang diukur (penguncian setelah mengetik sengaja dibuat lebih lambat) |
+| Waktu render | ≈ 3 detik pada CPU laptop |
+
+## Perjalanan dalam tujuh langkah
+
+### 1 · Mulai dari teori, bukan preset
+Sesi dimulai dengan panduan desain suara yang panjang ([`sound-design-guide-ar.md`](sound-design-guide-ar.md))
+dan satu instruksi: *pahami idenya, lalu teliti lebih lanjut hal-hal yang dibahas panduan ini.* Riset tambahan menghasilkan
+tiga hal yang membentuk semua hal selanjutnya: prinsip **&quot;rancang suara berdasarkan gerakan&quot;** dari ceramah *Designing Sound*
+Apple (jarang, lembut, terkait dengan interaksi), **pengaturan waktu audio berbasis frame** seperti yang dilakukan Remotion, dan **praktik tingkat kenyaringan** untuk
+video pendek (−14…−16 LUFS, true-peak ≤ −1 dBFS; sebuah konvensi, bukan aturan).
+
+### 2 · Pahami metaforanya, bukan spesifikasinya
+Pengguna tidak menjelaskan frekuensi. Intinya, mereka mengatakan: *pahami dulu mereknya, lalu buat suara bergaya 2026 yang sangat lembut dan nyaman — halus, saling bertumpang tindih, &quot;seolah-olah Anda sedang memutar roda gigi baru yang sempurna secara mekanis, dengan suara ringan dan lembut.&quot;*
+Kalimat tunggal itu menjadi arahan desain dan asal mula **langkah wawancara** dalam skill: orang mendeskripsikan suara melalui *benda dan perasaan*, jadi AI harus menanyakan bendanya.
+
+### 3 · Baca video seperti membaca partitur
+Tanpa mendengar apa pun, AI menyusun &quot;skor&quot; visual:
+1. lembar kontak setiap 0.5 s untuk memahami ceritanya (toko yang membangun dirinya sendiri → &quot;hire a developer&quot; → &quot;seven apps&quot; → prompt → transfer → logo);
+2. **energi gerak per bingkai** untuk menemukan momen yang tepat (potongan keras ~100, elemen yang mendarat ~10, pergantian teks ~3);
+3. montase zoom (10 bingkai di sekitar satu detik) untuk memastikan momen yang ambigu — misalnya pil biru yang *membesar hingga memenuhi* layar, bukan potongan.
+
+Identitas yang terbaca dari bingkai: krem + biru elektrik, jenis huruf grotesk membulat, maskot awan yang ramah, kartu UI berkaca → *ramah, modern, tenang*.
+
+### 4 · Merancang bahasa suara sederhana
+Satu kunci (pentatonik D mayor), sehingga setiap tumpang tindih terdengar konsonan, dan satu tata bahasa:
+
+| Gambar | Suara |
+|---|---|
+| elemen muncul | letupan lembut + detent kayu + kilau kaca mungil |
+| kata diketik | bunyi ketukan tombol yang pelan → klik &quot;terkunci&quot; yang meninggi (satu langkah tangga nada lebih tinggi untuk setiap kata) |
+| transisi layar penuh | desiran udara yang meninggi → akor terbalik yang *berakhir* tepat saat potongan terjadi → bunyi gedebuk bantal |
+| pemuat 0→100 % | bunyi ratchet yang semakin cepat persis seperti penghitung persentase |
+| logo | bunyi ratchet yang melambat → **terkunci** pada bingkai saat logo muncul → akor Dadd9 yang hangat |
+| &quot;cara lama&quot; (faktur) | lebih rendah, lebih kering, gemerisik kertas — kontras membuat solusi terasa lebih cerah |
+| perekat | lapisan pad yang berganti akor di setiap bagian dan mengembang saat transisi terjadi |
+
+### 5 · Render → ukur → perbaiki
+Semuanya disintesis dengan NumPy/SciPy (tanpa sampel, tanpa lisensi). Render pertama terdengar bagus di atas kertas, tetapi gagal
+dalam pengukuran — itulah sebabnya verifikasi menjadi bagian dari keterampilan:
+
+| Temuan | Perbaikan |
+|---|---|
+| reverb *lebih keras daripada suara kering* (−20 vs −33 dB RMS) → keruh | wet diskalakan ke ≈ −8 dB |
+| momen &quot;tujuh aplikasi&quot; dengan 7 plink melonjak +9 dB | setiap plink −3 dB, akor −2 dB |
+| pad pada −47 dBFS tidak terdengar | dinaikkan ke −23 dB di bawah event |
+| limiter bekerja &gt; 2 dB | event paling keras diturunkan alih-alih mengandalkan limiter |
+
+Master akhir: gain ke −16.5 LUFS, limiter pada −1.5 dBFS, WAV 24-bit/48 kHz, AAC 256k yang dimux dengan stream video tanpa perubahan.
+
+![Spektrogram campuran akhir dengan puncak gerakan](../../../../assets/media/qa-spectrogram.png)
+
+### 6 · Satu kalimat umpan balik menghasilkan v2
+Reaksi pengguna terhadap v1 adalah *&quot;excellent&quot;* ditambah permintaan spesifik: *tambahkan suara lembut kecil, berbeda dari nada yang sedikit tinggi,
+yang mengubah kedalaman.* → **lapisan kedalaman** (`tock` rendah yang hangat, `bloom` dan denyut ≥ 90 Hz) di bawah momen-momen penting:
+munculnya pil, penguncian setiap kata yang diketik, maskot yang naik, hentakan Shopify, detak loader, penguncian logo.
+Keseimbangan pita berubah dari −6.3 → −4.4 dB pada pita 80–300 Hz, dengan frekuensi tinggi sedikit lebih rendah — lebih hangat, bukan lebih keras.
+
+### 7 · Jadikan ini sebuah produk
+Skrip sekali jalan berkembang menjadi **mesin lembar peristiwa**: `events.json` (apa yang terjadi kapan) + **palet** (seperti apa suara mereknya) → render. Kemudian panduan, pertanyaan wawancara, resep identitas, dan manual operasional ditulis agar AI lain dapat mengulangi proses ini pada *video sunyi* apa pun. Akhirnya proyek ini mendapatkan identitasnya: **Resolui** — dua nada kosong
+(*Re*, *Sol*) yang menunggu dan satu nada penuh (*Do*) yang telah menetap, perasaan yang diciptakan keterampilan ini untuk sebuah video.
+
+## Apa yang perlu disalin dari sesi ini
+
+1. **Minta metafora**, bukan parameter.
+2. **Lihat dahulu**: puncak gerakan + bingkai sebelum suara apa pun.
+3. **Satu kunci, satu tata bahasa**, jumlah suara sedikit, serangan lembut.
+4. **Ukur semuanya** (LUFS, spektrum, offset onset) — jangan pernah menyerahkan audio yang belum diukur.
+5. **Lakukan iterasi dengan satu kalimat konkret** (&quot;lebih dalam&quot;, &quot;nada tinggi lebih lembut&quot;) dan simpan versinya.
+
+### Templat prompt yang mereproduksi alur kerja ini
+&gt; *Berikut video tanpa suara dan panduan desain suara kami. Pertama, pahami identitas merek dari bingkainya. Lalu rancang suara yang lembut, nyaman, kekinian — halus dan saling bertumpang tindih — seperti **[your metaphor]**. Sinkronkan dengan gerakannya, lakukan mastering hingga −16.5 LUFS, lalu berikan video dengan suara beserta WAV-nya.*
+</textarea></article></div></main>
+<footer>Resolui, MIT License</footer>
+
+</body></html>

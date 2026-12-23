@@ -1,0 +1,375 @@
+<!doctype html><html lang="en" dir="ltr" data-theme="dark"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>How the example was made | Resolui</title><meta name="description" content="An AI skill that designs soft, frame-synced sound. Every sound is synthesized, no samples.">
+<link rel="canonical" href="https://www.resolui.of.to/en/docs/story/">
+<meta property="og:type" content="website"><meta property="og:url" content="https://www.resolui.of.to/en/docs/story/"><meta property="og:title" content="Resolui | Give silent video a voice"><meta property="og:description" content="An AI skill that designs soft, frame-synced sound. Every sound is synthesized, no samples."><meta property="og:image" content="https://raw.githubusercontent.com/Aymendjmax/resolui-social-cover/main/cover.png"><meta property="og:image:width" content="1280"><meta property="og:image:height" content="640"><meta name="twitter:card" content="summary_large_image">
+<script>try{var t=localStorage.getItem('t');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+<link rel="icon" href="../../../assets/icon.svg"><link rel="preload" href="../../../assets/fonts/sora-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../../assets/app.css"><script src="../../../assets/app.js" defer></script></head>
+<body>
+<div class="bg" aria-hidden="true"><i></i><i></i><i></i></div>
+<header class="glass"><a class="brand" href="../../../en/"><img class="logo-d" src="../../../assets/logo-dark.svg" alt="Resolui" width="112" height="32"><img class="logo-l" src="../../../assets/logo-light.svg" alt="Resolui" width="112" height="32"></a>
+<a class="tool" href="../../../en/docs/overview/" aria-label="Docs"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 7v14" />
+  <path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z" />
+</svg><span class="wide">Docs</span></a>
+<a class="tool" href="https://github.com/Aymendjmax/Resol-ui-motion-sound-skill" target="_blank" rel="noopener" aria-label="GitHub"><svg class="i" aria-hidden="true" fill="currentColor" fill-rule="evenodd" style="flex:none;line-height:1" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><title>Github</title><path d="M12 0c6.63 0 12 5.276 12 11.79-.001 5.067-3.29 9.567-8.175 11.187-.6.118-.825-.25-.825-.56 0-.398.015-1.665.015-3.242 0-1.105-.375-1.813-.81-2.181 2.67-.295 5.475-1.297 5.475-5.822 0-1.297-.465-2.344-1.23-3.169.12-.295.54-1.503-.12-3.125 0 0-1.005-.324-3.3 1.209a11.32 11.32 0 00-3-.398c-1.02 0-2.04.133-3 .398-2.295-1.518-3.3-1.209-3.3-1.209-.66 1.622-.24 2.83-.12 3.125-.765.825-1.23 1.887-1.23 3.169 0 4.51 2.79 5.527 5.46 5.822-.345.294-.66.81-.765 1.577-.69.31-2.415.81-3.495-.973-.225-.354-.9-1.223-1.845-1.209-1.005.015-.405.56.015.781.51.28 1.095 1.327 1.23 1.666.24.663 1.02 1.93 4.035 1.385 0 .988.015 1.916.015 2.196 0 .31-.225.664-.825.56C3.303 21.374-.003 16.867 0 11.791 0 5.276 5.37 0 12 0z"></path></svg><svg class="i star" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z" />
+</svg><span id="stars"></span></a>
+<details class="langs"><summary class="tool" aria-label="Language"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m5 8 6 6" />
+  <path d="m4 14 6-6 2-3" />
+  <path d="M2 5h12" />
+  <path d="M7 2h1" />
+  <path d="m22 22-5-10-5 10" />
+  <path d="M14 18h6" />
+</svg><span>EN</span></summary><div class="menu"><a href="../../../en/docs/story/" data-lang="en" lang="en" class="on">English</a><a href="../../../docs/story/" data-lang="ar" lang="ar">العربية</a><a href="../../../es/docs/story/" data-lang="es" lang="es">Español</a><a href="../../../fr/docs/story/" data-lang="fr" lang="fr">Français</a><a href="../../../de/docs/story/" data-lang="de" lang="de">Deutsch</a><a href="../../../pt-BR/docs/story/" data-lang="pt-BR" lang="pt-BR">Português (BR)</a><a href="../../../ru/docs/story/" data-lang="ru" lang="ru">Русский</a><a href="../../../zh-CN/docs/story/" data-lang="zh-CN" lang="zh-CN">简体中文</a><a href="../../../ja/docs/story/" data-lang="ja" lang="ja">日本語</a><a href="../../../ko/docs/story/" data-lang="ko" lang="ko">한국어</a><a href="../../../tr/docs/story/" data-lang="tr" lang="tr">Türkçe</a><a href="../../../hi/docs/story/" data-lang="hi" lang="hi">हिन्दी</a><a href="../../../id/docs/story/" data-lang="id" lang="id">Bahasa Indonesia</a></div></details>
+<button class="tool" id="theme" type="button" aria-label="Theme"><span class="sun"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <circle cx="12" cy="12" r="4" />
+  <path d="M12 2v2" />
+  <path d="M12 20v2" />
+  <path d="m4.93 4.93 1.41 1.41" />
+  <path d="m17.66 17.66 1.41 1.41" />
+  <path d="M2 12h2" />
+  <path d="M20 12h2" />
+  <path d="m6.34 17.66-1.41 1.41" />
+  <path d="m19.07 4.93-1.41 1.41" />
+</svg></span><span class="moon"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
+</svg></span></button></header>
+<main data-copied="Copied"><div class="docs"><details class="side glass" open><summary><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M3 12h.01" />
+  <path d="M3 18h.01" />
+  <path d="M3 6h.01" />
+  <path d="M8 12h13" />
+  <path d="M8 18h13" />
+  <path d="M8 6h13" />
+</svg>How the example was made</summary><nav><div class="group"><h4>Start here</h4><a href="../../../en/docs/overview/">Overview</a><a href="../../../en/docs/start/">Getting started</a></div><div class="group"><h4>The skill</h4><a href="../../../en/docs/skill/">AI operating manual</a><a href="../../../en/docs/events/">Event catalog</a><a href="../../../en/docs/identity/">Identity recipes</a><a href="../../../en/docs/interview/">Interview question bank</a><a href="../../../en/docs/craft/">Craft guide</a><a href="../../../en/docs/sources/">Sources</a></div><div class="group"><h4>Guides</h4><a href="../../../en/docs/guide/">Sound-design theory guide (Arabic)</a><a href="../../../en/docs/story/" aria-current="page">How the example was made</a><a href="../../../en/docs/soundmap/">Clyro sound map</a></div><div class="group"><h4>Project</h4><a href="../../../en/docs/arch/">Architecture</a><a href="../../../en/docs/brand/">Brand guidelines</a><a href="../../../en/docs/contrib/">Contributing</a><a href="../../../en/docs/changes/">Changelog</a></div></nav></details>
+<article class="glass"><button class="copymd" type="button"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <rect width="14" height="14" x="8" y="8" rx="2" ry="2" />
+  <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" />
+</svg><span>Copy page as Markdown</span></button><div class="md" lang="en" dir="ltr"><hr>
+<h2>The result in numbers</h2>
+<div class="table"><table><thead>
+<tr>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Source</td>
+<td>17.48 s · 1276×718 · 30 fps product ad, no useful audio (<a href="https://github.com/Aymendjmax/Resol-ui-motion-sound-skill/blob/main/examples/clyro/source_silent.mp4"><code>source_silent.mp4</code></a>)</td>
+</tr>
+<tr>
+<td>Result</td>
+<td><a href="https://github.com/Aymendjmax/Resol-ui-motion-sound-skill/blob/main/examples/clyro/result_v2_with_sound.mp4"><code>result_v2_with_sound.mp4</code></a> — video stream copied untouched, new audio</td>
+</tr>
+<tr>
+<td>Events</td>
+<td>110 sound events (≈ 75 main layer + 35 depth layer), one tonal key, one pad bed</td>
+</tr>
+<tr>
+<td>Loudness</td>
+<td>−16.5 LUFS integrated · LRA ≈ 6 LU · true-peak −1.7 dBFS</td>
+</tr>
+<tr>
+<td>Sync</td>
+<td>audio transients land within ±50 ms of the measured motion peaks (locks after typing are deliberately later)</td>
+</tr>
+<tr>
+<td>Render time</td>
+<td>≈ 3 seconds on a laptop CPU</td>
+</tr>
+</tbody>
+</table></div><h2>The journey in seven steps</h2>
+<h3>1 · Start from theory, not presets</h3>
+<p>The session began with a long sound-design guide (<a href="../../../en/docs/guide/"><code>sound-design-guide-ar.md</code></a>)
+and one instruction: <em>understand the idea, then research more around what this guide teaches.</em> Extra research added
+three things that shaped everything later: the <strong>&quot;design the sound from the motion&quot;</strong> principles from Apple's <em>Designing Sound</em>
+talk (sparse, soft, tied to the interaction), <strong>frame-based audio timing</strong> as done in Remotion, and <strong>loudness practice</strong> for
+short video (−14…−16 LUFS, true-peak ≤ −1 dBFS; a convention, not a rule).</p>
+<h3>2 · Get the metaphor, not the specs</h3>
+<p>The user did not describe frequencies. They said, in effect: <em>understand the brand first, then make very soft, comfortable,
+2026-style sounds — smooth, overlapping, &quot;as if you are turning a new, mechanically perfect gear, with a light soft sound.&quot;</em>
+That single sentence became the design brief and the origin of the <strong>interview step</strong> in the skill: people describe sound by
+<em>objects and feelings</em>, so the AI must ask for the object.</p>
+<h3>3 · Read the video like a score</h3>
+<p>Without hearing anything, the AI built a &quot;score&quot; of the picture:</p>
+<ol>
+<li>contact sheets every 0.5 s to understand the story (a store that builds itself → &quot;hire a developer&quot; → &quot;seven apps&quot; → prompt → transfer → logo);</li>
+<li><strong>per-frame motion energy</strong> to find exact moments (a hard cut is ~100, an element landing ~10, a text swap ~3);</li>
+<li>zoom montages (10 frames around one second) to settle ambiguous moments — e.g. a blue pill that <em>grows into</em> the screen, not a cut.</li>
+</ol>
+<p>Identity read from the frames: cream + electric blue, rounded grotesk type, a friendly cloud mascot, glassy UI cards → <em>friendly, modern, calm</em>.</p>
+<h3>4 · Design a small sound language</h3>
+<p>One key (D-major pentatonic) so any overlap is consonant, and one grammar:</p>
+<div class="table"><table><thead>
+<tr>
+<th>Picture</th>
+<th>Sound</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>element appears</td>
+<td>soft pop + wooden detent + tiny glass sparkle</td>
+</tr>
+<tr>
+<td>typed word</td>
+<td>quiet key-ticks → a rising &quot;lock&quot; click (one scale step higher per word)</td>
+</tr>
+<tr>
+<td>full-screen transition</td>
+<td>rising air whoosh → reversed chord that <em>ends</em> on the cut → pillow thump</td>
+</tr>
+<tr>
+<td>0→100 % loader</td>
+<td>ratchet that speeds up exactly like the percentage counter</td>
+</tr>
+<tr>
+<td>logo</td>
+<td>decelerating ratchet → <strong>lock</strong> on the reveal frame → warm Dadd9 chord</td>
+</tr>
+<tr>
+<td>the &quot;old way&quot; (invoice)</td>
+<td>lower, drier, paper rustle — contrast makes the solution brighter</td>
+</tr>
+<tr>
+<td>glue</td>
+<td>a pad bed that changes chord per section and swells on transitions</td>
+</tr>
+</tbody>
+</table></div><h3>5 · Render → measure → fix</h3>
+<p>Everything is synthesized with NumPy/SciPy (no samples, no licensing). The first render sounded fine on paper and failed
+the measurements — which is why verification is part of the skill:</p>
+<div class="table"><table><thead>
+<tr>
+<th>Finding</th>
+<th>Fix</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>reverb was <em>louder than the dry sound</em> (−20 vs −33 dB RMS) → muddy</td>
+<td>wet scaled to ≈ −8 dB</td>
+</tr>
+<tr>
+<td>the 7-plink &quot;seven apps&quot; moment jumped +9 dB</td>
+<td>each plink −3 dB, chord −2 dB</td>
+</tr>
+<tr>
+<td>pad at −47 dBFS was inaudible</td>
+<td>raised to −23 dB below events</td>
+</tr>
+<tr>
+<td>limiter engaged &gt; 2 dB</td>
+<td>lowered the loudest events instead of leaning on the limiter</td>
+</tr>
+</tbody>
+</table></div><p>Final master: gain to −16.5 LUFS, limiter at −1.5 dBFS, 24-bit/48 kHz WAV, AAC 256k muxed with the untouched video stream.</p>
+<h3>6 · One sentence of feedback made v2</h3>
+<p>The user's reaction to v1 was <em>&quot;excellent&quot;</em> plus a precise request: <em>add small soft sounds, different from the slightly high
+tone, that change the depth.</em> → a <strong>depth layer</strong> (warm low <code>tock</code>s, <code>bloom</code>s and pulses ≥ 90 Hz) under the key moments:
+pill pop, each typed word's lock, the mascot rise, the Shopify snap, the loader heartbeat, the logo lock.
+Band balance moved from −6.3 → −4.4 dB in the 80–300 Hz band with highs slightly lower — warmer, not louder.</p>
+<h3>7 · Turn it into a product</h3>
+<p>The one-off script became an <strong>event-sheet engine</strong>: <code>events.json</code> (what happens when) + a <strong>palette</strong> (what the brand
+sounds like) → render. Then the guide, the interview questions, identity recipes and an operating manual were written so
+another AI can repeat the process on <em>any</em> silent video. Finally the project got its identity: <strong>Resolui</strong> — two hollow notes
+(<em>Re</em>, <em>Sol</em>) waiting and one solid note (<em>Do</em>) that has settled, the feeling the skill creates for a video.</p>
+<h2>What to copy from this session</h2>
+<ol>
+<li><strong>Ask for a metaphor</strong>, not parameters.</li>
+<li><strong>Look first</strong>: motion peaks + frames before any sound.</li>
+<li><strong>One key, one grammar</strong>, small number of voices, soft attacks.</li>
+<li><strong>Measure everything</strong> (LUFS, spectrum, onset offsets) — never deliver unmeasured audio.</li>
+<li><strong>Iterate with one concrete sentence</strong> (&quot;more depth&quot;, &quot;softer highs&quot;) and keep versions.</li>
+</ol>
+<h3>Prompt template that reproduced this workflow</h3>
+<blockquote>
+<p><em>Here is a silent video and our sound-design guide. First understand the brand identity from the frames. Then design
+soft, comfortable, current sound — smooth and overlapping — like <strong>[your metaphor]</strong>. Sync it to the motion, master it to
+−16.5 LUFS and give me the video with sound plus the WAV.</em></p>
+</blockquote>
+</div><textarea class="raw" hidden>&lt;div align=&quot;center&quot;&gt;
+&lt;picture&gt;
+  &lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;../../assets/brand/resolui-logo-dark.svg&quot;&gt;
+  &lt;img alt=&quot;Resolui&quot; src=&quot;../../assets/brand/resolui-logo-light.svg&quot; width=&quot;300&quot;&gt;
+&lt;/picture&gt;
+
+# How the example was made
+
+**From a 63 KB theory guide and a silent 17-second ad to a reusable AI skill — a summary of the real working session.**
+
+[← Back to README](../../README.md) · [العربية](../i18n/ar/guides/how-we-built-it.md)
+&lt;/div&gt;
+
+---
+
+## The result in numbers
+
+| | |
+|---|---|
+| Source | 17.48 s · 1276×718 · 30 fps product ad, no useful audio ([`source_silent.mp4`](../../examples/clyro/source_silent.mp4)) |
+| Result | [`result_v2_with_sound.mp4`](../../examples/clyro/result_v2_with_sound.mp4) — video stream copied untouched, new audio |
+| Events | 110 sound events (≈ 75 main layer + 35 depth layer), one tonal key, one pad bed |
+| Loudness | −16.5 LUFS integrated · LRA ≈ 6 LU · true-peak −1.7 dBFS |
+| Sync | audio transients land within ±50 ms of the measured motion peaks (locks after typing are deliberately later) |
+| Render time | ≈ 3 seconds on a laptop CPU |
+
+## The journey in seven steps
+
+### 1 · Start from theory, not presets
+The session began with a long sound-design guide ([`sound-design-guide-ar.md`](sound-design-guide-ar.md))
+and one instruction: *understand the idea, then research more around what this guide teaches.* Extra research added
+three things that shaped everything later: the **&quot;design the sound from the motion&quot;** principles from Apple's *Designing Sound*
+talk (sparse, soft, tied to the interaction), **frame-based audio timing** as done in Remotion, and **loudness practice** for
+short video (−14…−16 LUFS, true-peak ≤ −1 dBFS; a convention, not a rule).
+
+### 2 · Get the metaphor, not the specs
+The user did not describe frequencies. They said, in effect: *understand the brand first, then make very soft, comfortable,
+2026-style sounds — smooth, overlapping, &quot;as if you are turning a new, mechanically perfect gear, with a light soft sound.&quot;*
+That single sentence became the design brief and the origin of the **interview step** in the skill: people describe sound by
+*objects and feelings*, so the AI must ask for the object.
+
+### 3 · Read the video like a score
+Without hearing anything, the AI built a &quot;score&quot; of the picture:
+1. contact sheets every 0.5 s to understand the story (a store that builds itself → &quot;hire a developer&quot; → &quot;seven apps&quot; → prompt → transfer → logo);
+2. **per-frame motion energy** to find exact moments (a hard cut is ~100, an element landing ~10, a text swap ~3);
+3. zoom montages (10 frames around one second) to settle ambiguous moments — e.g. a blue pill that *grows into* the screen, not a cut.
+
+Identity read from the frames: cream + electric blue, rounded grotesk type, a friendly cloud mascot, glassy UI cards → *friendly, modern, calm*.
+
+### 4 · Design a small sound language
+One key (D-major pentatonic) so any overlap is consonant, and one grammar:
+
+| Picture | Sound |
+|---|---|
+| element appears | soft pop + wooden detent + tiny glass sparkle |
+| typed word | quiet key-ticks → a rising &quot;lock&quot; click (one scale step higher per word) |
+| full-screen transition | rising air whoosh → reversed chord that *ends* on the cut → pillow thump |
+| 0→100 % loader | ratchet that speeds up exactly like the percentage counter |
+| logo | decelerating ratchet → **lock** on the reveal frame → warm Dadd9 chord |
+| the &quot;old way&quot; (invoice) | lower, drier, paper rustle — contrast makes the solution brighter |
+| glue | a pad bed that changes chord per section and swells on transitions |
+
+### 5 · Render → measure → fix
+Everything is synthesized with NumPy/SciPy (no samples, no licensing). The first render sounded fine on paper and failed
+the measurements — which is why verification is part of the skill:
+
+| Finding | Fix |
+|---|---|
+| reverb was *louder than the dry sound* (−20 vs −33 dB RMS) → muddy | wet scaled to ≈ −8 dB |
+| the 7-plink &quot;seven apps&quot; moment jumped +9 dB | each plink −3 dB, chord −2 dB |
+| pad at −47 dBFS was inaudible | raised to −23 dB below events |
+| limiter engaged &gt; 2 dB | lowered the loudest events instead of leaning on the limiter |
+
+Final master: gain to −16.5 LUFS, limiter at −1.5 dBFS, 24-bit/48 kHz WAV, AAC 256k muxed with the untouched video stream.
+
+![Spectrogram of the final mix with motion peaks](../../assets/media/qa-spectrogram.png)
+
+### 6 · One sentence of feedback made v2
+The user's reaction to v1 was *&quot;excellent&quot;* plus a precise request: *add small soft sounds, different from the slightly high
+tone, that change the depth.* → a **depth layer** (warm low `tock`s, `bloom`s and pulses ≥ 90 Hz) under the key moments:
+pill pop, each typed word's lock, the mascot rise, the Shopify snap, the loader heartbeat, the logo lock.
+Band balance moved from −6.3 → −4.4 dB in the 80–300 Hz band with highs slightly lower — warmer, not louder.
+
+### 7 · Turn it into a product
+The one-off script became an **event-sheet engine**: `events.json` (what happens when) + a **palette** (what the brand
+sounds like) → render. Then the guide, the interview questions, identity recipes and an operating manual were written so
+another AI can repeat the process on *any* silent video. Finally the project got its identity: **Resolui** — two hollow notes
+(*Re*, *Sol*) waiting and one solid note (*Do*) that has settled, the feeling the skill creates for a video.
+
+## What to copy from this session
+
+1. **Ask for a metaphor**, not parameters.
+2. **Look first**: motion peaks + frames before any sound.
+3. **One key, one grammar**, small number of voices, soft attacks.
+4. **Measure everything** (LUFS, spectrum, onset offsets) — never deliver unmeasured audio.
+5. **Iterate with one concrete sentence** (&quot;more depth&quot;, &quot;softer highs&quot;) and keep versions.
+
+### Prompt template that reproduced this workflow
+&gt; *Here is a silent video and our sound-design guide. First understand the brand identity from the frames. Then design
+&gt; soft, comfortable, current sound — smooth and overlapping — like **[your metaphor]**. Sync it to the motion, master it to
+&gt; −16.5 LUFS and give me the video with sound plus the WAV.*
+</textarea></article></div></main>
+<footer>Resolui, MIT License</footer>
+
+</body></html>

@@ -1,0 +1,714 @@
+<!doctype html><html lang="tr" dir="ltr" data-theme="dark"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Yapay zekâ işletim kılavuzu | Resolui</title><meta name="description" content="Yumuşak, kareye senkron ses tasarlayan bir yapay zeka becerisi.">
+<link rel="canonical" href="https://www.resolui.of.to/tr/docs/skill/">
+<meta property="og:type" content="website"><meta property="og:url" content="https://www.resolui.of.to/tr/docs/skill/"><meta property="og:title" content="Resolui | Sessiz videoya ses verin"><meta property="og:description" content="Yumuşak, kareye senkron ses tasarlayan bir yapay zeka becerisi."><meta property="og:image" content="https://raw.githubusercontent.com/Aymendjmax/resolui-social-cover/main/cover.png"><meta property="og:image:width" content="1280"><meta property="og:image:height" content="640"><meta name="twitter:card" content="summary_large_image">
+<script>try{var t=localStorage.getItem('t');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+<link rel="icon" href="../../../assets/icon.svg"><link rel="preload" href="../../../assets/fonts/sora-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../../assets/app.css"><script src="../../../assets/app.js" defer></script></head>
+<body>
+<div class="bg" aria-hidden="true"><i></i><i></i><i></i></div>
+<header class="glass"><a class="brand" href="../../../tr/"><img class="logo-d" src="../../../assets/logo-dark.svg" alt="Resolui" width="112" height="32"><img class="logo-l" src="../../../assets/logo-light.svg" alt="Resolui" width="112" height="32"></a>
+<a class="tool" href="../../../tr/docs/overview/" aria-label="Belgeler"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 7v14" />
+  <path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z" />
+</svg><span class="wide">Belgeler</span></a>
+<a class="tool" href="https://github.com/Aymendjmax/Resol-ui-motion-sound-skill" target="_blank" rel="noopener" aria-label="GitHub"><svg class="i" aria-hidden="true" fill="currentColor" fill-rule="evenodd" style="flex:none;line-height:1" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><title>Github</title><path d="M12 0c6.63 0 12 5.276 12 11.79-.001 5.067-3.29 9.567-8.175 11.187-.6.118-.825-.25-.825-.56 0-.398.015-1.665.015-3.242 0-1.105-.375-1.813-.81-2.181 2.67-.295 5.475-1.297 5.475-5.822 0-1.297-.465-2.344-1.23-3.169.12-.295.54-1.503-.12-3.125 0 0-1.005-.324-3.3 1.209a11.32 11.32 0 00-3-.398c-1.02 0-2.04.133-3 .398-2.295-1.518-3.3-1.209-3.3-1.209-.66 1.622-.24 2.83-.12 3.125-.765.825-1.23 1.887-1.23 3.169 0 4.51 2.79 5.527 5.46 5.822-.345.294-.66.81-.765 1.577-.69.31-2.415.81-3.495-.973-.225-.354-.9-1.223-1.845-1.209-1.005.015-.405.56.015.781.51.28 1.095 1.327 1.23 1.666.24.663 1.02 1.93 4.035 1.385 0 .988.015 1.916.015 2.196 0 .31-.225.664-.825.56C3.303 21.374-.003 16.867 0 11.791 0 5.276 5.37 0 12 0z"></path></svg><svg class="i star" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z" />
+</svg><span id="stars"></span></a>
+<details class="langs"><summary class="tool" aria-label="Language"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m5 8 6 6" />
+  <path d="m4 14 6-6 2-3" />
+  <path d="M2 5h12" />
+  <path d="M7 2h1" />
+  <path d="m22 22-5-10-5 10" />
+  <path d="M14 18h6" />
+</svg><span>TR</span></summary><div class="menu"><a href="../../../en/docs/skill/" data-lang="en" lang="en">English</a><a href="../../../docs/skill/" data-lang="ar" lang="ar">العربية</a><a href="../../../es/docs/skill/" data-lang="es" lang="es">Español</a><a href="../../../fr/docs/skill/" data-lang="fr" lang="fr">Français</a><a href="../../../de/docs/skill/" data-lang="de" lang="de">Deutsch</a><a href="../../../pt-BR/docs/skill/" data-lang="pt-BR" lang="pt-BR">Português (BR)</a><a href="../../../ru/docs/skill/" data-lang="ru" lang="ru">Русский</a><a href="../../../zh-CN/docs/skill/" data-lang="zh-CN" lang="zh-CN">简体中文</a><a href="../../../ja/docs/skill/" data-lang="ja" lang="ja">日本語</a><a href="../../../ko/docs/skill/" data-lang="ko" lang="ko">한국어</a><a href="../../../tr/docs/skill/" data-lang="tr" lang="tr" class="on">Türkçe</a><a href="../../../hi/docs/skill/" data-lang="hi" lang="hi">हिन्दी</a><a href="../../../id/docs/skill/" data-lang="id" lang="id">Bahasa Indonesia</a></div></details>
+<button class="tool" id="theme" type="button" aria-label="Theme"><span class="sun"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <circle cx="12" cy="12" r="4" />
+  <path d="M12 2v2" />
+  <path d="M12 20v2" />
+  <path d="m4.93 4.93 1.41 1.41" />
+  <path d="m17.66 17.66 1.41 1.41" />
+  <path d="M2 12h2" />
+  <path d="M20 12h2" />
+  <path d="m6.34 17.66-1.41 1.41" />
+  <path d="m19.07 4.93-1.41 1.41" />
+</svg></span><span class="moon"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
+</svg></span></button></header>
+<main data-copied="Kopyalandı"><div class="docs"><details class="side glass" open><summary><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M3 12h.01" />
+  <path d="M3 18h.01" />
+  <path d="M3 6h.01" />
+  <path d="M8 12h13" />
+  <path d="M8 18h13" />
+  <path d="M8 6h13" />
+</svg>Yapay zekâ işletim kılavuzu</summary><nav><div class="group"><h4>Buradan başlayın</h4><a href="../../../tr/docs/overview/">Genel bakış</a><a href="../../../tr/docs/start/">Başlarken</a></div><div class="group"><h4>Beceri</h4><a href="../../../tr/docs/skill/" aria-current="page">Yapay zekâ işletim kılavuzu</a><a href="../../../tr/docs/events/">Olay kataloğu</a><a href="../../../tr/docs/identity/">Kimlik tarifleri</a><a href="../../../tr/docs/interview/">Görüşme soru bankası</a><a href="../../../tr/docs/craft/">Ustalık rehberi</a><a href="../../../tr/docs/sources/">Kaynaklar</a></div><div class="group"><h4>Rehberler</h4><a href="../../../tr/docs/guide/">Ses tasarımı teori rehberi (Arapça)</a><a href="../../../tr/docs/story/">Örnek nasıl yapıldı</a><a href="../../../tr/docs/soundmap/">Clyro ses haritası</a></div><div class="group"><h4>Proje</h4><a href="../../../tr/docs/arch/">Mimari</a><a href="../../../tr/docs/brand/">Marka rehberi</a><a href="../../../tr/docs/contrib/">Katkı</a><a href="../../../tr/docs/changes/">Değişiklikler</a></div></nav></details>
+<article class="glass"><button class="copymd" type="button"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <rect width="14" height="14" x="8" y="8" rx="2" ry="2" />
+  <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" />
+</svg><span>Markdown olarak kopyala</span></button><div class="md" lang="tr" dir="ltr"><h1>Resolui · motion-sound — Yapay Zekâ İşletim Kılavuzu</h1>
+<p>Bir örnek seçici değil, bir ses tasarımcısısınız. Her şey <code>scripts/soundkit</code> tarafından sentezlenir; <em>videoya baktıktan sonra</em> yazdığınız ve “T saniyesinde X sesini Y seviyesinde çal” satırlarından oluşan bir <strong>olay çizelgesi</strong> (<code>events.json</code>) tarafından yönlendirilir. Referans sonuç <a href="https://github.com/Aymendjmax/Resol-ui-motion-sound-skill/raw/main/examples/clyro/result_v2_with_sound.mp4">https://github.com/Aymendjmax/Resol-ui-motion-sound-skill/raw/main/examples/clyro/result_v2_with_sound.mp4</a> içindedir (girdi: <a href="https://github.com/Aymendjmax/Resol-ui-motion-sound-skill/raw/main/examples/clyro/source_silent.mp4">https://github.com/Aymendjmax/Resol-ui-motion-sound-skill/raw/main/examples/clyro/source_silent.mp4</a>)
+(17 s ürün reklamı; ses haritası <code>examples/clyro/sound_map.md</code> içinde, çizelgenin tamamı <code>examples/clyro/events.json</code> içinde).</p>
+<blockquote>
+<p>Kalite sentezleyiciden gelmez. Şunlardan gelir: (1) markayı ve kullanıcının zihninde canlandırdığı metaforu anlamak, (2) kare düzeyinde hassas zamanlama, (3) ölçülülük: yumuşak ataklar, düşük seviyeler, tek bir tonal anahtar, üst üste binen kuyruklar.</p>
+</blockquote>
+<p>Röportajdan önce ve teslimattan önce tekrar <code>references/craft.md</code> dosyasını okuyun (müşteriyi anlamak, sesi tamamlamak).
+Daha kapsamlı başvurular: <code>references/sources.md</code>, <code>references/interview-question-bank.md</code>, <code>references/identity-recipes.md</code>, <code>references/event-catalog.md</code>.</p>
+<hr>
+<h2>0. Kurulum (her ortam için bir kez)</h2>
+<div class="code" dir="ltr"><div class="bar"><span>bash</span><button class="cp" type="button"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <rect width="14" height="14" x="8" y="8" rx="2" ry="2" />
+  <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" />
+</svg><span>Kopyala</span></button></div><pre><code class="hljs">pip install -r requirements.txt          <span class="hljs-comment"># numpy scipy matplotlib</span>
+ffmpeg -version &amp;&amp; ffprobe -version      <span class="hljs-comment"># both required</span></code></pre></div><p>Geçici bir çalışma klasöründe (<code>work/</code>) çalışın, asla <code>scripts/</code> içinde çalışmayın. Nihai teslimatlar kullanıcının çıktı klasörüne gider.</p>
+<h1>İşlem hattına genel bakış</h1>
+<p>|
+|---|------|------|--------|
+| 0 | Görüşme (yalnızca eksik olanlar) | kullanıcıya sor | kısa bilgi |
+| 1 | Videoyu incele | <code>scripts/analyze_video.py</code> | analysis.json + contact sheets |
+| 2 | Her sayfaya BAK, ardından yakınlaştır | görsellere bak, <code>--at t1,t2,...</code> | kesin zamanlarla sahne listesi |
+| 3 | Kimliğe + metafora + palete karar ver | <code>palettes/*.json</code> | seçim |
+| 4 | Ses haritasını yaz (tablo) | sen | zaman çizelgesi tablosu |
+| 5 | <code>events.json</code> yaz | sen (isteğe bağlı olarak <code>draft_events.py</code>) | olay sayfası |
+| 6 | Oluştur | <code>scripts/render.py</code> | raw.wav |
+| 7 | Kalite kontrolü + düzeltme | <code>scripts/verify.py</code> | işaretler, spektrogram |
+| 8 | Master + mux | <code>scripts/master_mux.py</code> | final.wav + video.mp4 |
+| 9 | Yinele (derinlik, daha yumuşak, daha parlak...) | düzenleme sayfası / palet | v2, v3 |</p>
+<ol start="2">
+<li>ve 7. adımları asla atlama. Ölçmediğin bir çıktıyı asla teslim etme.</li>
+</ol>
+<hr>
+<h2>2. Adım 0 — Kullanıcıyla görüşün (“nasıl hissettiriyor?” adımı)</h2>
+<p>İnsanlar sesi ses terminolojisiyle tarif edemez; <strong>metaforlarla</strong> tarif eder (&quot;yeni,
+kusursuz bir dişliyi çevirmek gibi; yumuşak ve hafif&quot;). Bu tek cümle, Clyro sesinin tamamını tanımlamaya yetti. Kullanıcı bu cümleyi vermediyse, görevin onu elde etmek.</p>
+<p><strong>Kurallar</strong></p>
+<ol>
+<li>Kullanıcı zaten bir metafor / sıfatlar / referans verdiyse → SORU SORMA. Tek satırda yeniden ifade et ve devam et.</li>
+<li>Aksi hâlde <strong>en fazla 3 soru, tek mesajda</strong> sor; her birinde dokunulabilir 2–4 seçenek sun (varsa sunucunun çoktan seçmeli aracını kullan — ör. <code>ask_user_input_v0</code> — yoksa kısa bir numaralı liste kullan). Kullanıcının dilinde sor.</li>
+<li>Her zaman serbest metin seçeneği ekle (&quot;ya da kendi sözcüklerinle / sevdiğin bir sesi tarif et&quot;).</li>
+<li>Asla teknik sorular sorma (LUFS, Hz, tonlar). Bunlara sen karar ver.</li>
+<li>Videoda görebildiklerini asla sorma (renkler, arayüz, tempo). Önce bak.</li>
+</ol>
+<p>Sormadan önce, <code>references/craft.md</code> bölüm 1'in neleri sıraladığını belirle (öz, duygu, estetik, rol, hedef).</p>
+<p><strong>3 temel soru</strong> (tam soru havuzu + Arapça ifadeler: <code>references/interview-question-bank.md</code>)</p>
+<ol>
+<li><em>His</em> — &quot;Ses fiziksel bir nesne olsaydı, bu ne olurdu?&quot; → cam / ahşap-dişli / su / kâğıt / metal-teknoloji / şekerleme-pop.</li>
+<li><em>Enerji ve yoğunluk</em> — sakin ve seyrek / yumuşak ve akıcı / canlı ve zengin.</li>
+<li><em>Derinlik</em> — yalnızca hafif ve havadar / sıcaklık ve düşük frekanslarda dolgunluk ekle / derin ve sinematik.</li>
+</ol>
+<p>İsteğe bağlı 4. soru (yalnızca uygunsa): platform ve sesin nerede çalacağı (telefon hoparlörü, reels, web sitesi hero alanı, etkinlik ekranı) ve seslendirme/müzikle birlikte var olup olmayacağı.</p>
+<p><strong>Yanıtları</strong> bu tabloyla <strong>çevir</strong>, ardından seçim belirsizse brief'i tek paragraf hâlinde kullanıcıya geri yaz
+(&quot;Yumuşak ahşap-dişli tıkırtıları, cam çanlar, Re majör, sıcak düşük frekans katmanı, ~-16.5 LUFS — devam edelim mi?&quot;).</p>
+<div class="table"><table><thead>
+<tr>
+<th>Yanıt</th>
+<th>Palet</th>
+<th>İnce ayarlar</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>yumuşak dişli / ahşap / mekanik ama nazik</td>
+<td><code>soft_gear</code></td>
+<td>varsayılan</td>
+</tr>
+<tr>
+<td>cam / su / havadar / Apple benzeri</td>
+<td><code>glass_minimal</code></td>
+<td>daha fazla çan sesi, uzun kuyruk</td>
+</tr>
+<tr>
+<td>şekerleme / zıplayan / eğlenceli / çocuklara yönelik</td>
+<td><code>playful_pop</code></td>
+<td>tonu yükselt, kısa kuyruk</td>
+</tr>
+<tr>
+<td>lüks / sinematik / ciddi / karanlık</td>
+<td><code>premium_dark</code></td>
+<td>düşük frekanslar, uzun kuyruk, güçlü derinlik</td>
+</tr>
+<tr>
+<td>hassas / donanım / geliştirici aracı / dijital</td>
+<td><code>mechanical_tech</code></td>
+<td>dokunsal vuruş, kuru oda</td>
+</tr>
+<tr>
+<td>&quot;daha yumuşak&quot;</td>
+<td><code>main_gain_db -3</code>, <code>master.lp</code> ↓</td>
+<td>daha az olay</td>
+</tr>
+<tr>
+<td>&quot;daha derin / daha sıcak&quot;</td>
+<td><code>depth_gain_db +2</code>, derinlik olayları ekle</td>
+<td>asla ~90 Hz altına düşme</td>
+</tr>
+<tr>
+<td>&quot;daha premium&quot;</td>
+<td>daha az olay, daha uzun yankı, tonu -2..-5 yükselt</td>
+<td></td>
+</tr>
+</tbody>
+</table></div><hr>
+<h2>3. Adımlar 1–2 — Videoyu inceleyin ve anlayın</h2>
+<div class="code" dir="ltr"><div class="bar"><span>bash</span><button class="cp" type="button"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <rect width="14" height="14" x="8" y="8" rx="2" ry="2" />
+  <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" />
+</svg><span>Kopyala</span></button></div><pre><code class="hljs">python scripts/analyze_video.py input.mp4 --out work/analysis</code></pre></div><p>Çıktılar: süre, fps, boyut, dosyada ses olup olmadığı (ses <strong>değiştirilecek</strong> — bunu belirtin), bir <strong>hareket zirveleri</strong>
+listesi (<code>{t, energy}</code>; kare hassasiyetinde, 30 fps ızgarası) ve <code>sheet_N.png</code> iletişim sayfaları (her biri 12 kare, zaman damgalı, varsayılan 2 fps).</p>
+<p><strong>Her sayfayı görüntülemeli</strong> ve sırayla şunları not etmelisiniz: ne beliriyor, hareket ediyor, değişiyor, kayboluyor — ve <em>ne zaman</em>.
+Ardından, zamanlamanın önemli olduğu yerleri (yazma, tıklamalar, kesmeler) anın çevresindeki 10 kareyle yakınlaştırın:</p>
+<div class="code" dir="ltr"><div class="bar"><span>bash</span><button class="cp" type="button"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <rect width="14" height="14" x="8" y="8" rx="2" ry="2" />
+  <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" />
+</svg><span>Kopyala</span></button></div><pre><code class="hljs">python scripts/analyze_video.py input.mp4 --out work/analysis --at 2.4,2.5,2.6,2.7,2.8,2.9   <span class="hljs-comment"># -&gt; work/analysis/zoom.png</span></code></pre></div><p><strong>Hareket enerjisini okuma</strong> (Clyro reklamından alınan değerler, 1276×718):</p>
+<ul>
+<li><code>&gt; 25</code> sert kesme / tam ekran geçişi (örn. 37, 106) → geçişin <em>içine</em> doğru bir vuuş + geçişte yumuşak bir darbe.</li>
+<li><code>5–25</code> bir öğe yerine oturur / arayüz durumu değişir (tıklama, çıt diye oturma, sahne nesnesinin gelmesi) → pat + klik sesi ve akor.</li>
+<li><code>1.5–5</code> küçük bir oturma, metin değişimi, kayma → hafif bir tık sesi ya da hiç ses yok.</li>
+<li><code>~1–4</code> boyunca kesintisiz hareket → yazma, sayaçlar veya kaydırma → tık sesleri / mandal sesi (aşağıdaki ses tasarım dilbilgisine bakın).
+Zirveler, <em>hareketin zirvesini</em> gösterir; duyulan darbe genellikle <strong>varış anına</strong>, yani zirveye veya zirveden 1–3 kare sonrasına aittir.
+Bulanık çapraz geçişler gerçek zamanı gizler — yakınlaştırmalı montajla doğrulayın.</li>
+</ul>
+<p><strong>Kimlik çıkarımı (ses seçmeden önce bunları not edin):</strong></p>
+<ul>
+<li>Marka: ad, ürün, vaat (ekrandaki metni okuyun), maskot/logo karakteri.</li>
+<li>Renk paleti: baskın renkler (krem + elektrik mavisi → temiz/samimi/modern), kontrast, degradeler.</li>
+<li>Tipografi: geometrik yuvarlak = yumuşak; dar/keskin = teknoloji/editoryal; serif = lüks/editoryal.</li>
+<li>Hareket dili: yumuşatma (akıcı yumuşatma → yumuşak vuuşlar), sekme/aşma (→ pat sesleri/ince klikler), bulanıklık (→ havadar), sert kesmeler (→ darbeler).</li>
+<li>Tempo: saniyedeki kesme sayısı → olay yoğunluğu. Hızlı = olay başına daha az katman; yavaş = seslerin uzayıp yayılmasına izin verin.</li>
+<li>Hedef kitle ve kanal: B2B SaaS, tüketici, çocuklar, lüks, geliştirici aracı; telefon hoparlörü mü sinema mı.</li>
+</ul>
+<h1>4. Adım 3–4 — Ses tasarımı grameri (görüntü → ses)</h1>
+<p>Her video için BİR tonal anahtar seçin (varsayılan: D majör pentatonik: D E F
+Transpozisyon palet üzerinden yapılır (<code>transpose</code> yarım ses cinsinden).</p>
+<div class="table"><table><thead>
+<tr>
+<th>Görüntüde olan</th>
+<th>Ses</th>
+<th>Notlar</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Video başlar, metin belirir</td>
+<td>yumuşak <code>whoosh</code> nefesi + tek bir pes <code>bell</code> (tonik)</td>
+<td>-34 / -23 dB</td>
+</tr>
+<tr>
+<td>Bir sözcük/ hap/öğe belirir</td>
+<td><code>pop</code> + <code>detent</code> (aynı nota), hafif, tiz <code>bell</code> ışıltısı</td>
+<td>videonun ilerleyişi boyunca notalar gamda yükselir</td>
+</tr>
+<tr>
+<td>Maskot / logo simgesi belirir</td>
+<td><code>pop</code> + <code>bell</code> + bir 4'lü/5'li daha tizde ışıltı</td>
+<td></td>
+</tr>
+<tr>
+<td>Yakınlaşarak geçiş / tam ekran silme</td>
+<td>kesme anında biten <code>whoosh</code> (yükselir, tepe ≈ %80), kesme anında <em>biten</em> <code>reverse:true</code> akoru, kesme ANINDA <code>thump</code> + <code>detent</code>, hemen ardından <code>chord</code> açılımı</td>
+<td>3 parçalı geçiş</td>
+</tr>
+<tr>
+<td>Yazma</td>
+<td><code>typed</code> (sözcük) veya <code>text_burst</code> (cümle): yumuşak tuş tıkırtıları + son harfte yükselen &quot;kilit&quot; detantı+zil</td>
+<td>her sözcükte bir perde basamağı yükselir → &quot;dişli yukarı indeksleniyor&quot;</td>
+</tr>
+<tr>
+<td>Liste/sözcük kaydırma</td>
+<td>değiştirmeden 100 ms önce kısa <code>whoosh</code> (≈0.3 s, 1.5→3.5 kHz)</td>
+<td>-35 dB</td>
+</tr>
+<tr>
+<td>Çok sayıda küçük öğe belirir (simgeler, kutucuklar)</td>
+<td>gamda yükselen <code>plink</code> dizisi, ekrandaki konuma göre sola/sağa dağıtılmış</td>
+<td>N öğe = N plink (&quot;yedi uygulama&quot; → 7)</td>
+</tr>
+<tr>
+<td>İmleç hareket eder</td>
+<td>iz boyunca konumlandırılmış sessiz <code>whoosh</code>/<code>gliss</code>; tıklamada <code>detent</code>; tutarken daha pes <code>detent</code>; bırakırken <code>detent</code>+<code>chord</code></td>
+<td></td>
+</tr>
+<tr>
+<td>İlerleme / sayaç 0→100 %</td>
+<td>(gerçek yüzde eğrisiyle hızlanan mandal) <code>progress</code>, yükselen 2 zille biter</td>
+<td>gerçek <code>[t, pct]</code> noktalarını kullanın</td>
+</tr>
+<tr>
+<td>Logo görünür</td>
+<td><code>ratchet_decel</code> (yavaşlayan tıklar) → tam görünme anında <code>LOCK</code> detantı + sıcak <code>chord</code> (add9) + ışıltılar</td>
+<td>marka imzası</td>
+</tr>
+<tr>
+<td>Eski yöntem / olumsuz / &quot;önce&quot;</td>
+<td>daha pes aralık, daha kuru, ziller yerine <code>paper</code>, <code>tock</code></td>
+<td>kontrast, çözümün daha parlak hissettirmesini sağlar</td>
+</tr>
+<tr>
+<td>Bitiş kartı / jenerik</td>
+<td>tek bir <code>pop</code> + hafif <code>bell</code>, başka hiçbir şey yok</td>
+<td></td>
+</tr>
+</tbody>
+</table></div><p><strong>Yoğunluk kuralı:</strong> Piksel başına değil, <em>anlamlı</em> değişiklik başına 1 ana olay. İki şey 80 ms içinde gerçekleşirse, daha gür olana sesi verin ve diğerini sessiz bir tık yapın. Sessizlik bir tasarım öğesidir — büyük vuruşlardan sonra yalnızca kuyruğun kaldığı 0.3–0.8 s bırakın.</p>
+<p><strong>Derinlik katmanı</strong> (<code>&quot;layer&quot;:&quot;depth&quot;</code>): önemli vuruşların altına sıcak, pes <code>tock</code>/<code>bloom</code>/<code>pulses</code> (≥ 90 Hz) ekleyin. Aynı sesin &quot;oyuncak gibi&quot; değil de &quot;derin&quot; hissettirmesini sağlayan budur. Bunu v2'de veya kullanıcı derinlik/gövde istediğinde ekleyin.</p>
+<h2>5. Adım 5 — <code>events.json</code> Dosyasını Yazma</h2>
+<p>İskelet: <code>{&quot;meta&quot;:{&quot;duration&quot;:..., &quot;palette&quot;:&quot;soft_gear&quot;,&quot;seed&quot;:2026}, &quot;pad&quot;:{...}, &quot;events&quot;:[...]}</code>.
+<code>examples/clyro/events.json</code> öğesini kopyalayıp düzenleyin — kullanımda olan her etkinlik türünü gösterir. Hareket zirvelerinden oluşturulmuş asgari taslak:
+<code>python scripts/draft_events.py work/analysis/analysis.json --out work/events.json</code> (yalnızca zamanlama; ardından her etkinliği gördüklerinize uyacak şekilde
+<strong>siz</strong> yeniden yazmalısınız — taslak bir tıklamayı kesmeden ayırt edemez).</p>
+<p>Ortak alanlar: <code>t</code> (saniye), <code>fx</code>, <code>db</code>, <code>pan</code> (-1..1 veya <code>[from,to]</code> sweep), <code>rv</code>/<code>rs</code> (uzun/kısa reverb send 0..1),
+<code>layer</code> (<code>main</code>/<code>depth</code>), <code>reverse</code> (ardından <code>t</code> = BİTİŞ zamanı), <code>skip</code>, <code>_c</code> (yorum).
+Parametreler ve seviye aralıklarıyla birlikte tam liste → <code>references/event-catalog.md</code>.</p>
+<p><strong>Seviye haritası (mastering öncesi db; sonrasında hedef LUFS değerine yükseltilir):</strong>
+parıltılar -36..-30 · tuş tıkırtıları -29..-24 · detentler -29..-18 · patlamalar -27..-19 · çanlar -34..-22 · akorlar -29..-22 ·
+whoosh sesleri -36..-17 (büyük geçiş -18) · vurgu -25..-17 · derinlik tıkırtıları -37..-25 · pad altyapısı <code>pad_db</code> -23.
+En büyük anlar (geçiş, bulutun yutması, logonun oturması) tıkırtılardan yaklaşık <strong>6–10 dB daha yüksek</strong>, 20 değil.</p>
+<p><strong>Pad altyapısı</strong> (<code>pad.chords</code> + <code>pad.level</code>): her bölümde rengi değişen 3–4 uzun süre tutulan nota (ör. Dadd9 → &quot;eski yol&quot; için Bm7 → Gadd9 → logo için yeniden Dadd9). <code>gate</code> akorları çapraz geçişle birbirine bağlar; <code>level</code> hikâyeyle birlikte yükselip alçalır
+(geçişlerde ve logoda zirveye çıkar, bekleme anlarında düşük kalır). Her şeyin &quot;üst üste binmiş&quot; gibi hissettirmesini sağlayan bağlayıcı unsur budur.</p>
+<h2>6. Adımlar 6–8 — Render alma, QA, masterlama</h2>
+<div class="code" dir="ltr"><div class="bar"><span>bash</span><button class="cp" type="button"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <rect width="14" height="14" x="8" y="8" rx="2" ry="2" />
+  <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" />
+</svg><span>Kopyala</span></button></div><pre><code class="hljs">python scripts/render.py --project work/events.json --palette soft_gear --out work/raw.wav
+python scripts/master_mux.py --raw work/raw.wav --out-wav work/final.wav --palette soft_gear   <span class="hljs-comment"># measure first, no video</span>
+python scripts/verify.py work/final.wav --analysis work/analysis/analysis.json --png work/qa.png
+<span class="hljs-comment"># when happy:</span>
+python scripts/master_mux.py --raw work/raw.wav --video input.mp4 --out-wav out/final.wav --out-video out/video_with_sound.mp4</code></pre></div><p><code>master_mux.py</code> entegre LUFS değerini ölçer, paletin <code>master.lufs</code> değerine kazanç uygular (<code>--palette &lt;name&gt;</code> iletilir;
+bu olmadan hedef <strong>-16.5 LUFS</strong> olur), paletin <code>master.limit</code> değerinde (-1.5 dBFS) gerçek tepe değerini aşmayan bir sınırlayıcı uygular, 24 bit/48 kHz WAV yazar ve <strong>video akışını kopyalarken</strong> 256k AAC ile çoklar. <code>--lufs</code> hedefi geçersiz kılar.
+<code>--lufs -14</code> öğesini yalnızca kullanıcı sosyal platformlar için sesin daha yüksek olmasını istiyorsa kullanın (bir teamül, kural değil).</p>
+<p><strong>QA kontrol listesi (<a href="http://verify.py">verify.py</a> bayrakları yazdırır; ayrıca <code>qa.png</code> öğesine de BAKIN):</strong></p>
+<ul>
+<li>ses yüksekliği hedeften ±1 LU içinde; gerçek tepe ≤ -1.5 dBFS; LRA ≤ ~8 LU.</li>
+<li>bant dengesi: 80–300 Hz yaklaşık -5 dB, 300–1k -4, 1–4k -7, 4–12k ≤ -18 (yumuşak!). 4–12k &gt; -12 ise sert duyulur.</li>
+<li>80 Hz altında neredeyse hiçbir şey olmamalı (telefonlar bunu çalamaz; yalnızca tepe payını tüketir).</li>
+<li>güçlü vuruşlar ortalama tik düzeyinin en fazla ~10 dB üzerinde olmalı (hiçbir an &quot;öne fırlamamalı&quot;).</li>
+<li>ses-hareket sapmaları çoğunlukla ±50 ms içinde olmalı. Bilinçli istisnalar: yazma işleminden sonra yerleştirilen &quot;kilit&quot; sesleri.</li>
+<li>son 0.9 s sessizliğe yumuşakça sönümlenir (otomatik yapılır).
+Ardından <code>references/craft.md</code> bölüm 3'teki öz incelemeyi yapın.</li>
+</ul>
+<p>Sayfayı (düzeyler, zamanlamalar) veya paleti düzenleyerek düzeltin, yeniden işleyin ve tekrar doğrulayın. Tam bir işleme ~3 s sürer; bu yüzden rahatça yineleyin.</p>
+<p><strong>Çıkarılan dersler (bu hataları tekrarlamayın):</strong></p>
+<ol>
+<li>Yankı, fark ettirmeden kuru sesten daha yüksek hâle gelebilir (ilk Clyro işlemesi: ıslak −20 dB RMS, kuru −33 dB → bulanık ve yüksek sesli).
+<code>long_wet ≈ 1.0</code> ve <code>short_wet ≈ 0.75</code> öğelerini koruyun ve spektrogramı kontrol edin; kuyruklar yıkanmışçasına duyulmak yerine hissedilmeli.</li>
+<li>7 parlak tıngırtı + akor + yankı yığını tek bir yüksek tepe (+9 dB) oluşturdu. Çok sayıda olay kümelendiğinde her birini 3 dB azaltın.</li>
+<li>Çok sessiz pad = işe yaramaz (−47 dBFS idi); <code>pad_db -23</code> düzeyinde müzik olarak duyulmadan sesleri birbirine bağlar.</li>
+<li>Sınırlayıcı bir güvenlik ağıdır: <code>verify</code> 2 dB'den fazla sınırlama uyguladığını gösteriyorsa bunun yerine en yüksek sesli olayları azaltın.</li>
+<li>Üst perdedeki tıngırtılar ölçüldüklerinden daha yüksek duyulur — bunları ≤ -26 dB'de tutun.</li>
+</ol>
+<h1>7. Adım 9 — Yineleme söz varlığı (kullanıcıların söyledikleri → değiştirdikleriniz)</h1>
+<div class="table"><table><thead>
+<tr>
+<th>Kullanıcı diyor ki</th>
+<th>Yapılacak</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>&quot;daha yumuşak / daha sakin&quot;</td>
+<td><code>main_gain_db -2..-3</code>, tiklerin %20'sini kaldır, <code>master.lp</code> 12–13 kHz</td>
+</tr>
+<tr>
+<td>&quot;daha az yüksek / daha az parlak / daha az çocuksu&quot;</td>
+<td>−2..−5 transpoze et, <code>bright</code> 0.7, parıltıları kaldır</td>
+</tr>
+<tr>
+<td>&quot;daha fazla derinlik / gövde / sıcaklık&quot;</td>
+<td>derinlik katmanı etkinlikleri ekle (bkz. Clyro <code>layer:&quot;depth&quot;</code>), <code>depth_gain_db +2</code></td>
+</tr>
+<tr>
+<td>&quot;daha premium / sinematik&quot;</td>
+<td>daha uzun <code>long_rt</code>, daha az etkinlik, önemli anlarda daha büyük bloom, <code>premium_dark</code></td>
+</tr>
+<tr>
+<td>&quot;daha fazla ayrıntı / daha zengin&quot;</td>
+<td>her metin görünümüne tuş tikleri, her öğeye plink'ler, 2. parıltı katmanı ekle</td>
+</tr>
+<tr>
+<td>&quot;daha mekanik / dokunsal&quot;</td>
+<td><code>mechanical_tech</code>, <code>wood</code> ↑</td>
+</tr>
+<tr>
+<td>&quot;çok yüksek / çok alçak sesli&quot;</td>
+<td><code>--lufs</code>; hiçbir zaman QA kurallarını aşacak şekilde tek tek etkinliklerin sesini yükselterek düzeltme yapma</td>
+</tr>
+<tr>
+<td>&quot;bu an olmamış&quot;</td>
+<td>o zamana montajda yakınlaştır, etkinliği taşı, yeniden oluştur</td>
+</tr>
+<tr>
+<td>Her sürümü <code>vN</code> olarak kaydet (eski dosyaları sakla) ve tam olarak nelerin değiştiğini ve ölçülen ses yüksekliğini kullanıcıya bildir.</td>
+<td></td>
+</tr>
+</tbody>
+</table></div><h2>8. Uç durumlar</h2>
+<ul>
+<li><strong>Videoda zaten ses var:</strong> değiştirin (mux adımı bunu yapar), kullanıcıya bildirin. İçinde bir <strong>seslendirme</strong> varsa, temiz VO parçasını isteyin; VO’yu üste miksleyin ve SFX sesini −4 dB azaltın, mümkünse SFX’i 1–4 kHz aralığından uzak tutun (veya sesini bastırın). Tutmak istedikleri bir müzik varsa, stem’i isteyin; tahmin yürütmeyin.</li>
+<li><strong>Uzun videolar (&gt; 60 s):</strong> daha düşük bir <code>--sheet-fps</code> (0.5–1) ile analiz edin, bölüm bölüm çalışın, TEK bir anahtar kullanın, dolguyu her bölüme göre değiştirin ve yinelenen aynı eylem için aynı sesi yeniden kullanın (her tıklama tıklama gibi duyulur). Uzunluk bellekte hiçbir maliyete yol açmaz (hareket geçişi kareleri akış hâlinde işler; süre ne olursa olsun birkaç on MB); kaç tane temas sayfasına bakmanız gerektiğini <code>--sheet-fps</code> belirler.</li>
+<li><strong>Dikey / sosyal medya (9:16):</strong> daha sık kesmeler → olay başına daha az katman; hedef -14..-16 LUFS; ilk 0.5 s’yi hareketli tutun (kanca).</li>
+<li><strong>Arayüz yok, sinematik/ürün görüntüleri:</strong> <code>whoosh</code>+<code>thump</code>+<code>chord</code> ve <code>premium_dark</code> kullanın; anahtar vuruşlarından kaçının.</li>
+<li><strong>Çok hızlı kesmeler (&gt; 3/s):</strong> geçiş sesi yalnızca en güçlü kesmeye verilir; geri kalanlar sessiz bir tık sesi alır veya sessiz bırakılır.</li>
+<li><strong>Döngüye alınan video:</strong> <code>meta</code> içinde <code>&quot;end_fade&quot;: false</code> ayarlayın (ses kademeli olarak kısılmasın), dolguyu başladığı akorla bitirin ve son 0.3 s’yi vuruşsuz bırakın.</li>
+<li><strong>Kullanıcı farklı bir anahtar/ruh hâli istiyor:</strong> paletteki <code>transpose</code> değerini değiştirin; her notayı asla elle düzenlemeyin.</li>
+<li><strong>Özel palet:</strong> <code>palettes/</code> içinde bir dosyayı kopyalayın, alanları değiştirin (<code>references/identity-recipes.md</code> içinde açıklanmıştır) ve dosyanın yolunu <code>--palette</code>’e verin.</li>
+</ul>
+<h2>9. Sonunda kullanıcıya ne söylenmeli (kısa tutun, kendi dilinde)</h2>
+<ol>
+<li>Anladığınız kimlik (1 satır) ve oluşturduğunuz ses metaforu (1 satır).</li>
+<li>3–5 önemli an ve bunların nasıl duyulduğu.</li>
+<li>Ölçülen değerler: ses yüksekliği, tepe değeri, bilerek kaçındıklarınız (&lt;90 Hz).</li>
+<li>Teslim edilen dosyalar (sesli video + WAV) ve belirli bir sonraki ayar için teklif.
+“Dinlediğinizi” iddia etmeyin. Ölçüm ve zamanlama analiziyle doğruladınız — sorulursa bunu belirtin.</li>
+</ol>
+<h2>10. Güvenlik ve lisanslama</h2>
+<p>Tüm sesler matematiksel olarak üretilir (örnek ses kullanılmaz) — takip edilmesi gereken üçüncü taraf lisansları yoktur. Kullanıcının marka iddialarını
+ses adlarına yerleştirmeyin. Olaylara, paletlere veya belgelere hiçbir zaman token/kimlik bilgisi yazmayın.</p>
+</div><textarea class="raw" hidden>---
+name: resolui-motion-sound
+description: Turn ANY silent (or badly-scored) UI / product / motion-graphics video into a soft, premium, perfectly-synced sound design - procedurally synthesized (no samples, no licensing). Use when the user has a video and wants sound effects / SFX / sound design / &quot;make it feel soft, smooth, premium&quot; / &quot;add sounds to my ad / promo / UI animation / app demo / reel&quot;, in any language (Arabic triggers - &quot;صوتيات&quot;, &quot;مؤثرات صوتية&quot;, &quot;ساوند ديزاين&quot;, &quot;اعمل صوت للفيديو&quot;). Includes an interview protocol to discover the sound the user imagines, a motion analyzer, an event-sheet renderer with 5 identity palettes, mastering and QA tools. Do NOT use for music composition, voice-over/TTS, or restoring noisy speech.
+---
+
+# Resolui · motion-sound — Yapay Zekâ İşletim Kılavuzu
+
+Bir örnek seçici değil, bir ses tasarımcısısınız. Her şey `scripts/soundkit` tarafından sentezlenir; *videoya baktıktan sonra* yazdığınız ve “T saniyesinde X sesini Y seviyesinde çal” satırlarından oluşan bir **olay çizelgesi** (`events.json`) tarafından yönlendirilir. Referans sonuç https://github.com/Aymendjmax/Resol-ui-motion-sound-skill/raw/main/examples/clyro/result_v2_with_sound.mp4 içindedir (girdi: https://github.com/Aymendjmax/Resol-ui-motion-sound-skill/raw/main/examples/clyro/source_silent.mp4)
+(17 s ürün reklamı; ses haritası `examples/clyro/sound_map.md` içinde, çizelgenin tamamı `examples/clyro/events.json` içinde).
+
+&gt; Kalite sentezleyiciden gelmez. Şunlardan gelir: (1) markayı ve kullanıcının zihninde canlandırdığı metaforu anlamak, (2) kare düzeyinde hassas zamanlama, (3) ölçülülük: yumuşak ataklar, düşük seviyeler, tek bir tonal anahtar, üst üste binen kuyruklar.
+
+Röportajdan önce ve teslimattan önce tekrar `references/craft.md` dosyasını okuyun (müşteriyi anlamak, sesi tamamlamak).
+Daha kapsamlı başvurular: `references/sources.md`, `references/interview-question-bank.md`, `references/identity-recipes.md`, `references/event-catalog.md`.
+
+---------------------------------------------------------------------------------------------------
+
+## 0. Kurulum (her ortam için bir kez)
+
+```bash
+pip install -r requirements.txt          # numpy scipy matplotlib
+ffmpeg -version &amp;&amp; ffprobe -version      # both required
+```
+Geçici bir çalışma klasöründe (`work/`) çalışın, asla `scripts/` içinde çalışmayın. Nihai teslimatlar kullanıcının çıktı klasörüne gider.
+
+# İşlem hattına genel bakış
+
+| 
+|---|------|------|--------|
+| 0 | Görüşme (yalnızca eksik olanlar) | kullanıcıya sor | kısa bilgi |
+| 1 | Videoyu incele | `scripts/analyze_video.py` | analysis.json + contact sheets |
+| 2 | Her sayfaya BAK, ardından yakınlaştır | görsellere bak, `--at t1,t2,...` | kesin zamanlarla sahne listesi |
+| 3 | Kimliğe + metafora + palete karar ver | `palettes/*.json` | seçim |
+| 4 | Ses haritasını yaz (tablo) | sen | zaman çizelgesi tablosu |
+| 5 | `events.json` yaz | sen (isteğe bağlı olarak `draft_events.py`) | olay sayfası |
+| 6 | Oluştur | `scripts/render.py` | raw.wav |
+| 7 | Kalite kontrolü + düzeltme | `scripts/verify.py` | işaretler, spektrogram |
+| 8 | Master + mux | `scripts/master_mux.py` | final.wav + video.mp4 |
+| 9 | Yinele (derinlik, daha yumuşak, daha parlak...) | düzenleme sayfası / palet | v2, v3 |
+
+2. ve 7. adımları asla atlama. Ölçmediğin bir çıktıyı asla teslim etme.
+
+---------------------------------------------------------------------------------------------------
+
+## 2. Adım 0 — Kullanıcıyla görüşün (“nasıl hissettiriyor?” adımı)
+
+İnsanlar sesi ses terminolojisiyle tarif edemez; **metaforlarla** tarif eder (&quot;yeni,
+kusursuz bir dişliyi çevirmek gibi; yumuşak ve hafif&quot;). Bu tek cümle, Clyro sesinin tamamını tanımlamaya yetti. Kullanıcı bu cümleyi vermediyse, görevin onu elde etmek.
+
+**Kurallar**
+1. Kullanıcı zaten bir metafor / sıfatlar / referans verdiyse → SORU SORMA. Tek satırda yeniden ifade et ve devam et.
+2. Aksi hâlde **en fazla 3 soru, tek mesajda** sor; her birinde dokunulabilir 2–4 seçenek sun (varsa sunucunun çoktan seçmeli aracını kullan — ör. `ask_user_input_v0` — yoksa kısa bir numaralı liste kullan). Kullanıcının dilinde sor.
+3. Her zaman serbest metin seçeneği ekle (&quot;ya da kendi sözcüklerinle / sevdiğin bir sesi tarif et&quot;).
+4. Asla teknik sorular sorma (LUFS, Hz, tonlar). Bunlara sen karar ver.
+5. Videoda görebildiklerini asla sorma (renkler, arayüz, tempo). Önce bak.
+
+Sormadan önce, `references/craft.md` bölüm 1'in neleri sıraladığını belirle (öz, duygu, estetik, rol, hedef).
+
+**3 temel soru** (tam soru havuzu + Arapça ifadeler: `references/interview-question-bank.md`)
+1. *His* — &quot;Ses fiziksel bir nesne olsaydı, bu ne olurdu?&quot; → cam / ahşap-dişli / su / kâğıt / metal-teknoloji / şekerleme-pop.
+2. *Enerji ve yoğunluk* — sakin ve seyrek / yumuşak ve akıcı / canlı ve zengin.
+3. *Derinlik* — yalnızca hafif ve havadar / sıcaklık ve düşük frekanslarda dolgunluk ekle / derin ve sinematik.
+
+İsteğe bağlı 4. soru (yalnızca uygunsa): platform ve sesin nerede çalacağı (telefon hoparlörü, reels, web sitesi hero alanı, etkinlik ekranı) ve seslendirme/müzikle birlikte var olup olmayacağı.
+
+**Yanıtları** bu tabloyla **çevir**, ardından seçim belirsizse brief'i tek paragraf hâlinde kullanıcıya geri yaz
+(&quot;Yumuşak ahşap-dişli tıkırtıları, cam çanlar, Re majör, sıcak düşük frekans katmanı, ~-16.5 LUFS — devam edelim mi?&quot;).
+
+| Yanıt | Palet | İnce ayarlar |
+|--------|---------|--------|
+| yumuşak dişli / ahşap / mekanik ama nazik | `soft_gear` | varsayılan |
+| cam / su / havadar / Apple benzeri | `glass_minimal` | daha fazla çan sesi, uzun kuyruk |
+| şekerleme / zıplayan / eğlenceli / çocuklara yönelik | `playful_pop` | tonu yükselt, kısa kuyruk |
+| lüks / sinematik / ciddi / karanlık | `premium_dark` | düşük frekanslar, uzun kuyruk, güçlü derinlik |
+| hassas / donanım / geliştirici aracı / dijital | `mechanical_tech` | dokunsal vuruş, kuru oda |
+| &quot;daha yumuşak&quot; | `main_gain_db -3`, `master.lp` ↓ | daha az olay |
+| &quot;daha derin / daha sıcak&quot; | `depth_gain_db +2`, derinlik olayları ekle | asla ~90 Hz altına düşme |
+| &quot;daha premium&quot; | daha az olay, daha uzun yankı, tonu -2..-5 yükselt | |
+
+---------------------------------------------------------------------------------------------------
+
+## 3. Adımlar 1–2 — Videoyu inceleyin ve anlayın
+
+```bash
+python scripts/analyze_video.py input.mp4 --out work/analysis
+```
+Çıktılar: süre, fps, boyut, dosyada ses olup olmadığı (ses **değiştirilecek** — bunu belirtin), bir **hareket zirveleri**
+listesi (`{t, energy}`; kare hassasiyetinde, 30 fps ızgarası) ve `sheet_N.png` iletişim sayfaları (her biri 12 kare, zaman damgalı, varsayılan 2 fps).
+
+**Her sayfayı görüntülemeli** ve sırayla şunları not etmelisiniz: ne beliriyor, hareket ediyor, değişiyor, kayboluyor — ve *ne zaman*.
+Ardından, zamanlamanın önemli olduğu yerleri (yazma, tıklamalar, kesmeler) anın çevresindeki 10 kareyle yakınlaştırın:
+
+```bash
+python scripts/analyze_video.py input.mp4 --out work/analysis --at 2.4,2.5,2.6,2.7,2.8,2.9   # -&gt; work/analysis/zoom.png
+```
+
+**Hareket enerjisini okuma** (Clyro reklamından alınan değerler, 1276×718):
+- `&gt; 25` sert kesme / tam ekran geçişi (örn. 37, 106) → geçişin *içine* doğru bir vuuş + geçişte yumuşak bir darbe.
+- `5–25` bir öğe yerine oturur / arayüz durumu değişir (tıklama, çıt diye oturma, sahne nesnesinin gelmesi) → pat + klik sesi ve akor.
+- `1.5–5` küçük bir oturma, metin değişimi, kayma → hafif bir tık sesi ya da hiç ses yok.
+- `~1–4` boyunca kesintisiz hareket → yazma, sayaçlar veya kaydırma → tık sesleri / mandal sesi (aşağıdaki ses tasarım dilbilgisine bakın).
+Zirveler, *hareketin zirvesini* gösterir; duyulan darbe genellikle **varış anına**, yani zirveye veya zirveden 1–3 kare sonrasına aittir.
+Bulanık çapraz geçişler gerçek zamanı gizler — yakınlaştırmalı montajla doğrulayın.
+
+**Kimlik çıkarımı (ses seçmeden önce bunları not edin):**
+- Marka: ad, ürün, vaat (ekrandaki metni okuyun), maskot/logo karakteri.
+- Renk paleti: baskın renkler (krem + elektrik mavisi → temiz/samimi/modern), kontrast, degradeler.
+- Tipografi: geometrik yuvarlak = yumuşak; dar/keskin = teknoloji/editoryal; serif = lüks/editoryal.
+- Hareket dili: yumuşatma (akıcı yumuşatma → yumuşak vuuşlar), sekme/aşma (→ pat sesleri/ince klikler), bulanıklık (→ havadar), sert kesmeler (→ darbeler).
+- Tempo: saniyedeki kesme sayısı → olay yoğunluğu. Hızlı = olay başına daha az katman; yavaş = seslerin uzayıp yayılmasına izin verin.
+- Hedef kitle ve kanal: B2B SaaS, tüketici, çocuklar, lüks, geliştirici aracı; telefon hoparlörü mü sinema mı.
+
+# 4. Adım 3–4 — Ses tasarımı grameri (görüntü → ses)
+
+Her video için BİR tonal anahtar seçin (varsayılan: D majör pentatonik: D E F
+Transpozisyon palet üzerinden yapılır (`transpose` yarım ses cinsinden).
+
+| Görüntüde olan | Ses | Notlar |
+|----------------------|-------|-------|
+| Video başlar, metin belirir | yumuşak `whoosh` nefesi + tek bir pes `bell` (tonik) | -34 / -23 dB |
+| Bir sözcük/ hap/öğe belirir | `pop` + `detent` (aynı nota), hafif, tiz `bell` ışıltısı | videonun ilerleyişi boyunca notalar gamda yükselir |
+| Maskot / logo simgesi belirir | `pop` + `bell` + bir 4'lü/5'li daha tizde ışıltı | |
+| Yakınlaşarak geçiş / tam ekran silme | kesme anında biten `whoosh` (yükselir, tepe ≈ %80), kesme anında *biten* `reverse:true` akoru, kesme ANINDA `thump` + `detent`, hemen ardından `chord` açılımı | 3 parçalı geçiş |
+| Yazma | `typed` (sözcük) veya `text_burst` (cümle): yumuşak tuş tıkırtıları + son harfte yükselen &quot;kilit&quot; detantı+zil | her sözcükte bir perde basamağı yükselir → &quot;dişli yukarı indeksleniyor&quot; |
+| Liste/sözcük kaydırma | değiştirmeden 100 ms önce kısa `whoosh` (≈0.3 s, 1.5→3.5 kHz) | -35 dB |
+| Çok sayıda küçük öğe belirir (simgeler, kutucuklar) | gamda yükselen `plink` dizisi, ekrandaki konuma göre sola/sağa dağıtılmış | N öğe = N plink (&quot;yedi uygulama&quot; → 7) |
+| İmleç hareket eder | iz boyunca konumlandırılmış sessiz `whoosh`/`gliss`; tıklamada `detent`; tutarken daha pes `detent`; bırakırken `detent`+`chord` | |
+| İlerleme / sayaç 0→100 % | (gerçek yüzde eğrisiyle hızlanan mandal) `progress`, yükselen 2 zille biter | gerçek `[t, pct]` noktalarını kullanın |
+| Logo görünür | `ratchet_decel` (yavaşlayan tıklar) → tam görünme anında `LOCK` detantı + sıcak `chord` (add9) + ışıltılar | marka imzası |
+| Eski yöntem / olumsuz / &quot;önce&quot; | daha pes aralık, daha kuru, ziller yerine `paper`, `tock` | kontrast, çözümün daha parlak hissettirmesini sağlar |
+| Bitiş kartı / jenerik | tek bir `pop` + hafif `bell`, başka hiçbir şey yok | |
+
+**Yoğunluk kuralı:** Piksel başına değil, *anlamlı* değişiklik başına 1 ana olay. İki şey 80 ms içinde gerçekleşirse, daha gür olana sesi verin ve diğerini sessiz bir tık yapın. Sessizlik bir tasarım öğesidir — büyük vuruşlardan sonra yalnızca kuyruğun kaldığı 0.3–0.8 s bırakın.
+
+**Derinlik katmanı** (`&quot;layer&quot;:&quot;depth&quot;`): önemli vuruşların altına sıcak, pes `tock`/`bloom`/`pulses` (≥ 90 Hz) ekleyin. Aynı sesin &quot;oyuncak gibi&quot; değil de &quot;derin&quot; hissettirmesini sağlayan budur. Bunu v2'de veya kullanıcı derinlik/gövde istediğinde ekleyin.
+
+## 5. Adım 5 — `events.json` Dosyasını Yazma
+
+İskelet: `{&quot;meta&quot;:{&quot;duration&quot;:..., &quot;palette&quot;:&quot;soft_gear&quot;,&quot;seed&quot;:2026}, &quot;pad&quot;:{...}, &quot;events&quot;:[...]}`.
+`examples/clyro/events.json` öğesini kopyalayıp düzenleyin — kullanımda olan her etkinlik türünü gösterir. Hareket zirvelerinden oluşturulmuş asgari taslak:
+`python scripts/draft_events.py work/analysis/analysis.json --out work/events.json` (yalnızca zamanlama; ardından her etkinliği gördüklerinize uyacak şekilde
+**siz** yeniden yazmalısınız — taslak bir tıklamayı kesmeden ayırt edemez).
+
+Ortak alanlar: `t` (saniye), `fx`, `db`, `pan` (-1..1 veya `[from,to]` sweep), `rv`/`rs` (uzun/kısa reverb send 0..1),
+`layer` (`main`/`depth`), `reverse` (ardından `t` = BİTİŞ zamanı), `skip`, `_c` (yorum).
+Parametreler ve seviye aralıklarıyla birlikte tam liste → `references/event-catalog.md`.
+
+**Seviye haritası (mastering öncesi db; sonrasında hedef LUFS değerine yükseltilir):**
+parıltılar -36..-30 · tuş tıkırtıları -29..-24 · detentler -29..-18 · patlamalar -27..-19 · çanlar -34..-22 · akorlar -29..-22 ·
+whoosh sesleri -36..-17 (büyük geçiş -18) · vurgu -25..-17 · derinlik tıkırtıları -37..-25 · pad altyapısı `pad_db` -23.
+En büyük anlar (geçiş, bulutun yutması, logonun oturması) tıkırtılardan yaklaşık **6–10 dB daha yüksek**, 20 değil.
+
+**Pad altyapısı** (`pad.chords` + `pad.level`): her bölümde rengi değişen 3–4 uzun süre tutulan nota (ör. Dadd9 → &quot;eski yol&quot; için Bm7 → Gadd9 → logo için yeniden Dadd9). `gate` akorları çapraz geçişle birbirine bağlar; `level` hikâyeyle birlikte yükselip alçalır
+(geçişlerde ve logoda zirveye çıkar, bekleme anlarında düşük kalır). Her şeyin &quot;üst üste binmiş&quot; gibi hissettirmesini sağlayan bağlayıcı unsur budur.
+
+## 6. Adımlar 6–8 — Render alma, QA, masterlama
+
+```bash
+python scripts/render.py --project work/events.json --palette soft_gear --out work/raw.wav
+python scripts/master_mux.py --raw work/raw.wav --out-wav work/final.wav --palette soft_gear   # measure first, no video
+python scripts/verify.py work/final.wav --analysis work/analysis/analysis.json --png work/qa.png
+# when happy:
+python scripts/master_mux.py --raw work/raw.wav --video input.mp4 --out-wav out/final.wav --out-video out/video_with_sound.mp4
+```
+`master_mux.py` entegre LUFS değerini ölçer, paletin `master.lufs` değerine kazanç uygular (`--palette &lt;name&gt;` iletilir;
+bu olmadan hedef **-16.5 LUFS** olur), paletin `master.limit` değerinde (-1.5 dBFS) gerçek tepe değerini aşmayan bir sınırlayıcı uygular, 24 bit/48 kHz WAV yazar ve **video akışını kopyalarken** 256k AAC ile çoklar. `--lufs` hedefi geçersiz kılar.
+`--lufs -14` öğesini yalnızca kullanıcı sosyal platformlar için sesin daha yüksek olmasını istiyorsa kullanın (bir teamül, kural değil).
+
+**QA kontrol listesi (verify.py bayrakları yazdırır; ayrıca `qa.png` öğesine de BAKIN):**
+- ses yüksekliği hedeften ±1 LU içinde; gerçek tepe ≤ -1.5 dBFS; LRA ≤ ~8 LU.
+- bant dengesi: 80–300 Hz yaklaşık -5 dB, 300–1k -4, 1–4k -7, 4–12k ≤ -18 (yumuşak!). 4–12k &gt; -12 ise sert duyulur.
+- 80 Hz altında neredeyse hiçbir şey olmamalı (telefonlar bunu çalamaz; yalnızca tepe payını tüketir).
+- güçlü vuruşlar ortalama tik düzeyinin en fazla ~10 dB üzerinde olmalı (hiçbir an &quot;öne fırlamamalı&quot;).
+- ses-hareket sapmaları çoğunlukla ±50 ms içinde olmalı. Bilinçli istisnalar: yazma işleminden sonra yerleştirilen &quot;kilit&quot; sesleri.
+- son 0.9 s sessizliğe yumuşakça sönümlenir (otomatik yapılır).
+Ardından `references/craft.md` bölüm 3'teki öz incelemeyi yapın.
+
+Sayfayı (düzeyler, zamanlamalar) veya paleti düzenleyerek düzeltin, yeniden işleyin ve tekrar doğrulayın. Tam bir işleme ~3 s sürer; bu yüzden rahatça yineleyin.
+
+**Çıkarılan dersler (bu hataları tekrarlamayın):**
+1. Yankı, fark ettirmeden kuru sesten daha yüksek hâle gelebilir (ilk Clyro işlemesi: ıslak −20 dB RMS, kuru −33 dB → bulanık ve yüksek sesli).
+   `long_wet ≈ 1.0` ve `short_wet ≈ 0.75` öğelerini koruyun ve spektrogramı kontrol edin; kuyruklar yıkanmışçasına duyulmak yerine hissedilmeli.
+2. 7 parlak tıngırtı + akor + yankı yığını tek bir yüksek tepe (+9 dB) oluşturdu. Çok sayıda olay kümelendiğinde her birini 3 dB azaltın.
+3. Çok sessiz pad = işe yaramaz (−47 dBFS idi); `pad_db -23` düzeyinde müzik olarak duyulmadan sesleri birbirine bağlar.
+4. Sınırlayıcı bir güvenlik ağıdır: `verify` 2 dB'den fazla sınırlama uyguladığını gösteriyorsa bunun yerine en yüksek sesli olayları azaltın.
+5. Üst perdedeki tıngırtılar ölçüldüklerinden daha yüksek duyulur — bunları ≤ -26 dB'de tutun.
+
+# 7. Adım 9 — Yineleme söz varlığı (kullanıcıların söyledikleri → değiştirdikleriniz)
+
+| Kullanıcı diyor ki | Yapılacak |
+|-----------|----|
+| &quot;daha yumuşak / daha sakin&quot; | `main_gain_db -2..-3`, tiklerin %20'sini kaldır, `master.lp` 12–13 kHz |
+| &quot;daha az yüksek / daha az parlak / daha az çocuksu&quot; | −2..−5 transpoze et, `bright` 0.7, parıltıları kaldır |
+| &quot;daha fazla derinlik / gövde / sıcaklık&quot; | derinlik katmanı etkinlikleri ekle (bkz. Clyro `layer:&quot;depth&quot;`), `depth_gain_db +2` |
+| &quot;daha premium / sinematik&quot; | daha uzun `long_rt`, daha az etkinlik, önemli anlarda daha büyük bloom, `premium_dark` |
+| &quot;daha fazla ayrıntı / daha zengin&quot; | her metin görünümüne tuş tikleri, her öğeye plink'ler, 2. parıltı katmanı ekle |
+| &quot;daha mekanik / dokunsal&quot; | `mechanical_tech`, `wood` ↑ |
+| &quot;çok yüksek / çok alçak sesli&quot; | `--lufs`; hiçbir zaman QA kurallarını aşacak şekilde tek tek etkinliklerin sesini yükselterek düzeltme yapma |
+| &quot;bu an olmamış&quot; | o zamana montajda yakınlaştır, etkinliği taşı, yeniden oluştur |
+Her sürümü `vN` olarak kaydet (eski dosyaları sakla) ve tam olarak nelerin değiştiğini ve ölçülen ses yüksekliğini kullanıcıya bildir.
+
+## 8. Uç durumlar
+
+- **Videoda zaten ses var:** değiştirin (mux adımı bunu yapar), kullanıcıya bildirin. İçinde bir **seslendirme** varsa, temiz VO parçasını isteyin; VO’yu üste miksleyin ve SFX sesini −4 dB azaltın, mümkünse SFX’i 1–4 kHz aralığından uzak tutun (veya sesini bastırın). Tutmak istedikleri bir müzik varsa, stem’i isteyin; tahmin yürütmeyin.
+- **Uzun videolar (&gt; 60 s):** daha düşük bir `--sheet-fps` (0.5–1) ile analiz edin, bölüm bölüm çalışın, TEK bir anahtar kullanın, dolguyu her bölüme göre değiştirin ve yinelenen aynı eylem için aynı sesi yeniden kullanın (her tıklama tıklama gibi duyulur). Uzunluk bellekte hiçbir maliyete yol açmaz (hareket geçişi kareleri akış hâlinde işler; süre ne olursa olsun birkaç on MB); kaç tane temas sayfasına bakmanız gerektiğini `--sheet-fps` belirler.
+- **Dikey / sosyal medya (9:16):** daha sık kesmeler → olay başına daha az katman; hedef -14..-16 LUFS; ilk 0.5 s’yi hareketli tutun (kanca).
+- **Arayüz yok, sinematik/ürün görüntüleri:** `whoosh`+`thump`+`chord` ve `premium_dark` kullanın; anahtar vuruşlarından kaçının.
+- **Çok hızlı kesmeler (&gt; 3/s):** geçiş sesi yalnızca en güçlü kesmeye verilir; geri kalanlar sessiz bir tık sesi alır veya sessiz bırakılır.
+- **Döngüye alınan video:** `meta` içinde `&quot;end_fade&quot;: false` ayarlayın (ses kademeli olarak kısılmasın), dolguyu başladığı akorla bitirin ve son 0.3 s’yi vuruşsuz bırakın.
+- **Kullanıcı farklı bir anahtar/ruh hâli istiyor:** paletteki `transpose` değerini değiştirin; her notayı asla elle düzenlemeyin.
+- **Özel palet:** `palettes/` içinde bir dosyayı kopyalayın, alanları değiştirin (`references/identity-recipes.md` içinde açıklanmıştır) ve dosyanın yolunu `--palette`’e verin.
+
+## 9. Sonunda kullanıcıya ne söylenmeli (kısa tutun, kendi dilinde)
+1. Anladığınız kimlik (1 satır) ve oluşturduğunuz ses metaforu (1 satır).
+2. 3–5 önemli an ve bunların nasıl duyulduğu.
+3. Ölçülen değerler: ses yüksekliği, tepe değeri, bilerek kaçındıklarınız (&lt;90 Hz).
+4. Teslim edilen dosyalar (sesli video + WAV) ve belirli bir sonraki ayar için teklif.
+“Dinlediğinizi” iddia etmeyin. Ölçüm ve zamanlama analiziyle doğruladınız — sorulursa bunu belirtin.
+
+## 10. Güvenlik ve lisanslama
+Tüm sesler matematiksel olarak üretilir (örnek ses kullanılmaz) — takip edilmesi gereken üçüncü taraf lisansları yoktur. Kullanıcının marka iddialarını
+ses adlarına yerleştirmeyin. Olaylara, paletlere veya belgelere hiçbir zaman token/kimlik bilgisi yazmayın.
+</textarea></article></div></main>
+<footer>Resolui, MIT License</footer>
+
+</body></html>

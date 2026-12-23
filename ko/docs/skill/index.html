@@ -1,0 +1,714 @@
+<!doctype html><html lang="ko" dir="ltr" data-theme="dark"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>AI 운영 매뉴얼 | Resolui</title><meta name="description" content="프레임에 맞춘 부드러운 사운드를 합성하는 AI 스킬.">
+<link rel="canonical" href="https://www.resolui.of.to/ko/docs/skill/">
+<meta property="og:type" content="website"><meta property="og:url" content="https://www.resolui.of.to/ko/docs/skill/"><meta property="og:title" content="Resolui | 무음 영상에 소리를"><meta property="og:description" content="프레임에 맞춘 부드러운 사운드를 합성하는 AI 스킬."><meta property="og:image" content="https://raw.githubusercontent.com/Aymendjmax/resolui-social-cover/main/cover.png"><meta property="og:image:width" content="1280"><meta property="og:image:height" content="640"><meta name="twitter:card" content="summary_large_image">
+<script>try{var t=localStorage.getItem('t');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+<link rel="icon" href="../../../assets/icon.svg"><link rel="preload" href="../../../assets/fonts/sora-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../../assets/app.css"><script src="../../../assets/app.js" defer></script></head>
+<body>
+<div class="bg" aria-hidden="true"><i></i><i></i><i></i></div>
+<header class="glass"><a class="brand" href="../../../ko/"><img class="logo-d" src="../../../assets/logo-dark.svg" alt="Resolui" width="112" height="32"><img class="logo-l" src="../../../assets/logo-light.svg" alt="Resolui" width="112" height="32"></a>
+<a class="tool" href="../../../ko/docs/overview/" aria-label="문서"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 7v14" />
+  <path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z" />
+</svg><span class="wide">문서</span></a>
+<a class="tool" href="https://github.com/Aymendjmax/Resol-ui-motion-sound-skill" target="_blank" rel="noopener" aria-label="GitHub"><svg class="i" aria-hidden="true" fill="currentColor" fill-rule="evenodd" style="flex:none;line-height:1" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><title>Github</title><path d="M12 0c6.63 0 12 5.276 12 11.79-.001 5.067-3.29 9.567-8.175 11.187-.6.118-.825-.25-.825-.56 0-.398.015-1.665.015-3.242 0-1.105-.375-1.813-.81-2.181 2.67-.295 5.475-1.297 5.475-5.822 0-1.297-.465-2.344-1.23-3.169.12-.295.54-1.503-.12-3.125 0 0-1.005-.324-3.3 1.209a11.32 11.32 0 00-3-.398c-1.02 0-2.04.133-3 .398-2.295-1.518-3.3-1.209-3.3-1.209-.66 1.622-.24 2.83-.12 3.125-.765.825-1.23 1.887-1.23 3.169 0 4.51 2.79 5.527 5.46 5.822-.345.294-.66.81-.765 1.577-.69.31-2.415.81-3.495-.973-.225-.354-.9-1.223-1.845-1.209-1.005.015-.405.56.015.781.51.28 1.095 1.327 1.23 1.666.24.663 1.02 1.93 4.035 1.385 0 .988.015 1.916.015 2.196 0 .31-.225.664-.825.56C3.303 21.374-.003 16.867 0 11.791 0 5.276 5.37 0 12 0z"></path></svg><svg class="i star" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z" />
+</svg><span id="stars"></span></a>
+<details class="langs"><summary class="tool" aria-label="Language"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m5 8 6 6" />
+  <path d="m4 14 6-6 2-3" />
+  <path d="M2 5h12" />
+  <path d="M7 2h1" />
+  <path d="m22 22-5-10-5 10" />
+  <path d="M14 18h6" />
+</svg><span>KO</span></summary><div class="menu"><a href="../../../en/docs/skill/" data-lang="en" lang="en">English</a><a href="../../../docs/skill/" data-lang="ar" lang="ar">العربية</a><a href="../../../es/docs/skill/" data-lang="es" lang="es">Español</a><a href="../../../fr/docs/skill/" data-lang="fr" lang="fr">Français</a><a href="../../../de/docs/skill/" data-lang="de" lang="de">Deutsch</a><a href="../../../pt-BR/docs/skill/" data-lang="pt-BR" lang="pt-BR">Português (BR)</a><a href="../../../ru/docs/skill/" data-lang="ru" lang="ru">Русский</a><a href="../../../zh-CN/docs/skill/" data-lang="zh-CN" lang="zh-CN">简体中文</a><a href="../../../ja/docs/skill/" data-lang="ja" lang="ja">日本語</a><a href="../../../ko/docs/skill/" data-lang="ko" lang="ko" class="on">한국어</a><a href="../../../tr/docs/skill/" data-lang="tr" lang="tr">Türkçe</a><a href="../../../hi/docs/skill/" data-lang="hi" lang="hi">हिन्दी</a><a href="../../../id/docs/skill/" data-lang="id" lang="id">Bahasa Indonesia</a></div></details>
+<button class="tool" id="theme" type="button" aria-label="Theme"><span class="sun"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <circle cx="12" cy="12" r="4" />
+  <path d="M12 2v2" />
+  <path d="M12 20v2" />
+  <path d="m4.93 4.93 1.41 1.41" />
+  <path d="m17.66 17.66 1.41 1.41" />
+  <path d="M2 12h2" />
+  <path d="M20 12h2" />
+  <path d="m6.34 17.66-1.41 1.41" />
+  <path d="m19.07 4.93-1.41 1.41" />
+</svg></span><span class="moon"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
+</svg></span></button></header>
+<main data-copied="복사됨"><div class="docs"><details class="side glass" open><summary><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M3 12h.01" />
+  <path d="M3 18h.01" />
+  <path d="M3 6h.01" />
+  <path d="M8 12h13" />
+  <path d="M8 18h13" />
+  <path d="M8 6h13" />
+</svg>AI 운영 매뉴얼</summary><nav><div class="group"><h4>시작하기</h4><a href="../../../ko/docs/overview/">개요</a><a href="../../../ko/docs/start/">시작하기</a></div><div class="group"><h4>스킬</h4><a href="../../../ko/docs/skill/" aria-current="page">AI 운영 매뉴얼</a><a href="../../../ko/docs/events/">이벤트 카탈로그</a><a href="../../../ko/docs/identity/">아이덴티티 레시피</a><a href="../../../ko/docs/interview/">인터뷰 질문 은행</a><a href="../../../ko/docs/craft/">제작 가이드</a><a href="../../../ko/docs/sources/">출처</a></div><div class="group"><h4>가이드</h4><a href="../../../ko/docs/guide/">사운드 디자인 이론 가이드(아랍어)</a><a href="../../../ko/docs/story/">예제는 이렇게 만들어졌습니다</a><a href="../../../ko/docs/soundmap/">Clyro 사운드 맵</a></div><div class="group"><h4>프로젝트</h4><a href="../../../ko/docs/arch/">아키텍처</a><a href="../../../ko/docs/brand/">브랜드 가이드라인</a><a href="../../../ko/docs/contrib/">기여하기</a><a href="../../../ko/docs/changes/">변경 기록</a></div></nav></details>
+<article class="glass"><button class="copymd" type="button"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <rect width="14" height="14" x="8" y="8" rx="2" ry="2" />
+  <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" />
+</svg><span>Markdown으로 복사</span></button><div class="md" lang="ko" dir="ltr"><h1>Resolui · motion-sound — AI 운영 매뉴얼</h1>
+<p>당신은 샘플을 고르는 사람이 아니라 사운드 디자이너입니다. 모든 소리는 <code>scripts/soundkit</code>로 합성되며,
+<em>영상을 살펴본 뒤</em> 직접 작성하는 <strong>이벤트 시트</strong>(<code>events.json</code>)에 따라 재생됩니다. 이벤트 시트는 “T초에 레벨 Y로 사운드 X를 재생한다”라는 형식의 줄 목록입니다. 참조 결과물은 <a href="https://github.com/Aymendjmax/Resol-ui-motion-sound-skill/raw/main/examples/clyro/result_v2_with_sound.mp4%EC%97%90">https://github.com/Aymendjmax/Resol-ui-motion-sound-skill/raw/main/examples/clyro/result_v2_with_sound.mp4에</a> 있습니다(입력: <a href="https://github.com/Aymendjmax/Resol-ui-motion-sound-skill/raw/main/examples/clyro/source_silent.mp4">https://github.com/Aymendjmax/Resol-ui-motion-sound-skill/raw/main/examples/clyro/source_silent.mp4</a>)
+(17초 제품 광고; 사운드 맵은 <code>examples/clyro/sound_map.md</code>, 전체 시트는 <code>examples/clyro/events.json</code>).</p>
+<blockquote>
+<p>품질은 신시사이저에서 나오는 것이 아닙니다. 품질은 (1) 브랜드와 사용자가 떠올리는 은유를 이해하는 것, (2) 프레임 단위로 정확하게 타이밍을 맞추는 것, (3) 절제하는 것에서 나옵니다. 부드러운 어택, 낮은 레벨, 하나의 조성, 서로 겹치는 잔향을 사용하세요.</p>
+</blockquote>
+<p>인터뷰 전과 납품 전에 <code>references/craft.md</code>를 읽으세요(고객을 이해하고 사운드를 완성하기 위해).
+더 자세한 참고 자료: <code>references/sources.md</code>, <code>references/interview-question-bank.md</code>, <code>references/identity-recipes.md</code>, <code>references/event-catalog.md</code>.</p>
+<hr>
+<h2>0. 설정 (환경별 1회)</h2>
+<div class="code" dir="ltr"><div class="bar"><span>bash</span><button class="cp" type="button"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <rect width="14" height="14" x="8" y="8" rx="2" ry="2" />
+  <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" />
+</svg><span>복사</span></button></div><pre><code class="hljs">pip install -r requirements.txt          <span class="hljs-comment"># numpy scipy matplotlib</span>
+ffmpeg -version &amp;&amp; ffprobe -version      <span class="hljs-comment"># both required</span></code></pre></div><p>임시 폴더(<code>work/</code>)에서 작업하고, <code>scripts/</code> 안에서는 절대 작업하지 마세요. 최종 결과물은 사용자의 출력 폴더에 저장하세요.</p>
+<h1>1. 파이프라인 한눈에 보기</h1>
+<p>|
+|---|------|------|--------|
+| 0 | 인터뷰 (빠진 내용만) | 사용자에게 묻기 | 간단한 답변 |
+| 1 | 동영상 검사 | <code>scripts/analyze_video.py</code> | analysis.json + contact sheets |
+| 2 | 모든 시트를 살펴본 다음 확대 | 이미지 보기, <code>--at t1,t2,...</code> | 정확한 시간이 포함된 장면 목록 |
+| 3 | 정체성 + 은유 + 팔레트 결정 | <code>palettes/*.json</code> | 선택 |
+| 4 | 사운드 맵 작성 (표) | 직접 | 타임라인 표 |
+| 5 | <code>events.json</code> 작성 | 직접 (선택적으로 <code>draft_events.py</code>) | 이벤트 시트 |
+| 6 | 렌더링 | <code>scripts/render.py</code> | raw.wav |
+| 7 | QA + 수정 | <code>scripts/verify.py</code> | 플래그, 스펙트로그램 |
+| 8 | 마스터링 + 먹싱 | <code>scripts/master_mux.py</code> | final.wav + video.mp4 |
+| 9 | 반복 작업 (깊이, 더 부드럽게, 더 밝게...) | 시트 / 팔레트 편집 | v2, v3 |</p>
+<p>2단계와 7단계를 절대 건너뛰지 마세요. 측정하지 않은 렌더를 절대 전달하지 마세요.</p>
+<hr>
+<h2>2. 0단계 — 사용자 인터뷰(“어떤 느낌인가요?” 단계)</h2>
+<p>사람들은 오디오 용어로 소리를 설명하지 못합니다. 대신 <strong>비유</strong>로 설명합니다(“새롭고 완벽한 기어를 부드럽고 가볍게 돌리는 느낌”). 이 한 문장만으로도 Clyro의 사운드 전체를 정의하기에 충분했습니다. 사용자가 이 문장을 제시하지 않았다면, 여러분의 역할은 그 문장을 끌어내는 것입니다.</p>
+<p><strong>규칙</strong></p>
+<ol>
+<li>사용자가 이미 비유 / 형용사 / 참고 대상을 제시했다면 → 추가로 묻지 마세요. 한 줄로 바꿔 말하고 진행하세요.</li>
+<li>그렇지 않다면 <strong>최대 3개 질문을 한 메시지로</strong> 하되, 각 질문에는 탭할 수 있는 선택지를 2–4개 제시하세요(가능하다면 호스트의 객관식 도구를 사용하세요 — 예: <code>ask_user_input_v0</code> — 없다면 짧은 번호 목록을 사용하세요). 사용자의 언어로 질문하세요.</li>
+<li>항상 자유롭게 직접 답할 수 있는 선택지를 포함하세요(“아니면 원하는 대로 설명하거나 / 좋아하는 사운드를 말해 주세요”).</li>
+<li>기술적인 질문은 절대 하지 마세요(LUFS, Hz, 조성). 그런 것은 여러분이 결정합니다.</li>
+<li>영상에서 확인할 수 있는 것(색상, UI, 속도)은 절대 묻지 마세요. 먼저 살펴보세요.</li>
+</ol>
+<p>질문하기 전에 <code>references/craft.md</code>의 섹션 1에 무엇이 나열되어 있는지 파악하세요(핵심, 감정, 미학, 역할, 도착점).</p>
+<p><strong>핵심 질문 3개</strong> (전체 질문 모음 + 아랍어 표현: <code>references/interview-question-bank.md</code>)</p>
+<ol>
+<li><em>느낌</em> — “소리가 물리적인 사물이라면, 무엇인가요?” → 유리 / 나무 기어 / 물 / 종이 / 금속·기술 / 캔디 팝.</li>
+<li><em>에너지와 밀도</em> — 차분하고 여백이 많음 / 부드럽고 흐르는 듯함 / 생동감 있고 풍성함.</li>
+<li><em>깊이</em> — 가볍고 공기감 있게만 / 따뜻함과 저음의 묵직함을 더함 / 깊고 영화적임.</li>
+</ol>
+<p>선택 사항인 4번째 질문(관련이 있을 때만): 플랫폼과 재생 위치(휴대폰 스피커, 릴스, 웹사이트 히어로, 이벤트 스크린), 그리고 보이스오버/음악과 함께 재생되는지 여부.</p>
+<p>이 표를 사용해 <strong>답변을 변환한 다음</strong>, 선택이 모호한 경우에만 한 단락으로 요약해 사용자에게 확인하세요
+(“부드러운 나무 기어의 걸림, 유리 방울 소리, D장조, 따뜻한 저음 레이어, 약 -16.5 LUFS — 이렇게 진행할까요?”).</p>
+<div class="table"><table><thead>
+<tr>
+<th>답변</th>
+<th>팔레트</th>
+<th>조정</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>부드러운 기어 / 나무 / 기계적이지만 부드러운</td>
+<td><code>soft_gear</code></td>
+<td>기본값</td>
+</tr>
+<tr>
+<td>유리 / 물 / 공기감 있는 / Apple 같은</td>
+<td><code>glass_minimal</code></td>
+<td>방울 소리 추가, 긴 잔향</td>
+</tr>
+<tr>
+<td>캔디 / 통통 튀는 / 재미있는 / 어린이용</td>
+<td><code>playful_pop</code></td>
+<td>음을 높이고, 짧은 잔향</td>
+</tr>
+<tr>
+<td>고급스러운 / 영화적인 / 진중한 / 어두운</td>
+<td><code>premium_dark</code></td>
+<td>저음, 긴 잔향, 깊이 강화</td>
+</tr>
+<tr>
+<td>정밀한 / 하드웨어 / 개발 도구 / 디지털</td>
+<td><code>mechanical_tech</code></td>
+<td>촉감이 느껴지는 타격음, 잔향이 적은 공간</td>
+</tr>
+<tr>
+<td>“더 부드럽게”</td>
+<td><code>main_gain_db -3</code>, <code>master.lp</code> ↓</td>
+<td>이벤트 수 줄이기</td>
+</tr>
+<tr>
+<td>“더 깊게 / 더 따뜻하게”</td>
+<td><code>depth_gain_db +2</code>, 깊이 이벤트 추가</td>
+<td>약 90 Hz 미만으로 내리지 않기</td>
+</tr>
+<tr>
+<td>“더 고급스럽게”</td>
+<td>이벤트 수 줄이기, 잔향 늘리기, 음을 -2..-5 높이기</td>
+<td></td>
+</tr>
+</tbody>
+</table></div><hr>
+<h2>3. 1–2단계 — 동영상 살펴보고 이해하기</h2>
+<div class="code" dir="ltr"><div class="bar"><span>bash</span><button class="cp" type="button"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <rect width="14" height="14" x="8" y="8" rx="2" ry="2" />
+  <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" />
+</svg><span>복사</span></button></div><pre><code class="hljs">python scripts/analyze_video.py input.mp4 --out work/analysis</code></pre></div><p>출력: 길이, fps, 크기, 파일에 오디오가 있는지 여부(오디오는 <strong>대체</strong>되므로 그 점을 명시), <strong>모션 피크</strong> 목록
+(<code>{t, energy}</code>; 프레임 단위로 정확한, 30 fps 그리드) 및 <code>sheet_N.png</code> 연락처 시트(각각 12프레임, 타임스탬프 표시, 기본값 2 fps).</p>
+<p><strong>모든 시트를 반드시 확인하고</strong>, 순서대로 무엇이 나타나고, 움직이고, 바뀌고, 사라지는지, 그리고 <em>언제</em>인지 적어 두세요.
+그런 다음 타이밍이 중요한 부분(타이핑, 클릭, 컷)은 해당 순간 전후 10프레임을 확대해 확인하세요:</p>
+<div class="code" dir="ltr"><div class="bar"><span>bash</span><button class="cp" type="button"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <rect width="14" height="14" x="8" y="8" rx="2" ry="2" />
+  <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" />
+</svg><span>복사</span></button></div><pre><code class="hljs">python scripts/analyze_video.py input.mp4 --out work/analysis --at 2.4,2.5,2.6,2.7,2.8,2.9   <span class="hljs-comment"># -&gt; work/analysis/zoom.png</span></code></pre></div><p><strong>모션 에너지 읽기</strong> (Clyro 광고의 값, 1276×718):</p>
+<ul>
+<li><code>&gt; 25</code> 하드 컷 / 전체 화면 전환(예: 37, 106) → 전환 <em>속으로</em> 휙 들어가는 소리 + 전환 지점에 부드러운 임팩트.</li>
+<li><code>5–25</code> 요소가 착지함 / UI 상태가 바뀜(클릭, 스냅, 장면 속 오브젝트 등장) → 팝/디텐트 + 코드.</li>
+<li><code>1.5–5</code> 작게 자리 잡음, 텍스트 교체, 슬라이드 → 가벼운 틱 또는 무음.</li>
+<li><code>~1–4</code> 연속 동작이 이어짐 → 타이핑, 카운터 또는 스크롤 → 틱 / 래칫(아래 문법 참조).
+피크는 <em>모션의 정점</em>을 나타냅니다. 들리는 타격음은 보통 <strong>도착 시점</strong>, 즉 피크 시점 또는 그로부터 1–3프레임 뒤에 들어갑니다.
+흐릿한 크로스 디졸브는 실제 시점을 감춥니다 — 줌 몽타주로 확인하세요.</li>
+</ul>
+<p><strong>정체성 추출(사운드를 고르기 전에 적어 두세요):</strong></p>
+<ul>
+<li>브랜드: 이름, 제품, 약속(화면에 표시된 텍스트 읽기), 마스코트/로고 캐릭터.</li>
+<li>팔레트: 주요 색상(크림색 + 일렉트릭 블루 → 깔끔함/친근함/현대적임), 대비, 그라데이션.</li>
+<li>타이포그래피: 기하학적이고 둥근 형태 = 부드러움; 폭이 좁고 날카로운 형태 = 테크/에디토리얼; 세리프 = 고급스러움/에디토리얼.</li>
+<li>모션 언어: 이징(부드러운 이징 → 부드러운 휙 소리), 바운스/오버슈트(→ 팝/플링크), 블러(→ 공기감), 하드 컷(→ 임팩트).</li>
+<li>페이스: 초당 컷 수 → 이벤트 밀도. 빠름 = 이벤트당 레이어 수를 줄임; 느림 = 잔향이 퍼지도록 여유를 둠.</li>
+<li>대상 및 채널: B2B SaaS, 소비자, 어린이, 럭셔리, 개발자 도구; 휴대폰 스피커 또는 영화관.</li>
+</ul>
+<h1>4. 3–4단계 — 사운드 디자인 문법 (영상 → 사운드)</h1>
+<p>비디오마다 조성 하나를 선택하세요(기본값: D장조 펜타토닉: D E F
+조옮김은 팔레트로 합니다(<code>transpose</code> 세미톤 단위).</p>
+<div class="table"><table><thead>
+<tr>
+<th>화면에서 일어나는 일</th>
+<th>사운드</th>
+<th>참고</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>비디오 시작, 텍스트 페이드 인</td>
+<td>부드러운 <code>whoosh</code> 숨소리 + 낮은 <code>bell</code> 하나(으뜸음)</td>
+<td>-34 / -23 dB</td>
+</tr>
+<tr>
+<td>단어/알약 모양/요소가 나타남</td>
+<td><code>pop</code> + <code>detent</code>(같은 음), 작고 높은 <code>bell</code> 반짝임</td>
+<td>비디오가 진행되는 동안 음계에 따라 음이 올라감</td>
+</tr>
+<tr>
+<td>마스코트 / 로고 아이콘이 나타남</td>
+<td><code>pop</code> + <code>bell</code> + 4도/5도 높은 반짝임</td>
+<td></td>
+</tr>
+<tr>
+<td>줌 통과 / 전체 화면 와이프</td>
+<td><code>whoosh</code>(상승, 정점 ≈ 80 %)은 컷에서 끝나고, <code>reverse:true</code> 코드 <em>끝</em>은 컷에 맞추며, <code>thump</code> + <code>detent</code>는 컷과 동시에, <code>chord</code>는 직후에 피어남</td>
+<td>3단계 트랜지션</td>
+</tr>
+<tr>
+<td>타이핑</td>
+<td><code>typed</code>(단어) 또는 <code>text_burst</code>(문장): 부드러운 키 입력음 + 마지막 글자에서 상승하는 &quot;잠금&quot; 디텐트+벨</td>
+<td>단어마다 한 음계 단계씩 높임 → &quot;기어가 위로 맞물리는&quot; 느낌</td>
+</tr>
+<tr>
+<td>목록/단어 스크롤</td>
+<td>짧은 <code>whoosh</code>(≈0.3 s, 1.5→3.5 kHz), 전환 100 ms 전</td>
+<td>-35 dB</td>
+</tr>
+<tr>
+<td>작은 항목이 많이 나타남(아이콘, 타일)</td>
+<td>음계에 따라 올라가는 <code>plink</code> 시리즈, 화면상 위치에 따라 좌/우로 배치</td>
+<td>항목이 N개면 플링크도 N개(&quot;앱 7개&quot; → 7)</td>
+</tr>
+<tr>
+<td>커서 이동</td>
+<td>경로를 따라 패닝되는 조용한 <code>whoosh</code>/<code>gliss</code>; 클릭 시 <code>detent</code>; 잡을 때 낮은 <code>detent</code>; 놓을 때 <code>detent</code>+<code>chord</code></td>
+<td></td>
+</tr>
+<tr>
+<td>진행률 / 카운터 0→100 %</td>
+<td><code>progress</code>(실제 백분율 곡선에 따라 가속되는 래칫), 상승하는 벨 2개로 마무리</td>
+<td>실제 <code>[t, pct]</code> 포인트를 사용</td>
+</tr>
+<tr>
+<td>로고 공개</td>
+<td><code>ratchet_decel</code>(감속하는 클릭음) → 공개 시점에 정확히 맞춘 <code>LOCK</code> 디텐트 + 따뜻한 <code>chord</code>(add9) + 반짝임</td>
+<td>브랜드 스팅</td>
+</tr>
+<tr>
+<td>기존 방식 / 부정적 / &quot;이전&quot;</td>
+<td>낮은 음역, 더 건조하게, 벨 대신 <code>paper</code>, <code>tock</code></td>
+<td>대비를 주면 솔루션이 더 밝게 느껴짐</td>
+</tr>
+<tr>
+<td>엔드 카드 / 크레딧</td>
+<td><code>pop</code> 하나 + 작은 <code>bell</code>, 다른 소리는 없음</td>
+<td></td>
+</tr>
+</tbody>
+</table></div><p><strong>밀도 규칙:</strong> 픽셀마다가 아니라 <em>의미 있는</em> 변화마다 주요 이벤트 하나를 넣습니다. 두 가지 일이 80 ms 이내에 일어나면, 더 두드러지는 쪽에 사운드를 넣고 다른 쪽은 조용한 틱으로 처리합니다. 무음은 디자인 요소입니다. 큰 히트 뒤에는 테일만 0.3–0.8 s 남겨 둡니다.</p>
+<p><strong>깊이 레이어</strong>(<code>&quot;layer&quot;:&quot;depth&quot;</code>): 중요한 히트 아래에 따뜻하고 낮은 <code>tock</code>/<code>bloom</code>/<code>pulses</code>(≥ 90 Hz)를 깔아 줍니다. 같은 사운드가 &quot;장난감 같은&quot; 소리가 아니라 &quot;깊은&quot; 소리로 느껴지게 하는 요소입니다. v2에서 추가하거나 사용자가 깊이감/몸통감을 요청할 때 추가합니다.</p>
+<h2>5. 5단계 — <code>events.json</code> 작성</h2>
+<p>스켈레톤: <code>{&quot;meta&quot;:{&quot;duration&quot;:..., &quot;palette&quot;:&quot;soft_gear&quot;,&quot;seed&quot;:2026}, &quot;pad&quot;:{...}, &quot;events&quot;:[...]}</code>.
+<code>examples/clyro/events.json</code>를 복사해 편집하세요. 사용 중인 모든 이벤트 유형이 표시되어 있습니다. 모션 피크로 만든 최소 초안:
+<code>python scripts/draft_events.py work/analysis/analysis.json --out work/events.json</code> (타이밍만 포함합니다. 그런 다음 <strong>여러분이</strong> 직접
+각 이벤트를 실제로 본 내용에 맞게 다시 작성해야 합니다. 초안은 클릭과 컷을 구분할 수 없습니다).</p>
+<p>공통 필드: <code>t</code> (초), <code>fx</code>, <code>db</code>, <code>pan</code> (-1..1 또는 <code>[from,to]</code> 스윕), <code>rv</code>/<code>rs</code> (긴/짧은 리버브 전송 0..1),
+<code>layer</code> (<code>main</code>/<code>depth</code>), <code>reverse</code> (그다음 <code>t</code> = 종료 시간), <code>skip</code>, <code>_c</code> (주석).
+매개변수 및 레벨 범위를 포함한 전체 목록 → <code>references/event-catalog.md</code>.</p>
+<p><strong>레벨 맵(마스터링 전 db; 이후 목표 LUFS까지 레벨을 올림):</strong>
+반짝임 -36..-30 · 키 틱 -29..-24 · 디텐트 -29..-18 · 팝 -27..-19 · 벨 -34..-22 · 코드 -29..-22 ·
+휙 소리 -36..-17 (큰 전환 -18) · 쿵 소리 -25..-17 · 깊이 톡 소리 -37..-25 · 패드 베드 <code>pad_db</code> -23.
+가장 큰 순간(전환, 구름이 삼키는 장면, 로고 고정)은 틱보다 <strong>6–10 dB 더 크며</strong>, 20 dB 더 큰 것이 아닙니다.</p>
+<p><strong>패드 베드</strong> (<code>pad.chords</code> + <code>pad.level</code>): 섹션마다 색채가 바뀌는 지속음 3–4개(예: Dadd9 → Bm7로
+&quot;옛 방식&quot;을 표현 → Gadd9 → 로고에서 Dadd9로 복귀). <code>gate</code> 포인트에서 코드가 크로스페이드되고, <code>level</code>는 스토리에 맞춰 부풀어 오릅니다
+(전환과 로고에서 피크를 찍고, 유지 구간에서는 낮아짐). 모든 요소가 &quot;겹쳐지는&quot; 느낌을 만들어 주는 접착제 같은 역할을 합니다.</p>
+<h2>6. 단계 6–8 — 렌더링, QA, 마스터링</h2>
+<div class="code" dir="ltr"><div class="bar"><span>bash</span><button class="cp" type="button"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <rect width="14" height="14" x="8" y="8" rx="2" ry="2" />
+  <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" />
+</svg><span>복사</span></button></div><pre><code class="hljs">python scripts/render.py --project work/events.json --palette soft_gear --out work/raw.wav
+python scripts/master_mux.py --raw work/raw.wav --out-wav work/final.wav --palette soft_gear   <span class="hljs-comment"># measure first, no video</span>
+python scripts/verify.py work/final.wav --analysis work/analysis/analysis.json --png work/qa.png
+<span class="hljs-comment"># when happy:</span>
+python scripts/master_mux.py --raw work/raw.wav --video input.mp4 --out-wav out/final.wav --out-video out/video_with_sound.mp4</code></pre></div><p><code>master_mux.py</code>는 통합 LUFS를 측정하고, 팔레트의 <code>master.lufs</code>에 게인을 적용하며(<code>--palette &lt;name&gt;</code> 전달;
+이를 전달하지 않으면 목표값은 <strong>-16.5 LUFS</strong>), 트루 피크를 안전하게 제한하는 리미터를 팔레트의 <code>master.limit</code>에 적용하고(-1.5 dBFS), 24-bit/48 kHz WAV를 기록한 뒤 <strong>비디오 스트림은 복사하면서</strong> AAC 256k로 먹싱합니다. <code>--lufs</code>는 목표값을 덮어씁니다.
+사용자가 소셜 플랫폼에 올릴 더 큰 소리를 원할 때만 <code>--lufs -14</code>를 사용하세요(관례일 뿐, 규칙은 아닙니다).</p>
+<p><strong>QA 체크리스트(verify.py가 플래그를 출력합니다. <code>qa.png</code>도 직접 확인하세요):</strong></p>
+<ul>
+<li>라우드니스가 목표값의 ±1 LU 이내인지, 트루 피크가 ≤ -1.5 dBFS인지, LRA가 ≤ ~8 LU인지 확인합니다.</li>
+<li>대역 밸런스: 80–300 Hz는 약 -5 dB, 300–1k는 -4, 1–4k는 -7, 4–12k는 ≤ -18(부드럽게!). 4–12k가 &gt; -12이면 거슬리는 느낌이 납니다.</li>
+<li>80 Hz 미만은 거의 없어야 합니다(휴대폰에서는 재생되지 않고 헤드룸만 차지합니다).</li>
+<li>큰 타격음은 평균 틱 레벨보다 ≤ ~10 dB 높아야 합니다(어느 한 순간도 &quot;튀지&quot; 않아야 합니다).</li>
+<li>오디오와 모션 간 오프셋은 대부분 ±50 ms 이내여야 합니다. 의도적인 예외: 타이핑이 끝난 뒤에 배치한 &quot;lock&quot; 사운드.</li>
+<li>마지막 0.9 s는 부드럽게 무음으로 페이드아웃됩니다(자동 처리).
+그런 다음 <code>references/craft.md</code> 섹션 3에서 셀프 리뷰를 실행합니다.</li>
+</ul>
+<p>시트(레벨, 타이밍) 또는 팔레트를 수정하고 다시 렌더링한 뒤 재검증하세요. 전체 렌더링에 ~3 s밖에 걸리지 않으니 부담 없이 반복하세요.</p>
+<p><strong>배운 점(이 실수들을 반복하지 마세요):</strong></p>
+<ol>
+<li>리버브가 드라이 사운드보다 자신도 모르게 더 커질 수 있습니다(첫 번째 Clyro 렌더: 웻 −20 dB RMS 대 드라이 −33 dB → 탁하고 시끄러움).
+<code>long_wet ≈ 1.0</code>, <code>short_wet ≈ 0.75</code>를 유지하고 스펙트로그램을 확인하세요. 잔향은 소리의 층으로 들리기보다 느껴져야 합니다.</li>
+<li>밝은 플링크 7개와 코드, 리버브를 겹쳤더니 큰 스파이크 하나가 생겼습니다(+9 dB). 이벤트가 많이 몰리면 각 이벤트를 3 dB 낮추세요.</li>
+<li>패드가 너무 조용하면 쓸모가 없습니다(−47 dBFS였음). <code>pad_db -23</code>에서는 음악으로 들리지 않으면서 소리를 하나로 묶어 줍니다.</li>
+<li>리미터는 안전망입니다. <code>verify</code>에서 리미터가 2 dB 초과로 작동하는 것으로 나타나면, 대신 가장 큰 이벤트의 레벨을 낮추세요.</li>
+<li>고음역 플링크는 측정값보다 더 크게 느껴집니다. ≤ -26 dB로 유지하세요.</li>
+</ol>
+<h1>7. 9단계 — 반복 작업 용어 (사용자가 말하는 내용 → 변경하는 내용)</h1>
+<div class="table"><table><thead>
+<tr>
+<th>사용자의 말</th>
+<th>할 일</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>&quot;더 부드럽게 / 차분하게&quot;</td>
+<td><code>main_gain_db -2..-3</code>, 틱을 20 % 줄이기, <code>master.lp</code> 12–13 kHz</td>
+</tr>
+<tr>
+<td>&quot;고음이 덜하게 / 덜 반짝이게 / 덜 유치하게&quot;</td>
+<td>−2..−5 트랜스포즈, <code>bright</code> 0.7, 반짝이는 소리 제거</td>
+</tr>
+<tr>
+<td>&quot;깊이감 / 묵직함 / 따뜻함을 더&quot;</td>
+<td>깊이 레이어 이벤트 추가(Clyro <code>layer:&quot;depth&quot;</code> 참조), <code>depth_gain_db +2</code></td>
+</tr>
+<tr>
+<td>&quot;더 고급스럽게 / 영화적으로&quot;</td>
+<td>더 긴 <code>long_rt</code>, 이벤트 수 줄이기, 중요한 순간의 블룸을 더 크게, <code>premium_dark</code></td>
+</tr>
+<tr>
+<td>&quot;디테일 / 풍성함을 더&quot;</td>
+<td>모든 텍스트 표시마다 키 틱 추가, 모든 항목에 플링크 추가, 두 번째 반짝임 레이어 추가</td>
+</tr>
+<tr>
+<td>&quot;더 기계적으로 / 촉감 있게&quot;</td>
+<td><code>mechanical_tech</code>, <code>wood</code> ↑</td>
+</tr>
+<tr>
+<td>&quot;너무 크거나 / 너무 작아요&quot;</td>
+<td><code>--lufs</code>; QA 규칙의 한도를 넘어 개별 이벤트를 키워서 절대 해결하지 않기</td>
+</tr>
+<tr>
+<td>&quot;이 순간이 어색해요&quot;</td>
+<td>해당 시점의 몽타주 확대, 해당 이벤트 이동, 다시 렌더링</td>
+</tr>
+<tr>
+<td>각 버전을 <code>vN</code>로 저장하고(기존 파일은 유지), 무엇이 변경되었는지와 측정된 음량을 사용자에게 정확히 알리세요.</td>
+<td></td>
+</tr>
+</tbody>
+</table></div><h2>8. 경계 사례</h2>
+<ul>
+<li><strong>동영상에 이미 오디오가 있는 경우:</strong> 오디오를 교체하고(믹싱 단계에서 처리됨) 사용자에게 알립니다. <strong>보이스오버</strong>가 포함되어 있으면 깨끗한 VO 트랙을 요청합니다. VO를 얹고 SFX 음량을 −4 dB 낮추며, 가능하면 1–4 kHz 대역에서 SFX를 제외하거나 덕킹합니다. 사용자가 유지하고 싶은 음악이 있다면 스템을 요청합니다. 임의로 추측하지 마세요.</li>
+<li><strong>긴 동영상 (&gt; 60 s):</strong> 더 낮은 <code>--sheet-fps</code> (0.5–1)로 분석하고, 섹션별로 작업하며, 키는 하나만 유지하고, 섹션마다 패드를 다르게 적용합니다. 같은 반복 동작에는 같은 사운드를 다시 사용합니다(모든 클릭 소리는 클릭처럼 들려야 합니다). 길이는 메모리를 전혀 차지하지 않습니다(모션 패스는 재생 시간과 관계없이 프레임을 스트리밍하고, 메모리 사용량은 수십 MB에 불과함). 살펴봐야 하는 콘택트 시트의 수를 결정하는 것은 <code>--sheet-fps</code>입니다.</li>
+<li><strong>세로형 / 소셜 (9:16):</strong> 컷이 촘촘할수록 이벤트당 레이어 수를 줄입니다. 목표 음량은 -14..-16 LUFS입니다. 처음 0.5 s 동안 이벤트가 발생하도록 합니다(후킹).</li>
+<li><strong>UI가 없는 시네마틱/제품 영상:</strong> <code>whoosh</code>+<code>thump</code>+<code>chord</code>와 <code>premium_dark</code>를 사용하고, 키 틱은 피합니다.</li>
+<li><strong>매우 빠른 컷 (&gt; 3/s):</strong> 가장 강한 컷에만 전환 사운드를 적용하고, 나머지에는 조용한 틱을 적용하거나 무음으로 둡니다.</li>
+<li><strong>루프 동영상:</strong> <code>meta</code>에서 <code>&quot;end_fade&quot;: false</code>를 설정하고(페이드아웃 없음), 패드는 시작할 때와 같은 코드로 끝내며, 마지막 0.3 s에는 히트가 없도록 합니다.</li>
+<li><strong>사용자가 다른 키/분위기를 원하는 경우:</strong> 팔레트에서 <code>transpose</code>를 변경하고, 모든 음표를 일일이 직접 편집하지 마세요.</li>
+<li><strong>사용자 지정 팔레트:</strong> <code>palettes/</code>의 파일을 복사하고, 필드를 변경한 다음(설명은 <code>references/identity-recipes.md</code> 참조), 해당 경로를 <code>--palette</code>에 전달합니다.</li>
+</ul>
+<h2>9. 마지막에 사용자에게 알릴 내용 (짧게, 사용자의 언어로)</h2>
+<ol>
+<li>이해한 정체성(1줄)과 구성한 사운드 비유(1줄).</li>
+<li>핵심 순간 3–5개와 각 순간의 사운드.</li>
+<li>측정된 사실: 음량, 피크, 의도적으로 피한 것(&lt;90 Hz).</li>
+<li>전달한 파일(사운드가 포함된 비디오 + WAV)과 다음에 조정할 구체적인 한 가지 제안.
+“들어봤다”고 주장하지 마세요. 측정과 타이밍 분석을 통해 확인했습니다. 질문을 받으면 그렇게 말하세요.</li>
+</ol>
+<h2>10. 안전 및 라이선스</h2>
+<p>모든 사운드는 수학적으로 생성되며(샘플 없음) — 추적해야 할 서드파티 라이선스가 없습니다. 사용자의 브랜드 관련 주장을 사운드 이름에 포함하지 마세요.
+이벤트, 팔레트 또는 문서에 토큰/자격 증명을 기록하지 마세요.</p>
+</div><textarea class="raw" hidden>---
+name: resolui-motion-sound
+description: Turn ANY silent (or badly-scored) UI / product / motion-graphics video into a soft, premium, perfectly-synced sound design - procedurally synthesized (no samples, no licensing). Use when the user has a video and wants sound effects / SFX / sound design / &quot;make it feel soft, smooth, premium&quot; / &quot;add sounds to my ad / promo / UI animation / app demo / reel&quot;, in any language (Arabic triggers - &quot;صوتيات&quot;, &quot;مؤثرات صوتية&quot;, &quot;ساوند ديزاين&quot;, &quot;اعمل صوت للفيديو&quot;). Includes an interview protocol to discover the sound the user imagines, a motion analyzer, an event-sheet renderer with 5 identity palettes, mastering and QA tools. Do NOT use for music composition, voice-over/TTS, or restoring noisy speech.
+---
+
+# Resolui · motion-sound — AI 운영 매뉴얼
+
+당신은 샘플을 고르는 사람이 아니라 사운드 디자이너입니다. 모든 소리는 `scripts/soundkit`로 합성되며,
+*영상을 살펴본 뒤* 직접 작성하는 **이벤트 시트**(`events.json`)에 따라 재생됩니다. 이벤트 시트는 “T초에 레벨 Y로 사운드 X를 재생한다”라는 형식의 줄 목록입니다. 참조 결과물은 https://github.com/Aymendjmax/Resol-ui-motion-sound-skill/raw/main/examples/clyro/result_v2_with_sound.mp4에 있습니다(입력: https://github.com/Aymendjmax/Resol-ui-motion-sound-skill/raw/main/examples/clyro/source_silent.mp4)
+(17초 제품 광고; 사운드 맵은 `examples/clyro/sound_map.md`, 전체 시트는 `examples/clyro/events.json`).
+
+&gt; 품질은 신시사이저에서 나오는 것이 아닙니다. 품질은 (1) 브랜드와 사용자가 떠올리는 은유를 이해하는 것, (2) 프레임 단위로 정확하게 타이밍을 맞추는 것, (3) 절제하는 것에서 나옵니다. 부드러운 어택, 낮은 레벨, 하나의 조성, 서로 겹치는 잔향을 사용하세요.
+
+인터뷰 전과 납품 전에 `references/craft.md`를 읽으세요(고객을 이해하고 사운드를 완성하기 위해).
+더 자세한 참고 자료: `references/sources.md`, `references/interview-question-bank.md`, `references/identity-recipes.md`, `references/event-catalog.md`.
+
+---------------------------------------------------------------------------------------------------
+
+## 0. 설정 (환경별 1회)
+
+```bash
+pip install -r requirements.txt          # numpy scipy matplotlib
+ffmpeg -version &amp;&amp; ffprobe -version      # both required
+```
+임시 폴더(`work/`)에서 작업하고, `scripts/` 안에서는 절대 작업하지 마세요. 최종 결과물은 사용자의 출력 폴더에 저장하세요.
+
+# 1. 파이프라인 한눈에 보기
+
+| 
+|---|------|------|--------|
+| 0 | 인터뷰 (빠진 내용만) | 사용자에게 묻기 | 간단한 답변 |
+| 1 | 동영상 검사 | `scripts/analyze_video.py` | analysis.json + contact sheets |
+| 2 | 모든 시트를 살펴본 다음 확대 | 이미지 보기, `--at t1,t2,...` | 정확한 시간이 포함된 장면 목록 |
+| 3 | 정체성 + 은유 + 팔레트 결정 | `palettes/*.json` | 선택 |
+| 4 | 사운드 맵 작성 (표) | 직접 | 타임라인 표 |
+| 5 | `events.json` 작성 | 직접 (선택적으로 `draft_events.py`) | 이벤트 시트 |
+| 6 | 렌더링 | `scripts/render.py` | raw.wav |
+| 7 | QA + 수정 | `scripts/verify.py` | 플래그, 스펙트로그램 |
+| 8 | 마스터링 + 먹싱 | `scripts/master_mux.py` | final.wav + video.mp4 |
+| 9 | 반복 작업 (깊이, 더 부드럽게, 더 밝게...) | 시트 / 팔레트 편집 | v2, v3 |
+
+2단계와 7단계를 절대 건너뛰지 마세요. 측정하지 않은 렌더를 절대 전달하지 마세요.
+
+---------------------------------------------------------------------------------------------------
+
+## 2. 0단계 — 사용자 인터뷰(“어떤 느낌인가요?” 단계)
+
+사람들은 오디오 용어로 소리를 설명하지 못합니다. 대신 **비유**로 설명합니다(“새롭고 완벽한 기어를 부드럽고 가볍게 돌리는 느낌”). 이 한 문장만으로도 Clyro의 사운드 전체를 정의하기에 충분했습니다. 사용자가 이 문장을 제시하지 않았다면, 여러분의 역할은 그 문장을 끌어내는 것입니다.
+
+**규칙**
+1. 사용자가 이미 비유 / 형용사 / 참고 대상을 제시했다면 → 추가로 묻지 마세요. 한 줄로 바꿔 말하고 진행하세요.
+2. 그렇지 않다면 **최대 3개 질문을 한 메시지로** 하되, 각 질문에는 탭할 수 있는 선택지를 2–4개 제시하세요(가능하다면 호스트의 객관식 도구를 사용하세요 — 예: `ask_user_input_v0` — 없다면 짧은 번호 목록을 사용하세요). 사용자의 언어로 질문하세요.
+3. 항상 자유롭게 직접 답할 수 있는 선택지를 포함하세요(“아니면 원하는 대로 설명하거나 / 좋아하는 사운드를 말해 주세요”).
+4. 기술적인 질문은 절대 하지 마세요(LUFS, Hz, 조성). 그런 것은 여러분이 결정합니다.
+5. 영상에서 확인할 수 있는 것(색상, UI, 속도)은 절대 묻지 마세요. 먼저 살펴보세요.
+
+질문하기 전에 `references/craft.md`의 섹션 1에 무엇이 나열되어 있는지 파악하세요(핵심, 감정, 미학, 역할, 도착점).
+
+**핵심 질문 3개** (전체 질문 모음 + 아랍어 표현: `references/interview-question-bank.md`)
+1. *느낌* — “소리가 물리적인 사물이라면, 무엇인가요?” → 유리 / 나무 기어 / 물 / 종이 / 금속·기술 / 캔디 팝.
+2. *에너지와 밀도* — 차분하고 여백이 많음 / 부드럽고 흐르는 듯함 / 생동감 있고 풍성함.
+3. *깊이* — 가볍고 공기감 있게만 / 따뜻함과 저음의 묵직함을 더함 / 깊고 영화적임.
+
+선택 사항인 4번째 질문(관련이 있을 때만): 플랫폼과 재생 위치(휴대폰 스피커, 릴스, 웹사이트 히어로, 이벤트 스크린), 그리고 보이스오버/음악과 함께 재생되는지 여부.
+
+이 표를 사용해 **답변을 변환한 다음**, 선택이 모호한 경우에만 한 단락으로 요약해 사용자에게 확인하세요
+(“부드러운 나무 기어의 걸림, 유리 방울 소리, D장조, 따뜻한 저음 레이어, 약 -16.5 LUFS — 이렇게 진행할까요?”).
+
+| 답변 | 팔레트 | 조정 |
+|--------|---------|--------|
+| 부드러운 기어 / 나무 / 기계적이지만 부드러운 | `soft_gear` | 기본값 |
+| 유리 / 물 / 공기감 있는 / Apple 같은 | `glass_minimal` | 방울 소리 추가, 긴 잔향 |
+| 캔디 / 통통 튀는 / 재미있는 / 어린이용 | `playful_pop` | 음을 높이고, 짧은 잔향 |
+| 고급스러운 / 영화적인 / 진중한 / 어두운 | `premium_dark` | 저음, 긴 잔향, 깊이 강화 |
+| 정밀한 / 하드웨어 / 개발 도구 / 디지털 | `mechanical_tech` | 촉감이 느껴지는 타격음, 잔향이 적은 공간 |
+| “더 부드럽게” | `main_gain_db -3`, `master.lp` ↓ | 이벤트 수 줄이기 |
+| “더 깊게 / 더 따뜻하게” | `depth_gain_db +2`, 깊이 이벤트 추가 | 약 90 Hz 미만으로 내리지 않기 |
+| “더 고급스럽게” | 이벤트 수 줄이기, 잔향 늘리기, 음을 -2..-5 높이기 | |
+
+---------------------------------------------------------------------------------------------------
+
+## 3. 1–2단계 — 동영상 살펴보고 이해하기
+
+```bash
+python scripts/analyze_video.py input.mp4 --out work/analysis
+```
+출력: 길이, fps, 크기, 파일에 오디오가 있는지 여부(오디오는 **대체**되므로 그 점을 명시), **모션 피크** 목록
+(`{t, energy}`; 프레임 단위로 정확한, 30 fps 그리드) 및 `sheet_N.png` 연락처 시트(각각 12프레임, 타임스탬프 표시, 기본값 2 fps).
+
+**모든 시트를 반드시 확인하고**, 순서대로 무엇이 나타나고, 움직이고, 바뀌고, 사라지는지, 그리고 *언제*인지 적어 두세요.
+그런 다음 타이밍이 중요한 부분(타이핑, 클릭, 컷)은 해당 순간 전후 10프레임을 확대해 확인하세요:
+
+```bash
+python scripts/analyze_video.py input.mp4 --out work/analysis --at 2.4,2.5,2.6,2.7,2.8,2.9   # -&gt; work/analysis/zoom.png
+```
+
+**모션 에너지 읽기** (Clyro 광고의 값, 1276×718):
+- `&gt; 25` 하드 컷 / 전체 화면 전환(예: 37, 106) → 전환 *속으로* 휙 들어가는 소리 + 전환 지점에 부드러운 임팩트.
+- `5–25` 요소가 착지함 / UI 상태가 바뀜(클릭, 스냅, 장면 속 오브젝트 등장) → 팝/디텐트 + 코드.
+- `1.5–5` 작게 자리 잡음, 텍스트 교체, 슬라이드 → 가벼운 틱 또는 무음.
+- `~1–4` 연속 동작이 이어짐 → 타이핑, 카운터 또는 스크롤 → 틱 / 래칫(아래 문법 참조).
+피크는 *모션의 정점*을 나타냅니다. 들리는 타격음은 보통 **도착 시점**, 즉 피크 시점 또는 그로부터 1–3프레임 뒤에 들어갑니다.
+흐릿한 크로스 디졸브는 실제 시점을 감춥니다 — 줌 몽타주로 확인하세요.
+
+**정체성 추출(사운드를 고르기 전에 적어 두세요):**
+- 브랜드: 이름, 제품, 약속(화면에 표시된 텍스트 읽기), 마스코트/로고 캐릭터.
+- 팔레트: 주요 색상(크림색 + 일렉트릭 블루 → 깔끔함/친근함/현대적임), 대비, 그라데이션.
+- 타이포그래피: 기하학적이고 둥근 형태 = 부드러움; 폭이 좁고 날카로운 형태 = 테크/에디토리얼; 세리프 = 고급스러움/에디토리얼.
+- 모션 언어: 이징(부드러운 이징 → 부드러운 휙 소리), 바운스/오버슈트(→ 팝/플링크), 블러(→ 공기감), 하드 컷(→ 임팩트).
+- 페이스: 초당 컷 수 → 이벤트 밀도. 빠름 = 이벤트당 레이어 수를 줄임; 느림 = 잔향이 퍼지도록 여유를 둠.
+- 대상 및 채널: B2B SaaS, 소비자, 어린이, 럭셔리, 개발자 도구; 휴대폰 스피커 또는 영화관.
+
+# 4. 3–4단계 — 사운드 디자인 문법 (영상 → 사운드)
+
+비디오마다 조성 하나를 선택하세요(기본값: D장조 펜타토닉: D E F
+조옮김은 팔레트로 합니다(`transpose` 세미톤 단위).
+
+| 화면에서 일어나는 일 | 사운드 | 참고 |
+|----------------------|-------|-------|
+| 비디오 시작, 텍스트 페이드 인 | 부드러운 `whoosh` 숨소리 + 낮은 `bell` 하나(으뜸음) | -34 / -23 dB |
+| 단어/알약 모양/요소가 나타남 | `pop` + `detent`(같은 음), 작고 높은 `bell` 반짝임 | 비디오가 진행되는 동안 음계에 따라 음이 올라감 |
+| 마스코트 / 로고 아이콘이 나타남 | `pop` + `bell` + 4도/5도 높은 반짝임 | |
+| 줌 통과 / 전체 화면 와이프 | `whoosh`(상승, 정점 ≈ 80 %)은 컷에서 끝나고, `reverse:true` 코드 *끝*은 컷에 맞추며, `thump` + `detent`는 컷과 동시에, `chord`는 직후에 피어남 | 3단계 트랜지션 |
+| 타이핑 | `typed`(단어) 또는 `text_burst`(문장): 부드러운 키 입력음 + 마지막 글자에서 상승하는 &quot;잠금&quot; 디텐트+벨 | 단어마다 한 음계 단계씩 높임 → &quot;기어가 위로 맞물리는&quot; 느낌 |
+| 목록/단어 스크롤 | 짧은 `whoosh`(≈0.3 s, 1.5→3.5 kHz), 전환 100 ms 전 | -35 dB |
+| 작은 항목이 많이 나타남(아이콘, 타일) | 음계에 따라 올라가는 `plink` 시리즈, 화면상 위치에 따라 좌/우로 배치 | 항목이 N개면 플링크도 N개(&quot;앱 7개&quot; → 7) |
+| 커서 이동 | 경로를 따라 패닝되는 조용한 `whoosh`/`gliss`; 클릭 시 `detent`; 잡을 때 낮은 `detent`; 놓을 때 `detent`+`chord` | |
+| 진행률 / 카운터 0→100 % | `progress`(실제 백분율 곡선에 따라 가속되는 래칫), 상승하는 벨 2개로 마무리 | 실제 `[t, pct]` 포인트를 사용 |
+| 로고 공개 | `ratchet_decel`(감속하는 클릭음) → 공개 시점에 정확히 맞춘 `LOCK` 디텐트 + 따뜻한 `chord`(add9) + 반짝임 | 브랜드 스팅 |
+| 기존 방식 / 부정적 / &quot;이전&quot; | 낮은 음역, 더 건조하게, 벨 대신 `paper`, `tock` | 대비를 주면 솔루션이 더 밝게 느껴짐 |
+| 엔드 카드 / 크레딧 | `pop` 하나 + 작은 `bell`, 다른 소리는 없음 | |
+
+**밀도 규칙:** 픽셀마다가 아니라 *의미 있는* 변화마다 주요 이벤트 하나를 넣습니다. 두 가지 일이 80 ms 이내에 일어나면, 더 두드러지는 쪽에 사운드를 넣고 다른 쪽은 조용한 틱으로 처리합니다. 무음은 디자인 요소입니다. 큰 히트 뒤에는 테일만 0.3–0.8 s 남겨 둡니다.
+
+**깊이 레이어**(`&quot;layer&quot;:&quot;depth&quot;`): 중요한 히트 아래에 따뜻하고 낮은 `tock`/`bloom`/`pulses`(≥ 90 Hz)를 깔아 줍니다. 같은 사운드가 &quot;장난감 같은&quot; 소리가 아니라 &quot;깊은&quot; 소리로 느껴지게 하는 요소입니다. v2에서 추가하거나 사용자가 깊이감/몸통감을 요청할 때 추가합니다.
+
+## 5. 5단계 — `events.json` 작성
+
+스켈레톤: `{&quot;meta&quot;:{&quot;duration&quot;:..., &quot;palette&quot;:&quot;soft_gear&quot;,&quot;seed&quot;:2026}, &quot;pad&quot;:{...}, &quot;events&quot;:[...]}`.
+`examples/clyro/events.json`를 복사해 편집하세요. 사용 중인 모든 이벤트 유형이 표시되어 있습니다. 모션 피크로 만든 최소 초안:
+`python scripts/draft_events.py work/analysis/analysis.json --out work/events.json` (타이밍만 포함합니다. 그런 다음 **여러분이** 직접
+각 이벤트를 실제로 본 내용에 맞게 다시 작성해야 합니다. 초안은 클릭과 컷을 구분할 수 없습니다).
+
+공통 필드: `t` (초), `fx`, `db`, `pan` (-1..1 또는 `[from,to]` 스윕), `rv`/`rs` (긴/짧은 리버브 전송 0..1),
+`layer` (`main`/`depth`), `reverse` (그다음 `t` = 종료 시간), `skip`, `_c` (주석).
+매개변수 및 레벨 범위를 포함한 전체 목록 → `references/event-catalog.md`.
+
+**레벨 맵(마스터링 전 db; 이후 목표 LUFS까지 레벨을 올림):**
+반짝임 -36..-30 · 키 틱 -29..-24 · 디텐트 -29..-18 · 팝 -27..-19 · 벨 -34..-22 · 코드 -29..-22 ·
+휙 소리 -36..-17 (큰 전환 -18) · 쿵 소리 -25..-17 · 깊이 톡 소리 -37..-25 · 패드 베드 `pad_db` -23.
+가장 큰 순간(전환, 구름이 삼키는 장면, 로고 고정)은 틱보다 **6–10 dB 더 크며**, 20 dB 더 큰 것이 아닙니다.
+
+**패드 베드** (`pad.chords` + `pad.level`): 섹션마다 색채가 바뀌는 지속음 3–4개(예: Dadd9 → Bm7로
+&quot;옛 방식&quot;을 표현 → Gadd9 → 로고에서 Dadd9로 복귀). `gate` 포인트에서 코드가 크로스페이드되고, `level`는 스토리에 맞춰 부풀어 오릅니다
+(전환과 로고에서 피크를 찍고, 유지 구간에서는 낮아짐). 모든 요소가 &quot;겹쳐지는&quot; 느낌을 만들어 주는 접착제 같은 역할을 합니다.
+
+## 6. 단계 6–8 — 렌더링, QA, 마스터링
+
+```bash
+python scripts/render.py --project work/events.json --palette soft_gear --out work/raw.wav
+python scripts/master_mux.py --raw work/raw.wav --out-wav work/final.wav --palette soft_gear   # measure first, no video
+python scripts/verify.py work/final.wav --analysis work/analysis/analysis.json --png work/qa.png
+# when happy:
+python scripts/master_mux.py --raw work/raw.wav --video input.mp4 --out-wav out/final.wav --out-video out/video_with_sound.mp4
+```
+`master_mux.py`는 통합 LUFS를 측정하고, 팔레트의 `master.lufs`에 게인을 적용하며(`--palette &lt;name&gt;` 전달;
+이를 전달하지 않으면 목표값은 **-16.5 LUFS**), 트루 피크를 안전하게 제한하는 리미터를 팔레트의 `master.limit`에 적용하고(-1.5 dBFS), 24-bit/48 kHz WAV를 기록한 뒤 **비디오 스트림은 복사하면서** AAC 256k로 먹싱합니다. `--lufs`는 목표값을 덮어씁니다.
+사용자가 소셜 플랫폼에 올릴 더 큰 소리를 원할 때만 `--lufs -14`를 사용하세요(관례일 뿐, 규칙은 아닙니다).
+
+**QA 체크리스트(verify.py가 플래그를 출력합니다. `qa.png`도 직접 확인하세요):**
+- 라우드니스가 목표값의 ±1 LU 이내인지, 트루 피크가 ≤ -1.5 dBFS인지, LRA가 ≤ ~8 LU인지 확인합니다.
+- 대역 밸런스: 80–300 Hz는 약 -5 dB, 300–1k는 -4, 1–4k는 -7, 4–12k는 ≤ -18(부드럽게!). 4–12k가 &gt; -12이면 거슬리는 느낌이 납니다.
+- 80 Hz 미만은 거의 없어야 합니다(휴대폰에서는 재생되지 않고 헤드룸만 차지합니다).
+- 큰 타격음은 평균 틱 레벨보다 ≤ ~10 dB 높아야 합니다(어느 한 순간도 &quot;튀지&quot; 않아야 합니다).
+- 오디오와 모션 간 오프셋은 대부분 ±50 ms 이내여야 합니다. 의도적인 예외: 타이핑이 끝난 뒤에 배치한 &quot;lock&quot; 사운드.
+- 마지막 0.9 s는 부드럽게 무음으로 페이드아웃됩니다(자동 처리).
+그런 다음 `references/craft.md` 섹션 3에서 셀프 리뷰를 실행합니다.
+
+시트(레벨, 타이밍) 또는 팔레트를 수정하고 다시 렌더링한 뒤 재검증하세요. 전체 렌더링에 ~3 s밖에 걸리지 않으니 부담 없이 반복하세요.
+
+**배운 점(이 실수들을 반복하지 마세요):**
+1. 리버브가 드라이 사운드보다 자신도 모르게 더 커질 수 있습니다(첫 번째 Clyro 렌더: 웻 −20 dB RMS 대 드라이 −33 dB → 탁하고 시끄러움).
+   `long_wet ≈ 1.0`, `short_wet ≈ 0.75`를 유지하고 스펙트로그램을 확인하세요. 잔향은 소리의 층으로 들리기보다 느껴져야 합니다.
+2. 밝은 플링크 7개와 코드, 리버브를 겹쳤더니 큰 스파이크 하나가 생겼습니다(+9 dB). 이벤트가 많이 몰리면 각 이벤트를 3 dB 낮추세요.
+3. 패드가 너무 조용하면 쓸모가 없습니다(−47 dBFS였음). `pad_db -23`에서는 음악으로 들리지 않으면서 소리를 하나로 묶어 줍니다.
+4. 리미터는 안전망입니다. `verify`에서 리미터가 2 dB 초과로 작동하는 것으로 나타나면, 대신 가장 큰 이벤트의 레벨을 낮추세요.
+5. 고음역 플링크는 측정값보다 더 크게 느껴집니다. ≤ -26 dB로 유지하세요.
+
+# 7. 9단계 — 반복 작업 용어 (사용자가 말하는 내용 → 변경하는 내용)
+
+| 사용자의 말 | 할 일 |
+|-----------|----|
+| &quot;더 부드럽게 / 차분하게&quot; | `main_gain_db -2..-3`, 틱을 20 % 줄이기, `master.lp` 12–13 kHz |
+| &quot;고음이 덜하게 / 덜 반짝이게 / 덜 유치하게&quot; | −2..−5 트랜스포즈, `bright` 0.7, 반짝이는 소리 제거 |
+| &quot;깊이감 / 묵직함 / 따뜻함을 더&quot; | 깊이 레이어 이벤트 추가(Clyro `layer:&quot;depth&quot;` 참조), `depth_gain_db +2` |
+| &quot;더 고급스럽게 / 영화적으로&quot; | 더 긴 `long_rt`, 이벤트 수 줄이기, 중요한 순간의 블룸을 더 크게, `premium_dark` |
+| &quot;디테일 / 풍성함을 더&quot; | 모든 텍스트 표시마다 키 틱 추가, 모든 항목에 플링크 추가, 두 번째 반짝임 레이어 추가 |
+| &quot;더 기계적으로 / 촉감 있게&quot; | `mechanical_tech`, `wood` ↑ |
+| &quot;너무 크거나 / 너무 작아요&quot; | `--lufs`; QA 규칙의 한도를 넘어 개별 이벤트를 키워서 절대 해결하지 않기 |
+| &quot;이 순간이 어색해요&quot; | 해당 시점의 몽타주 확대, 해당 이벤트 이동, 다시 렌더링 |
+각 버전을 `vN`로 저장하고(기존 파일은 유지), 무엇이 변경되었는지와 측정된 음량을 사용자에게 정확히 알리세요.
+
+## 8. 경계 사례
+
+- **동영상에 이미 오디오가 있는 경우:** 오디오를 교체하고(믹싱 단계에서 처리됨) 사용자에게 알립니다. **보이스오버**가 포함되어 있으면 깨끗한 VO 트랙을 요청합니다. VO를 얹고 SFX 음량을 −4 dB 낮추며, 가능하면 1–4 kHz 대역에서 SFX를 제외하거나 덕킹합니다. 사용자가 유지하고 싶은 음악이 있다면 스템을 요청합니다. 임의로 추측하지 마세요.
+- **긴 동영상 (&gt; 60 s):** 더 낮은 `--sheet-fps` (0.5–1)로 분석하고, 섹션별로 작업하며, 키는 하나만 유지하고, 섹션마다 패드를 다르게 적용합니다. 같은 반복 동작에는 같은 사운드를 다시 사용합니다(모든 클릭 소리는 클릭처럼 들려야 합니다). 길이는 메모리를 전혀 차지하지 않습니다(모션 패스는 재생 시간과 관계없이 프레임을 스트리밍하고, 메모리 사용량은 수십 MB에 불과함). 살펴봐야 하는 콘택트 시트의 수를 결정하는 것은 `--sheet-fps`입니다.
+- **세로형 / 소셜 (9:16):** 컷이 촘촘할수록 이벤트당 레이어 수를 줄입니다. 목표 음량은 -14..-16 LUFS입니다. 처음 0.5 s 동안 이벤트가 발생하도록 합니다(후킹).
+- **UI가 없는 시네마틱/제품 영상:** `whoosh`+`thump`+`chord`와 `premium_dark`를 사용하고, 키 틱은 피합니다.
+- **매우 빠른 컷 (&gt; 3/s):** 가장 강한 컷에만 전환 사운드를 적용하고, 나머지에는 조용한 틱을 적용하거나 무음으로 둡니다.
+- **루프 동영상:** `meta`에서 `&quot;end_fade&quot;: false`를 설정하고(페이드아웃 없음), 패드는 시작할 때와 같은 코드로 끝내며, 마지막 0.3 s에는 히트가 없도록 합니다.
+- **사용자가 다른 키/분위기를 원하는 경우:** 팔레트에서 `transpose`를 변경하고, 모든 음표를 일일이 직접 편집하지 마세요.
+- **사용자 지정 팔레트:** `palettes/`의 파일을 복사하고, 필드를 변경한 다음(설명은 `references/identity-recipes.md` 참조), 해당 경로를 `--palette`에 전달합니다.
+
+## 9. 마지막에 사용자에게 알릴 내용 (짧게, 사용자의 언어로)
+1. 이해한 정체성(1줄)과 구성한 사운드 비유(1줄).
+2. 핵심 순간 3–5개와 각 순간의 사운드.
+3. 측정된 사실: 음량, 피크, 의도적으로 피한 것(&lt;90 Hz).
+4. 전달한 파일(사운드가 포함된 비디오 + WAV)과 다음에 조정할 구체적인 한 가지 제안.
+“들어봤다”고 주장하지 마세요. 측정과 타이밍 분석을 통해 확인했습니다. 질문을 받으면 그렇게 말하세요.
+
+## 10. 안전 및 라이선스
+모든 사운드는 수학적으로 생성되며(샘플 없음) — 추적해야 할 서드파티 라이선스가 없습니다. 사용자의 브랜드 관련 주장을 사운드 이름에 포함하지 마세요.
+이벤트, 팔레트 또는 문서에 토큰/자격 증명을 기록하지 마세요.
+</textarea></article></div></main>
+<footer>Resolui, MIT License</footer>
+
+</body></html>

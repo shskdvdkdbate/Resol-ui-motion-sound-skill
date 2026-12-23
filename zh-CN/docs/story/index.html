@@ -1,0 +1,355 @@
+<!doctype html><html lang="zh-CN" dir="ltr" data-theme="dark"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>示例是如何做成的 | Resolui</title><meta name="description" content="AI 技能：生成柔和、逐帧同步的音效，全部合成。">
+<link rel="canonical" href="https://www.resolui.of.to/zh-CN/docs/story/">
+<meta property="og:type" content="website"><meta property="og:url" content="https://www.resolui.of.to/zh-CN/docs/story/"><meta property="og:title" content="Resolui | 让无声视频发声"><meta property="og:description" content="AI 技能：生成柔和、逐帧同步的音效，全部合成。"><meta property="og:image" content="https://raw.githubusercontent.com/Aymendjmax/resolui-social-cover/main/cover.png"><meta property="og:image:width" content="1280"><meta property="og:image:height" content="640"><meta name="twitter:card" content="summary_large_image">
+<script>try{var t=localStorage.getItem('t');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+<link rel="icon" href="../../../assets/icon.svg"><link rel="preload" href="../../../assets/fonts/sora-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../../assets/app.css"><script src="../../../assets/app.js" defer></script></head>
+<body>
+<div class="bg" aria-hidden="true"><i></i><i></i><i></i></div>
+<header class="glass"><a class="brand" href="../../../zh-CN/"><img class="logo-d" src="../../../assets/logo-dark.svg" alt="Resolui" width="112" height="32"><img class="logo-l" src="../../../assets/logo-light.svg" alt="Resolui" width="112" height="32"></a>
+<a class="tool" href="../../../zh-CN/docs/overview/" aria-label="文档"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 7v14" />
+  <path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z" />
+</svg><span class="wide">文档</span></a>
+<a class="tool" href="https://github.com/Aymendjmax/Resol-ui-motion-sound-skill" target="_blank" rel="noopener" aria-label="GitHub"><svg class="i" aria-hidden="true" fill="currentColor" fill-rule="evenodd" style="flex:none;line-height:1" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><title>Github</title><path d="M12 0c6.63 0 12 5.276 12 11.79-.001 5.067-3.29 9.567-8.175 11.187-.6.118-.825-.25-.825-.56 0-.398.015-1.665.015-3.242 0-1.105-.375-1.813-.81-2.181 2.67-.295 5.475-1.297 5.475-5.822 0-1.297-.465-2.344-1.23-3.169.12-.295.54-1.503-.12-3.125 0 0-1.005-.324-3.3 1.209a11.32 11.32 0 00-3-.398c-1.02 0-2.04.133-3 .398-2.295-1.518-3.3-1.209-3.3-1.209-.66 1.622-.24 2.83-.12 3.125-.765.825-1.23 1.887-1.23 3.169 0 4.51 2.79 5.527 5.46 5.822-.345.294-.66.81-.765 1.577-.69.31-2.415.81-3.495-.973-.225-.354-.9-1.223-1.845-1.209-1.005.015-.405.56.015.781.51.28 1.095 1.327 1.23 1.666.24.663 1.02 1.93 4.035 1.385 0 .988.015 1.916.015 2.196 0 .31-.225.664-.825.56C3.303 21.374-.003 16.867 0 11.791 0 5.276 5.37 0 12 0z"></path></svg><svg class="i star" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z" />
+</svg><span id="stars"></span></a>
+<details class="langs"><summary class="tool" aria-label="Language"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m5 8 6 6" />
+  <path d="m4 14 6-6 2-3" />
+  <path d="M2 5h12" />
+  <path d="M7 2h1" />
+  <path d="m22 22-5-10-5 10" />
+  <path d="M14 18h6" />
+</svg><span>ZH</span></summary><div class="menu"><a href="../../../en/docs/story/" data-lang="en" lang="en">English</a><a href="../../../docs/story/" data-lang="ar" lang="ar">العربية</a><a href="../../../es/docs/story/" data-lang="es" lang="es">Español</a><a href="../../../fr/docs/story/" data-lang="fr" lang="fr">Français</a><a href="../../../de/docs/story/" data-lang="de" lang="de">Deutsch</a><a href="../../../pt-BR/docs/story/" data-lang="pt-BR" lang="pt-BR">Português (BR)</a><a href="../../../ru/docs/story/" data-lang="ru" lang="ru">Русский</a><a href="../../../zh-CN/docs/story/" data-lang="zh-CN" lang="zh-CN" class="on">简体中文</a><a href="../../../ja/docs/story/" data-lang="ja" lang="ja">日本語</a><a href="../../../ko/docs/story/" data-lang="ko" lang="ko">한국어</a><a href="../../../tr/docs/story/" data-lang="tr" lang="tr">Türkçe</a><a href="../../../hi/docs/story/" data-lang="hi" lang="hi">हिन्दी</a><a href="../../../id/docs/story/" data-lang="id" lang="id">Bahasa Indonesia</a></div></details>
+<button class="tool" id="theme" type="button" aria-label="Theme"><span class="sun"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <circle cx="12" cy="12" r="4" />
+  <path d="M12 2v2" />
+  <path d="M12 20v2" />
+  <path d="m4.93 4.93 1.41 1.41" />
+  <path d="m17.66 17.66 1.41 1.41" />
+  <path d="M2 12h2" />
+  <path d="M20 12h2" />
+  <path d="m6.34 17.66-1.41 1.41" />
+  <path d="m19.07 4.93-1.41 1.41" />
+</svg></span><span class="moon"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
+</svg></span></button></header>
+<main data-copied="已复制"><div class="docs"><details class="side glass" open><summary><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M3 12h.01" />
+  <path d="M3 18h.01" />
+  <path d="M3 6h.01" />
+  <path d="M8 12h13" />
+  <path d="M8 18h13" />
+  <path d="M8 6h13" />
+</svg>示例是如何做成的</summary><nav><div class="group"><h4>从这里开始</h4><a href="../../../zh-CN/docs/overview/">概览</a><a href="../../../zh-CN/docs/start/">快速上手</a></div><div class="group"><h4>技能</h4><a href="../../../zh-CN/docs/skill/">AI 操作手册</a><a href="../../../zh-CN/docs/events/">事件目录</a><a href="../../../zh-CN/docs/identity/">品牌声音配方</a><a href="../../../zh-CN/docs/interview/">访谈问题库</a><a href="../../../zh-CN/docs/craft/">技艺指南</a><a href="../../../zh-CN/docs/sources/">资料来源</a></div><div class="group"><h4>指南</h4><a href="../../../zh-CN/docs/guide/">声音设计理论指南（阿拉伯语）</a><a href="../../../zh-CN/docs/story/" aria-current="page">示例是如何做成的</a><a href="../../../zh-CN/docs/soundmap/">Clyro 声音图</a></div><div class="group"><h4>项目</h4><a href="../../../zh-CN/docs/arch/">架构</a><a href="../../../zh-CN/docs/brand/">品牌指南</a><a href="../../../zh-CN/docs/contrib/">参与贡献</a><a href="../../../zh-CN/docs/changes/">更新日志</a></div></nav></details>
+<article class="glass"><button class="copymd" type="button"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <rect width="14" height="14" x="8" y="8" rx="2" ry="2" />
+  <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" />
+</svg><span>复制为 Markdown</span></button><div class="md" lang="zh-CN" dir="ltr"><hr>
+<h2>用数字呈现的结果</h2>
+<div class="table"><table><thead>
+<tr>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>来源</td>
+<td>17.48 s · 1276×718 · 30 fps 产品广告，无有用音频 (<a href="https://github.com/Aymendjmax/Resol-ui-motion-sound-skill/blob/main/examples/clyro/source_silent.mp4"><code>source_silent.mp4</code></a>)</td>
+</tr>
+<tr>
+<td>结果</td>
+<td><a href="https://github.com/Aymendjmax/Resol-ui-motion-sound-skill/blob/main/examples/clyro/result_v2_with_sound.mp4"><code>result_v2_with_sound.mp4</code></a> — 视频流原样复制，添加了新音频</td>
+</tr>
+<tr>
+<td>事件</td>
+<td>110 个声音事件（≈ 75 个主层 + 35 个深度层），一个调性主音，一个铺底音床</td>
+</tr>
+<tr>
+<td>响度</td>
+<td>−16.5 LUFS 综合响度 · LRA ≈ 6 LU · 真峰值 −1.7 dBFS</td>
+</tr>
+<tr>
+<td>同步</td>
+<td>音频瞬态与测得的动作峰值相差在 ±50 ms 以内（打字后的锁定音刻意延后）</td>
+</tr>
+<tr>
+<td>渲染时间</td>
+<td>笔记本 CPU 上约 3 秒</td>
+</tr>
+</tbody>
+</table></div><h2>七步旅程</h2>
+<h3>1 · 从理论出发，而非预设</h3>
+<p>本次会话从一份详尽的声音设计指南 (<a href="../../../zh-CN/docs/guide/"><code>sound-design-guide-ar.md</code></a>)
+和一条指令开始：<em>理解这个理念，然后围绕本指南所教的内容进行更多研究。</em> 额外研究补充了三项内容，它们塑造了此后的一切：Apple 的 <em>Designing Sound</em>
+演讲中提出的**“根据动作来设计声音”<strong>原则（简洁、轻柔，并与交互紧密关联）、Remotion 中采用的</strong>基于帧的音频时序**，以及
+<strong>短视频的响度实践</strong>（−14…−16 LUFS，真峰值 ≤ −1 dBFS；这是一种惯例，而非规则）。</p>
+<h3>2 · 理解比喻，而非规格参数</h3>
+<p>用户没有描述频率。他们的意思大致是：<em>先了解品牌，再制作非常柔和、舒适、具有 2026 风格的声音——平滑、层层交叠，“仿佛你正转动一个全新的、机械上完美的齿轮，发出轻柔的声音。”</em>
+这句话成为了设计简报，也成为这项技能中<strong>访谈步骤</strong>的起源：人们通过<em>物体和感受</em>来描述声音，因此 AI 必须询问具体是什么物体。</p>
+<h3>3 · 像读乐谱一样解读视频</h3>
+<p>在没有听到任何声音的情况下，AI 根据画面构建了一份“评分”：</p>
+<ol>
+<li>每隔 0.5 s 生成一次联络表，以理解故事（一个自行搭建的商店 → “雇用开发者” → “七个应用” → 提示词 → 转场 → 徽标）；</li>
+<li><strong>逐帧运动能量</strong>，用于查找确切时刻（硬切约为 100，元素落位约为 10，文本替换约为 3）；</li>
+<li>放大蒙太奇（某一秒附近的 10 帧），以确定含糊不清的时刻——例如，一个蓝色药丸形元素<em>逐渐扩展至</em>整个屏幕，而不是直接切换。</li>
+</ol>
+<p>从画面中读出的品牌形象：奶油色 + 电光蓝、圆润的哥特体字型、友善的云朵吉祥物、玻璃质感的 UI 卡片 → <em>友善、现代、沉静</em>。</p>
+<h3>4 · 设计一种小型声音语言</h3>
+<p>一个调式（D 大调五声音阶），因此任何重叠都和谐，再加上一套声音规则：</p>
+<div class="table"><table><thead>
+<tr>
+<th>画面</th>
+<th>声音</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>元素出现</td>
+<td>轻柔的啵声 + 木质卡嗒声 + 细微的玻璃闪光声</td>
+</tr>
+<tr>
+<td>输入文字</td>
+<td>轻柔的按键声 → 渐强的“锁定”咔嗒声（每个词高一个音阶级）</td>
+</tr>
+<tr>
+<td>全屏转场</td>
+<td>渐强的气流呼啸声 → 反向和弦，在切换时<em>结束</em> → 枕头般的闷响</td>
+</tr>
+<tr>
+<td>0→100 % 加载器</td>
+<td>棘轮声，速度恰好随百分比计数器加快</td>
+</tr>
+<tr>
+<td>徽标</td>
+<td>棘轮声逐渐减速 → 在显现帧上<strong>锁定</strong> → 温暖的 Dadd9 和弦</td>
+</tr>
+<tr>
+<td>“旧方式”（发票）</td>
+<td>音调更低、更干燥的纸张沙沙声——通过对比让解决方案显得更明亮</td>
+</tr>
+<tr>
+<td>粘合层</td>
+<td>铺底的 Pad 音层按段落变换和弦，并在转场时渐强</td>
+</tr>
+</tbody>
+</table></div><h3>5 · 渲染 → 测量 → 修复</h3>
+<p>所有内容均使用 NumPy/SciPy 合成（无样本、无需授权）。第一次渲染听起来纸面上还不错，但测量结果不合格——因此，验证也是这项技能的一部分：</p>
+<div class="table"><table><thead>
+<tr>
+<th>发现</th>
+<th>修复</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>混响<em>比干声更响</em>（−20 vs −33 dB RMS）→ 浑浊</td>
+<td>将湿声缩小至 ≈ −8 dB</td>
+</tr>
+<tr>
+<td>7 声「七个应用」时刻响度跃升 +9 dB</td>
+<td>每个 plink 降低 −3 dB，和弦降低 −2 dB</td>
+</tr>
+<tr>
+<td>−47 dBFS 的铺底声听不见</td>
+<td>在事件下方提高至 −23 dB</td>
+</tr>
+<tr>
+<td>限幅器介入 &gt; 2 dB</td>
+<td>降低最响的事件，而不是依赖限幅器</td>
+</tr>
+</tbody>
+</table></div><p>最终母带：增益调整至 −16.5 LUFS，限幅器设为 −1.5 dBFS，24-bit/48 kHz WAV，AAC 256k 与未经改动的视频流复用。</p>
+<h3>6 · 一句反馈造就了 v2</h3>
+<p>用户对 v1 的反应是 <em>“excellent”</em>，并提出了明确的要求：<em>添加细微柔和的声音，与略高的音调不同，并且能够改变层次感。</em> → 在关键时刻下方加入<strong>层次感</strong>（温暖的低频 <code>tock</code>、<code>bloom</code> 和 ≥ 90 Hz 的脉冲）：
+药丸弹出、每个输入单词的锁定、小吉祥物升起、Shopify 的啪嗒声、加载器的心跳、徽标锁定。
+80–300 Hz 频段的频段平衡从 −6.3 → −4.4 dB，高频略微降低——更温暖，而非更响。</p>
+<h3>7 · 将其转化为产品</h3>
+<p>一次性脚本变成了一个<strong>事件表引擎</strong>：<code>events.json</code>（何时发生什么）+ 一套<strong>调色板</strong>（品牌的声音风格）→ 渲染。随后编写了指南、采访问题、身份配方和操作手册，让另一个 AI 能在<em>任何</em>无声视频上重复这一流程。最后，项目有了自己的身份：<strong>Resolui</strong>——两个空心音符（<em>Re</em>、<em>Sol</em>）等待着，一个实心音符（<em>Do</em>）则已安定下来，这就是这项技能为视频营造的感受。</p>
+<h2>本次会话中要复制的内容</h2>
+<ol>
+<li><strong>请对方描述一个比喻</strong>，而不是提供参数。</li>
+<li><strong>先看</strong>：先查看动作峰值和画面，再听任何声音。</li>
+<li><strong>一个调性，一套语法</strong>，声部数量少，起音柔和。</li>
+<li><strong>测量一切</strong>（LUFS、频谱、起音偏移量）——绝不交付未经测量的音频。</li>
+<li><strong>用一句具体的话迭代</strong>（“更有深度”“高频更柔和”），并保留各个版本。</li>
+</ol>
+<h3>可重现此工作流程的提示词模板</h3>
+<blockquote>
+<p><em>这里是一段无声视频和我们的声音设计指南。首先从画面中理解品牌形象。然后设计柔和、舒适、现代的声音——流畅且彼此交融——就像 <strong>[your metaphor]</strong>。使声音与画面动态同步，将响度母带处理至 −16.5 LUFS，并交付带声音的视频和 WAV 文件。</em></p>
+</blockquote>
+</div><textarea class="raw" hidden>&lt;div align=&quot;center&quot;&gt;
+&lt;picture&gt;
+  &lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;../../assets/brand/resolui-logo-dark.svg&quot;&gt;
+  &lt;img alt=&quot;Resolui&quot; src=&quot;../../assets/brand/resolui-logo-light.svg&quot; width=&quot;300&quot;&gt;
+&lt;/picture&gt;
+
+# 这个示例是如何制作的
+
+**从一份 63 KB 的理论指南和一则 17 秒的无声广告，到可重复使用的 AI 技能——真实工作会议纪要。**
+
+[← 返回 README](../README.md) · [العربية](../../ar/guides/how-we-built-it.md)
+&lt;/div&gt;
+
+---
+
+## 用数字呈现的结果
+
+| | |
+|---|---|
+| 来源 | 17.48 s · 1276×718 · 30 fps 产品广告，无有用音频 ([`source_silent.mp4`](../../../../examples/clyro/source_silent.mp4)) |
+| 结果 | [`result_v2_with_sound.mp4`](../../../../examples/clyro/result_v2_with_sound.mp4) — 视频流原样复制，添加了新音频 |
+| 事件 | 110 个声音事件（≈ 75 个主层 + 35 个深度层），一个调性主音，一个铺底音床 |
+| 响度 | −16.5 LUFS 综合响度 · LRA ≈ 6 LU · 真峰值 −1.7 dBFS |
+| 同步 | 音频瞬态与测得的动作峰值相差在 ±50 ms 以内（打字后的锁定音刻意延后） |
+| 渲染时间 | 笔记本 CPU 上约 3 秒 |
+
+## 七步旅程
+
+### 1 · 从理论出发，而非预设
+本次会话从一份详尽的声音设计指南 ([`sound-design-guide-ar.md`](sound-design-guide-ar.md))
+和一条指令开始：*理解这个理念，然后围绕本指南所教的内容进行更多研究。* 额外研究补充了三项内容，它们塑造了此后的一切：Apple 的 *Designing Sound*
+演讲中提出的**“根据动作来设计声音”**原则（简洁、轻柔，并与交互紧密关联）、Remotion 中采用的**基于帧的音频时序**，以及
+**短视频的响度实践**（−14…−16 LUFS，真峰值 ≤ −1 dBFS；这是一种惯例，而非规则）。
+
+### 2 · 理解比喻，而非规格参数
+用户没有描述频率。他们的意思大致是：*先了解品牌，再制作非常柔和、舒适、具有 2026 风格的声音——平滑、层层交叠，“仿佛你正转动一个全新的、机械上完美的齿轮，发出轻柔的声音。”*
+这句话成为了设计简报，也成为这项技能中**访谈步骤**的起源：人们通过*物体和感受*来描述声音，因此 AI 必须询问具体是什么物体。
+
+### 3 · 像读乐谱一样解读视频
+在没有听到任何声音的情况下，AI 根据画面构建了一份“评分”：
+1. 每隔 0.5 s 生成一次联络表，以理解故事（一个自行搭建的商店 → “雇用开发者” → “七个应用” → 提示词 → 转场 → 徽标）；
+2. **逐帧运动能量**，用于查找确切时刻（硬切约为 100，元素落位约为 10，文本替换约为 3）；
+3. 放大蒙太奇（某一秒附近的 10 帧），以确定含糊不清的时刻——例如，一个蓝色药丸形元素*逐渐扩展至*整个屏幕，而不是直接切换。
+
+从画面中读出的品牌形象：奶油色 + 电光蓝、圆润的哥特体字型、友善的云朵吉祥物、玻璃质感的 UI 卡片 → *友善、现代、沉静*。
+
+### 4 · 设计一种小型声音语言
+一个调式（D 大调五声音阶），因此任何重叠都和谐，再加上一套声音规则：
+
+| 画面 | 声音 |
+|---|---|
+| 元素出现 | 轻柔的啵声 + 木质卡嗒声 + 细微的玻璃闪光声 |
+| 输入文字 | 轻柔的按键声 → 渐强的“锁定”咔嗒声（每个词高一个音阶级） |
+| 全屏转场 | 渐强的气流呼啸声 → 反向和弦，在切换时*结束* → 枕头般的闷响 |
+| 0→100 % 加载器 | 棘轮声，速度恰好随百分比计数器加快 |
+| 徽标 | 棘轮声逐渐减速 → 在显现帧上**锁定** → 温暖的 Dadd9 和弦 |
+| “旧方式”（发票） | 音调更低、更干燥的纸张沙沙声——通过对比让解决方案显得更明亮 |
+| 粘合层 | 铺底的 Pad 音层按段落变换和弦，并在转场时渐强 |
+
+### 5 · 渲染 → 测量 → 修复
+所有内容均使用 NumPy/SciPy 合成（无样本、无需授权）。第一次渲染听起来纸面上还不错，但测量结果不合格——因此，验证也是这项技能的一部分：
+
+| 发现 | 修复 |
+|---|---|
+| 混响*比干声更响*（−20 vs −33 dB RMS）→ 浑浊 | 将湿声缩小至 ≈ −8 dB |
+| 7 声「七个应用」时刻响度跃升 +9 dB | 每个 plink 降低 −3 dB，和弦降低 −2 dB |
+| −47 dBFS 的铺底声听不见 | 在事件下方提高至 −23 dB |
+| 限幅器介入 &gt; 2 dB | 降低最响的事件，而不是依赖限幅器 |
+
+最终母带：增益调整至 −16.5 LUFS，限幅器设为 −1.5 dBFS，24-bit/48 kHz WAV，AAC 256k 与未经改动的视频流复用。
+
+![带有运动峰值的最终混音频谱图](../../../../assets/media/qa-spectrogram.png)
+
+### 6 · 一句反馈造就了 v2
+用户对 v1 的反应是 *“excellent”*，并提出了明确的要求：*添加细微柔和的声音，与略高的音调不同，并且能够改变层次感。* → 在关键时刻下方加入**层次感**（温暖的低频 `tock`、`bloom` 和 ≥ 90 Hz 的脉冲）：
+药丸弹出、每个输入单词的锁定、小吉祥物升起、Shopify 的啪嗒声、加载器的心跳、徽标锁定。
+80–300 Hz 频段的频段平衡从 −6.3 → −4.4 dB，高频略微降低——更温暖，而非更响。
+
+### 7 · 将其转化为产品
+一次性脚本变成了一个**事件表引擎**：`events.json`（何时发生什么）+ 一套**调色板**（品牌的声音风格）→ 渲染。随后编写了指南、采访问题、身份配方和操作手册，让另一个 AI 能在*任何*无声视频上重复这一流程。最后，项目有了自己的身份：**Resolui**——两个空心音符（*Re*、*Sol*）等待着，一个实心音符（*Do*）则已安定下来，这就是这项技能为视频营造的感受。
+
+## 本次会话中要复制的内容
+
+1. **请对方描述一个比喻**，而不是提供参数。
+2. **先看**：先查看动作峰值和画面，再听任何声音。
+3. **一个调性，一套语法**，声部数量少，起音柔和。
+4. **测量一切**（LUFS、频谱、起音偏移量）——绝不交付未经测量的音频。
+5. **用一句具体的话迭代**（“更有深度”“高频更柔和”），并保留各个版本。
+
+### 可重现此工作流程的提示词模板
+&gt; *这里是一段无声视频和我们的声音设计指南。首先从画面中理解品牌形象。然后设计柔和、舒适、现代的声音——流畅且彼此交融——就像 **[your metaphor]**。使声音与画面动态同步，将响度母带处理至 −16.5 LUFS，并交付带声音的视频和 WAV 文件。*
+</textarea></article></div></main>
+<footer>Resolui, MIT License</footer>
+
+</body></html>

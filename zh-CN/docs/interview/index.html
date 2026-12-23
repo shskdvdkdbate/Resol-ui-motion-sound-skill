@@ -1,0 +1,297 @@
+<!doctype html><html lang="zh-CN" dir="ltr" data-theme="dark"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>访谈问题库 | Resolui</title><meta name="description" content="AI 技能：生成柔和、逐帧同步的音效，全部合成。">
+<link rel="canonical" href="https://www.resolui.of.to/zh-CN/docs/interview/">
+<meta property="og:type" content="website"><meta property="og:url" content="https://www.resolui.of.to/zh-CN/docs/interview/"><meta property="og:title" content="Resolui | 让无声视频发声"><meta property="og:description" content="AI 技能：生成柔和、逐帧同步的音效，全部合成。"><meta property="og:image" content="https://raw.githubusercontent.com/Aymendjmax/resolui-social-cover/main/cover.png"><meta property="og:image:width" content="1280"><meta property="og:image:height" content="640"><meta name="twitter:card" content="summary_large_image">
+<script>try{var t=localStorage.getItem('t');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+<link rel="icon" href="../../../assets/icon.svg"><link rel="preload" href="../../../assets/fonts/sora-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../../assets/app.css"><script src="../../../assets/app.js" defer></script></head>
+<body>
+<div class="bg" aria-hidden="true"><i></i><i></i><i></i></div>
+<header class="glass"><a class="brand" href="../../../zh-CN/"><img class="logo-d" src="../../../assets/logo-dark.svg" alt="Resolui" width="112" height="32"><img class="logo-l" src="../../../assets/logo-light.svg" alt="Resolui" width="112" height="32"></a>
+<a class="tool" href="../../../zh-CN/docs/overview/" aria-label="文档"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 7v14" />
+  <path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z" />
+</svg><span class="wide">文档</span></a>
+<a class="tool" href="https://github.com/Aymendjmax/Resol-ui-motion-sound-skill" target="_blank" rel="noopener" aria-label="GitHub"><svg class="i" aria-hidden="true" fill="currentColor" fill-rule="evenodd" style="flex:none;line-height:1" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><title>Github</title><path d="M12 0c6.63 0 12 5.276 12 11.79-.001 5.067-3.29 9.567-8.175 11.187-.6.118-.825-.25-.825-.56 0-.398.015-1.665.015-3.242 0-1.105-.375-1.813-.81-2.181 2.67-.295 5.475-1.297 5.475-5.822 0-1.297-.465-2.344-1.23-3.169.12-.295.54-1.503-.12-3.125 0 0-1.005-.324-3.3 1.209a11.32 11.32 0 00-3-.398c-1.02 0-2.04.133-3 .398-2.295-1.518-3.3-1.209-3.3-1.209-.66 1.622-.24 2.83-.12 3.125-.765.825-1.23 1.887-1.23 3.169 0 4.51 2.79 5.527 5.46 5.822-.345.294-.66.81-.765 1.577-.69.31-2.415.81-3.495-.973-.225-.354-.9-1.223-1.845-1.209-1.005.015-.405.56.015.781.51.28 1.095 1.327 1.23 1.666.24.663 1.02 1.93 4.035 1.385 0 .988.015 1.916.015 2.196 0 .31-.225.664-.825.56C3.303 21.374-.003 16.867 0 11.791 0 5.276 5.37 0 12 0z"></path></svg><svg class="i star" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z" />
+</svg><span id="stars"></span></a>
+<details class="langs"><summary class="tool" aria-label="Language"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m5 8 6 6" />
+  <path d="m4 14 6-6 2-3" />
+  <path d="M2 5h12" />
+  <path d="M7 2h1" />
+  <path d="m22 22-5-10-5 10" />
+  <path d="M14 18h6" />
+</svg><span>ZH</span></summary><div class="menu"><a href="../../../en/docs/interview/" data-lang="en" lang="en">English</a><a href="../../../docs/interview/" data-lang="ar" lang="ar">العربية</a><a href="../../../es/docs/interview/" data-lang="es" lang="es">Español</a><a href="../../../fr/docs/interview/" data-lang="fr" lang="fr">Français</a><a href="../../../de/docs/interview/" data-lang="de" lang="de">Deutsch</a><a href="../../../pt-BR/docs/interview/" data-lang="pt-BR" lang="pt-BR">Português (BR)</a><a href="../../../ru/docs/interview/" data-lang="ru" lang="ru">Русский</a><a href="../../../zh-CN/docs/interview/" data-lang="zh-CN" lang="zh-CN" class="on">简体中文</a><a href="../../../ja/docs/interview/" data-lang="ja" lang="ja">日本語</a><a href="../../../ko/docs/interview/" data-lang="ko" lang="ko">한국어</a><a href="../../../tr/docs/interview/" data-lang="tr" lang="tr">Türkçe</a><a href="../../../hi/docs/interview/" data-lang="hi" lang="hi">हिन्दी</a><a href="../../../id/docs/interview/" data-lang="id" lang="id">Bahasa Indonesia</a></div></details>
+<button class="tool" id="theme" type="button" aria-label="Theme"><span class="sun"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <circle cx="12" cy="12" r="4" />
+  <path d="M12 2v2" />
+  <path d="M12 20v2" />
+  <path d="m4.93 4.93 1.41 1.41" />
+  <path d="m17.66 17.66 1.41 1.41" />
+  <path d="M2 12h2" />
+  <path d="M20 12h2" />
+  <path d="m6.34 17.66-1.41 1.41" />
+  <path d="m19.07 4.93-1.41 1.41" />
+</svg></span><span class="moon"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
+</svg></span></button></header>
+<main data-copied="已复制"><div class="docs"><details class="side glass" open><summary><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M3 12h.01" />
+  <path d="M3 18h.01" />
+  <path d="M3 6h.01" />
+  <path d="M8 12h13" />
+  <path d="M8 18h13" />
+  <path d="M8 6h13" />
+</svg>访谈问题库</summary><nav><div class="group"><h4>从这里开始</h4><a href="../../../zh-CN/docs/overview/">概览</a><a href="../../../zh-CN/docs/start/">快速上手</a></div><div class="group"><h4>技能</h4><a href="../../../zh-CN/docs/skill/">AI 操作手册</a><a href="../../../zh-CN/docs/events/">事件目录</a><a href="../../../zh-CN/docs/identity/">品牌声音配方</a><a href="../../../zh-CN/docs/interview/" aria-current="page">访谈问题库</a><a href="../../../zh-CN/docs/craft/">技艺指南</a><a href="../../../zh-CN/docs/sources/">资料来源</a></div><div class="group"><h4>指南</h4><a href="../../../zh-CN/docs/guide/">声音设计理论指南（阿拉伯语）</a><a href="../../../zh-CN/docs/story/">示例是如何做成的</a><a href="../../../zh-CN/docs/soundmap/">Clyro 声音图</a></div><div class="group"><h4>项目</h4><a href="../../../zh-CN/docs/arch/">架构</a><a href="../../../zh-CN/docs/brand/">品牌指南</a><a href="../../../zh-CN/docs/contrib/">参与贡献</a><a href="../../../zh-CN/docs/changes/">更新日志</a></div></nav></details>
+<article class="glass"><button class="copymd" type="button"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <rect width="14" height="14" x="8" y="8" rx="2" ry="2" />
+  <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" />
+</svg><span>复制为 Markdown</span></button><div class="md" lang="zh-CN" dir="ltr"><h1>面试问题库（只询问缺少的信息——最多 3 个问题，一条消息）</h1>
+<p>原则：用户会<strong>把声音描述成一种物理事物或感受</strong>，而不是用音频术语。参考项目中最成功的需求描述只有一句话：<em>&quot;就像你在转动一个崭新、完美、精密制造的齿轮——轻盈、柔和、顺滑。&quot;</em>
+你的任务是在 ≤ 1 次往返中引出这句话（或类似表达）。
+格式：如果有主机提供的可点击选项工具，就使用它；否则使用编号列表。始终添加“或用你自己的方式描述”。
+用用户的语言提问（以下示例为双语）。不要询问视频中可见的内容。</p>
+<h2>Q1 — 对象（感受）  <em>(除非已经给出隐喻，几乎总是问这个)</em></h2>
+<p>EN: &quot;如果这种声音是一件实物，哪一种最接近？&quot;<br>
+AR: &quot;لو كان الصوت شيئاً ملموساً، أيّهم الأقرب؟&quot;</p>
+<ol>
+<li>完美的新装备 / 木质与金属的轻柔咔嗒声 — <strong>柔和的新齿轮</strong> → <code>soft_gear</code></li>
+<li>玻璃 / 水滴 / 空灵 — <strong>玻璃、水和空气</strong> → <code>glass_minimal</code></li>
+<li>糖果 / 气泡 / 弹跳感 — <strong>气泡与欢快感</strong> → <code>playful_pop</code></li>
+<li>天鹅绒 / 电影感 / 昂贵 — <strong>天鹅绒般、电影感十足且奢华</strong> → <code>premium_dark</code></li>
+<li>（自由文本）例如 &quot;paper&quot;、&quot;keyboard&quot;、&quot;piano&quot;、&quot;fabric&quot;、&quot;magic&quot;</li>
+</ol>
+<h2>Q2 — 能量与密度</h2>
+<p>EN: &quot;How busy should it be?&quot;  AR: &quot;كم تريد الصوت مزدحماً؟&quot;</p>
+<ol>
+<li>平静——只为重要时刻添加声音 → 密度 ×0.5（跳过刻度声，保留转场和标志音）</li>
+<li>流畅自然——每个动作都配以轻柔的声音（默认）→ 与参考相同</li>
+<li>丰富活泼——层次丰富，每个细节都有声音 → 每次揭示都添加刻度声，每个项目都添加清脆声，并加入闪耀音效</li>
+</ol>
+<h2>Q3 — 深度 / 正文</h2>
+<p>EN: &quot;轻盈通透，还是带有温暖的低音质感？&quot;  AR: &quot;خفيف وهوائي، أم مع دفء وعمق سفلي؟&quot;</p>
+<ol>
+<li>仅轻盈通透 → <code>depth_enabled:false</code></li>
+<li>底层带一点暖意（默认）→ 在关键节点加入深度事件，<code>depth_gain_db 0</code></li>
+<li>深沉且富有电影感 → 加入许多深度事件，<code>depth_gain_db +2</code>，并在转场下方营造绽放感</li>
+</ol>
+<h2>可选（仅在答案会影响决策时询问）</h2>
+<ul>
+<li>它会在哪里播放？（手机 / 社交媒体短视频 / 网站主视觉区 / 大屏幕）→ 响度目标（社交媒体 -14，默认 -16.5，影院 -18）</li>
+<li>有旁白或音乐吗？→ 进行闪避处理，为 1–4 kHz 留出空间，索要分轨</li>
+<li>有没有你喜欢的参考？（某个产品的声音、某款应用、某部电影）→ 请对方说出名称；将其对应到一组音色 + 微调</li>
+<li>品牌形容词（3 个词）→ 命名隐喻时将其作为检查清单</li>
+<li>必须让人觉得<em>新颖</em>、<em>可信</em>、<em>有趣</em>、<em>奢华</em>吗？→ 有趣：升调 +3..+5；可信：大调，不要刺耳的闪亮音色；奢华：音调更低，余音更长</li>
+</ul>
+<h2>隐喻词典（用户词语 → 设计）</h2>
+<div class="table"><table><thead>
+<tr>
+<th>词语（英语 / 阿拉伯语）</th>
+<th>声音含义</th>
+<th>音色 / 调整</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>齿轮、机械装置、精密工程 / ترس، ميكانيكي مثالي</td>
+<td>有规律的咔嗒声、锁定的棘轮声</td>
+<td><code>soft_gear</code>（默认）</td>
+</tr>
+<tr>
+<td>柔软、丝滑、顺滑 / ناعم، حريري، سلس</td>
+<td>缓慢的起音、低通滤波、相互重叠的尾音</td>
+<td><code>master.lp</code> 12–14 kHz，长混响尾音</td>
+</tr>
+<tr>
+<td>玻璃、水晶 / زجاج، كريستال</td>
+<td>带有非谐波泛音的铃声、空灵的高音</td>
+<td><code>glass_minimal</code></td>
+</tr>
+<tr>
+<td>水、水滴 / ماء، قطرات</td>
+<td>带上滑音的噗声、流动的呼啸声</td>
+<td><code>glass_minimal</code> + 更多 <code>pop</code></td>
+</tr>
+<tr>
+<td>纸张、织物 / ورق، قماش</td>
+<td><code>paper</code> 爆发声、干燥短促的尾音</td>
+<td>自定义：木质感↑ 混响↓</td>
+</tr>
+<tr>
+<td>键盘、打字 / كيبورد</td>
+<td><code>keytick</code>/<code>text_burst</code>，轻柔</td>
+<td>任意</td>
+</tr>
+<tr>
+<td>魔法、闪耀 / سحر، لمعان</td>
+<td>闪光声（高音铃声、反向和弦）、铺底音渐强</td>
+<td><code>glass_minimal</code> + <code>reverse</code> 和弦</td>
+</tr>
+<tr>
+<td>高端、昂贵 / فخم</td>
+<td>克制、低音区、长尾音、空间感</td>
+<td><code>premium_dark</code></td>
+</tr>
+<tr>
+<td>活泼、儿童 / مرح، أطفال</td>
+<td>高音区、噗声、短尾音</td>
+<td><code>playful_pop</code></td>
+</tr>
+<tr>
+<td>科技、AI、未来感 / تقني، ذكاء اصطناعي</td>
+<td>紧凑的敲击声、滑音上升音、干燥的室内混响</td>
+<td><code>mechanical_tech</code></td>
+</tr>
+<tr>
+<td>深沉、温暖、舒适 / عميق، دافئ</td>
+<td>深度层、绽放感、低音铺底</td>
+<td>深度 +2</td>
+</tr>
+<tr>
+<td>舒适、放松 / مريح</td>
+<td>少量音击、较长的铺底音，高音部分不超过 -26 dB</td>
+<td>平静的密度</td>
+</tr>
+</tbody>
+</table></div><h2>交付后——提出一个有针对性的后续问题</h2>
+<p>永远不要问“你觉得怎么样？”。提出一个具体的下一步：<em>&quot;想让过渡部分更有层次，还是让高音更柔和？&quot;</em>
+参考项目的 v2（“深度层”）就源自用户的这样一句话：
+“加一些轻柔细微的声音，与略高的音调有所不同，让深度变化很大。”</p>
+</div><textarea class="raw" hidden>
+# 面试问题库（只询问缺少的信息——最多 3 个问题，一条消息）
+
+原则：用户会**把声音描述成一种物理事物或感受**，而不是用音频术语。参考项目中最成功的需求描述只有一句话：*&quot;就像你在转动一个崭新、完美、精密制造的齿轮——轻盈、柔和、顺滑。&quot;*
+你的任务是在 ≤ 1 次往返中引出这句话（或类似表达）。
+格式：如果有主机提供的可点击选项工具，就使用它；否则使用编号列表。始终添加“或用你自己的方式描述”。
+用用户的语言提问（以下示例为双语）。不要询问视频中可见的内容。
+
+## Q1 — 对象（感受）  *(除非已经给出隐喻，几乎总是问这个)*
+EN: &quot;如果这种声音是一件实物，哪一种最接近？&quot;  
+AR: &quot;لو كان الصوت شيئاً ملموساً، أيّهم الأقرب؟&quot;
+1. 完美的新装备 / 木质与金属的轻柔咔嗒声 — **柔和的新齿轮** → `soft_gear`
+2. 玻璃 / 水滴 / 空灵 — **玻璃、水和空气** → `glass_minimal`
+3. 糖果 / 气泡 / 弹跳感 — **气泡与欢快感** → `playful_pop`
+4. 天鹅绒 / 电影感 / 昂贵 — **天鹅绒般、电影感十足且奢华** → `premium_dark`
+5. （自由文本）例如 &quot;paper&quot;、&quot;keyboard&quot;、&quot;piano&quot;、&quot;fabric&quot;、&quot;magic&quot;
+
+## Q2 — 能量与密度
+EN: &quot;How busy should it be?&quot;  AR: &quot;كم تريد الصوت مزدحماً؟&quot;
+1. 平静——只为重要时刻添加声音 → 密度 ×0.5（跳过刻度声，保留转场和标志音）
+2. 流畅自然——每个动作都配以轻柔的声音（默认）→ 与参考相同
+3. 丰富活泼——层次丰富，每个细节都有声音 → 每次揭示都添加刻度声，每个项目都添加清脆声，并加入闪耀音效
+
+## Q3 — 深度 / 正文
+EN: &quot;轻盈通透，还是带有温暖的低音质感？&quot;  AR: &quot;خفيف وهوائي، أم مع دفء وعمق سفلي؟&quot;
+1. 仅轻盈通透 → `depth_enabled:false`
+2. 底层带一点暖意（默认）→ 在关键节点加入深度事件，`depth_gain_db 0`
+3. 深沉且富有电影感 → 加入许多深度事件，`depth_gain_db +2`，并在转场下方营造绽放感
+
+## 可选（仅在答案会影响决策时询问）
+- 它会在哪里播放？（手机 / 社交媒体短视频 / 网站主视觉区 / 大屏幕）→ 响度目标（社交媒体 -14，默认 -16.5，影院 -18）
+- 有旁白或音乐吗？→ 进行闪避处理，为 1–4 kHz 留出空间，索要分轨
+- 有没有你喜欢的参考？（某个产品的声音、某款应用、某部电影）→ 请对方说出名称；将其对应到一组音色 + 微调
+- 品牌形容词（3 个词）→ 命名隐喻时将其作为检查清单
+- 必须让人觉得*新颖*、*可信*、*有趣*、*奢华*吗？→ 有趣：升调 +3..+5；可信：大调，不要刺耳的闪亮音色；奢华：音调更低，余音更长
+
+## 隐喻词典（用户词语 → 设计）
+| 词语（英语 / 阿拉伯语） | 声音含义 | 音色 / 调整 |
+|---|---|---|
+| 齿轮、机械装置、精密工程 / ترس، ميكانيكي مثالي | 有规律的咔嗒声、锁定的棘轮声 | `soft_gear`（默认） |
+| 柔软、丝滑、顺滑 / ناعم، حريري، سلس | 缓慢的起音、低通滤波、相互重叠的尾音 | `master.lp` 12–14 kHz，长混响尾音 |
+| 玻璃、水晶 / زجاج، كريستال | 带有非谐波泛音的铃声、空灵的高音 | `glass_minimal` |
+| 水、水滴 / ماء، قطرات | 带上滑音的噗声、流动的呼啸声 | `glass_minimal` + 更多 `pop` |
+| 纸张、织物 / ورق، قماش | `paper` 爆发声、干燥短促的尾音 | 自定义：木质感↑ 混响↓ |
+| 键盘、打字 / كيبورد | `keytick`/`text_burst`，轻柔 | 任意 |
+| 魔法、闪耀 / سحر، لمعان | 闪光声（高音铃声、反向和弦）、铺底音渐强 | `glass_minimal` + `reverse` 和弦 |
+| 高端、昂贵 / فخم | 克制、低音区、长尾音、空间感 | `premium_dark` |
+| 活泼、儿童 / مرح، أطفال | 高音区、噗声、短尾音 | `playful_pop` |
+| 科技、AI、未来感 / تقني، ذكاء اصطناعي | 紧凑的敲击声、滑音上升音、干燥的室内混响 | `mechanical_tech` |
+| 深沉、温暖、舒适 / عميق، دافئ | 深度层、绽放感、低音铺底 | 深度 +2 |
+| 舒适、放松 / مريح | 少量音击、较长的铺底音，高音部分不超过 -26 dB | 平静的密度 |
+
+## 交付后——提出一个有针对性的后续问题
+永远不要问“你觉得怎么样？”。提出一个具体的下一步：*&quot;想让过渡部分更有层次，还是让高音更柔和？&quot;*
+参考项目的 v2（“深度层”）就源自用户的这样一句话：
+“加一些轻柔细微的声音，与略高的音调有所不同，让深度变化很大。”
+</textarea></article></div></main>
+<footer>Resolui, MIT License</footer>
+
+</body></html>

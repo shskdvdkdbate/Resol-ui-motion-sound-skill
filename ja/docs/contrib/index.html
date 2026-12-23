@@ -1,0 +1,221 @@
+<!doctype html><html lang="ja" dir="ltr" data-theme="dark"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>貢献 | Resolui</title><meta name="description" content="フレーム単位で同期する柔らかな音を合成する AI スキル。">
+<link rel="canonical" href="https://www.resolui.of.to/ja/docs/contrib/">
+<meta property="og:type" content="website"><meta property="og:url" content="https://www.resolui.of.to/ja/docs/contrib/"><meta property="og:title" content="Resolui | 無音の動画に音を"><meta property="og:description" content="フレーム単位で同期する柔らかな音を合成する AI スキル。"><meta property="og:image" content="https://raw.githubusercontent.com/Aymendjmax/resolui-social-cover/main/cover.png"><meta property="og:image:width" content="1280"><meta property="og:image:height" content="640"><meta name="twitter:card" content="summary_large_image">
+<script>try{var t=localStorage.getItem('t');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+<link rel="icon" href="../../../assets/icon.svg"><link rel="preload" href="../../../assets/fonts/sora-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../../assets/app.css"><script src="../../../assets/app.js" defer></script></head>
+<body>
+<div class="bg" aria-hidden="true"><i></i><i></i><i></i></div>
+<header class="glass"><a class="brand" href="../../../ja/"><img class="logo-d" src="../../../assets/logo-dark.svg" alt="Resolui" width="112" height="32"><img class="logo-l" src="../../../assets/logo-light.svg" alt="Resolui" width="112" height="32"></a>
+<a class="tool" href="../../../ja/docs/overview/" aria-label="ドキュメント"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 7v14" />
+  <path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z" />
+</svg><span class="wide">ドキュメント</span></a>
+<a class="tool" href="https://github.com/Aymendjmax/Resol-ui-motion-sound-skill" target="_blank" rel="noopener" aria-label="GitHub"><svg class="i" aria-hidden="true" fill="currentColor" fill-rule="evenodd" style="flex:none;line-height:1" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><title>Github</title><path d="M12 0c6.63 0 12 5.276 12 11.79-.001 5.067-3.29 9.567-8.175 11.187-.6.118-.825-.25-.825-.56 0-.398.015-1.665.015-3.242 0-1.105-.375-1.813-.81-2.181 2.67-.295 5.475-1.297 5.475-5.822 0-1.297-.465-2.344-1.23-3.169.12-.295.54-1.503-.12-3.125 0 0-1.005-.324-3.3 1.209a11.32 11.32 0 00-3-.398c-1.02 0-2.04.133-3 .398-2.295-1.518-3.3-1.209-3.3-1.209-.66 1.622-.24 2.83-.12 3.125-.765.825-1.23 1.887-1.23 3.169 0 4.51 2.79 5.527 5.46 5.822-.345.294-.66.81-.765 1.577-.69.31-2.415.81-3.495-.973-.225-.354-.9-1.223-1.845-1.209-1.005.015-.405.56.015.781.51.28 1.095 1.327 1.23 1.666.24.663 1.02 1.93 4.035 1.385 0 .988.015 1.916.015 2.196 0 .31-.225.664-.825.56C3.303 21.374-.003 16.867 0 11.791 0 5.276 5.37 0 12 0z"></path></svg><svg class="i star" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z" />
+</svg><span id="stars"></span></a>
+<details class="langs"><summary class="tool" aria-label="Language"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m5 8 6 6" />
+  <path d="m4 14 6-6 2-3" />
+  <path d="M2 5h12" />
+  <path d="M7 2h1" />
+  <path d="m22 22-5-10-5 10" />
+  <path d="M14 18h6" />
+</svg><span>JA</span></summary><div class="menu"><a href="../../../en/docs/contrib/" data-lang="en" lang="en">English</a><a href="../../../docs/contrib/" data-lang="ar" lang="ar">العربية</a><a href="../../../es/docs/contrib/" data-lang="es" lang="es">Español</a><a href="../../../fr/docs/contrib/" data-lang="fr" lang="fr">Français</a><a href="../../../de/docs/contrib/" data-lang="de" lang="de">Deutsch</a><a href="../../../pt-BR/docs/contrib/" data-lang="pt-BR" lang="pt-BR">Português (BR)</a><a href="../../../ru/docs/contrib/" data-lang="ru" lang="ru">Русский</a><a href="../../../zh-CN/docs/contrib/" data-lang="zh-CN" lang="zh-CN">简体中文</a><a href="../../../ja/docs/contrib/" data-lang="ja" lang="ja" class="on">日本語</a><a href="../../../ko/docs/contrib/" data-lang="ko" lang="ko">한국어</a><a href="../../../tr/docs/contrib/" data-lang="tr" lang="tr">Türkçe</a><a href="../../../hi/docs/contrib/" data-lang="hi" lang="hi">हिन्दी</a><a href="../../../id/docs/contrib/" data-lang="id" lang="id">Bahasa Indonesia</a></div></details>
+<button class="tool" id="theme" type="button" aria-label="Theme"><span class="sun"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <circle cx="12" cy="12" r="4" />
+  <path d="M12 2v2" />
+  <path d="M12 20v2" />
+  <path d="m4.93 4.93 1.41 1.41" />
+  <path d="m17.66 17.66 1.41 1.41" />
+  <path d="M2 12h2" />
+  <path d="M20 12h2" />
+  <path d="m6.34 17.66-1.41 1.41" />
+  <path d="m19.07 4.93-1.41 1.41" />
+</svg></span><span class="moon"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
+</svg></span></button></header>
+<main data-copied="コピー済み"><div class="docs"><details class="side glass" open><summary><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M3 12h.01" />
+  <path d="M3 18h.01" />
+  <path d="M3 6h.01" />
+  <path d="M8 12h13" />
+  <path d="M8 18h13" />
+  <path d="M8 6h13" />
+</svg>貢献</summary><nav><div class="group"><h4>はじめに</h4><a href="../../../ja/docs/overview/">概要</a><a href="../../../ja/docs/start/">はじめに</a></div><div class="group"><h4>スキル</h4><a href="../../../ja/docs/skill/">AI運用マニュアル</a><a href="../../../ja/docs/events/">イベントカタログ</a><a href="../../../ja/docs/identity/">アイデンティティ・レシピ</a><a href="../../../ja/docs/interview/">ヒアリング質問集</a><a href="../../../ja/docs/craft/">制作の勘所</a><a href="../../../ja/docs/sources/">出典</a></div><div class="group"><h4>ガイド</h4><a href="../../../ja/docs/guide/">サウンドデザイン理論ガイド（アラビア語）</a><a href="../../../ja/docs/story/">サンプルの作り方</a><a href="../../../ja/docs/soundmap/">Clyro サウンドマップ</a></div><div class="group"><h4>プロジェクト</h4><a href="../../../ja/docs/arch/">アーキテクチャ</a><a href="../../../ja/docs/brand/">ブランドガイドライン</a><a href="../../../ja/docs/contrib/" aria-current="page">貢献</a><a href="../../../ja/docs/changes/">変更履歴</a></div></nav></details>
+<article class="glass"><button class="copymd" type="button"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <rect width="14" height="14" x="8" y="8" rx="2" ry="2" />
+  <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" />
+</svg><span>Markdown でコピー</span></button><div class="md" lang="ja" dir="ltr"><h1>Resoluiへの貢献</h1>
+<p>動画の見た目と同じくらい音も良くするため、ご協力ありがとうございます。初めての貢献に適した例：</p>
+<div class="table"><table><thead>
+<tr>
+<th>貢献内容</th>
+<th>場所</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>新しい<strong>アイデンティティパレット</strong>（例：<code>wellness_calm</code>、<code>game_hud</code>）</td>
+<td><code>resolui/palettes/*.json</code> + <code>resolui/references/identity-recipes.md</code> の1行</td>
+</tr>
+<tr>
+<td>新しい<strong>ボイス</strong>（音源）</td>
+<td><code>resolui/scripts/soundkit/voices.py</code> + <code>render.py</code> でのディスパッチ + <code>event-catalog.md</code> へのエントリー</td>
+</tr>
+<tr>
+<td><strong>作成済みの例</strong>（別の無音動画 → イベント → 結果）</td>
+<td><code>examples/&lt;name&gt;/</code>（ソース、結果、<code>events.json</code>、<code>sound_map.md</code>）— 自分が所有している、または共有を許可されているメディアのみ</td>
+</tr>
+<tr>
+<td><strong>翻訳</strong></td>
+<td><code>tools/readme_strings.py</code> にブロックを追加し、<code>python tools/build_readmes.py</code> を実行</td>
+</tr>
+<tr>
+<td>インタビューの質問／比喩表現</td>
+<td><code>resolui/references/interview-question-bank.md</code></td>
+</tr>
+<tr>
+<td>バグ報告、タイミング／音量の問題</td>
+<td>テンプレートを使って Issue を作成</td>
+</tr>
+</tbody>
+</table></div><h2>セットアップ</h2>
+<div class="code" dir="ltr"><div class="bar"><span>bash</span><button class="cp" type="button"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <rect width="14" height="14" x="8" y="8" rx="2" ry="2" />
+  <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" />
+</svg><span>コピー</span></button></div><pre><code class="hljs">pip install -r resolui/requirements.txt pytest
+<span class="hljs-built_in">sudo</span> apt-get install ffmpeg   <span class="hljs-comment"># or brew install ffmpeg</span>
+pytest -q</code></pre></div><h1>基本ルール</h1>
+<ol>
+<li><strong>すべて手続き的に生成します</strong> — サンプル音源やサードパーティ製の音声は使いません。リポジトリのライセンスをクリーンに保ってください。</li>
+<li><strong>デフォルトではソフトに。</strong> 新しい音声には 1 ms 以上のアタックを設け、ローパスフィルターを適用し（&lt; ~9 kHz）、4–12 kHz 帯域の音量を抑えてください。</li>
+<li><strong>測定してください。</strong> 変更した例に対して <code>verify.py</code> を実行し、ラウドネス / フラグを PR に貼り付けてください。</li>
+<li><strong>ドキュメントはコードに追随させます。</strong> イベントタイプやフィールドを追加したときは <code>SKILL.md</code> / <code>event-catalog.md</code> を更新してください。</li>
+<li><strong>シークレット（トークン、キー）は絶対にコミットしないでください。</strong> プライベートなメディアも含めないでください。</li>
+<li>PR の範囲を絞り、新しいレシピについては <em>動画がどのような動作をするか</em> と <em>音がどのような動作をするか</em> を説明してください。</li>
+</ol>
+<p>貢献することで、あなたの成果物が MIT ライセンスの下で公開されることに同意したものとみなされます。</p>
+</div><textarea class="raw" hidden>
+# Resoluiへの貢献
+
+動画の見た目と同じくらい音も良くするため、ご協力ありがとうございます。初めての貢献に適した例：
+
+| 貢献内容 | 場所 |
+|---|---|
+| 新しい**アイデンティティパレット**（例：`wellness_calm`、`game_hud`） | `resolui/palettes/*.json` + `resolui/references/identity-recipes.md` の1行 |
+| 新しい**ボイス**（音源） | `resolui/scripts/soundkit/voices.py` + `render.py` でのディスパッチ + `event-catalog.md` へのエントリー |
+| **作成済みの例**（別の無音動画 → イベント → 結果） | `examples/&lt;name&gt;/`（ソース、結果、`events.json`、`sound_map.md`）— 自分が所有している、または共有を許可されているメディアのみ |
+| **翻訳** | `tools/readme_strings.py` にブロックを追加し、`python tools/build_readmes.py` を実行 |
+| インタビューの質問／比喩表現 | `resolui/references/interview-question-bank.md` |
+| バグ報告、タイミング／音量の問題 | テンプレートを使って Issue を作成 |
+
+## セットアップ
+```bash
+pip install -r resolui/requirements.txt pytest
+sudo apt-get install ffmpeg   # or brew install ffmpeg
+pytest -q
+```
+
+# 基本ルール
+1. **すべて手続き的に生成します** — サンプル音源やサードパーティ製の音声は使いません。リポジトリのライセンスをクリーンに保ってください。
+2. **デフォルトではソフトに。** 新しい音声には 1 ms 以上のアタックを設け、ローパスフィルターを適用し（&lt; ~9 kHz）、4–12 kHz 帯域の音量を抑えてください。
+3. **測定してください。** 変更した例に対して `verify.py` を実行し、ラウドネス / フラグを PR に貼り付けてください。
+4. **ドキュメントはコードに追随させます。** イベントタイプやフィールドを追加したときは `SKILL.md` / `event-catalog.md` を更新してください。
+5. **シークレット（トークン、キー）は絶対にコミットしないでください。** プライベートなメディアも含めないでください。
+6. PR の範囲を絞り、新しいレシピについては *動画がどのような動作をするか* と *音がどのような動作をするか* を説明してください。
+
+貢献することで、あなたの成果物が MIT ライセンスの下で公開されることに同意したものとみなされます。
+</textarea></article></div></main>
+<footer>Resolui, MIT License</footer>
+
+</body></html>

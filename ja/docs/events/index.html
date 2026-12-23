@@ -1,0 +1,357 @@
+<!doctype html><html lang="ja" dir="ltr" data-theme="dark"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>イベントカタログ | Resolui</title><meta name="description" content="フレーム単位で同期する柔らかな音を合成する AI スキル。">
+<link rel="canonical" href="https://www.resolui.of.to/ja/docs/events/">
+<meta property="og:type" content="website"><meta property="og:url" content="https://www.resolui.of.to/ja/docs/events/"><meta property="og:title" content="Resolui | 無音の動画に音を"><meta property="og:description" content="フレーム単位で同期する柔らかな音を合成する AI スキル。"><meta property="og:image" content="https://raw.githubusercontent.com/Aymendjmax/resolui-social-cover/main/cover.png"><meta property="og:image:width" content="1280"><meta property="og:image:height" content="640"><meta name="twitter:card" content="summary_large_image">
+<script>try{var t=localStorage.getItem('t');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+<link rel="icon" href="../../../assets/icon.svg"><link rel="preload" href="../../../assets/fonts/sora-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../../assets/app.css"><script src="../../../assets/app.js" defer></script></head>
+<body>
+<div class="bg" aria-hidden="true"><i></i><i></i><i></i></div>
+<header class="glass"><a class="brand" href="../../../ja/"><img class="logo-d" src="../../../assets/logo-dark.svg" alt="Resolui" width="112" height="32"><img class="logo-l" src="../../../assets/logo-light.svg" alt="Resolui" width="112" height="32"></a>
+<a class="tool" href="../../../ja/docs/overview/" aria-label="ドキュメント"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 7v14" />
+  <path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z" />
+</svg><span class="wide">ドキュメント</span></a>
+<a class="tool" href="https://github.com/Aymendjmax/Resol-ui-motion-sound-skill" target="_blank" rel="noopener" aria-label="GitHub"><svg class="i" aria-hidden="true" fill="currentColor" fill-rule="evenodd" style="flex:none;line-height:1" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><title>Github</title><path d="M12 0c6.63 0 12 5.276 12 11.79-.001 5.067-3.29 9.567-8.175 11.187-.6.118-.825-.25-.825-.56 0-.398.015-1.665.015-3.242 0-1.105-.375-1.813-.81-2.181 2.67-.295 5.475-1.297 5.475-5.822 0-1.297-.465-2.344-1.23-3.169.12-.295.54-1.503-.12-3.125 0 0-1.005-.324-3.3 1.209a11.32 11.32 0 00-3-.398c-1.02 0-2.04.133-3 .398-2.295-1.518-3.3-1.209-3.3-1.209-.66 1.622-.24 2.83-.12 3.125-.765.825-1.23 1.887-1.23 3.169 0 4.51 2.79 5.527 5.46 5.822-.345.294-.66.81-.765 1.577-.69.31-2.415.81-3.495-.973-.225-.354-.9-1.223-1.845-1.209-1.005.015-.405.56.015.781.51.28 1.095 1.327 1.23 1.666.24.663 1.02 1.93 4.035 1.385 0 .988.015 1.916.015 2.196 0 .31-.225.664-.825.56C3.303 21.374-.003 16.867 0 11.791 0 5.276 5.37 0 12 0z"></path></svg><svg class="i star" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z" />
+</svg><span id="stars"></span></a>
+<details class="langs"><summary class="tool" aria-label="Language"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m5 8 6 6" />
+  <path d="m4 14 6-6 2-3" />
+  <path d="M2 5h12" />
+  <path d="M7 2h1" />
+  <path d="m22 22-5-10-5 10" />
+  <path d="M14 18h6" />
+</svg><span>JA</span></summary><div class="menu"><a href="../../../en/docs/events/" data-lang="en" lang="en">English</a><a href="../../../docs/events/" data-lang="ar" lang="ar">العربية</a><a href="../../../es/docs/events/" data-lang="es" lang="es">Español</a><a href="../../../fr/docs/events/" data-lang="fr" lang="fr">Français</a><a href="../../../de/docs/events/" data-lang="de" lang="de">Deutsch</a><a href="../../../pt-BR/docs/events/" data-lang="pt-BR" lang="pt-BR">Português (BR)</a><a href="../../../ru/docs/events/" data-lang="ru" lang="ru">Русский</a><a href="../../../zh-CN/docs/events/" data-lang="zh-CN" lang="zh-CN">简体中文</a><a href="../../../ja/docs/events/" data-lang="ja" lang="ja" class="on">日本語</a><a href="../../../ko/docs/events/" data-lang="ko" lang="ko">한국어</a><a href="../../../tr/docs/events/" data-lang="tr" lang="tr">Türkçe</a><a href="../../../hi/docs/events/" data-lang="hi" lang="hi">हिन्दी</a><a href="../../../id/docs/events/" data-lang="id" lang="id">Bahasa Indonesia</a></div></details>
+<button class="tool" id="theme" type="button" aria-label="Theme"><span class="sun"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <circle cx="12" cy="12" r="4" />
+  <path d="M12 2v2" />
+  <path d="M12 20v2" />
+  <path d="m4.93 4.93 1.41 1.41" />
+  <path d="m17.66 17.66 1.41 1.41" />
+  <path d="M2 12h2" />
+  <path d="M20 12h2" />
+  <path d="m6.34 17.66-1.41 1.41" />
+  <path d="m19.07 4.93-1.41 1.41" />
+</svg></span><span class="moon"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
+</svg></span></button></header>
+<main data-copied="コピー済み"><div class="docs"><details class="side glass" open><summary><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M3 12h.01" />
+  <path d="M3 18h.01" />
+  <path d="M3 6h.01" />
+  <path d="M8 12h13" />
+  <path d="M8 18h13" />
+  <path d="M8 6h13" />
+</svg>イベントカタログ</summary><nav><div class="group"><h4>はじめに</h4><a href="../../../ja/docs/overview/">概要</a><a href="../../../ja/docs/start/">はじめに</a></div><div class="group"><h4>スキル</h4><a href="../../../ja/docs/skill/">AI運用マニュアル</a><a href="../../../ja/docs/events/" aria-current="page">イベントカタログ</a><a href="../../../ja/docs/identity/">アイデンティティ・レシピ</a><a href="../../../ja/docs/interview/">ヒアリング質問集</a><a href="../../../ja/docs/craft/">制作の勘所</a><a href="../../../ja/docs/sources/">出典</a></div><div class="group"><h4>ガイド</h4><a href="../../../ja/docs/guide/">サウンドデザイン理論ガイド（アラビア語）</a><a href="../../../ja/docs/story/">サンプルの作り方</a><a href="../../../ja/docs/soundmap/">Clyro サウンドマップ</a></div><div class="group"><h4>プロジェクト</h4><a href="../../../ja/docs/arch/">アーキテクチャ</a><a href="../../../ja/docs/brand/">ブランドガイドライン</a><a href="../../../ja/docs/contrib/">貢献</a><a href="../../../ja/docs/changes/">変更履歴</a></div></nav></details>
+<article class="glass"><button class="copymd" type="button"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <rect width="14" height="14" x="8" y="8" rx="2" ry="2" />
+  <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" />
+</svg><span>Markdown でコピー</span></button><div class="md" lang="ja" dir="ltr"><h1>イベントカタログ (<code>scripts/soundkit/render.py</code>)</h1>
+<p>すべてのイベント：<code>{&quot;t&quot;: seconds, &quot;fx&quot;: &quot;...&quot;, &quot;db&quot;: level, ...}</code>。共通のオプションフィールド：
+<code>pan</code>（−1 は左 … +1 は右、または <code>[from,to]</code> でサウンドの長さ全体にわたってパン） · <code>rv</code> ロングリバーブへのセンド（0–1） ·
+<code>rs</code> ショートルームへのセンド（0–1） · <code>layer</code> <code>&quot;main&quot;|&quot;depth&quot;</code> · <code>reverse:true</code>（サウンドは時間を逆再生し、<code>t</code> で <strong>終了</strong>） ·
+<code>skip:true</code> · <code>_c</code> コメント · 音名は科学的音高表記（<code>D5</code>、<code>F#4</code>、<code>Bb3</code>）または生の Hz。
+パレット <code>transpose</code> はすべての音名（および <code>gliss</code> 内の Hz）をまとめて移動します。</p>
+<h2>音高／触覚（メインレイヤー）</h2>
+<div class="table"><table><thead>
+<tr>
+<th>fx</th>
+<th>パラメーター</th>
+<th>音</th>
+<th>典型的な dB</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>detent</code></td>
+<td><code>note</code>, <code>vel</code>(0–1), <code>dur</code>(.5), <code>wood</code>, <code>bright</code></td>
+<td>柔らかな精密歯車のクリック音：木のノック音 + 調律された響き + 空気感</td>
+<td>−29…−18</td>
+</tr>
+<tr>
+<td><code>bell</code></td>
+<td><code>note</code>, <code>dur</code>(1.6), <code>bright</code>, <code>detune</code></td>
+<td>ガラスのベル、ステレオの微細なデチューン</td>
+<td>−36…−22</td>
+</tr>
+<tr>
+<td><code>chord</code></td>
+<td><code>notes[]</code>, <code>dur</code>, <code>bright</code></td>
+<td>複数のベルを重ねた音（ふくらみ、<code>reverse</code>の場合は逆再生のきらめき）</td>
+<td>−29…−22</td>
+</tr>
+<tr>
+<td><code>plink</code></td>
+<td><code>note</code>, <code>dur</code>(.7)</td>
+<td>アイテムやタイル用の短くガラス質なプラック音</td>
+<td>−29…−22</td>
+</tr>
+<tr>
+<td><code>pop</code></td>
+<td><code>note</code>, <code>dur</code>(.25)</td>
+<td>丸みのある泡が弾ける音（上昇グライド）</td>
+<td>−27…−19</td>
+</tr>
+<tr>
+<td><code>keytick</code></td>
+<td><code>note</code>, <code>vel</code></td>
+<td>ごく小さく柔らかなキーボードのクリック音</td>
+<td>−29…−24</td>
+</tr>
+<tr>
+<td><code>paper</code></td>
+<td><code>dur</code></td>
+<td>柔らかな紙の擦れる音（3-4回のバースト）</td>
+<td>−30…−26</td>
+</tr>
+</tbody>
+</table></div><h2>モーション</h2>
+<div class="table"><table><thead>
+<tr>
+<th>fx</th>
+<th>パラメータ</th>
+<th>サウンド</th>
+<th>db</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>whoosh</code></td>
+<td><code>dur</code>, <code>f0</code>, <code>f1</code>, <code>peak</code>(最も大きい点の位置 0–1), <code>q</code>(.8)</td>
+<td>グライドするバンドパスを通したノイズ = エアスイープ。カット前は上昇スイープ（ピーク .8–.95）、カット後は下降スイープ（ピーク .25）</td>
+<td>−36…−17</td>
+</tr>
+<tr>
+<td><code>gliss</code></td>
+<td><code>f0</code>,<code>f1</code> (Hz または音符), <code>dur</code>, <code>peak</code>, <code>vib</code></td>
+<td>トーナルグライド（シマーライザー、磁力による引き寄せ）</td>
+<td>−34…−28</td>
+</tr>
+</tbody>
+</table></div><h2>深度（低め、温かみのある音色；約90 Hz以上を維持）— <code>&quot;layer&quot;:&quot;depth&quot;</code> を使用</h2>
+<div class="table"><table><thead>
+<tr>
+<th>fx</th>
+<th>パラメータ</th>
+<th>音</th>
+<th>db</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>thump</code></td>
+<td><code>f0</code>(120), <code>f1</code>(52), <code>dur</code></td>
+<td>260 Hzでローパスされた柔らかな枕への衝撃音</td>
+<td>−25…−17</td>
+</tr>
+<tr>
+<td><code>tock</code></td>
+<td><code>note</code>(D3…D4), <code>dur</code></td>
+<td>温かみのある丸い木の胴鳴り</td>
+<td>−37…−25</td>
+</tr>
+<tr>
+<td><code>bloom</code></td>
+<td><code>note</code>, <code>dur</code>, <code>attack</code></td>
+<td>ゆっくり膨らむ低音（立ち上がりの下の息／ロゴ）</td>
+<td>−33…−26</td>
+</tr>
+<tr>
+<td><code>pulses</code></td>
+<td><code>t_start</code>,<code>t_end</code>,<code>count</code> または <code>times[]</code>, <code>pool[]</code>, <code>dur</code>, <code>pan[]</code></td>
+<td>コツコツ音の連続</td>
+<td>−37</td>
+</tr>
+</tbody>
+</table></div><h2>ジェネレーター（多数のサウンドに展開）</h2>
+<div class="table"><table><thead>
+<tr>
+<th>fx</th>
+<th>パラメーター</th>
+<th>用途</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>typed</code></td>
+<td><code>times[]</code> または <code>t_start,t_end,count</code>、<code>pool[]</code>（ノート）、<code>lock_note</code>、<code>lock_t</code>、<code>lock_bell_note</code>、<code>pan[]</code>、<code>db</code></td>
+<td>入力した単語ごとに1回：柔らかな刻み音 + 上昇する「ロック」デテント音とベル</td>
+</tr>
+<tr>
+<td><code>text_burst</code></td>
+<td><code>text</code>、<code>t_start</code>、<code>t_end</code>、<code>pool[]</code>、<code>space_note</code>、<code>pan[]</code></td>
+<td>速く入力した文。スペースでは、より低く、しっかりした刻み音が鳴る</td>
+</tr>
+<tr>
+<td><code>ratchet_decel</code></td>
+<td><code>end_t</code>、<code>note</code>、<code>dt0</code>(.085)、<code>ratio</code>(.8)、<code>min_dt</code>、<code>vel0</code>,<code>vel1</code>,<code>db0</code>,<code>db1</code></td>
+<td>遅くなりながらクリック音が鳴り、<code>end_t</code>（ロゴロック）に正確に着地する</td>
+</tr>
+<tr>
+<td><code>progress</code></td>
+<td><code>points[[t,pct]…]</code>、<code>step</code>(2.5)、<code>scale[]</code>、<code>db0</code>,<code>db1</code>、<code>pan[]</code>；または<code>voice:&quot;tock&quot;</code>、<code>base_note</code>、<code>rise</code></td>
+<td>実際のカウンター曲線に沿ってN %ごとに刻み音が鳴る：バーが速くなるにつれて、音も速くなる</td>
+</tr>
+</tbody>
+</table></div><h2>パッドベッド（トップレベルの <code>pad</code>）</h2>
+<div class="code" dir="ltr"><div class="bar"><span>json</span><button class="cp" type="button"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <rect width="14" height="14" x="8" y="8" rx="2" ry="2" />
+  <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" />
+</svg><span>コピー</span></button></div><pre><code class="hljs"><span class="hljs-attr">&quot;pad&quot;</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span><span class="hljs-attr">&quot;chords&quot;</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span><span class="hljs-attr">&quot;A&quot;</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span><span class="hljs-attr">&quot;notes&quot;</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">[</span><span class="hljs-string">&quot;D3&quot;</span><span class="hljs-punctuation">,</span><span class="hljs-string">&quot;A3&quot;</span><span class="hljs-punctuation">,</span><span class="hljs-string">&quot;E4&quot;</span><span class="hljs-punctuation">,</span><span class="hljs-string">&quot;F#4&quot;</span><span class="hljs-punctuation">]</span><span class="hljs-punctuation">,</span> <span class="hljs-attr">&quot;gate&quot;</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">[</span><span class="hljs-punctuation">[</span><span class="hljs-number">0</span><span class="hljs-punctuation">,</span><span class="hljs-number">1</span><span class="hljs-punctuation">]</span><span class="hljs-punctuation">,</span><span class="hljs-punctuation">[</span><span class="hljs-number">5.2</span><span class="hljs-punctuation">,</span><span class="hljs-number">1</span><span class="hljs-punctuation">]</span><span class="hljs-punctuation">,</span><span class="hljs-punctuation">[</span><span class="hljs-number">5.9</span><span class="hljs-punctuation">,</span><span class="hljs-number">0</span><span class="hljs-punctuation">]</span><span class="hljs-punctuation">,</span><span class="hljs-punctuation">[</span><span class="hljs-number">30</span><span class="hljs-punctuation">,</span><span class="hljs-number">1</span><span class="hljs-punctuation">]</span><span class="hljs-punctuation">]</span><span class="hljs-punctuation">}</span><span class="hljs-punctuation">}</span><span class="hljs-punctuation">,</span>
+        <span class="hljs-attr">&quot;level&quot;</span><span class="hljs-punctuation">:</span>  <span class="hljs-punctuation">[</span><span class="hljs-punctuation">[</span><span class="hljs-number">0</span><span class="hljs-punctuation">,</span><span class="hljs-number">0</span><span class="hljs-punctuation">]</span><span class="hljs-punctuation">,</span><span class="hljs-punctuation">[</span><span class="hljs-number">1.2</span><span class="hljs-punctuation">,</span><span class="hljs-number">.45</span><span class="hljs-punctuation">]</span><span class="hljs-punctuation">,</span><span class="hljs-punctuation">[</span><span class="hljs-number">5.34</span><span class="hljs-punctuation">,</span><span class="hljs-number">1.0</span><span class="hljs-punctuation">]</span><span class="hljs-punctuation">,</span><span class="hljs-punctuation">[</span><span class="hljs-number">17.5</span><span class="hljs-punctuation">,</span><span class="hljs-number">.15</span><span class="hljs-punctuation">]</span><span class="hljs-punctuation">,</span><span class="hljs-punctuation">[</span><span class="hljs-number">30</span><span class="hljs-punctuation">,</span><span class="hljs-number">0</span><span class="hljs-punctuation">]</span><span class="hljs-punctuation">]</span><span class="hljs-punctuation">}</span></code></pre></div><p><code>gate</code> = 各コードごとの0..1のエンベロープポイント（コードがクロスフェードする）；<code>level</code> = 全体的なスウェルカーブ（トランジションとロゴでピークになる）。
+Palette <code>pad_db</code> は、イベントに対するベッドの音量を設定します（デフォルト −23）。</p>
+<h1>タイミング規約</h1>
+<ul>
+<li><code>t</code> は秒単位のビデオタイムラインです。30 fps では1フレーム = 33 ms です。到着フレームにヒットを合わせます（±1フレーム）。</li>
+<li>予兆音（ライザー、逆再生コード）は0.3–0.6 s前に開始し、ヒットの時点で終了します。<code>reverse:true</code> を <code>t</code> = ヒット時刻として使用します。</li>
+<li>タイピング後のロック音／アクセント音は、意図的に最後の文字から20–40 ms遅らせる場合があります。</li>
+<li>1回のヒットに重ねるサウンドは5–40 msずつずらします（デテント → コード → きらめき）。音が一塊に濁るのを防ぐためです。</li>
+</ul>
+</div><textarea class="raw" hidden>
+# イベントカタログ (`scripts/soundkit/render.py`)
+
+すべてのイベント：`{&quot;t&quot;: seconds, &quot;fx&quot;: &quot;...&quot;, &quot;db&quot;: level, ...}`。共通のオプションフィールド：
+`pan`（−1 は左 … +1 は右、または `[from,to]` でサウンドの長さ全体にわたってパン） · `rv` ロングリバーブへのセンド（0–1） ·
+`rs` ショートルームへのセンド（0–1） · `layer` `&quot;main&quot;|&quot;depth&quot;` · `reverse:true`（サウンドは時間を逆再生し、`t` で **終了**） ·
+`skip:true` · `_c` コメント · 音名は科学的音高表記（`D5`、`F#4`、`Bb3`）または生の Hz。
+パレット `transpose` はすべての音名（および `gliss` 内の Hz）をまとめて移動します。
+
+## 音高／触覚（メインレイヤー）
+| fx | パラメーター | 音 | 典型的な dB |
+|----|-----------|-------|-----------|
+| `detent` | `note`, `vel`(0–1), `dur`(.5), `wood`, `bright` | 柔らかな精密歯車のクリック音：木のノック音 + 調律された響き + 空気感 | −29…−18 |
+| `bell` | `note`, `dur`(1.6), `bright`, `detune` | ガラスのベル、ステレオの微細なデチューン | −36…−22 |
+| `chord` | `notes[]`, `dur`, `bright` | 複数のベルを重ねた音（ふくらみ、`reverse`の場合は逆再生のきらめき） | −29…−22 |
+| `plink` | `note`, `dur`(.7) | アイテムやタイル用の短くガラス質なプラック音 | −29…−22 |
+| `pop` | `note`, `dur`(.25) | 丸みのある泡が弾ける音（上昇グライド） | −27…−19 |
+| `keytick` | `note`, `vel` | ごく小さく柔らかなキーボードのクリック音 | −29…−24 |
+| `paper` | `dur` | 柔らかな紙の擦れる音（3-4回のバースト） | −30…−26 |
+
+## モーション
+| fx | パラメータ | サウンド | db |
+|----|-----------|-------|----|
+| `whoosh` | `dur`, `f0`, `f1`, `peak`(最も大きい点の位置 0–1), `q`(.8) | グライドするバンドパスを通したノイズ = エアスイープ。カット前は上昇スイープ（ピーク .8–.95）、カット後は下降スイープ（ピーク .25） | −36…−17 |
+| `gliss` | `f0`,`f1` (Hz または音符), `dur`, `peak`, `vib` | トーナルグライド（シマーライザー、磁力による引き寄せ） | −34…−28 |
+
+## 深度（低め、温かみのある音色；約90 Hz以上を維持）— `&quot;layer&quot;:&quot;depth&quot;` を使用
+| fx | パラメータ | 音 | db |
+|----|-----------|-------|----|
+| `thump` | `f0`(120), `f1`(52), `dur` | 260 Hzでローパスされた柔らかな枕への衝撃音 | −25…−17 |
+| `tock` | `note`(D3…D4), `dur` | 温かみのある丸い木の胴鳴り | −37…−25 |
+| `bloom` | `note`, `dur`, `attack` | ゆっくり膨らむ低音（立ち上がりの下の息／ロゴ） | −33…−26 |
+| `pulses` | `t_start`,`t_end`,`count` または `times[]`, `pool[]`, `dur`, `pan[]` | コツコツ音の連続 | −37 |
+
+## ジェネレーター（多数のサウンドに展開）
+| fx | パラメーター | 用途 |
+|----|-----------|-----|
+| `typed` | `times[]` または `t_start,t_end,count`、`pool[]`（ノート）、`lock_note`、`lock_t`、`lock_bell_note`、`pan[]`、`db` | 入力した単語ごとに1回：柔らかな刻み音 + 上昇する「ロック」デテント音とベル |
+| `text_burst` | `text`、`t_start`、`t_end`、`pool[]`、`space_note`、`pan[]` | 速く入力した文。スペースでは、より低く、しっかりした刻み音が鳴る |
+| `ratchet_decel` | `end_t`、`note`、`dt0`(.085)、`ratio`(.8)、`min_dt`、`vel0`,`vel1`,`db0`,`db1` | 遅くなりながらクリック音が鳴り、`end_t`（ロゴロック）に正確に着地する |
+| `progress` | `points[[t,pct]…]`、`step`(2.5)、`scale[]`、`db0`,`db1`、`pan[]`；または`voice:&quot;tock&quot;`、`base_note`、`rise` | 実際のカウンター曲線に沿ってN %ごとに刻み音が鳴る：バーが速くなるにつれて、音も速くなる |
+
+## パッドベッド（トップレベルの `pad`）
+```json
+&quot;pad&quot;: {&quot;chords&quot;: {&quot;A&quot;: {&quot;notes&quot;: [&quot;D3&quot;,&quot;A3&quot;,&quot;E4&quot;,&quot;F#4&quot;], &quot;gate&quot;: [[0,1],[5.2,1],[5.9,0],[30,1]]}},
+        &quot;level&quot;:  [[0,0],[1.2,.45],[5.34,1.0],[17.5,.15],[30,0]]}
+```
+`gate` = 各コードごとの0..1のエンベロープポイント（コードがクロスフェードする）；`level` = 全体的なスウェルカーブ（トランジションとロゴでピークになる）。
+Palette `pad_db` は、イベントに対するベッドの音量を設定します（デフォルト −23）。
+
+# タイミング規約
+- `t` は秒単位のビデオタイムラインです。30 fps では1フレーム = 33 ms です。到着フレームにヒットを合わせます（±1フレーム）。
+- 予兆音（ライザー、逆再生コード）は0.3–0.6 s前に開始し、ヒットの時点で終了します。`reverse:true` を `t` = ヒット時刻として使用します。
+- タイピング後のロック音／アクセント音は、意図的に最後の文字から20–40 ms遅らせる場合があります。
+- 1回のヒットに重ねるサウンドは5–40 msずつずらします（デテント → コード → きらめき）。音が一塊に濁るのを防ぐためです。
+</textarea></article></div></main>
+<footer>Resolui, MIT License</footer>
+
+</body></html>

@@ -1,0 +1,484 @@
+<!doctype html><html lang="ru" dir="ltr" data-theme="dark"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Рецепты айдентики | Resolui</title><meta name="description" content="ИИ-навык для мягкого звука точно в кадр. Всё синтезируется с нуля.">
+<link rel="canonical" href="https://www.resolui.of.to/ru/docs/identity/">
+<meta property="og:type" content="website"><meta property="og:url" content="https://www.resolui.of.to/ru/docs/identity/"><meta property="og:title" content="Resolui | Озвучьте немое видео"><meta property="og:description" content="ИИ-навык для мягкого звука точно в кадр. Всё синтезируется с нуля."><meta property="og:image" content="https://raw.githubusercontent.com/Aymendjmax/resolui-social-cover/main/cover.png"><meta property="og:image:width" content="1280"><meta property="og:image:height" content="640"><meta name="twitter:card" content="summary_large_image">
+<script>try{var t=localStorage.getItem('t');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+<link rel="icon" href="../../../assets/icon.svg"><link rel="preload" href="../../../assets/fonts/sora-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../../assets/app.css"><script src="../../../assets/app.js" defer></script></head>
+<body>
+<div class="bg" aria-hidden="true"><i></i><i></i><i></i></div>
+<header class="glass"><a class="brand" href="../../../ru/"><img class="logo-d" src="../../../assets/logo-dark.svg" alt="Resolui" width="112" height="32"><img class="logo-l" src="../../../assets/logo-light.svg" alt="Resolui" width="112" height="32"></a>
+<a class="tool" href="../../../ru/docs/overview/" aria-label="Документы"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 7v14" />
+  <path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z" />
+</svg><span class="wide">Документы</span></a>
+<a class="tool" href="https://github.com/Aymendjmax/Resol-ui-motion-sound-skill" target="_blank" rel="noopener" aria-label="GitHub"><svg class="i" aria-hidden="true" fill="currentColor" fill-rule="evenodd" style="flex:none;line-height:1" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><title>Github</title><path d="M12 0c6.63 0 12 5.276 12 11.79-.001 5.067-3.29 9.567-8.175 11.187-.6.118-.825-.25-.825-.56 0-.398.015-1.665.015-3.242 0-1.105-.375-1.813-.81-2.181 2.67-.295 5.475-1.297 5.475-5.822 0-1.297-.465-2.344-1.23-3.169.12-.295.54-1.503-.12-3.125 0 0-1.005-.324-3.3 1.209a11.32 11.32 0 00-3-.398c-1.02 0-2.04.133-3 .398-2.295-1.518-3.3-1.209-3.3-1.209-.66 1.622-.24 2.83-.12 3.125-.765.825-1.23 1.887-1.23 3.169 0 4.51 2.79 5.527 5.46 5.822-.345.294-.66.81-.765 1.577-.69.31-2.415.81-3.495-.973-.225-.354-.9-1.223-1.845-1.209-1.005.015-.405.56.015.781.51.28 1.095 1.327 1.23 1.666.24.663 1.02 1.93 4.035 1.385 0 .988.015 1.916.015 2.196 0 .31-.225.664-.825.56C3.303 21.374-.003 16.867 0 11.791 0 5.276 5.37 0 12 0z"></path></svg><svg class="i star" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z" />
+</svg><span id="stars"></span></a>
+<details class="langs"><summary class="tool" aria-label="Language"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m5 8 6 6" />
+  <path d="m4 14 6-6 2-3" />
+  <path d="M2 5h12" />
+  <path d="M7 2h1" />
+  <path d="m22 22-5-10-5 10" />
+  <path d="M14 18h6" />
+</svg><span>RU</span></summary><div class="menu"><a href="../../../en/docs/identity/" data-lang="en" lang="en">English</a><a href="../../../docs/identity/" data-lang="ar" lang="ar">العربية</a><a href="../../../es/docs/identity/" data-lang="es" lang="es">Español</a><a href="../../../fr/docs/identity/" data-lang="fr" lang="fr">Français</a><a href="../../../de/docs/identity/" data-lang="de" lang="de">Deutsch</a><a href="../../../pt-BR/docs/identity/" data-lang="pt-BR" lang="pt-BR">Português (BR)</a><a href="../../../ru/docs/identity/" data-lang="ru" lang="ru" class="on">Русский</a><a href="../../../zh-CN/docs/identity/" data-lang="zh-CN" lang="zh-CN">简体中文</a><a href="../../../ja/docs/identity/" data-lang="ja" lang="ja">日本語</a><a href="../../../ko/docs/identity/" data-lang="ko" lang="ko">한국어</a><a href="../../../tr/docs/identity/" data-lang="tr" lang="tr">Türkçe</a><a href="../../../hi/docs/identity/" data-lang="hi" lang="hi">हिन्दी</a><a href="../../../id/docs/identity/" data-lang="id" lang="id">Bahasa Indonesia</a></div></details>
+<button class="tool" id="theme" type="button" aria-label="Theme"><span class="sun"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <circle cx="12" cy="12" r="4" />
+  <path d="M12 2v2" />
+  <path d="M12 20v2" />
+  <path d="m4.93 4.93 1.41 1.41" />
+  <path d="m17.66 17.66 1.41 1.41" />
+  <path d="M2 12h2" />
+  <path d="M20 12h2" />
+  <path d="m6.34 17.66-1.41 1.41" />
+  <path d="m19.07 4.93-1.41 1.41" />
+</svg></span><span class="moon"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
+</svg></span></button></header>
+<main data-copied="Скопировано"><div class="docs"><details class="side glass" open><summary><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M3 12h.01" />
+  <path d="M3 18h.01" />
+  <path d="M3 6h.01" />
+  <path d="M8 12h13" />
+  <path d="M8 18h13" />
+  <path d="M8 6h13" />
+</svg>Рецепты айдентики</summary><nav><div class="group"><h4>Начало</h4><a href="../../../ru/docs/overview/">Обзор</a><a href="../../../ru/docs/start/">Быстрый старт</a></div><div class="group"><h4>Навык</h4><a href="../../../ru/docs/skill/">Руководство по работе для ИИ</a><a href="../../../ru/docs/events/">Каталог событий</a><a href="../../../ru/docs/identity/" aria-current="page">Рецепты айдентики</a><a href="../../../ru/docs/interview/">Банк вопросов для интервью</a><a href="../../../ru/docs/craft/">Мастерство</a><a href="../../../ru/docs/sources/">Источники</a></div><div class="group"><h4>Руководства</h4><a href="../../../ru/docs/guide/">Теория саунд-дизайна (на арабском)</a><a href="../../../ru/docs/story/">Как сделан пример</a><a href="../../../ru/docs/soundmap/">Звуковая карта Clyro</a></div><div class="group"><h4>Проект</h4><a href="../../../ru/docs/arch/">Архитектура</a><a href="../../../ru/docs/brand/">Руководство по бренду</a><a href="../../../ru/docs/contrib/">Участие</a><a href="../../../ru/docs/changes/">Изменения</a></div></nav></details>
+<article class="glass"><button class="copymd" type="button"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <rect width="14" height="14" x="8" y="8" rx="2" ry="2" />
+  <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" />
+</svg><span>Копировать как Markdown</span></button><div class="md" lang="ru" dir="ltr"><h1>Рецепты идентичности — от бренда к звучанию</h1>
+<p>Используйте это после того, как <em>посмотрели</em> видео. Выберите наиболее подходящую строку, начните с её палитры, а затем адаптируйте её с учётом деталей,
+которые указал пользователь (метафора, плотность, глубина). Каждая строка — отправная точка, а не правило.</p>
+<h2>1. Краткая матрица</h2>
+<div class="table"><table><thead>
+<tr>
+<th>Идентичность (что вы видите / что это)</th>
+<th>Палитра</th>
+<th>Тональность (транспонирование от D)</th>
+<th>Плотность</th>
+<th>Аккорды подложки</th>
+<th>Фирменный момент</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Дружелюбный ИИ/SaaS, кремовый/синий, округлый шрифт (референс Clyro)</td>
+<td><code>soft_gear</code></td>
+<td>D (0)</td>
+<td>плавная</td>
+<td>Dadd9 → Bm7 → Gadd9 → Dadd9</td>
+<td>набираемые слова поднимаются; логотип = храповый замок</td>
+</tr>
+<tr>
+<td>Финтех / банковские услуги / доверие</td>
+<td><code>glass_minimal</code></td>
+<td>F (+3)</td>
+<td>спокойная</td>
+<td>Fadd9 → Dm7</td>
+<td>успешная транзакция = два восходящих колокольных звона</td>
+</tr>
+<tr>
+<td>Продуктивность / заметки / календарь</td>
+<td><code>glass_minimal</code></td>
+<td>E (+2)</td>
+<td>спокойная-плавная</td>
+<td>Eadd9 → C#m7</td>
+<td>флажок = одиночный мягкий фиксатор+искрящийся звук</td>
+</tr>
+<tr>
+<td>Здоровье / благополучие / медитация</td>
+<td><code>glass_minimal</code> + <code>master.lp 11000</code></td>
+<td>C (−2)</td>
+<td>спокойная</td>
+<td>Cadd9 → Am7</td>
+<td>длинные подложки, почти без щелчков</td>
+</tr>
+<tr>
+<td>Потребительское приложение / соцсети / дети</td>
+<td><code>playful_pop</code></td>
+<td>G (+5)</td>
+<td>насыщенная</td>
+<td>Gadd9 → Em7</td>
+<td>всплески с восходящим глиссандо, серии звонких нот</td>
+</tr>
+<tr>
+<td>Игры / творческие инструменты / музыкальные приложения</td>
+<td><code>playful_pop</code> + <code>wood 1.0</code></td>
+<td>A (+7)</td>
+<td>насыщенная</td>
+<td>Aadd9 → F#m7</td>
+<td>расцвет звучания при появлении</td>
+</tr>
+<tr>
+<td>Электронная коммерция / маркетплейс</td>
+<td><code>soft_gear</code> (+2 plinks)</td>
+<td>D / E</td>
+<td>плавная</td>
+<td>Dadd9</td>
+<td>«добавить в корзину» = фиксатор+аккорд; товары = серии звонких нот</td>
+</tr>
+<tr>
+<td>Инструменты разработчика / CLI / API / инфраструктура</td>
+<td><code>mechanical_tech</code></td>
+<td>D (0)</td>
+<td>плавная, точная</td>
+<td>Dsus2</td>
+<td>набор текста = text_burst, развёртывание = храповый щелчок прогресса</td>
+</tr>
+<tr>
+<td>ИИ-агент / автоматизация / футуристический стиль</td>
+<td><code>mechanical_tech</code> + gliss risers</td>
+<td>D (0)</td>
+<td>плавная</td>
+<td>Dadd9</td>
+<td>мерцающий подъём <code>gliss</code> перед каждым появлением</td>
+</tr>
+<tr>
+<td>Люкс / автомобили / кинематографический SaaS</td>
+<td><code>premium_dark</code></td>
+<td>A (−5)</td>
+<td>спокойная</td>
+<td>Am(add9) → Fmaj7</td>
+<td>один мощный медленный расцвет на сцену</td>
+</tr>
+<tr>
+<td>Недвижимость / путешествия / стиль жизни</td>
+<td><code>glass_minimal</code></td>
+<td>F (+3)</td>
+<td>спокойная</td>
+<td>Fmaj7</td>
+<td>свистящий переход + мягкий аккорд при каждой смене сцены</td>
+</tr>
+<tr>
+<td>Мероприятие / конференционный экран</td>
+<td>любой, <code>lufs −18</code></td>
+<td>в тональности бренда</td>
+<td>спокойная</td>
+<td>в тональности бренда</td>
+<td>избегайте гула ниже 90 Hz; реверберация помещения может удвоить звук</td>
+</tr>
+<tr>
+<td>Новости / редакционные материалы / визуализация данных</td>
+<td><code>mechanical_tech</code> (сухой звук)</td>
+<td>D</td>
+<td>спокойная</td>
+<td>без подложки или очень тихая подложка</td>
+<td>счётчики = <code>progress</code>, диаграммы = звонкая нота на такт</td>
+</tr>
+</tbody>
+</table></div><h2>2. Как прочитать идентификатор и преобразовать его в параметры</h2>
+<div class="table"><table><thead>
+<tr>
+<th>Визуальное свидетельство</th>
+<th>Значение</th>
+<th>Параметр</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Скруглённый геометрический шрифт, пастельные / кремовые фоны</td>
+<td>дружелюбный, мягкий</td>
+<td><code>bright 0.9–1.0</code>, <code>wood 0.5–0.7</code>, слегка длинный хвост</td>
+</tr>
+<tr>
+<td>Насыщенный электрический синий / фиолетовый</td>
+<td>современный, энергичный</td>
+<td>оставить мажорную пентатонику, искры допустимы</td>
+</tr>
+<tr>
+<td>Чёрный / золотой, засечки, медленные затухания</td>
+<td>роскошный</td>
+<td>транспонировать на −3…−6, <code>bright 0.5–0.7</code>, <code>long_rt 3</code>, меньше событий</td>
+</tr>
+<tr>
+<td>Моноширинный шрифт, интерфейс терминала</td>
+<td>для разработчиков</td>
+<td><code>mechanical_tech</code>, <code>text_burst</code> для набора текста</td>
+</tr>
+<tr>
+<td>Пружинистый перелёт, наклейки, эмодзи</td>
+<td>игривый</td>
+<td><code>playful_pop</code>, серии звуков plink, более короткий хвост</td>
+</tr>
+<tr>
+<td>Сильное размытие / малая глубина резкости</td>
+<td>воздушный</td>
+<td>больше <code>whoosh</code> (мягкий), усилить реверберацию</td>
+</tr>
+<tr>
+<td>Резкие склейки / глитч</td>
+<td>хлёсткий</td>
+<td>thump+detent, <code>long_wet</code> ↓, немного обратного звучания</td>
+</tr>
+<tr>
+<td>Маскот / персонаж</td>
+<td>индивидуальность</td>
+<td>придать ему <em>голос</em>: уникальный мотив из 2 нот (pop + колокольчик на квинту выше), повторяющийся при каждом появлении</td>
+</tr>
+<tr>
+<td>Длинные счётчики / панели мониторинга</td>
+<td>данные</td>
+<td><code>progress</code>; один звук при достижении каждого KPI</td>
+</tr>
+</tbody>
+</table></div><h2>3. Создание пользовательской палитры</h2>
+<p>Скопируйте <code>palettes/soft_gear.json</code> и измените:</p>
+<div class="table"><table><thead>
+<tr>
+<th>Поле</th>
+<th>Эффект</th>
+<th>Диапазон / рекомендация</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>transpose</code></td>
+<td>полутоны, смещает весь тональный мир</td>
+<td>−7…+7 (D — опорная тональность)</td>
+</tr>
+<tr>
+<td><code>main_gain_db</code> / <code>depth_gain_db</code></td>
+<td>баланс верхнего и нижнего слоя</td>
+<td>−6…+3</td>
+</tr>
+<tr>
+<td><code>depth_enabled</code></td>
+<td>отключить нижний слой</td>
+<td>false = только воздушный звук</td>
+</tr>
+<tr>
+<td><code>reverb.long_rt</code> / <code>long_wet</code></td>
+<td>длина хвоста и его уровень</td>
+<td>rt 0.6–3.2 s, wet 0.5–1.2 (при ≥1.3 звук становится мутным)</td>
+</tr>
+<tr>
+<td><code>reverb.short_rt</code> / <code>short_wet</code></td>
+<td>пространство вокруг щелчков</td>
+<td>0.15–0.35 / 0.5–0.9</td>
+</tr>
+<tr>
+<td><code>pad_db</code>, <code>pad_lowpass</code></td>
+<td>громкость / темнота подложки</td>
+<td>−30…−20, 900–2200 Hz</td>
+</tr>
+<tr>
+<td><code>voice.wood</code></td>
+<td>щелчок фиксации</td>
+<td>0.2 (стеклянный) … 1.0 (тактильный)</td>
+</tr>
+<tr>
+<td><code>voice.bright</code></td>
+<td>высокочастотная составляющая колокольчиков/щелчков</td>
+<td>0.6 (тёмный) … 1.4 (блестящий)</td>
+</tr>
+<tr>
+<td><code>voice.bell_detune</code></td>
+<td>стереоширина колокольчиков</td>
+<td>0.0015…0.004</td>
+</tr>
+<tr>
+<td><code>master.hp / lp</code></td>
+<td>фильтрация</td>
+<td>hp 50–60, lp 9.5–16 kHz</td>
+</tr>
+<tr>
+<td><code>master.lufs</code></td>
+<td>целевая громкость</td>
+<td>−18 (кино) … −14 (соцсети)</td>
+</tr>
+</tbody>
+</table></div><p>Передайте с помощью <code>--palette path/to/my.json</code>. Для пропущенных полей используются значения <code>soft_gear</code> по умолчанию.</p>
+<h2>4. Лады (замените набор высот, изменив названия нот в таблице, или просто используйте <code>transpose</code>)</h2>
+<div class="table"><table><thead>
+<tr>
+<th>Настроение</th>
+<th>Звукоряд (от тоники)</th>
+<th>Аккорды пэда</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>тёплое, дружелюбное, оптимистичное (по умолчанию)</td>
+<td>D E F</td>
+<td></td>
+</tr>
+</tbody>
+</table></div><h2>A B (мажорная пентатоника) | Dadd9, Gadd9, Bm7 |</h2>
+<p>| воздушное, мечтательное | D E F</p>
+<h2>G</h2>
+<p>| спокойное, слегка меланхоличное | D E F A (похожий на минорную пентатонику) → B minor pentatonic B D E F
+| напряжённое, лаконичное (кинематографичное) | A C D E G (минорная пентатоника) | Am(add9), Fmaj7 |
+Никогда не смешивайте две тональности в одном видео. Контрастные секции («старый подход») меняют <em>аккорд пэда и регистр</em>, а не тональность.</p>
+<p><strong>A. «Демо финтех-приложения: надёжное, ненавязчивое, в стиле Apple».</strong> Палитра <code>glass_minimal</code> (F). События: мягкий аккорд при отображении баланса,
+один фиксаторный щелчок+искристый звук при каждом подтверждении, 2 восходящих колокольных звука при сообщении «платёж выполнен», без тиканья, <code>depth_gain_db −4</code>. ~-16.5 LUFS.</p>
+<p><strong>B. «Ролик-трейлер игрового лаунчера: весёлый, энергичный, для Instagram».</strong> <code>playful_pop</code> (+5), <code>master.lufs −14</code>, пробежки звуков plink при
+перевороте каждой карточки, ratchet_decel при фиксации заголовка, <code>main_gain_db +1</code>, 9:16 → акцентный звук на 0.3 s.</p>
+<p><strong>C. «Конфигуратор премиального электромобиля: глубокий, кинематографичный».</strong> <code>premium_dark</code>, всего 6–8 событий, 3 s нарастания звука при каждой смене цвета,
+<code>depth_gain_db +2</code>, <code>long_rt 3.0</code>, без искристых звуков выше A5.</p>
+<p><strong>D. «Запуск CLI для разработчиков: точный, с интенсивным набором текста».</strong> <code>mechanical_tech</code>, <code>text_burst</code> для каждой строки команды, <code>progress</code>
+при установке, один заключительный звук фиксации+аккорд при появлении логотипа, почти без реверберации.</p>
+<p>Звуки-дзиньканья в стиле уведомлений при каждом движении · 3+ разные клавиши · реверберация громче сухого звука · высокие частоты выше 4 кГц громче
+доли −18 дБ · всё ниже 80 Гц · один и тот же сэмпл/тембр для разных действий · удар на каждом кадре размытия ·
+подбор звука по <em>значению текста</em>, а не по <em>движению</em> · выпуск без измерений.</p>
+</div><textarea class="raw" hidden>
+# Рецепты идентичности — от бренда к звучанию
+
+Используйте это после того, как *посмотрели* видео. Выберите наиболее подходящую строку, начните с её палитры, а затем адаптируйте её с учётом деталей,
+которые указал пользователь (метафора, плотность, глубина). Каждая строка — отправная точка, а не правило.
+
+## 1. Краткая матрица
+| Идентичность (что вы видите / что это) | Палитра | Тональность (транспонирование от D) | Плотность | Аккорды подложки | Фирменный момент |
+|---|---|---|---|---|---|
+| Дружелюбный ИИ/SaaS, кремовый/синий, округлый шрифт (референс Clyro) | `soft_gear` | D (0) | плавная | Dadd9 → Bm7 → Gadd9 → Dadd9 | набираемые слова поднимаются; логотип = храповый замок |
+| Финтех / банковские услуги / доверие | `glass_minimal` | F (+3) | спокойная | Fadd9 → Dm7 | успешная транзакция = два восходящих колокольных звона |
+| Продуктивность / заметки / календарь | `glass_minimal` | E (+2) | спокойная-плавная | Eadd9 → C#m7 | флажок = одиночный мягкий фиксатор+искрящийся звук |
+| Здоровье / благополучие / медитация | `glass_minimal` + `master.lp 11000` | C (−2) | спокойная | Cadd9 → Am7 | длинные подложки, почти без щелчков |
+| Потребительское приложение / соцсети / дети | `playful_pop` | G (+5) | насыщенная | Gadd9 → Em7 | всплески с восходящим глиссандо, серии звонких нот |
+| Игры / творческие инструменты / музыкальные приложения | `playful_pop` + `wood 1.0` | A (+7) | насыщенная | Aadd9 → F#m7 | расцвет звучания при появлении |
+| Электронная коммерция / маркетплейс | `soft_gear` (+2 plinks) | D / E | плавная | Dadd9 | «добавить в корзину» = фиксатор+аккорд; товары = серии звонких нот |
+| Инструменты разработчика / CLI / API / инфраструктура | `mechanical_tech` | D (0) | плавная, точная | Dsus2 | набор текста = text_burst, развёртывание = храповый щелчок прогресса |
+| ИИ-агент / автоматизация / футуристический стиль | `mechanical_tech` + gliss risers | D (0) | плавная | Dadd9 | мерцающий подъём `gliss` перед каждым появлением |
+| Люкс / автомобили / кинематографический SaaS | `premium_dark` | A (−5) | спокойная | Am(add9) → Fmaj7 | один мощный медленный расцвет на сцену |
+| Недвижимость / путешествия / стиль жизни | `glass_minimal` | F (+3) | спокойная | Fmaj7 | свистящий переход + мягкий аккорд при каждой смене сцены |
+| Мероприятие / конференционный экран | любой, `lufs −18` | в тональности бренда | спокойная | в тональности бренда | избегайте гула ниже 90 Hz; реверберация помещения может удвоить звук |
+| Новости / редакционные материалы / визуализация данных | `mechanical_tech` (сухой звук) | D | спокойная | без подложки или очень тихая подложка | счётчики = `progress`, диаграммы = звонкая нота на такт |
+
+## 2. Как прочитать идентификатор и преобразовать его в параметры
+| Визуальное свидетельство | Значение | Параметр |
+|---|---|---|
+| Скруглённый геометрический шрифт, пастельные / кремовые фоны | дружелюбный, мягкий | `bright 0.9–1.0`, `wood 0.5–0.7`, слегка длинный хвост |
+| Насыщенный электрический синий / фиолетовый | современный, энергичный | оставить мажорную пентатонику, искры допустимы |
+| Чёрный / золотой, засечки, медленные затухания | роскошный | транспонировать на −3…−6, `bright 0.5–0.7`, `long_rt 3`, меньше событий |
+| Моноширинный шрифт, интерфейс терминала | для разработчиков | `mechanical_tech`, `text_burst` для набора текста |
+| Пружинистый перелёт, наклейки, эмодзи | игривый | `playful_pop`, серии звуков plink, более короткий хвост |
+| Сильное размытие / малая глубина резкости | воздушный | больше `whoosh` (мягкий), усилить реверберацию |
+| Резкие склейки / глитч | хлёсткий | thump+detent, `long_wet` ↓, немного обратного звучания |
+| Маскот / персонаж | индивидуальность | придать ему *голос*: уникальный мотив из 2 нот (pop + колокольчик на квинту выше), повторяющийся при каждом появлении |
+| Длинные счётчики / панели мониторинга | данные | `progress`; один звук при достижении каждого KPI |
+
+## 3. Создание пользовательской палитры
+Скопируйте `palettes/soft_gear.json` и измените:
+| Поле | Эффект | Диапазон / рекомендация |
+|---|---|---|
+| `transpose` | полутоны, смещает весь тональный мир | −7…+7 (D — опорная тональность) |
+| `main_gain_db` / `depth_gain_db` | баланс верхнего и нижнего слоя | −6…+3 |
+| `depth_enabled` | отключить нижний слой | false = только воздушный звук |
+| `reverb.long_rt` / `long_wet` | длина хвоста и его уровень | rt 0.6–3.2 s, wet 0.5–1.2 (при ≥1.3 звук становится мутным) |
+| `reverb.short_rt` / `short_wet` | пространство вокруг щелчков | 0.15–0.35 / 0.5–0.9 |
+| `pad_db`, `pad_lowpass` | громкость / темнота подложки | −30…−20, 900–2200 Hz |
+| `voice.wood` | щелчок фиксации | 0.2 (стеклянный) … 1.0 (тактильный) |
+| `voice.bright` | высокочастотная составляющая колокольчиков/щелчков | 0.6 (тёмный) … 1.4 (блестящий) |
+| `voice.bell_detune` | стереоширина колокольчиков | 0.0015…0.004 |
+| `master.hp / lp` | фильтрация | hp 50–60, lp 9.5–16 kHz |
+| `master.lufs` | целевая громкость | −18 (кино) … −14 (соцсети) |
+
+Передайте с помощью `--palette path/to/my.json`. Для пропущенных полей используются значения `soft_gear` по умолчанию.
+
+## 4. Лады (замените набор высот, изменив названия нот в таблице, или просто используйте `transpose`)
+| Настроение | Звукоряд (от тоники) | Аккорды пэда |
+|---|---|---|
+| тёплое, дружелюбное, оптимистичное (по умолчанию) | D E F
+## A B (мажорная пентатоника) | Dadd9, Gadd9, Bm7 |
+| воздушное, мечтательное | D E F
+## G
+| спокойное, слегка меланхоличное | D E F A (похожий на минорную пентатонику) → B minor pentatonic B D E F
+| напряжённое, лаконичное (кинематографичное) | A C D E G (минорная пентатоника) | Am(add9), Fmaj7 |
+Никогда не смешивайте две тональности в одном видео. Контрастные секции («старый подход») меняют *аккорд пэда и регистр*, а не тональность.
+
+**A. «Демо финтех-приложения: надёжное, ненавязчивое, в стиле Apple».** Палитра `glass_minimal` (F). События: мягкий аккорд при отображении баланса,
+один фиксаторный щелчок+искристый звук при каждом подтверждении, 2 восходящих колокольных звука при сообщении «платёж выполнен», без тиканья, `depth_gain_db −4`. ~-16.5 LUFS.
+
+**B. «Ролик-трейлер игрового лаунчера: весёлый, энергичный, для Instagram».** `playful_pop` (+5), `master.lufs −14`, пробежки звуков plink при
+перевороте каждой карточки, ratchet_decel при фиксации заголовка, `main_gain_db +1`, 9:16 → акцентный звук на 0.3 s.
+
+**C. «Конфигуратор премиального электромобиля: глубокий, кинематографичный».** `premium_dark`, всего 6–8 событий, 3 s нарастания звука при каждой смене цвета,
+`depth_gain_db +2`, `long_rt 3.0`, без искристых звуков выше A5.
+
+**D. «Запуск CLI для разработчиков: точный, с интенсивным набором текста».** `mechanical_tech`, `text_burst` для каждой строки команды, `progress`
+при установке, один заключительный звук фиксации+аккорд при появлении логотипа, почти без реверберации.
+
+Звуки-дзиньканья в стиле уведомлений при каждом движении · 3+ разные клавиши · реверберация громче сухого звука · высокие частоты выше 4 кГц громче
+доли −18 дБ · всё ниже 80 Гц · один и тот же сэмпл/тембр для разных действий · удар на каждом кадре размытия ·
+подбор звука по *значению текста*, а не по *движению* · выпуск без измерений.
+</textarea></article></div></main>
+<footer>Resolui, MIT License</footer>
+
+</body></html>

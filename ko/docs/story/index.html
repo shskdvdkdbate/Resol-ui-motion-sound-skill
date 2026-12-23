@@ -1,0 +1,355 @@
+<!doctype html><html lang="ko" dir="ltr" data-theme="dark"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>예제는 이렇게 만들어졌습니다 | Resolui</title><meta name="description" content="프레임에 맞춘 부드러운 사운드를 합성하는 AI 스킬.">
+<link rel="canonical" href="https://www.resolui.of.to/ko/docs/story/">
+<meta property="og:type" content="website"><meta property="og:url" content="https://www.resolui.of.to/ko/docs/story/"><meta property="og:title" content="Resolui | 무음 영상에 소리를"><meta property="og:description" content="프레임에 맞춘 부드러운 사운드를 합성하는 AI 스킬."><meta property="og:image" content="https://raw.githubusercontent.com/Aymendjmax/resolui-social-cover/main/cover.png"><meta property="og:image:width" content="1280"><meta property="og:image:height" content="640"><meta name="twitter:card" content="summary_large_image">
+<script>try{var t=localStorage.getItem('t');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+<link rel="icon" href="../../../assets/icon.svg"><link rel="preload" href="../../../assets/fonts/sora-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../../assets/app.css"><script src="../../../assets/app.js" defer></script></head>
+<body>
+<div class="bg" aria-hidden="true"><i></i><i></i><i></i></div>
+<header class="glass"><a class="brand" href="../../../ko/"><img class="logo-d" src="../../../assets/logo-dark.svg" alt="Resolui" width="112" height="32"><img class="logo-l" src="../../../assets/logo-light.svg" alt="Resolui" width="112" height="32"></a>
+<a class="tool" href="../../../ko/docs/overview/" aria-label="문서"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 7v14" />
+  <path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z" />
+</svg><span class="wide">문서</span></a>
+<a class="tool" href="https://github.com/Aymendjmax/Resol-ui-motion-sound-skill" target="_blank" rel="noopener" aria-label="GitHub"><svg class="i" aria-hidden="true" fill="currentColor" fill-rule="evenodd" style="flex:none;line-height:1" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><title>Github</title><path d="M12 0c6.63 0 12 5.276 12 11.79-.001 5.067-3.29 9.567-8.175 11.187-.6.118-.825-.25-.825-.56 0-.398.015-1.665.015-3.242 0-1.105-.375-1.813-.81-2.181 2.67-.295 5.475-1.297 5.475-5.822 0-1.297-.465-2.344-1.23-3.169.12-.295.54-1.503-.12-3.125 0 0-1.005-.324-3.3 1.209a11.32 11.32 0 00-3-.398c-1.02 0-2.04.133-3 .398-2.295-1.518-3.3-1.209-3.3-1.209-.66 1.622-.24 2.83-.12 3.125-.765.825-1.23 1.887-1.23 3.169 0 4.51 2.79 5.527 5.46 5.822-.345.294-.66.81-.765 1.577-.69.31-2.415.81-3.495-.973-.225-.354-.9-1.223-1.845-1.209-1.005.015-.405.56.015.781.51.28 1.095 1.327 1.23 1.666.24.663 1.02 1.93 4.035 1.385 0 .988.015 1.916.015 2.196 0 .31-.225.664-.825.56C3.303 21.374-.003 16.867 0 11.791 0 5.276 5.37 0 12 0z"></path></svg><svg class="i star" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z" />
+</svg><span id="stars"></span></a>
+<details class="langs"><summary class="tool" aria-label="Language"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m5 8 6 6" />
+  <path d="m4 14 6-6 2-3" />
+  <path d="M2 5h12" />
+  <path d="M7 2h1" />
+  <path d="m22 22-5-10-5 10" />
+  <path d="M14 18h6" />
+</svg><span>KO</span></summary><div class="menu"><a href="../../../en/docs/story/" data-lang="en" lang="en">English</a><a href="../../../docs/story/" data-lang="ar" lang="ar">العربية</a><a href="../../../es/docs/story/" data-lang="es" lang="es">Español</a><a href="../../../fr/docs/story/" data-lang="fr" lang="fr">Français</a><a href="../../../de/docs/story/" data-lang="de" lang="de">Deutsch</a><a href="../../../pt-BR/docs/story/" data-lang="pt-BR" lang="pt-BR">Português (BR)</a><a href="../../../ru/docs/story/" data-lang="ru" lang="ru">Русский</a><a href="../../../zh-CN/docs/story/" data-lang="zh-CN" lang="zh-CN">简体中文</a><a href="../../../ja/docs/story/" data-lang="ja" lang="ja">日本語</a><a href="../../../ko/docs/story/" data-lang="ko" lang="ko" class="on">한국어</a><a href="../../../tr/docs/story/" data-lang="tr" lang="tr">Türkçe</a><a href="../../../hi/docs/story/" data-lang="hi" lang="hi">हिन्दी</a><a href="../../../id/docs/story/" data-lang="id" lang="id">Bahasa Indonesia</a></div></details>
+<button class="tool" id="theme" type="button" aria-label="Theme"><span class="sun"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <circle cx="12" cy="12" r="4" />
+  <path d="M12 2v2" />
+  <path d="M12 20v2" />
+  <path d="m4.93 4.93 1.41 1.41" />
+  <path d="m17.66 17.66 1.41 1.41" />
+  <path d="M2 12h2" />
+  <path d="M20 12h2" />
+  <path d="m6.34 17.66-1.41 1.41" />
+  <path d="m19.07 4.93-1.41 1.41" />
+</svg></span><span class="moon"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
+</svg></span></button></header>
+<main data-copied="복사됨"><div class="docs"><details class="side glass" open><summary><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M3 12h.01" />
+  <path d="M3 18h.01" />
+  <path d="M3 6h.01" />
+  <path d="M8 12h13" />
+  <path d="M8 18h13" />
+  <path d="M8 6h13" />
+</svg>예제는 이렇게 만들어졌습니다</summary><nav><div class="group"><h4>시작하기</h4><a href="../../../ko/docs/overview/">개요</a><a href="../../../ko/docs/start/">시작하기</a></div><div class="group"><h4>스킬</h4><a href="../../../ko/docs/skill/">AI 운영 매뉴얼</a><a href="../../../ko/docs/events/">이벤트 카탈로그</a><a href="../../../ko/docs/identity/">아이덴티티 레시피</a><a href="../../../ko/docs/interview/">인터뷰 질문 은행</a><a href="../../../ko/docs/craft/">제작 가이드</a><a href="../../../ko/docs/sources/">출처</a></div><div class="group"><h4>가이드</h4><a href="../../../ko/docs/guide/">사운드 디자인 이론 가이드(아랍어)</a><a href="../../../ko/docs/story/" aria-current="page">예제는 이렇게 만들어졌습니다</a><a href="../../../ko/docs/soundmap/">Clyro 사운드 맵</a></div><div class="group"><h4>프로젝트</h4><a href="../../../ko/docs/arch/">아키텍처</a><a href="../../../ko/docs/brand/">브랜드 가이드라인</a><a href="../../../ko/docs/contrib/">기여하기</a><a href="../../../ko/docs/changes/">변경 기록</a></div></nav></details>
+<article class="glass"><button class="copymd" type="button"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <rect width="14" height="14" x="8" y="8" rx="2" ry="2" />
+  <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" />
+</svg><span>Markdown으로 복사</span></button><div class="md" lang="ko" dir="ltr"><hr>
+<h2>숫자로 보는 결과</h2>
+<div class="table"><table><thead>
+<tr>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>소스</td>
+<td>17.48 s · 1276×718 · 30 fps 제품 광고, 유용한 오디오 없음 (<a href="https://github.com/Aymendjmax/Resol-ui-motion-sound-skill/blob/main/examples/clyro/source_silent.mp4"><code>source_silent.mp4</code></a>)</td>
+</tr>
+<tr>
+<td>결과</td>
+<td><a href="https://github.com/Aymendjmax/Resol-ui-motion-sound-skill/blob/main/examples/clyro/result_v2_with_sound.mp4"><code>result_v2_with_sound.mp4</code></a> — 비디오 스트림은 변경 없이 복사, 새 오디오 추가</td>
+</tr>
+<tr>
+<td>이벤트</td>
+<td>사운드 이벤트 110개(≈ 메인 레이어 75개 + 깊이 레이어 35개), 톤 키 1개, 패드 베드 1개</td>
+</tr>
+<tr>
+<td>라우드니스</td>
+<td>−16.5 LUFS 통합 · LRA ≈ 6 LU · 트루 피크 −1.7 dBFS</td>
+</tr>
+<tr>
+<td>동기화</td>
+<td>오디오 트랜지언트는 측정된 모션 피크의 ±50 ms 이내에 위치(입력 후 잠금은 의도적으로 더 늦게 배치)</td>
+</tr>
+<tr>
+<td>렌더링 시간</td>
+<td>노트북 CPU에서 ≈ 3초</td>
+</tr>
+</tbody>
+</table></div><h2>일곱 단계로 보는 여정</h2>
+<h3>1 · 프리셋이 아니라 이론에서 시작하기</h3>
+<p>세션은 긴 사운드 디자인 가이드(<a href="../../../ko/docs/guide/"><code>sound-design-guide-ar.md</code></a>)와 한 가지 지시로 시작했습니다. <em>아이디어를 이해한 다음, 이 가이드에서 다루는 내용을 중심으로 더 조사하세요.</em> 추가 조사에서 이후의 모든 방향을 좌우한 세 가지가 더해졌습니다. Apple의 <em>Designing Sound</em> 강연에서 제시한 <strong>&quot;동작에서 소리를 설계하라&quot;</strong> 원칙(절제되고 부드러우며 상호작용에 연계된 소리), Remotion에서 사용하는 <strong>프레임 기반 오디오 타이밍</strong>, 그리고 짧은 동영상의 <strong>라우드니스 실무</strong>(−14…−16 LUFS, 트루 피크 ≤ −1 dBFS; 규칙이 아닌 관례)입니다.</p>
+<h3>2 · 사양이 아니라 비유를 이해하세요</h3>
+<p>사용자는 주파수에 관해 설명하지 않았습니다. 요지는 다음과 같았습니다. <em>먼저 브랜드를 이해한 다음, 아주 부드럽고 편안한 2026 스타일의 소리를 만들어 달라 — 매끄럽게 겹쳐지는, &quot;새것처럼 기계적으로 완벽한 기어를 가벼운 부드러운 소리와 함께 돌리는 듯한&quot; 소리.</em>
+이 한 문장이 디자인 브리프가 되었고, 스킬의 <strong>인터뷰 단계</strong>의 기원이 되었습니다. 사람들은 소리를 <em>사물과 감정</em>으로 묘사하므로, AI는 그 사물이 무엇인지 물어야 합니다.</p>
+<h3>3 · 영상을 악보처럼 읽기</h3>
+<p>아무 소리도 듣지 않고, AI는 영상의 &quot;점수&quot;를 만들었습니다:</p>
+<ol>
+<li>이야기를 이해하기 위해 0.5초마다 컨택트 시트를 확인했습니다 (저절로 지어지는 매장 → &quot;개발자 고용&quot; → &quot;앱 7개&quot; → 프롬프트 → 전환 → 로고);</li>
+<li>정확한 순간을 찾기 위해 <strong>프레임별 움직임 에너지</strong>를 분석했습니다 (하드 컷은 ~100, 요소가 자리 잡는 순간은 ~10, 텍스트 교체는 ~3);</li>
+<li>모호한 순간을 판별하기 위해 줌 몽타주(1초 주변의 10개 프레임)를 살펴봤습니다 — 예를 들어, 파란 알약 모양 요소가 화면으로 <em>커져 들어오는</em> 장면은 컷이 아닙니다.</li>
+</ol>
+<p>프레임에서 읽어낸 정체성: 크림색 + 일렉트릭 블루, 둥근 그로테스크 서체, 친근한 구름 마스코트, 유리 같은 UI 카드 → <em>친근하고, 현대적이며, 차분한</em>.</p>
+<h3>4 · 작은 사운드 언어 설계</h3>
+<p>하나의 조성(D장조 펜타토닉)을 사용하므로 어떤 소리가 겹쳐도 불협화음이 나지 않고, 하나의 규칙은 다음과 같습니다.</p>
+<div class="table"><table><thead>
+<tr>
+<th>그림</th>
+<th>소리</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>요소가 나타남</td>
+<td>부드러운 팝 소리 + 나무 걸쇠 소리 + 아주 작은 유리 반짝임</td>
+</tr>
+<tr>
+<td>입력한 단어</td>
+<td>조용한 키 입력 소리 → 상승하는 &quot;잠금&quot; 클릭음(단어마다 한 음계씩 높아짐)</td>
+</tr>
+<tr>
+<td>전체 화면 전환</td>
+<td>상승하는 공기 휙 소리 → 컷이 시작될 때 <em>끝나는</em> 역재생 화음 → 베개를 두드리는 소리</td>
+</tr>
+<tr>
+<td>0→100 % 로더</td>
+<td>백분율 카운터와 정확히 같은 속도로 빨라지는 래칫 소리</td>
+</tr>
+<tr>
+<td>로고</td>
+<td>감속하는 래칫 소리 → 공개 프레임에서 <strong>잠금</strong> → 따뜻한 Dadd9 화음</td>
+</tr>
+<tr>
+<td>&quot;예전 방식&quot;(청구서)</td>
+<td>더 낮고 건조한 종이 바스락 소리 — 대비를 통해 솔루션이 더 밝게 느껴짐</td>
+</tr>
+<tr>
+<td>접착제</td>
+<td>섹션마다 화음이 바뀌고 전환 시 부풀어 오르는 패드 베드</td>
+</tr>
+</tbody>
+</table></div><h3>5 · 렌더링 → 측정 → 수정</h3>
+<p>모든 음원은 NumPy/SciPy로 합성합니다(샘플도 라이선스도 필요 없음). 첫 렌더링은 듣기에는 괜찮았지만 측정값은 기준에 미치지 못했습니다. 그래서 검증도 이 기술의 일부입니다.</p>
+<div class="table"><table><thead>
+<tr>
+<th>발견 사항</th>
+<th>수정 사항</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>리버브가 <em>원음보다 더 컸음</em>(−20 vs −33 dB RMS) → 탁한 소리</td>
+<td>웻 신호를 ≈ −8 dB로 낮춤</td>
+</tr>
+<tr>
+<td>&quot;앱 7개&quot; 순간의 플링크 7개가 +9 dB 튐</td>
+<td>각 플링크는 −3 dB, 코드 화음은 −2 dB</td>
+</tr>
+<tr>
+<td>−47 dBFS의 패드는 들리지 않았음</td>
+<td>이벤트보다 −23 dB 높이도록 올림</td>
+</tr>
+<tr>
+<td>리미터가 2 dB 초과로 작동함</td>
+<td>리미터에 의존하는 대신 가장 큰 이벤트의 레벨을 낮춤</td>
+</tr>
+</tbody>
+</table></div><p>최종 마스터: 게인을 −16.5 LUFS로 조정, 리미터는 −1.5 dBFS, 24-bit/48 kHz WAV, 변경하지 않은 비디오 스트림과 함께 AAC 256k로 멀티플렉싱.</p>
+<h3>6 · 피드백 한 문장으로 v2를 만들었다</h3>
+<p>사용자의 v1 반응은 *&quot;훌륭하다&quot;*였고, 구체적으로 다음을 요청했습니다. <em>약간 높은 톤과는 다른, 깊이감을 바꾸는 부드러운 작은 소리 추가.</em> → 주요 순간에 <strong>깊이 레이어</strong>를 더했습니다(따뜻한 저음 <code>tock</code>s, <code>bloom</code>s 및 ≥ 90 Hz 펄스):
+알약이 튀어나오는 순간, 입력한 각 단어가 고정되는 순간, 마스코트가 올라오는 순간, Shopify가 찰칵 고정되는 순간, 로더의 심장 박동, 로고가 고정되는 순간.
+대역 밸런스는 80–300 Hz 대역에서 −6.3 → −4.4 dB로 이동했고 고음은 약간 낮아졌습니다. 더 따뜻해졌지만, 더 커지지는 않았습니다.</p>
+<h3>7 · 제품화하기</h3>
+<p>일회성 스크립트는 <strong>이벤트 시트 엔진</strong>이 되었다: <code>events.json</code> (언제 무슨 일이 일어나는지) + <strong>팔레트</strong> (브랜드가 어떤 어조로
+말하는지) → 렌더링. 그런 다음 다른 AI가 <em>어떤</em> 무음 영상에서든 이 과정을 반복할 수 있도록 가이드와 인터뷰 질문,
+아이덴티티 레시피, 운영 매뉴얼을 작성했다. 마지막으로 프로젝트는 정체성을 얻었다: <strong>Resolui</strong> — 기다리는 속이 빈 두 음
+(<em>Re</em>, <em>Sol</em>)과 안정된 속이 꽉 찬 한 음 (<em>Do</em>), 이 스킬이 영상에 만들어내는 느낌이다.</p>
+<h2>이 세션에서 복사할 내용</h2>
+<ol>
+<li><strong>매개변수가 아니라 은유를 요청하세요.</strong></li>
+<li><strong>먼저 살펴보세요</strong>: 소리보다 먼저 움직임 피크와 프레임을 확인하세요.</li>
+<li><strong>하나의 키, 하나의 문법</strong>, 적은 수의 음색, 부드러운 어택.</li>
+<li><strong>모든 것을 측정하세요</strong> (LUFS, 스펙트럼, 온셋 오프셋) — 측정하지 않은 오디오는 절대 전달하지 마세요.</li>
+<li><strong>구체적인 문장 하나</strong>(&quot;깊이를 더&quot;, &quot;고음을 더 부드럽게&quot;)으로 반복해서 수정하고 버전을 보관하세요.</li>
+</ol>
+<h3>이 워크플로를 재현한 프롬프트 템플릿</h3>
+<blockquote>
+<p>*여기 무음 영상과 사운드 디자인 가이드가 있습니다. 먼저 프레임을 통해 브랜드 아이덴티티를 파악하세요. 그런 다음 **[당신의 비유]*<em>처럼 부드럽고 편안하며 감각적인 사운드를 디자인하세요. 매끄럽게 이어지고 서로 겹치는 사운드여야 합니다. 움직임에 맞춰 동기화하고, −16.5 LUFS로 마스터링한 뒤 사운드가 포함된 영상과 WAV를 제공해 주세요.</em></p>
+</blockquote>
+</div><textarea class="raw" hidden>&lt;div align=&quot;center&quot;&gt;
+&lt;picture&gt;
+  &lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;../../assets/brand/resolui-logo-dark.svg&quot;&gt;
+  &lt;img alt=&quot;Resolui&quot; src=&quot;../../assets/brand/resolui-logo-light.svg&quot; width=&quot;300&quot;&gt;
+&lt;/picture&gt;
+
+# 예제가 만들어진 방법
+
+**63 KB짜리 이론 안내서와 소리 없는 17초 광고에서 재사용 가능한 AI 스킬까지 — 실제 작업 세션 요약.**
+
+[← README로 돌아가기](../README.md) · [العربية](../../ar/guides/how-we-built-it.md)
+&lt;/div&gt;
+
+---
+
+## 숫자로 보는 결과
+
+| | |
+|---|---|
+| 소스 | 17.48 s · 1276×718 · 30 fps 제품 광고, 유용한 오디오 없음 ([`source_silent.mp4`](../../../../examples/clyro/source_silent.mp4)) |
+| 결과 | [`result_v2_with_sound.mp4`](../../../../examples/clyro/result_v2_with_sound.mp4) — 비디오 스트림은 변경 없이 복사, 새 오디오 추가 |
+| 이벤트 | 사운드 이벤트 110개(≈ 메인 레이어 75개 + 깊이 레이어 35개), 톤 키 1개, 패드 베드 1개 |
+| 라우드니스 | −16.5 LUFS 통합 · LRA ≈ 6 LU · 트루 피크 −1.7 dBFS |
+| 동기화 | 오디오 트랜지언트는 측정된 모션 피크의 ±50 ms 이내에 위치(입력 후 잠금은 의도적으로 더 늦게 배치) |
+| 렌더링 시간 | 노트북 CPU에서 ≈ 3초 |
+
+## 일곱 단계로 보는 여정
+
+### 1 · 프리셋이 아니라 이론에서 시작하기
+세션은 긴 사운드 디자인 가이드([`sound-design-guide-ar.md`](sound-design-guide-ar.md))와 한 가지 지시로 시작했습니다. *아이디어를 이해한 다음, 이 가이드에서 다루는 내용을 중심으로 더 조사하세요.* 추가 조사에서 이후의 모든 방향을 좌우한 세 가지가 더해졌습니다. Apple의 *Designing Sound* 강연에서 제시한 **&quot;동작에서 소리를 설계하라&quot;** 원칙(절제되고 부드러우며 상호작용에 연계된 소리), Remotion에서 사용하는 **프레임 기반 오디오 타이밍**, 그리고 짧은 동영상의 **라우드니스 실무**(−14…−16 LUFS, 트루 피크 ≤ −1 dBFS; 규칙이 아닌 관례)입니다.
+
+### 2 · 사양이 아니라 비유를 이해하세요
+사용자는 주파수에 관해 설명하지 않았습니다. 요지는 다음과 같았습니다. *먼저 브랜드를 이해한 다음, 아주 부드럽고 편안한 2026 스타일의 소리를 만들어 달라 — 매끄럽게 겹쳐지는, &quot;새것처럼 기계적으로 완벽한 기어를 가벼운 부드러운 소리와 함께 돌리는 듯한&quot; 소리.*
+이 한 문장이 디자인 브리프가 되었고, 스킬의 **인터뷰 단계**의 기원이 되었습니다. 사람들은 소리를 *사물과 감정*으로 묘사하므로, AI는 그 사물이 무엇인지 물어야 합니다.
+
+### 3 · 영상을 악보처럼 읽기
+아무 소리도 듣지 않고, AI는 영상의 &quot;점수&quot;를 만들었습니다:
+1. 이야기를 이해하기 위해 0.5초마다 컨택트 시트를 확인했습니다 (저절로 지어지는 매장 → &quot;개발자 고용&quot; → &quot;앱 7개&quot; → 프롬프트 → 전환 → 로고);
+2. 정확한 순간을 찾기 위해 **프레임별 움직임 에너지**를 분석했습니다 (하드 컷은 ~100, 요소가 자리 잡는 순간은 ~10, 텍스트 교체는 ~3);
+3. 모호한 순간을 판별하기 위해 줌 몽타주(1초 주변의 10개 프레임)를 살펴봤습니다 — 예를 들어, 파란 알약 모양 요소가 화면으로 *커져 들어오는* 장면은 컷이 아닙니다.
+
+프레임에서 읽어낸 정체성: 크림색 + 일렉트릭 블루, 둥근 그로테스크 서체, 친근한 구름 마스코트, 유리 같은 UI 카드 → *친근하고, 현대적이며, 차분한*.
+
+### 4 · 작은 사운드 언어 설계
+하나의 조성(D장조 펜타토닉)을 사용하므로 어떤 소리가 겹쳐도 불협화음이 나지 않고, 하나의 규칙은 다음과 같습니다.
+
+| 그림 | 소리 |
+|---|---|
+| 요소가 나타남 | 부드러운 팝 소리 + 나무 걸쇠 소리 + 아주 작은 유리 반짝임 |
+| 입력한 단어 | 조용한 키 입력 소리 → 상승하는 &quot;잠금&quot; 클릭음(단어마다 한 음계씩 높아짐) |
+| 전체 화면 전환 | 상승하는 공기 휙 소리 → 컷이 시작될 때 *끝나는* 역재생 화음 → 베개를 두드리는 소리 |
+| 0→100 % 로더 | 백분율 카운터와 정확히 같은 속도로 빨라지는 래칫 소리 |
+| 로고 | 감속하는 래칫 소리 → 공개 프레임에서 **잠금** → 따뜻한 Dadd9 화음 |
+| &quot;예전 방식&quot;(청구서) | 더 낮고 건조한 종이 바스락 소리 — 대비를 통해 솔루션이 더 밝게 느껴짐 |
+| 접착제 | 섹션마다 화음이 바뀌고 전환 시 부풀어 오르는 패드 베드 |
+
+### 5 · 렌더링 → 측정 → 수정
+모든 음원은 NumPy/SciPy로 합성합니다(샘플도 라이선스도 필요 없음). 첫 렌더링은 듣기에는 괜찮았지만 측정값은 기준에 미치지 못했습니다. 그래서 검증도 이 기술의 일부입니다.
+
+| 발견 사항 | 수정 사항 |
+|---|---|
+| 리버브가 *원음보다 더 컸음*(−20 vs −33 dB RMS) → 탁한 소리 | 웻 신호를 ≈ −8 dB로 낮춤 |
+| &quot;앱 7개&quot; 순간의 플링크 7개가 +9 dB 튐 | 각 플링크는 −3 dB, 코드 화음은 −2 dB |
+| −47 dBFS의 패드는 들리지 않았음 | 이벤트보다 −23 dB 높이도록 올림 |
+| 리미터가 2 dB 초과로 작동함 | 리미터에 의존하는 대신 가장 큰 이벤트의 레벨을 낮춤 |
+
+최종 마스터: 게인을 −16.5 LUFS로 조정, 리미터는 −1.5 dBFS, 24-bit/48 kHz WAV, 변경하지 않은 비디오 스트림과 함께 AAC 256k로 멀티플렉싱.
+
+![모션 피크가 표시된 최종 믹스의 스펙트로그램](../../../../assets/media/qa-spectrogram.png)
+
+### 6 · 피드백 한 문장으로 v2를 만들었다
+사용자의 v1 반응은 *&quot;훌륭하다&quot;*였고, 구체적으로 다음을 요청했습니다. *약간 높은 톤과는 다른, 깊이감을 바꾸는 부드러운 작은 소리 추가.* → 주요 순간에 **깊이 레이어**를 더했습니다(따뜻한 저음 `tock`s, `bloom`s 및 ≥ 90 Hz 펄스):
+알약이 튀어나오는 순간, 입력한 각 단어가 고정되는 순간, 마스코트가 올라오는 순간, Shopify가 찰칵 고정되는 순간, 로더의 심장 박동, 로고가 고정되는 순간.
+대역 밸런스는 80–300 Hz 대역에서 −6.3 → −4.4 dB로 이동했고 고음은 약간 낮아졌습니다. 더 따뜻해졌지만, 더 커지지는 않았습니다.
+
+### 7 · 제품화하기
+일회성 스크립트는 **이벤트 시트 엔진**이 되었다: `events.json` (언제 무슨 일이 일어나는지) + **팔레트** (브랜드가 어떤 어조로
+말하는지) → 렌더링. 그런 다음 다른 AI가 *어떤* 무음 영상에서든 이 과정을 반복할 수 있도록 가이드와 인터뷰 질문,
+아이덴티티 레시피, 운영 매뉴얼을 작성했다. 마지막으로 프로젝트는 정체성을 얻었다: **Resolui** — 기다리는 속이 빈 두 음
+(*Re*, *Sol*)과 안정된 속이 꽉 찬 한 음 (*Do*), 이 스킬이 영상에 만들어내는 느낌이다.
+
+## 이 세션에서 복사할 내용
+
+1. **매개변수가 아니라 은유를 요청하세요.**
+2. **먼저 살펴보세요**: 소리보다 먼저 움직임 피크와 프레임을 확인하세요.
+3. **하나의 키, 하나의 문법**, 적은 수의 음색, 부드러운 어택.
+4. **모든 것을 측정하세요** (LUFS, 스펙트럼, 온셋 오프셋) — 측정하지 않은 오디오는 절대 전달하지 마세요.
+5. **구체적인 문장 하나**(&quot;깊이를 더&quot;, &quot;고음을 더 부드럽게&quot;)으로 반복해서 수정하고 버전을 보관하세요.
+
+### 이 워크플로를 재현한 프롬프트 템플릿
+&gt; *여기 무음 영상과 사운드 디자인 가이드가 있습니다. 먼저 프레임을 통해 브랜드 아이덴티티를 파악하세요. 그런 다음 **[당신의 비유]**처럼 부드럽고 편안하며 감각적인 사운드를 디자인하세요. 매끄럽게 이어지고 서로 겹치는 사운드여야 합니다. 움직임에 맞춰 동기화하고, −16.5 LUFS로 마스터링한 뒤 사운드가 포함된 영상과 WAV를 제공해 주세요.*
+</textarea></article></div></main>
+<footer>Resolui, MIT License</footer>
+
+</body></html>

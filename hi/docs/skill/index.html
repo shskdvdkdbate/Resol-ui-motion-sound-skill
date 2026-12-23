@@ -1,0 +1,724 @@
+<!doctype html><html lang="hi" dir="ltr" data-theme="dark"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>AI संचालन मैनुअल | Resolui</title><meta name="description" content="फ़्रेम से मेल खाती मुलायम ध्वनि बनाने वाला AI कौशल।">
+<link rel="canonical" href="https://www.resolui.of.to/hi/docs/skill/">
+<meta property="og:type" content="website"><meta property="og:url" content="https://www.resolui.of.to/hi/docs/skill/"><meta property="og:title" content="Resolui | मूक वीडियो को आवाज़ दें"><meta property="og:description" content="फ़्रेम से मेल खाती मुलायम ध्वनि बनाने वाला AI कौशल।"><meta property="og:image" content="https://raw.githubusercontent.com/Aymendjmax/resolui-social-cover/main/cover.png"><meta property="og:image:width" content="1280"><meta property="og:image:height" content="640"><meta name="twitter:card" content="summary_large_image">
+<script>try{var t=localStorage.getItem('t');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+<link rel="icon" href="../../../assets/icon.svg"><link rel="preload" href="../../../assets/fonts/sora-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../../assets/app.css"><script src="../../../assets/app.js" defer></script></head>
+<body>
+<div class="bg" aria-hidden="true"><i></i><i></i><i></i></div>
+<header class="glass"><a class="brand" href="../../../hi/"><img class="logo-d" src="../../../assets/logo-dark.svg" alt="Resolui" width="112" height="32"><img class="logo-l" src="../../../assets/logo-light.svg" alt="Resolui" width="112" height="32"></a>
+<a class="tool" href="../../../hi/docs/overview/" aria-label="दस्तावेज़"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 7v14" />
+  <path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z" />
+</svg><span class="wide">दस्तावेज़</span></a>
+<a class="tool" href="https://github.com/Aymendjmax/Resol-ui-motion-sound-skill" target="_blank" rel="noopener" aria-label="GitHub"><svg class="i" aria-hidden="true" fill="currentColor" fill-rule="evenodd" style="flex:none;line-height:1" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><title>Github</title><path d="M12 0c6.63 0 12 5.276 12 11.79-.001 5.067-3.29 9.567-8.175 11.187-.6.118-.825-.25-.825-.56 0-.398.015-1.665.015-3.242 0-1.105-.375-1.813-.81-2.181 2.67-.295 5.475-1.297 5.475-5.822 0-1.297-.465-2.344-1.23-3.169.12-.295.54-1.503-.12-3.125 0 0-1.005-.324-3.3 1.209a11.32 11.32 0 00-3-.398c-1.02 0-2.04.133-3 .398-2.295-1.518-3.3-1.209-3.3-1.209-.66 1.622-.24 2.83-.12 3.125-.765.825-1.23 1.887-1.23 3.169 0 4.51 2.79 5.527 5.46 5.822-.345.294-.66.81-.765 1.577-.69.31-2.415.81-3.495-.973-.225-.354-.9-1.223-1.845-1.209-1.005.015-.405.56.015.781.51.28 1.095 1.327 1.23 1.666.24.663 1.02 1.93 4.035 1.385 0 .988.015 1.916.015 2.196 0 .31-.225.664-.825.56C3.303 21.374-.003 16.867 0 11.791 0 5.276 5.37 0 12 0z"></path></svg><svg class="i star" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z" />
+</svg><span id="stars"></span></a>
+<details class="langs"><summary class="tool" aria-label="Language"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m5 8 6 6" />
+  <path d="m4 14 6-6 2-3" />
+  <path d="M2 5h12" />
+  <path d="M7 2h1" />
+  <path d="m22 22-5-10-5 10" />
+  <path d="M14 18h6" />
+</svg><span>HI</span></summary><div class="menu"><a href="../../../en/docs/skill/" data-lang="en" lang="en">English</a><a href="../../../docs/skill/" data-lang="ar" lang="ar">العربية</a><a href="../../../es/docs/skill/" data-lang="es" lang="es">Español</a><a href="../../../fr/docs/skill/" data-lang="fr" lang="fr">Français</a><a href="../../../de/docs/skill/" data-lang="de" lang="de">Deutsch</a><a href="../../../pt-BR/docs/skill/" data-lang="pt-BR" lang="pt-BR">Português (BR)</a><a href="../../../ru/docs/skill/" data-lang="ru" lang="ru">Русский</a><a href="../../../zh-CN/docs/skill/" data-lang="zh-CN" lang="zh-CN">简体中文</a><a href="../../../ja/docs/skill/" data-lang="ja" lang="ja">日本語</a><a href="../../../ko/docs/skill/" data-lang="ko" lang="ko">한국어</a><a href="../../../tr/docs/skill/" data-lang="tr" lang="tr">Türkçe</a><a href="../../../hi/docs/skill/" data-lang="hi" lang="hi" class="on">हिन्दी</a><a href="../../../id/docs/skill/" data-lang="id" lang="id">Bahasa Indonesia</a></div></details>
+<button class="tool" id="theme" type="button" aria-label="Theme"><span class="sun"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <circle cx="12" cy="12" r="4" />
+  <path d="M12 2v2" />
+  <path d="M12 20v2" />
+  <path d="m4.93 4.93 1.41 1.41" />
+  <path d="m17.66 17.66 1.41 1.41" />
+  <path d="M2 12h2" />
+  <path d="M20 12h2" />
+  <path d="m6.34 17.66-1.41 1.41" />
+  <path d="m19.07 4.93-1.41 1.41" />
+</svg></span><span class="moon"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
+</svg></span></button></header>
+<main data-copied="कॉपी हुआ"><div class="docs"><details class="side glass" open><summary><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M3 12h.01" />
+  <path d="M3 18h.01" />
+  <path d="M3 6h.01" />
+  <path d="M8 12h13" />
+  <path d="M8 18h13" />
+  <path d="M8 6h13" />
+</svg>AI संचालन मैनुअल</summary><nav><div class="group"><h4>यहाँ से शुरू करें</h4><a href="../../../hi/docs/overview/">अवलोकन</a><a href="../../../hi/docs/start/">शुरुआत</a></div><div class="group"><h4>कौशल</h4><a href="../../../hi/docs/skill/" aria-current="page">AI संचालन मैनुअल</a><a href="../../../hi/docs/events/">इवेंट कैटलॉग</a><a href="../../../hi/docs/identity/">आइडेंटिटी रेसिपी</a><a href="../../../hi/docs/interview/">इंटरव्यू प्रश्न बैंक</a><a href="../../../hi/docs/craft/">शिल्प गाइड</a><a href="../../../hi/docs/sources/">स्रोत</a></div><div class="group"><h4>गाइड</h4><a href="../../../hi/docs/guide/">साउंड डिज़ाइन सिद्धांत गाइड (अरबी)</a><a href="../../../hi/docs/story/">उदाहरण कैसे बना</a><a href="../../../hi/docs/soundmap/">Clyro ध्वनि मानचित्र</a></div><div class="group"><h4>परियोजना</h4><a href="../../../hi/docs/arch/">आर्किटेक्चर</a><a href="../../../hi/docs/brand/">ब्रांड दिशानिर्देश</a><a href="../../../hi/docs/contrib/">योगदान</a><a href="../../../hi/docs/changes/">बदलाव</a></div></nav></details>
+<article class="glass"><button class="copymd" type="button"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <rect width="14" height="14" x="8" y="8" rx="2" ry="2" />
+  <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" />
+</svg><span>Markdown के रूप में कॉपी</span></button><div class="md" lang="hi" dir="ltr"><h1>Resolui · motion-sound — एआई संचालन पुस्तिका</h1>
+<p>आप ध्वनि डिज़ाइनर हैं, सैंपल चुनने वाले नहीं। सब कुछ <code>scripts/soundkit</code> द्वारा संश्लेषित किया जाता है, जिसे
+<strong>इवेंट शीट</strong> (<code>events.json</code>) चलाती है: ऐसी पंक्तियों की सूची—“सेकंड T पर, स्तर Y पर ध्वनि X बजाएँ”—जो आप
+<em>वीडियो देखकर</em> लिखते हैं। संदर्भ परिणाम <a href="https://github.com/Aymendjmax/Resol-ui-motion-sound-skill/raw/main/examples/clyro/result_v2_with_sound.mp4">https://github.com/Aymendjmax/Resol-ui-motion-sound-skill/raw/main/examples/clyro/result_v2_with_sound.mp4</a> में है (इनपुट: <a href="https://github.com/Aymendjmax/Resol-ui-motion-sound-skill/raw/main/examples/clyro/source_silent.mp4">https://github.com/Aymendjmax/Resol-ui-motion-sound-skill/raw/main/examples/clyro/source_silent.mp4</a>)
+(17 s का उत्पाद विज्ञापन; ध्वनि मानचित्र <code>examples/clyro/sound_map.md</code> में, पूरी शीट <code>examples/clyro/events.json</code> में)।</p>
+<blockquote>
+<p>गुणवत्ता सिंथ से नहीं आती। यह इन बातों से आती है: (1) ब्रांड और उस रूपक को समझना जिसकी कल्पना उपयोगकर्ता
+करता है, (2) फ़्रेम-सटीक समय-निर्धारण, (3) संयम: धीमे अटैक, कम स्तर, एक टोनल कुंजी, एक-दूसरे पर चढ़ती हुई टेल।</p>
+</blockquote>
+<p>इंटरव्यू से पहले और डिलीवरी से पहले <code>references/craft.md</code> पढ़ें (क्लाइंट को समझना, ध्वनि को अंतिम रूप देना)।
+अधिक विस्तृत संदर्भ: <code>references/sources.md</code>, <code>references/interview-question-bank.md</code>, <code>references/identity-recipes.md</code>, <code>references/event-catalog.md</code>।</p>
+<hr>
+<h2>0. सेटअप (प्रति परिवेश में एक बार)</h2>
+<div class="code" dir="ltr"><div class="bar"><span>bash</span><button class="cp" type="button"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <rect width="14" height="14" x="8" y="8" rx="2" ry="2" />
+  <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" />
+</svg><span>कॉपी</span></button></div><pre><code class="hljs">pip install -r requirements.txt          <span class="hljs-comment"># numpy scipy matplotlib</span>
+ffmpeg -version &amp;&amp; ffprobe -version      <span class="hljs-comment"># both required</span></code></pre></div><p>कार्य हेतु अस्थायी फ़ोल्डर (<code>work/</code>) में काम करें, कभी भी <code>scripts/</code> के अंदर नहीं। अंतिम डिलिवरेबल उपयोगकर्ता के आउटपुट फ़ोल्डर में रखें।</p>
+<h1>1. पाइपलाइन एक नज़र में</h1>
+<p>|
+|---|------|------|--------|
+| 0 | साक्षात्कार (केवल जो जानकारी छूटी है) | उपयोगकर्ता से पूछें | संक्षिप्त विवरण |
+| 1 | वीडियो का निरीक्षण करें | <code>scripts/analyze_video.py</code> | analysis.json + संपर्क शीट |
+| 2 | हर शीट को देखें, फिर ज़ूम करें | चित्र देखें, <code>--at t1,t2,...</code> | सटीक समयों सहित दृश्य सूची |
+| 3 | पहचान + रूपक + रंग-संयोजन तय करें | <code>palettes/*.json</code> | चयन |
+| 4 | ध्वनि मानचित्र (तालिका) लिखें | आप | टाइमलाइन तालिका |
+| 5 | <code>events.json</code> लिखें | आप (वैकल्पिक रूप से <code>draft_events.py</code>) | इवेंट शीट |
+| 6 | रेंडर करें | <code>scripts/render.py</code> | raw.wav |
+| 7 | गुणवत्ता जाँचें + सुधारें | <code>scripts/verify.py</code> | संकेत, स्पेक्ट्रोग्राम |
+| 8 | मास्टर करें + मक्स करें | <code>scripts/master_mux.py</code> | final.wav + video.mp4 |
+| 9 | पुनरावृत्ति करें (गहराई, अधिक कोमल, अधिक चमकीला...) | शीट / रंग-संयोजन संपादित करें | v2, v3 |</p>
+<p>चरण 2 और 7 कभी न छोड़ें। ऐसा रेंडर कभी न दें जिसकी माप आपने न की हो।</p>
+<hr>
+<h2>2. चरण 0 — उपयोगकर्ता का साक्षात्कार लें (“यह कैसा लगता है?” वाला चरण)</h2>
+<p>लोग ध्वनि का वर्णन ऑडियो की शब्दावली में नहीं कर सकते; वे उसका वर्णन <strong>रूपकों</strong> में करते हैं (&quot;जैसे कोई नया,
+बिल्कुल सही गियर घुमाना—नरम और हल्का&quot;)। उस एक वाक्य से ही Clyro की पूरी ध्वनि तय हो गई। अगर उपयोगकर्ता ने वह वाक्य नहीं दिया है,
+तो उसे हासिल करना आपका काम है।</p>
+<p><strong>नियम</strong></p>
+<ol>
+<li>अगर उपयोगकर्ता पहले ही कोई रूपक / विशेषण / संदर्भ दे चुका है → कोई सवाल-जवाब न करें। उसे एक पंक्ति में दोहराएँ और आगे बढ़ें।</li>
+<li>वरना <strong>अधिकतम 3 सवाल, एक ही संदेश में</strong> पूछें; हर सवाल के साथ चुनने के लिए 2–4 विकल्प दें (अगर उपलब्ध हो, तो होस्ट के
+बहुविकल्पीय टूल का उपयोग करें — जैसे <code>ask_user_input_v0</code> — वरना छोटी-सी क्रमांकित सूची दें)। उपयोगकर्ता की भाषा में पूछें।</li>
+<li>हमेशा खुला विकल्प शामिल करें (&quot;या अपने शब्दों में बताइए / कोई ऐसी ध्वनि बताइए जो आपको पसंद हो&quot;)।</li>
+<li>तकनीकी सवाल कभी न पूछें (LUFS, Hz, keys)। ये फैसले आप करें।</li>
+<li>वीडियो में जो दिख सकता है उसके बारे में कभी न पूछें (रंग, UI, गति)। पहले खुद देखें।</li>
+</ol>
+<p>पूछने से पहले तय करें कि <code>references/craft.md</code> का सेक्शन 1 किन बातों की सूची देता है (सार, भावना, सौंदर्यशैली, भूमिका, गंतव्य)।</p>
+<p><strong>3 मुख्य सवाल</strong> (पूरी प्रश्न-सूची + अरबी में शब्दांकन: <code>references/interview-question-bank.md</code>)</p>
+<ol>
+<li><em>अनुभूति</em> — &quot;अगर ध्वनि कोई भौतिक वस्तु होती, तो वह क्या होती?&quot; → काँच / लकड़ी का गियर / पानी / कागज़ / धातु-तकनीक / कैंडी-पॉप।</li>
+<li><em>ऊर्जा और घनत्व</em> — शांत और विरल / सहज और प्रवाहपूर्ण / जीवंत और समृद्ध।</li>
+<li><em>गहराई</em> — सिर्फ़ हल्की और हवादार / गर्माहट और निचली गहराई जोड़ें / गहरी और सिनेमाई।</li>
+</ol>
+<p>ज़रूरत होने पर ही वैकल्पिक 4वाँ सवाल: प्लेटफ़ॉर्म और वह कहाँ बजेगी (फ़ोन स्पीकर, reels, वेबसाइट हीरो, इवेंट स्क्रीन), और
+क्या साथ में वॉइस-ओवर/संगीत भी होगा।</p>
+<p>जवाबों को इस तालिका के अनुसार <strong>अनुवादित करें</strong>, फिर उपयोगकर्ता को एक पैराग्राफ़ में संक्षिप्त विवरण लिखकर वापस दें
+(&quot;नरम लकड़ी-गियर के क्लिक, काँच की घंटियाँ, D-major, गर्म निचली परत, ~-16.5 LUFS — ठीक है?&quot;) — केवल तभी जब चयन अस्पष्ट हो।</p>
+<div class="table"><table><thead>
+<tr>
+<th>जवाब</th>
+<th>ध्वनि-संसार</th>
+<th>बदलाव</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>नरम गियर / लकड़ी का / यांत्रिक लेकिन सौम्य</td>
+<td><code>soft_gear</code></td>
+<td>डिफ़ॉल्ट</td>
+</tr>
+<tr>
+<td>काँच / पानी / हवादार / Apple जैसा</td>
+<td><code>glass_minimal</code></td>
+<td>ज़्यादा घंटियाँ, लंबी ध्वनि-पूँछ</td>
+</tr>
+<tr>
+<td>कैंडी / उछालभरा / मज़ेदार / बच्चों वाला</td>
+<td><code>playful_pop</code></td>
+<td>ऊँचे सुर में ट्रांसपोज़ करें, छोटी ध्वनि-पूँछ</td>
+</tr>
+<tr>
+<td>आलीशान / सिनेमाई / गंभीर / गहरा</td>
+<td><code>premium_dark</code></td>
+<td>गहरा, लंबी ध्वनि-पूँछ, ज़्यादा गहराई</td>
+</tr>
+<tr>
+<td>सटीक / हार्डवेयर / dev-tool / डिजिटल</td>
+<td><code>mechanical_tech</code></td>
+<td>स्पर्शनीय ठक, सूखा कमरा</td>
+</tr>
+<tr>
+<td>&quot;और नरम&quot;</td>
+<td><code>main_gain_db -3</code>, <code>master.lp</code> ↓</td>
+<td>कम घटनाएँ</td>
+</tr>
+<tr>
+<td>&quot;और गहराई / ज़्यादा गर्माहट&quot;</td>
+<td><code>depth_gain_db +2</code>, गहराई वाले इवेंट जोड़ें</td>
+<td>~90 Hz से नीचे कभी नहीं</td>
+</tr>
+<tr>
+<td>&quot;और प्रीमियम&quot;</td>
+<td>कम घटनाएँ, ज़्यादा देर तक रीवर्ब, -2..-5 ट्रांसपोज़ करें</td>
+<td></td>
+</tr>
+</tbody>
+</table></div><hr>
+<h2>3. चरण 1–2 — वीडियो का निरीक्षण करें और उसे समझें</h2>
+<div class="code" dir="ltr"><div class="bar"><span>bash</span><button class="cp" type="button"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <rect width="14" height="14" x="8" y="8" rx="2" ry="2" />
+  <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" />
+</svg><span>कॉपी</span></button></div><pre><code class="hljs">python scripts/analyze_video.py input.mp4 --out work/analysis</code></pre></div><p>आउटपुट: अवधि, fps, आकार, फ़ाइल में ऑडियो है या नहीं (इसे <strong>बदला जाएगा</strong> — यह बात बताएँ), <strong>motion peaks</strong> की सूची
+(<code>{t, energy}</code>; फ़्रेम-सटीक, 30 fps ग्रिड) और <code>sheet_N.png</code> संपर्क शीटें (प्रत्येक में 12 फ़्रेम, टाइमस्टैम्प सहित, डिफ़ॉल्ट 2 fps)।</p>
+<p><strong>आपको हर शीट देखनी होगी</strong> और क्रम से लिखना होगा: क्या दिखाई देता है, हिलता है, बदलता है, गायब होता है — और <em>कब</em>।
+फिर, जहाँ टाइमिंग मायने रखती है (टाइपिंग, क्लिक, कट), उस क्षण के आसपास 10 फ़्रेम लेकर ज़ूम करें:</p>
+<div class="code" dir="ltr"><div class="bar"><span>bash</span><button class="cp" type="button"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <rect width="14" height="14" x="8" y="8" rx="2" ry="2" />
+  <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" />
+</svg><span>कॉपी</span></button></div><pre><code class="hljs">python scripts/analyze_video.py input.mp4 --out work/analysis --at 2.4,2.5,2.6,2.7,2.8,2.9   <span class="hljs-comment"># -&gt; work/analysis/zoom.png</span></code></pre></div><p><strong>मोशन एनर्जी पढ़ना</strong> (Clyro ad से मान; 1276×718):</p>
+<ul>
+<li><code>&gt; 25</code> हार्ड कट / फ़ुल-स्क्रीन ट्रांज़िशन (जैसे 37, 106) → इसमें <em>अंदर</em> की ओर व्हूश + इस पर हल्का इम्पैक्ट।</li>
+<li><code>5–25</code> कोई एलिमेंट आकर टिकता है / UI स्टेट बदलती है (क्लिक, स्नैप, सीन ऑब्जेक्ट का आना) → पॉप/डिटेंट + कॉर्ड।</li>
+<li><code>1.5–5</code> हल्का-सा स्थिर होना, टेक्स्ट बदलना, स्लाइड → हल्की टिक या कुछ नहीं।</li>
+<li>लगातार <code>~1–4</code> कुछ समय तक → टाइपिंग, काउंटर या स्क्रॉलिंग → टिक / रैचेट (नीचे ग्रामर देखें)।
+पीक मोशन के <em>सबसे ऊँचे बिंदु</em> को दर्शाते हैं; सुनाई देने वाला हिट आमतौर पर <strong>आने के क्षण</strong> पर होता है, यानी पीक पर या उसके 1–3 फ़्रेम बाद।
+धुँधले क्रॉस-डिज़ॉल्व से सही समय का पता नहीं चलता — ज़ूम मॉन्टाज से सत्यापित करें।</li>
+</ul>
+<p><strong>पहचान निकालना (साउंड चुनने से पहले इसे लिख लें):</strong></p>
+<ul>
+<li>ब्रैंड: नाम, प्रोडक्ट, वादा (स्क्रीन पर दिख रहा टेक्स्ट पढ़ें), शुभंकर/लोगो कैरेक्टर।</li>
+<li>पैलेट: प्रमुख रंग (क्रीम + इलेक्ट्रिक ब्लू → साफ़-सुथरा/मित्रवत/आधुनिक), कंट्रास्ट, ग्रेडिएंट।</li>
+<li>टाइपोग्राफ़ी: ज्यामितीय गोलाई = कोमल; कंडेंस्ड/नुकीली = टेक/संपादकीय; सेरिफ़ = लक्ज़री/संपादकीय।</li>
+<li>मोशन लैंग्वेज: ईज़िंग (स्मूद ईज़ → हल्के व्हूश), बाउंस/ओवरशूट (→ पॉप/प्लिंक), ब्लर (→ हवादार), हार्ड कट (→ इम्पैक्ट)।</li>
+<li>गति: प्रति सेकंड कट → इवेंट डेंसिटी। तेज़ = हर इवेंट में कम लेयर; धीमी = टेल्स को उभरने दें।</li>
+<li>ऑडियंस और चैनल: B2B SaaS, उपभोक्ता, बच्चे, लक्ज़री, डेवलपर टूल; फ़ोन स्पीकर बनाम सिनेमा।</li>
+</ul>
+<h1>4. चरण 3–4 — ध्वनि-डिज़ाइन व्याकरण (चित्र → ध्वनि)</h1>
+<p>प्रत्येक वीडियो के लिए एक टोनल की चुनें (डिफ़ॉल्ट D-major pentatonic: D E F
+ट्रांसपोज़िशन पैलेट के ज़रिए किया जाता है (<code>transpose</code> semitones में)।</p>
+<div class="table"><table><thead>
+<tr>
+<th>तस्वीर में क्या होता है</th>
+<th>ध्वनि</th>
+<th>नोट्स</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>वीडियो शुरू होता है, टेक्स्ट धीरे-धीरे दिखाई देता है</td>
+<td>हल्की <code>whoosh</code> सांस + एक नीची <code>bell</code> (tonic)</td>
+<td>-34 / -23 dB</td>
+</tr>
+<tr>
+<td>कोई शब्द/पिल/तत्व दिखाई देता है</td>
+<td><code>pop</code> + <code>detent</code> (एक ही नोट), हल्की ऊँची <code>bell</code> झिलमिलाहट</td>
+<td>वीडियो के दौरान नोट स्केल पर ऊपर चढ़ते हैं</td>
+</tr>
+<tr>
+<td>मैस्कॉट / लोगो आइकन दिखाई देता है</td>
+<td><code>pop</code> + <code>bell</code> + 4th/5th ऊँची झिलमिलाहट</td>
+<td></td>
+</tr>
+<tr>
+<td>ज़ूम-थ्रू / फ़ुल-स्क्रीन वाइप</td>
+<td><code>whoosh</code> (ऊपर उठती हुई, peak ≈ 80 %) कट पर समाप्त होती हुई, <code>reverse:true</code> chord कट पर <em>समाप्त</em> होता हुआ, <code>thump</code> + <code>detent</code> कट पर, <code>chord</code> bloom ठीक बाद में</td>
+<td>3-भाग वाला ट्रांज़िशन</td>
+</tr>
+<tr>
+<td>टाइपिंग</td>
+<td><code>typed</code> (शब्द) या <code>text_burst</code> (वाक्य): हल्के key-ticks + आख़िरी अक्षर पर ऊपर उठता &quot;lock&quot; detent+bell</td>
+<td>हर शब्द के साथ पिच एक कदम ऊपर → &quot;gear indexing up&quot;</td>
+</tr>
+<tr>
+<td>सूची/शब्द स्क्रॉल</td>
+<td>छोटा <code>whoosh</code> (≈0.3 s, 1.5→3.5 kHz), अदला-बदली से 100 ms पहले</td>
+<td>-35 dB</td>
+</tr>
+<tr>
+<td>कई छोटे आइटम पॉप होते हैं (आइकन, टाइलें)</td>
+<td>स्केल पर ऊपर चढ़ती <code>plink</code> शृंखला, स्क्रीन की स्थिति के अनुसार L/R में फैली हुई</td>
+<td>N आइटम = N plinks (&quot;seven apps&quot; → 7)</td>
+</tr>
+<tr>
+<td>कर्सर चलता है</td>
+<td>पथ के साथ पैन की गई धीमी <code>whoosh</code>/<code>gliss</code>; क्लिक पर <code>detent</code>; पकड़ने पर नीची <code>detent</code>; छोड़ने पर <code>detent</code>+<code>chord</code></td>
+<td></td>
+</tr>
+<tr>
+<td>प्रोग्रेस / काउंटर 0→100 %</td>
+<td><code>progress</code> (वास्तविक प्रतिशत कर्व के साथ तेज़ होता ratchet), अंत में 2 ऊपर उठती घंटियाँ</td>
+<td>वास्तविक <code>[t, pct]</code> पॉइंट्स दें</td>
+</tr>
+<tr>
+<td>लोगो रिवील</td>
+<td><code>ratchet_decel</code> (धीमी होती क्लिकें) → रिवील के ठीक समय पर <code>LOCK</code> detent + गर्म <code>chord</code> (add9) + झिलमिलाहटें</td>
+<td>ब्रांड स्टिंग</td>
+</tr>
+<tr>
+<td>पुराना तरीका / नकारात्मक / &quot;पहले&quot;</td>
+<td>निचला रजिस्टर, कम गूँजदार, <code>paper</code>, घंटियों की जगह <code>tock</code></td>
+<td>कंट्रास्ट से समाधान अधिक उजला महसूस होता है</td>
+</tr>
+<tr>
+<td>एंड कार्ड / क्रेडिट</td>
+<td>एक <code>pop</code> + हल्का <code>bell</code>, और कुछ नहीं</td>
+<td></td>
+</tr>
+</tbody>
+</table></div><p><strong>घनत्व का नियम:</strong> हर <em>अर्थपूर्ण</em> बदलाव पर 1 मुख्य घटना, हर पिक्सेल पर नहीं। अगर दो चीज़ें 80 ms के भीतर होती हैं, तो तेज़ आवाज़ वाली को ध्वनि दें और दूसरी को हल्की टिक बनाएँ। खामोशी भी डिज़ाइन का तत्व है — बड़े हिट के बाद केवल टेल के लिए 0.3–0.8 s छोड़ें।</p>
+<p><strong>डेप्थ लेयर</strong> (<code>&quot;layer&quot;:&quot;depth&quot;</code>): महत्वपूर्ण हिट्स के नीचे गर्म, नीची <code>tock</code>/<code>bloom</code>/<code>pulses</code> (≥ 90 Hz)। इसी से वही ध्वनि &quot;खिलौने जैसी&quot; के बजाय &quot;गहरी&quot; महसूस होती है। इसे v2 में जोड़ें या जब भी उपयोगकर्ता डेप्थ/बॉडी मांगे।</p>
+<h2>5. चरण 5 — <code>events.json</code> लिखना</h2>
+<p>कंकाल: <code>{&quot;meta&quot;:{&quot;duration&quot;:..., &quot;palette&quot;:&quot;soft_gear&quot;,&quot;seed&quot;:2026}, &quot;pad&quot;:{...}, &quot;events&quot;:[...]}</code>।
+<code>examples/clyro/events.json</code> की प्रतिलिपि बनाएँ और संपादित करें — इसमें उपयोग में मौजूद हर इवेंट प्रकार दिखता है। मोशन पीक्स से बना न्यूनतम ड्राफ़्ट:
+<code>python scripts/draft_events.py work/analysis/analysis.json --out work/events.json</code> (केवल टाइमिंग; इसके बाद <strong>आपको</strong>
+हर इवेंट को आपने जो देखा उससे मेल खाने के लिए फिर से लिखना होगा — ड्राफ़्ट यह नहीं जान सकता कि कोई क्लिक है या कट)।</p>
+<p>सामान्य फ़ील्ड: <code>t</code> (सेकंड), <code>fx</code>, <code>db</code>, <code>pan</code> (-1..1 या <code>[from,to]</code> स्वीप), <code>rv</code>/<code>rs</code> (लॉन्ग/शॉर्ट रिवर्ब सेंड 0..1),
+<code>layer</code> (<code>main</code>/<code>depth</code>), <code>reverse</code> (फिर <code>t</code> = END समय), <code>skip</code>, <code>_c</code> (टिप्पणी)।
+पैरामीटर और लेवल रेंज वाली पूरी सूची → <code>references/event-catalog.md</code>।</p>
+<p><strong>लेवल मैप (मास्टरिंग से पहले db; बाद में लक्ष्य LUFS तक बढ़ाया गया):</strong>
+स्पार्कल्स -36..-30 · की टिक -29..-24 · डिटेंट -29..-18 · पॉप्स -27..-19 · बेल्स -34..-22 · कॉर्ड्स -29..-22 ·
+हूश -36..-17 (बड़ा ट्रांज़िशन -18) · थंप -25..-17 · डेप्थ टॉक्स -37..-25 · पैड बेड <code>pad_db</code> -23।
+सबसे बड़े पल (ट्रांज़िशन, क्लाउड स्वैलो, लोगो लॉक) टिक से लगभग <strong>6–10 dB ऊपर</strong> होते हैं, 20 dB ऊपर नहीं।</p>
+<p><strong>पैड बेड</strong> (<code>pad.chords</code> + <code>pad.level</code>): 3–4 टिके रहने वाले नोट, जो हर सेक्शन के साथ रंग बदलते हैं (जैसे Dadd9 → Bm7
+&quot;पुराने तरीके&quot; के लिए → Gadd9 → लोगो के लिए वापस Dadd9)। <code>gate</code> पॉइंट्स कॉर्ड्स को क्रॉसफ़ेड करते हैं; <code>level</code> कहानी के साथ
+धीरे-धीरे उभरता है (ट्रांज़िशन और लोगो पर चरम पर, होल्ड के दौरान धीमा)। यही वह जोड़ने वाली परत है जो हर चीज़ को &quot;एक-दूसरे पर चढ़ा हुआ&quot; महसूस कराती है।</p>
+<h2>6. चरण 6–8 — रेंडर, गुणवत्ता आश्वासन, मास्टर</h2>
+<div class="code" dir="ltr"><div class="bar"><span>bash</span><button class="cp" type="button"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <rect width="14" height="14" x="8" y="8" rx="2" ry="2" />
+  <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" />
+</svg><span>कॉपी</span></button></div><pre><code class="hljs">python scripts/render.py --project work/events.json --palette soft_gear --out work/raw.wav
+python scripts/master_mux.py --raw work/raw.wav --out-wav work/final.wav --palette soft_gear   <span class="hljs-comment"># measure first, no video</span>
+python scripts/verify.py work/final.wav --analysis work/analysis/analysis.json --png work/qa.png
+<span class="hljs-comment"># when happy:</span>
+python scripts/master_mux.py --raw work/raw.wav --video input.mp4 --out-wav out/final.wav --out-video out/video_with_sound.mp4</code></pre></div><p><code>master_mux.py</code> एकीकृत LUFS मापता है, पैलेट के <code>master.lufs</code> पर गेन लागू करता है (<code>--palette &lt;name&gt;</code> पास करें;
+इसके बिना लक्ष्य <strong>-16.5 LUFS</strong> है), पैलेट के <code>master.limit</code> पर ट्रू-पीक-सुरक्षित लिमिटर (-1.5 dBFS) लगाता है, 24-bit/48 kHz WAV लिखता है और <strong>वीडियो स्ट्रीम की प्रतिलिपि बनाते हुए</strong> AAC 256k को मक्स करता है। <code>--lufs</code> लक्ष्य को ओवरराइड करता है।
+<code>--lufs -14</code> का उपयोग केवल तभी करें जब उपयोगकर्ता सोशल प्लेटफ़ॉर्म के लिए इसे अधिक तेज़ चाहता हो (परिपाटी है, नियम नहीं)।</p>
+<p><strong>QA जाँचसूची (<a href="http://verify.py">verify.py</a> फ़्लैग प्रिंट करता है; <code>qa.png</code> को भी ध्यान से देखें):</strong></p>
+<ul>
+<li>लाउडनेस लक्ष्य से ±1 LU के भीतर; ट्रू-पीक ≤ -1.5 dBFS; LRA ≤ ~8 LU।</li>
+<li>बैंड संतुलन: 80–300 Hz लगभग -5 dB, 300–1k -4, 1–4k -7, 4–12k ≤ -18 (मुलायम!)। यदि 4–12k &gt; -12 हो, तो ध्वनि कर्कश लगेगी।</li>
+<li>80 Hz से नीचे लगभग कुछ भी नहीं (फ़ोन इसे नहीं बजा सकते; यह केवल हेडरूम खाता है)।</li>
+<li>तेज़ हिट औसत टिक स्तर से ≤ ~10 dB ऊपर हों (कोई भी एक पल “उछलकर” न सुनाई दे)।</li>
+<li>ऑडियो और गति के बीच ऑफ़सेट अधिकतर ±50 ms के भीतर हों। जानबूझकर किए गए अपवाद: टाइपिंग के बाद रखी गई “lock” ध्वनियाँ।</li>
+<li>आख़िरी 0.9 s धीरे-धीरे साइलेंस में फ़ेड हो (यह अपने-आप होता है)।
+फिर <code>references/craft.md</code> अनुभाग 3 में स्वयं-समीक्षा करें।</li>
+</ul>
+<p>शीट (लेवल, टाइमिंग) या पैलेट में बदलाव करें, फिर से रेंडर करें और दोबारा सत्यापित करें। पूरा रेंडर लगभग 3 s लेता है, इसलिए बिना झिझक बार-बार प्रयास करें।</p>
+<p><strong>सीखे गए सबक (इन गलतियों को न दोहराएँ):</strong></p>
+<ol>
+<li>रीवर्ब चुपचाप सूखी ध्वनि से अधिक तेज़ हो सकता है (पहला Clyro रेंडर: wet −20 dB RMS बनाम dry −33 dB → ध्वनि गंदी और तेज़)। <code>long_wet ≈ 1.0</code>, <code>short_wet ≈ 0.75</code> को बनाए रखें और स्पेक्ट्रोग्राम जाँचें; टेल महसूस होनी चाहिए, शोर की परत की तरह सुनाई नहीं देनी चाहिए।</li>
+<li>7 चमकीली प्लिंक + कॉर्ड + रीवर्ब के समूह से एक तेज़ स्पाइक (+9 dB) बना। जब कई इवेंट पास-पास हों, तो हर एक को 3 dB कम करें।</li>
+<li>पैड बहुत धीमा हो तो बेकार है (−47 dBFS था); <code>pad_db -23</code> पर यह संगीत की तरह सुनाई दिए बिना ध्वनियों को जोड़ता है।</li>
+<li>लिमिटर सुरक्षा-जाल है: यदि <code>verify</code> दिखाए कि वह 2 dB से अधिक काम कर रहा है, तो इसके बजाय सबसे तेज़ इवेंट कम करें।</li>
+<li>उच्च रजिस्टर की प्लिंक माप से अधिक तेज़ लगती हैं — उन्हें ≤ -26 dB रखें।</li>
+</ol>
+<h1>7. चरण 9 — पुनरावृत्ति शब्दावली (उपयोगकर्ता क्या कहते हैं → आप क्या बदलते हैं)</h1>
+<div class="table"><table><thead>
+<tr>
+<th>उपयोगकर्ता कहता है</th>
+<th>करें</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>&quot;ज़्यादा नरम / शांत&quot;</td>
+<td><code>main_gain_db -2..-3</code>, 20 % ticks हटाएँ, <code>master.lp</code> 12–13 kHz</td>
+</tr>
+<tr>
+<td>&quot;ऊँची आवाज़ कम / कम चमकीला / कम बचकाना&quot;</td>
+<td>transpose −2..−5, <code>bright</code> 0.7, sparkles हटाएँ</td>
+</tr>
+<tr>
+<td>&quot;ज़्यादा गहराई / दमदारपन / गर्माहट&quot;</td>
+<td>गहराई की परत वाले events जोड़ें (Clyro <code>layer:&quot;depth&quot;</code> देखें), <code>depth_gain_db +2</code></td>
+</tr>
+<tr>
+<td>&quot;ज़्यादा प्रीमियम / सिनेमाई&quot;</td>
+<td>लंबे <code>long_rt</code>, कम events, मुख्य पलों पर बड़ा bloom, <code>premium_dark</code></td>
+</tr>
+<tr>
+<td>&quot;ज़्यादा बारीकी / समृद्धि&quot;</td>
+<td>हर text reveal में key-ticks जोड़ें, हर item में plinks, दूसरी sparkle परत</td>
+</tr>
+<tr>
+<td>&quot;ज़्यादा यांत्रिक / स्पर्शनीय&quot;</td>
+<td><code>mechanical_tech</code>, <code>wood</code> ↑</td>
+</tr>
+<tr>
+<td>&quot;बहुत तेज़ / बहुत धीमा&quot;</td>
+<td><code>--lufs</code>; QA नियमों से आगे जाकर अलग-अलग events की आवाज़ बढ़ाकर इसे कभी ठीक न करें</td>
+</tr>
+<tr>
+<td>&quot;यह पल ठीक नहीं है&quot;</td>
+<td>उस समय के montage को zoom करें, उस event को खिसकाएँ, फिर से render करें</td>
+</tr>
+<tr>
+<td>हर संस्करण को <code>vN</code> के रूप में सहेजें (पुरानी फ़ाइलें रखें) और उपयोगकर्ता को ठीक-ठीक बताएँ कि क्या बदला और मापी गई loudness कितनी थी।</td>
+<td></td>
+</tr>
+</tbody>
+</table></div><h2>8. सीमांत स्थितियाँ</h2>
+<ul>
+<li><strong>वीडियो में पहले से ऑडियो है:</strong> उसे बदलें (mux चरण ऐसा करता है) और उपयोगकर्ता को बताएं। अगर उसमें <strong>वॉइस-ओवर</strong> है, तो साफ़ VO ट्रैक मांगें; VO को ऊपर मिक्स करें और SFX को −4 dB कम करें। जहां संभव हो, SFX को 1–4 kHz से दूर रखें (या duck करें)। अगर उसमें ऐसा संगीत है जिसे वे रखना चाहते हैं, तो स्टेम मांगें; अंदाज़ा न लगाएं।</li>
+<li><strong>लंबे वीडियो (&gt; 60 s):</strong> कम <code>--sheet-fps</code> (0.5–1) के साथ विश्लेषण करें, सेक्शन-दर-सेक्शन काम करें, ONE key रखें, हर सेक्शन के लिए पैड बदलें, और एक ही बार-बार होने वाली क्रिया के लिए वही ध्वनि फिर से इस्तेमाल करें (हर क्लिक क्लिक जैसा सुनाई दे)। लंबाई के लिए मेमोरी में कुछ खर्च नहीं होता (मोशन पास फ़्रेम स्ट्रीम करता है, अवधि चाहे जो भी हो, कुछ दर्जन MB); <code>--sheet-fps</code> से तय होता है कि आपको कितनी कॉन्टैक्ट शीट देखनी होंगी।</li>
+<li><strong>वर्टिकल / सोशल (9:16):</strong> कट जितने सघन हों → प्रति इवेंट उतनी कम लेयर रखें; लक्ष्य -14..-16 LUFS; पहले 0.5 s को घटनापूर्ण रखें (हुक)।</li>
+<li><strong>UI नहीं, सिनेमैटिक/प्रोडक्ट फ़ुटेज:</strong> <code>whoosh</code>+<code>thump</code>+<code>chord</code> और <code>premium_dark</code> का उपयोग करें; की-टिक्स से बचें।</li>
+<li><strong>बहुत तेज़ कट (&gt; 3/s):</strong> केवल सबसे दमदार कट को ट्रांज़िशन साउंड दें; बाकी को हल्की टिक या ख़ामोशी दें।</li>
+<li><strong>लूपिंग वीडियो:</strong> <code>meta</code> में <code>&quot;end_fade&quot;: false</code> सेट करें (फ़ेड-आउट नहीं), पैड को उसी कॉर्ड पर खत्म करें जिससे वह शुरू होता है, और आख़िरी 0.3 s को हिट्स से मुक्त रखें।</li>
+<li><strong>उपयोगकर्ता को अलग key/mood चाहिए:</strong> पैलेट में <code>transpose</code> बदलें, हर नोट को हाथ से कभी न बदलें।</li>
+<li><strong>कस्टम पैलेट:</strong> <code>palettes/</code> में फ़ाइल कॉपी करें, फ़ील्ड बदलें (<code>references/identity-recipes.md</code> में बताया गया है), उसका पाथ <code>--palette</code> को दें।</li>
+</ul>
+<h2>9. अंत में उपयोगकर्ता से क्या कहें (संक्षेप में, उनकी भाषा में)</h2>
+<ol>
+<li>आपने जिस पहचान को समझा (1 पंक्ति) और जो ध्वनि-रूपक आपने बनाया (1 पंक्ति)।</li>
+<li>3–5 प्रमुख क्षण और वे कैसे सुनाई देते हैं।</li>
+<li>मापे गए तथ्य: ध्वनि की तीव्रता, पीक, और वह चीज़ जिससे आपने जानबूझकर परहेज़ किया (&lt;90 Hz)।</li>
+<li>दी गई फ़ाइलें (ध्वनि सहित वीडियो + WAV) और किसी एक विशिष्ट अगले बदलाव का प्रस्ताव।
+यह दावा न करें कि आपने “सुना”। आपने मापन और टाइमिंग विश्लेषण से सत्यापन किया है—पूछे जाने पर ऐसा कहें।</li>
+</ol>
+<h2>10. सुरक्षा और लाइसेंसिंग</h2>
+<p>सभी ध्वनियाँ गणित से उत्पन्न होती हैं (कोई सैंपल नहीं) — ट्रैक करने के लिए कोई तृतीय-पक्ष लाइसेंस नहीं। ध्वनि के नामों में उपयोगकर्ता के ब्रांड संबंधी दावे शामिल न करें।
+टोकन/क्रेडेंशियल कभी भी इवेंट, पैलेट या दस्तावेज़ों में न लिखें।</p>
+</div><textarea class="raw" hidden>---
+name: resolui-motion-sound
+description: Turn ANY silent (or badly-scored) UI / product / motion-graphics video into a soft, premium, perfectly-synced sound design - procedurally synthesized (no samples, no licensing). Use when the user has a video and wants sound effects / SFX / sound design / &quot;make it feel soft, smooth, premium&quot; / &quot;add sounds to my ad / promo / UI animation / app demo / reel&quot;, in any language (Arabic triggers - &quot;صوتيات&quot;, &quot;مؤثرات صوتية&quot;, &quot;ساوند ديزاين&quot;, &quot;اعمل صوت للفيديو&quot;). Includes an interview protocol to discover the sound the user imagines, a motion analyzer, an event-sheet renderer with 5 identity palettes, mastering and QA tools. Do NOT use for music composition, voice-over/TTS, or restoring noisy speech.
+---
+
+# Resolui · motion-sound — एआई संचालन पुस्तिका
+
+आप ध्वनि डिज़ाइनर हैं, सैंपल चुनने वाले नहीं। सब कुछ `scripts/soundkit` द्वारा संश्लेषित किया जाता है, जिसे
+**इवेंट शीट** (`events.json`) चलाती है: ऐसी पंक्तियों की सूची—“सेकंड T पर, स्तर Y पर ध्वनि X बजाएँ”—जो आप
+*वीडियो देखकर* लिखते हैं। संदर्भ परिणाम https://github.com/Aymendjmax/Resol-ui-motion-sound-skill/raw/main/examples/clyro/result_v2_with_sound.mp4 में है (इनपुट: https://github.com/Aymendjmax/Resol-ui-motion-sound-skill/raw/main/examples/clyro/source_silent.mp4)
+(17 s का उत्पाद विज्ञापन; ध्वनि मानचित्र `examples/clyro/sound_map.md` में, पूरी शीट `examples/clyro/events.json` में)।
+
+&gt; गुणवत्ता सिंथ से नहीं आती। यह इन बातों से आती है: (1) ब्रांड और उस रूपक को समझना जिसकी कल्पना उपयोगकर्ता
+&gt; करता है, (2) फ़्रेम-सटीक समय-निर्धारण, (3) संयम: धीमे अटैक, कम स्तर, एक टोनल कुंजी, एक-दूसरे पर चढ़ती हुई टेल।
+
+इंटरव्यू से पहले और डिलीवरी से पहले `references/craft.md` पढ़ें (क्लाइंट को समझना, ध्वनि को अंतिम रूप देना)।
+अधिक विस्तृत संदर्भ: `references/sources.md`, `references/interview-question-bank.md`, `references/identity-recipes.md`, `references/event-catalog.md`।
+
+---------------------------------------------------------------------------------------------------
+
+## 0. सेटअप (प्रति परिवेश में एक बार)
+
+```bash
+pip install -r requirements.txt          # numpy scipy matplotlib
+ffmpeg -version &amp;&amp; ffprobe -version      # both required
+```
+कार्य हेतु अस्थायी फ़ोल्डर (`work/`) में काम करें, कभी भी `scripts/` के अंदर नहीं। अंतिम डिलिवरेबल उपयोगकर्ता के आउटपुट फ़ोल्डर में रखें।
+
+# 1. पाइपलाइन एक नज़र में
+
+| 
+|---|------|------|--------|
+| 0 | साक्षात्कार (केवल जो जानकारी छूटी है) | उपयोगकर्ता से पूछें | संक्षिप्त विवरण |
+| 1 | वीडियो का निरीक्षण करें | `scripts/analyze_video.py` | analysis.json + संपर्क शीट |
+| 2 | हर शीट को देखें, फिर ज़ूम करें | चित्र देखें, `--at t1,t2,...` | सटीक समयों सहित दृश्य सूची |
+| 3 | पहचान + रूपक + रंग-संयोजन तय करें | `palettes/*.json` | चयन |
+| 4 | ध्वनि मानचित्र (तालिका) लिखें | आप | टाइमलाइन तालिका |
+| 5 | `events.json` लिखें | आप (वैकल्पिक रूप से `draft_events.py`) | इवेंट शीट |
+| 6 | रेंडर करें | `scripts/render.py` | raw.wav |
+| 7 | गुणवत्ता जाँचें + सुधारें | `scripts/verify.py` | संकेत, स्पेक्ट्रोग्राम |
+| 8 | मास्टर करें + मक्स करें | `scripts/master_mux.py` | final.wav + video.mp4 |
+| 9 | पुनरावृत्ति करें (गहराई, अधिक कोमल, अधिक चमकीला...) | शीट / रंग-संयोजन संपादित करें | v2, v3 |
+
+चरण 2 और 7 कभी न छोड़ें। ऐसा रेंडर कभी न दें जिसकी माप आपने न की हो।
+
+---------------------------------------------------------------------------------------------------
+
+## 2. चरण 0 — उपयोगकर्ता का साक्षात्कार लें (“यह कैसा लगता है?” वाला चरण)
+
+लोग ध्वनि का वर्णन ऑडियो की शब्दावली में नहीं कर सकते; वे उसका वर्णन **रूपकों** में करते हैं (&quot;जैसे कोई नया,
+बिल्कुल सही गियर घुमाना—नरम और हल्का&quot;)। उस एक वाक्य से ही Clyro की पूरी ध्वनि तय हो गई। अगर उपयोगकर्ता ने वह वाक्य नहीं दिया है,
+तो उसे हासिल करना आपका काम है।
+
+**नियम**
+1. अगर उपयोगकर्ता पहले ही कोई रूपक / विशेषण / संदर्भ दे चुका है → कोई सवाल-जवाब न करें। उसे एक पंक्ति में दोहराएँ और आगे बढ़ें।
+2. वरना **अधिकतम 3 सवाल, एक ही संदेश में** पूछें; हर सवाल के साथ चुनने के लिए 2–4 विकल्प दें (अगर उपलब्ध हो, तो होस्ट के
+   बहुविकल्पीय टूल का उपयोग करें — जैसे `ask_user_input_v0` — वरना छोटी-सी क्रमांकित सूची दें)। उपयोगकर्ता की भाषा में पूछें।
+3. हमेशा खुला विकल्प शामिल करें (&quot;या अपने शब्दों में बताइए / कोई ऐसी ध्वनि बताइए जो आपको पसंद हो&quot;)।
+4. तकनीकी सवाल कभी न पूछें (LUFS, Hz, keys)। ये फैसले आप करें।
+5. वीडियो में जो दिख सकता है उसके बारे में कभी न पूछें (रंग, UI, गति)। पहले खुद देखें।
+
+पूछने से पहले तय करें कि `references/craft.md` का सेक्शन 1 किन बातों की सूची देता है (सार, भावना, सौंदर्यशैली, भूमिका, गंतव्य)।
+
+**3 मुख्य सवाल** (पूरी प्रश्न-सूची + अरबी में शब्दांकन: `references/interview-question-bank.md`)
+1. *अनुभूति* — &quot;अगर ध्वनि कोई भौतिक वस्तु होती, तो वह क्या होती?&quot; → काँच / लकड़ी का गियर / पानी / कागज़ / धातु-तकनीक / कैंडी-पॉप।
+2. *ऊर्जा और घनत्व* — शांत और विरल / सहज और प्रवाहपूर्ण / जीवंत और समृद्ध।
+3. *गहराई* — सिर्फ़ हल्की और हवादार / गर्माहट और निचली गहराई जोड़ें / गहरी और सिनेमाई।
+
+ज़रूरत होने पर ही वैकल्पिक 4वाँ सवाल: प्लेटफ़ॉर्म और वह कहाँ बजेगी (फ़ोन स्पीकर, reels, वेबसाइट हीरो, इवेंट स्क्रीन), और
+क्या साथ में वॉइस-ओवर/संगीत भी होगा।
+
+जवाबों को इस तालिका के अनुसार **अनुवादित करें**, फिर उपयोगकर्ता को एक पैराग्राफ़ में संक्षिप्त विवरण लिखकर वापस दें
+(&quot;नरम लकड़ी-गियर के क्लिक, काँच की घंटियाँ, D-major, गर्म निचली परत, ~-16.5 LUFS — ठीक है?&quot;) — केवल तभी जब चयन अस्पष्ट हो।
+
+| जवाब | ध्वनि-संसार | बदलाव |
+|--------|---------|--------|
+| नरम गियर / लकड़ी का / यांत्रिक लेकिन सौम्य | `soft_gear` | डिफ़ॉल्ट |
+| काँच / पानी / हवादार / Apple जैसा | `glass_minimal` | ज़्यादा घंटियाँ, लंबी ध्वनि-पूँछ |
+| कैंडी / उछालभरा / मज़ेदार / बच्चों वाला | `playful_pop` | ऊँचे सुर में ट्रांसपोज़ करें, छोटी ध्वनि-पूँछ |
+| आलीशान / सिनेमाई / गंभीर / गहरा | `premium_dark` | गहरा, लंबी ध्वनि-पूँछ, ज़्यादा गहराई |
+| सटीक / हार्डवेयर / dev-tool / डिजिटल | `mechanical_tech` | स्पर्शनीय ठक, सूखा कमरा |
+| &quot;और नरम&quot; | `main_gain_db -3`, `master.lp` ↓ | कम घटनाएँ |
+| &quot;और गहराई / ज़्यादा गर्माहट&quot; | `depth_gain_db +2`, गहराई वाले इवेंट जोड़ें | ~90 Hz से नीचे कभी नहीं |
+| &quot;और प्रीमियम&quot; | कम घटनाएँ, ज़्यादा देर तक रीवर्ब, -2..-5 ट्रांसपोज़ करें | |
+
+---------------------------------------------------------------------------------------------------
+
+## 3. चरण 1–2 — वीडियो का निरीक्षण करें और उसे समझें
+
+```bash
+python scripts/analyze_video.py input.mp4 --out work/analysis
+```
+आउटपुट: अवधि, fps, आकार, फ़ाइल में ऑडियो है या नहीं (इसे **बदला जाएगा** — यह बात बताएँ), **motion peaks** की सूची
+(`{t, energy}`; फ़्रेम-सटीक, 30 fps ग्रिड) और `sheet_N.png` संपर्क शीटें (प्रत्येक में 12 फ़्रेम, टाइमस्टैम्प सहित, डिफ़ॉल्ट 2 fps)।
+
+**आपको हर शीट देखनी होगी** और क्रम से लिखना होगा: क्या दिखाई देता है, हिलता है, बदलता है, गायब होता है — और *कब*।
+फिर, जहाँ टाइमिंग मायने रखती है (टाइपिंग, क्लिक, कट), उस क्षण के आसपास 10 फ़्रेम लेकर ज़ूम करें:
+
+```bash
+python scripts/analyze_video.py input.mp4 --out work/analysis --at 2.4,2.5,2.6,2.7,2.8,2.9   # -&gt; work/analysis/zoom.png
+```
+
+**मोशन एनर्जी पढ़ना** (Clyro ad से मान; 1276×718):
+- `&gt; 25` हार्ड कट / फ़ुल-स्क्रीन ट्रांज़िशन (जैसे 37, 106) → इसमें *अंदर* की ओर व्हूश + इस पर हल्का इम्पैक्ट।
+- `5–25` कोई एलिमेंट आकर टिकता है / UI स्टेट बदलती है (क्लिक, स्नैप, सीन ऑब्जेक्ट का आना) → पॉप/डिटेंट + कॉर्ड।
+- `1.5–5` हल्का-सा स्थिर होना, टेक्स्ट बदलना, स्लाइड → हल्की टिक या कुछ नहीं।
+- लगातार `~1–4` कुछ समय तक → टाइपिंग, काउंटर या स्क्रॉलिंग → टिक / रैचेट (नीचे ग्रामर देखें)।
+पीक मोशन के *सबसे ऊँचे बिंदु* को दर्शाते हैं; सुनाई देने वाला हिट आमतौर पर **आने के क्षण** पर होता है, यानी पीक पर या उसके 1–3 फ़्रेम बाद।
+धुँधले क्रॉस-डिज़ॉल्व से सही समय का पता नहीं चलता — ज़ूम मॉन्टाज से सत्यापित करें।
+
+**पहचान निकालना (साउंड चुनने से पहले इसे लिख लें):**
+- ब्रैंड: नाम, प्रोडक्ट, वादा (स्क्रीन पर दिख रहा टेक्स्ट पढ़ें), शुभंकर/लोगो कैरेक्टर।
+- पैलेट: प्रमुख रंग (क्रीम + इलेक्ट्रिक ब्लू → साफ़-सुथरा/मित्रवत/आधुनिक), कंट्रास्ट, ग्रेडिएंट।
+- टाइपोग्राफ़ी: ज्यामितीय गोलाई = कोमल; कंडेंस्ड/नुकीली = टेक/संपादकीय; सेरिफ़ = लक्ज़री/संपादकीय।
+- मोशन लैंग्वेज: ईज़िंग (स्मूद ईज़ → हल्के व्हूश), बाउंस/ओवरशूट (→ पॉप/प्लिंक), ब्लर (→ हवादार), हार्ड कट (→ इम्पैक्ट)।
+- गति: प्रति सेकंड कट → इवेंट डेंसिटी। तेज़ = हर इवेंट में कम लेयर; धीमी = टेल्स को उभरने दें।
+- ऑडियंस और चैनल: B2B SaaS, उपभोक्ता, बच्चे, लक्ज़री, डेवलपर टूल; फ़ोन स्पीकर बनाम सिनेमा।
+
+# 4. चरण 3–4 — ध्वनि-डिज़ाइन व्याकरण (चित्र → ध्वनि)
+
+प्रत्येक वीडियो के लिए एक टोनल की चुनें (डिफ़ॉल्ट D-major pentatonic: D E F
+ट्रांसपोज़िशन पैलेट के ज़रिए किया जाता है (`transpose` semitones में)।
+
+| तस्वीर में क्या होता है | ध्वनि | नोट्स |
+|----------------------|-------|-------|
+| वीडियो शुरू होता है, टेक्स्ट धीरे-धीरे दिखाई देता है | हल्की `whoosh` सांस + एक नीची `bell` (tonic) | -34 / -23 dB |
+| कोई शब्द/पिल/तत्व दिखाई देता है | `pop` + `detent` (एक ही नोट), हल्की ऊँची `bell` झिलमिलाहट | वीडियो के दौरान नोट स्केल पर ऊपर चढ़ते हैं |
+| मैस्कॉट / लोगो आइकन दिखाई देता है | `pop` + `bell` + 4th/5th ऊँची झिलमिलाहट | |
+| ज़ूम-थ्रू / फ़ुल-स्क्रीन वाइप | `whoosh` (ऊपर उठती हुई, peak ≈ 80 %) कट पर समाप्त होती हुई, `reverse:true` chord कट पर *समाप्त* होता हुआ, `thump` + `detent` कट पर, `chord` bloom ठीक बाद में | 3-भाग वाला ट्रांज़िशन |
+| टाइपिंग | `typed` (शब्द) या `text_burst` (वाक्य): हल्के key-ticks + आख़िरी अक्षर पर ऊपर उठता &quot;lock&quot; detent+bell | हर शब्द के साथ पिच एक कदम ऊपर → &quot;gear indexing up&quot; |
+| सूची/शब्द स्क्रॉल | छोटा `whoosh` (≈0.3 s, 1.5→3.5 kHz), अदला-बदली से 100 ms पहले | -35 dB |
+| कई छोटे आइटम पॉप होते हैं (आइकन, टाइलें) | स्केल पर ऊपर चढ़ती `plink` शृंखला, स्क्रीन की स्थिति के अनुसार L/R में फैली हुई | N आइटम = N plinks (&quot;seven apps&quot; → 7) |
+| कर्सर चलता है | पथ के साथ पैन की गई धीमी `whoosh`/`gliss`; क्लिक पर `detent`; पकड़ने पर नीची `detent`; छोड़ने पर `detent`+`chord` | |
+| प्रोग्रेस / काउंटर 0→100 % | `progress` (वास्तविक प्रतिशत कर्व के साथ तेज़ होता ratchet), अंत में 2 ऊपर उठती घंटियाँ | वास्तविक `[t, pct]` पॉइंट्स दें |
+| लोगो रिवील | `ratchet_decel` (धीमी होती क्लिकें) → रिवील के ठीक समय पर `LOCK` detent + गर्म `chord` (add9) + झिलमिलाहटें | ब्रांड स्टिंग |
+| पुराना तरीका / नकारात्मक / &quot;पहले&quot; | निचला रजिस्टर, कम गूँजदार, `paper`, घंटियों की जगह `tock` | कंट्रास्ट से समाधान अधिक उजला महसूस होता है |
+| एंड कार्ड / क्रेडिट | एक `pop` + हल्का `bell`, और कुछ नहीं | |
+
+**घनत्व का नियम:** हर *अर्थपूर्ण* बदलाव पर 1 मुख्य घटना, हर पिक्सेल पर नहीं। अगर दो चीज़ें 80 ms के भीतर होती हैं, तो तेज़ आवाज़ वाली को ध्वनि दें और दूसरी को हल्की टिक बनाएँ। खामोशी भी डिज़ाइन का तत्व है — बड़े हिट के बाद केवल टेल के लिए 0.3–0.8 s छोड़ें।
+
+**डेप्थ लेयर** (`&quot;layer&quot;:&quot;depth&quot;`): महत्वपूर्ण हिट्स के नीचे गर्म, नीची `tock`/`bloom`/`pulses` (≥ 90 Hz)। इसी से वही ध्वनि &quot;खिलौने जैसी&quot; के बजाय &quot;गहरी&quot; महसूस होती है। इसे v2 में जोड़ें या जब भी उपयोगकर्ता डेप्थ/बॉडी मांगे।
+
+## 5. चरण 5 — `events.json` लिखना
+
+कंकाल: `{&quot;meta&quot;:{&quot;duration&quot;:..., &quot;palette&quot;:&quot;soft_gear&quot;,&quot;seed&quot;:2026}, &quot;pad&quot;:{...}, &quot;events&quot;:[...]}`।
+`examples/clyro/events.json` की प्रतिलिपि बनाएँ और संपादित करें — इसमें उपयोग में मौजूद हर इवेंट प्रकार दिखता है। मोशन पीक्स से बना न्यूनतम ड्राफ़्ट:
+`python scripts/draft_events.py work/analysis/analysis.json --out work/events.json` (केवल टाइमिंग; इसके बाद **आपको**
+हर इवेंट को आपने जो देखा उससे मेल खाने के लिए फिर से लिखना होगा — ड्राफ़्ट यह नहीं जान सकता कि कोई क्लिक है या कट)।
+
+सामान्य फ़ील्ड: `t` (सेकंड), `fx`, `db`, `pan` (-1..1 या `[from,to]` स्वीप), `rv`/`rs` (लॉन्ग/शॉर्ट रिवर्ब सेंड 0..1),
+`layer` (`main`/`depth`), `reverse` (फिर `t` = END समय), `skip`, `_c` (टिप्पणी)।
+पैरामीटर और लेवल रेंज वाली पूरी सूची → `references/event-catalog.md`।
+
+**लेवल मैप (मास्टरिंग से पहले db; बाद में लक्ष्य LUFS तक बढ़ाया गया):**
+स्पार्कल्स -36..-30 · की टिक -29..-24 · डिटेंट -29..-18 · पॉप्स -27..-19 · बेल्स -34..-22 · कॉर्ड्स -29..-22 ·
+हूश -36..-17 (बड़ा ट्रांज़िशन -18) · थंप -25..-17 · डेप्थ टॉक्स -37..-25 · पैड बेड `pad_db` -23।
+सबसे बड़े पल (ट्रांज़िशन, क्लाउड स्वैलो, लोगो लॉक) टिक से लगभग **6–10 dB ऊपर** होते हैं, 20 dB ऊपर नहीं।
+
+**पैड बेड** (`pad.chords` + `pad.level`): 3–4 टिके रहने वाले नोट, जो हर सेक्शन के साथ रंग बदलते हैं (जैसे Dadd9 → Bm7
+&quot;पुराने तरीके&quot; के लिए → Gadd9 → लोगो के लिए वापस Dadd9)। `gate` पॉइंट्स कॉर्ड्स को क्रॉसफ़ेड करते हैं; `level` कहानी के साथ
+धीरे-धीरे उभरता है (ट्रांज़िशन और लोगो पर चरम पर, होल्ड के दौरान धीमा)। यही वह जोड़ने वाली परत है जो हर चीज़ को &quot;एक-दूसरे पर चढ़ा हुआ&quot; महसूस कराती है।
+
+## 6. चरण 6–8 — रेंडर, गुणवत्ता आश्वासन, मास्टर
+
+```bash
+python scripts/render.py --project work/events.json --palette soft_gear --out work/raw.wav
+python scripts/master_mux.py --raw work/raw.wav --out-wav work/final.wav --palette soft_gear   # measure first, no video
+python scripts/verify.py work/final.wav --analysis work/analysis/analysis.json --png work/qa.png
+# when happy:
+python scripts/master_mux.py --raw work/raw.wav --video input.mp4 --out-wav out/final.wav --out-video out/video_with_sound.mp4
+```
+`master_mux.py` एकीकृत LUFS मापता है, पैलेट के `master.lufs` पर गेन लागू करता है (`--palette &lt;name&gt;` पास करें;
+इसके बिना लक्ष्य **-16.5 LUFS** है), पैलेट के `master.limit` पर ट्रू-पीक-सुरक्षित लिमिटर (-1.5 dBFS) लगाता है, 24-bit/48 kHz WAV लिखता है और **वीडियो स्ट्रीम की प्रतिलिपि बनाते हुए** AAC 256k को मक्स करता है। `--lufs` लक्ष्य को ओवरराइड करता है।
+`--lufs -14` का उपयोग केवल तभी करें जब उपयोगकर्ता सोशल प्लेटफ़ॉर्म के लिए इसे अधिक तेज़ चाहता हो (परिपाटी है, नियम नहीं)।
+
+**QA जाँचसूची (verify.py फ़्लैग प्रिंट करता है; `qa.png` को भी ध्यान से देखें):**
+- लाउडनेस लक्ष्य से ±1 LU के भीतर; ट्रू-पीक ≤ -1.5 dBFS; LRA ≤ ~8 LU।
+- बैंड संतुलन: 80–300 Hz लगभग -5 dB, 300–1k -4, 1–4k -7, 4–12k ≤ -18 (मुलायम!)। यदि 4–12k &gt; -12 हो, तो ध्वनि कर्कश लगेगी।
+- 80 Hz से नीचे लगभग कुछ भी नहीं (फ़ोन इसे नहीं बजा सकते; यह केवल हेडरूम खाता है)।
+- तेज़ हिट औसत टिक स्तर से ≤ ~10 dB ऊपर हों (कोई भी एक पल “उछलकर” न सुनाई दे)।
+- ऑडियो और गति के बीच ऑफ़सेट अधिकतर ±50 ms के भीतर हों। जानबूझकर किए गए अपवाद: टाइपिंग के बाद रखी गई “lock” ध्वनियाँ।
+- आख़िरी 0.9 s धीरे-धीरे साइलेंस में फ़ेड हो (यह अपने-आप होता है)।
+फिर `references/craft.md` अनुभाग 3 में स्वयं-समीक्षा करें।
+
+शीट (लेवल, टाइमिंग) या पैलेट में बदलाव करें, फिर से रेंडर करें और दोबारा सत्यापित करें। पूरा रेंडर लगभग 3 s लेता है, इसलिए बिना झिझक बार-बार प्रयास करें।
+
+**सीखे गए सबक (इन गलतियों को न दोहराएँ):**
+1. रीवर्ब चुपचाप सूखी ध्वनि से अधिक तेज़ हो सकता है (पहला Clyro रेंडर: wet −20 dB RMS बनाम dry −33 dB → ध्वनि गंदी और तेज़)। `long_wet ≈ 1.0`, `short_wet ≈ 0.75` को बनाए रखें और स्पेक्ट्रोग्राम जाँचें; टेल महसूस होनी चाहिए, शोर की परत की तरह सुनाई नहीं देनी चाहिए।
+2. 7 चमकीली प्लिंक + कॉर्ड + रीवर्ब के समूह से एक तेज़ स्पाइक (+9 dB) बना। जब कई इवेंट पास-पास हों, तो हर एक को 3 dB कम करें।
+3. पैड बहुत धीमा हो तो बेकार है (−47 dBFS था); `pad_db -23` पर यह संगीत की तरह सुनाई दिए बिना ध्वनियों को जोड़ता है।
+4. लिमिटर सुरक्षा-जाल है: यदि `verify` दिखाए कि वह 2 dB से अधिक काम कर रहा है, तो इसके बजाय सबसे तेज़ इवेंट कम करें।
+5. उच्च रजिस्टर की प्लिंक माप से अधिक तेज़ लगती हैं — उन्हें ≤ -26 dB रखें।
+
+# 7. चरण 9 — पुनरावृत्ति शब्दावली (उपयोगकर्ता क्या कहते हैं → आप क्या बदलते हैं)
+
+| उपयोगकर्ता कहता है | करें |
+|-----------|----|
+| &quot;ज़्यादा नरम / शांत&quot; | `main_gain_db -2..-3`, 20 % ticks हटाएँ, `master.lp` 12–13 kHz |
+| &quot;ऊँची आवाज़ कम / कम चमकीला / कम बचकाना&quot; | transpose −2..−5, `bright` 0.7, sparkles हटाएँ |
+| &quot;ज़्यादा गहराई / दमदारपन / गर्माहट&quot; | गहराई की परत वाले events जोड़ें (Clyro `layer:&quot;depth&quot;` देखें), `depth_gain_db +2` |
+| &quot;ज़्यादा प्रीमियम / सिनेमाई&quot; | लंबे `long_rt`, कम events, मुख्य पलों पर बड़ा bloom, `premium_dark` |
+| &quot;ज़्यादा बारीकी / समृद्धि&quot; | हर text reveal में key-ticks जोड़ें, हर item में plinks, दूसरी sparkle परत |
+| &quot;ज़्यादा यांत्रिक / स्पर्शनीय&quot; | `mechanical_tech`, `wood` ↑ |
+| &quot;बहुत तेज़ / बहुत धीमा&quot; | `--lufs`; QA नियमों से आगे जाकर अलग-अलग events की आवाज़ बढ़ाकर इसे कभी ठीक न करें |
+| &quot;यह पल ठीक नहीं है&quot; | उस समय के montage को zoom करें, उस event को खिसकाएँ, फिर से render करें |
+हर संस्करण को `vN` के रूप में सहेजें (पुरानी फ़ाइलें रखें) और उपयोगकर्ता को ठीक-ठीक बताएँ कि क्या बदला और मापी गई loudness कितनी थी।
+
+## 8. सीमांत स्थितियाँ
+
+- **वीडियो में पहले से ऑडियो है:** उसे बदलें (mux चरण ऐसा करता है) और उपयोगकर्ता को बताएं। अगर उसमें **वॉइस-ओवर** है, तो साफ़ VO ट्रैक मांगें; VO को ऊपर मिक्स करें और SFX को −4 dB कम करें। जहां संभव हो, SFX को 1–4 kHz से दूर रखें (या duck करें)। अगर उसमें ऐसा संगीत है जिसे वे रखना चाहते हैं, तो स्टेम मांगें; अंदाज़ा न लगाएं।
+- **लंबे वीडियो (&gt; 60 s):** कम `--sheet-fps` (0.5–1) के साथ विश्लेषण करें, सेक्शन-दर-सेक्शन काम करें, ONE key रखें, हर सेक्शन के लिए पैड बदलें, और एक ही बार-बार होने वाली क्रिया के लिए वही ध्वनि फिर से इस्तेमाल करें (हर क्लिक क्लिक जैसा सुनाई दे)। लंबाई के लिए मेमोरी में कुछ खर्च नहीं होता (मोशन पास फ़्रेम स्ट्रीम करता है, अवधि चाहे जो भी हो, कुछ दर्जन MB); `--sheet-fps` से तय होता है कि आपको कितनी कॉन्टैक्ट शीट देखनी होंगी।
+- **वर्टिकल / सोशल (9:16):** कट जितने सघन हों → प्रति इवेंट उतनी कम लेयर रखें; लक्ष्य -14..-16 LUFS; पहले 0.5 s को घटनापूर्ण रखें (हुक)।
+- **UI नहीं, सिनेमैटिक/प्रोडक्ट फ़ुटेज:** `whoosh`+`thump`+`chord` और `premium_dark` का उपयोग करें; की-टिक्स से बचें।
+- **बहुत तेज़ कट (&gt; 3/s):** केवल सबसे दमदार कट को ट्रांज़िशन साउंड दें; बाकी को हल्की टिक या ख़ामोशी दें।
+- **लूपिंग वीडियो:** `meta` में `&quot;end_fade&quot;: false` सेट करें (फ़ेड-आउट नहीं), पैड को उसी कॉर्ड पर खत्म करें जिससे वह शुरू होता है, और आख़िरी 0.3 s को हिट्स से मुक्त रखें।
+- **उपयोगकर्ता को अलग key/mood चाहिए:** पैलेट में `transpose` बदलें, हर नोट को हाथ से कभी न बदलें।
+- **कस्टम पैलेट:** `palettes/` में फ़ाइल कॉपी करें, फ़ील्ड बदलें (`references/identity-recipes.md` में बताया गया है), उसका पाथ `--palette` को दें।
+
+## 9. अंत में उपयोगकर्ता से क्या कहें (संक्षेप में, उनकी भाषा में)
+1. आपने जिस पहचान को समझा (1 पंक्ति) और जो ध्वनि-रूपक आपने बनाया (1 पंक्ति)।
+2. 3–5 प्रमुख क्षण और वे कैसे सुनाई देते हैं।
+3. मापे गए तथ्य: ध्वनि की तीव्रता, पीक, और वह चीज़ जिससे आपने जानबूझकर परहेज़ किया (&lt;90 Hz)।
+4. दी गई फ़ाइलें (ध्वनि सहित वीडियो + WAV) और किसी एक विशिष्ट अगले बदलाव का प्रस्ताव।
+यह दावा न करें कि आपने “सुना”। आपने मापन और टाइमिंग विश्लेषण से सत्यापन किया है—पूछे जाने पर ऐसा कहें।
+
+## 10. सुरक्षा और लाइसेंसिंग
+सभी ध्वनियाँ गणित से उत्पन्न होती हैं (कोई सैंपल नहीं) — ट्रैक करने के लिए कोई तृतीय-पक्ष लाइसेंस नहीं। ध्वनि के नामों में उपयोगकर्ता के ब्रांड संबंधी दावे शामिल न करें।
+टोकन/क्रेडेंशियल कभी भी इवेंट, पैलेट या दस्तावेज़ों में न लिखें।
+</textarea></article></div></main>
+<footer>Resolui, MIT License</footer>
+
+</body></html>

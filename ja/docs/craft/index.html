@@ -1,0 +1,221 @@
+<!doctype html><html lang="ja" dir="ltr" data-theme="dark"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>制作の勘所 | Resolui</title><meta name="description" content="フレーム単位で同期する柔らかな音を合成する AI スキル。">
+<link rel="canonical" href="https://www.resolui.of.to/ja/docs/craft/">
+<meta property="og:type" content="website"><meta property="og:url" content="https://www.resolui.of.to/ja/docs/craft/"><meta property="og:title" content="Resolui | 無音の動画に音を"><meta property="og:description" content="フレーム単位で同期する柔らかな音を合成する AI スキル。"><meta property="og:image" content="https://raw.githubusercontent.com/Aymendjmax/resolui-social-cover/main/cover.png"><meta property="og:image:width" content="1280"><meta property="og:image:height" content="640"><meta name="twitter:card" content="summary_large_image">
+<script>try{var t=localStorage.getItem('t');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+<link rel="icon" href="../../../assets/icon.svg"><link rel="preload" href="../../../assets/fonts/sora-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../../assets/app.css"><script src="../../../assets/app.js" defer></script></head>
+<body>
+<div class="bg" aria-hidden="true"><i></i><i></i><i></i></div>
+<header class="glass"><a class="brand" href="../../../ja/"><img class="logo-d" src="../../../assets/logo-dark.svg" alt="Resolui" width="112" height="32"><img class="logo-l" src="../../../assets/logo-light.svg" alt="Resolui" width="112" height="32"></a>
+<a class="tool" href="../../../ja/docs/overview/" aria-label="ドキュメント"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 7v14" />
+  <path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z" />
+</svg><span class="wide">ドキュメント</span></a>
+<a class="tool" href="https://github.com/Aymendjmax/Resol-ui-motion-sound-skill" target="_blank" rel="noopener" aria-label="GitHub"><svg class="i" aria-hidden="true" fill="currentColor" fill-rule="evenodd" style="flex:none;line-height:1" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><title>Github</title><path d="M12 0c6.63 0 12 5.276 12 11.79-.001 5.067-3.29 9.567-8.175 11.187-.6.118-.825-.25-.825-.56 0-.398.015-1.665.015-3.242 0-1.105-.375-1.813-.81-2.181 2.67-.295 5.475-1.297 5.475-5.822 0-1.297-.465-2.344-1.23-3.169.12-.295.54-1.503-.12-3.125 0 0-1.005-.324-3.3 1.209a11.32 11.32 0 00-3-.398c-1.02 0-2.04.133-3 .398-2.295-1.518-3.3-1.209-3.3-1.209-.66 1.622-.24 2.83-.12 3.125-.765.825-1.23 1.887-1.23 3.169 0 4.51 2.79 5.527 5.46 5.822-.345.294-.66.81-.765 1.577-.69.31-2.415.81-3.495-.973-.225-.354-.9-1.223-1.845-1.209-1.005.015-.405.56.015.781.51.28 1.095 1.327 1.23 1.666.24.663 1.02 1.93 4.035 1.385 0 .988.015 1.916.015 2.196 0 .31-.225.664-.825.56C3.303 21.374-.003 16.867 0 11.791 0 5.276 5.37 0 12 0z"></path></svg><svg class="i star" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z" />
+</svg><span id="stars"></span></a>
+<details class="langs"><summary class="tool" aria-label="Language"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m5 8 6 6" />
+  <path d="m4 14 6-6 2-3" />
+  <path d="M2 5h12" />
+  <path d="M7 2h1" />
+  <path d="m22 22-5-10-5 10" />
+  <path d="M14 18h6" />
+</svg><span>JA</span></summary><div class="menu"><a href="../../../en/docs/craft/" data-lang="en" lang="en">English</a><a href="../../../docs/craft/" data-lang="ar" lang="ar">العربية</a><a href="../../../es/docs/craft/" data-lang="es" lang="es">Español</a><a href="../../../fr/docs/craft/" data-lang="fr" lang="fr">Français</a><a href="../../../de/docs/craft/" data-lang="de" lang="de">Deutsch</a><a href="../../../pt-BR/docs/craft/" data-lang="pt-BR" lang="pt-BR">Português (BR)</a><a href="../../../ru/docs/craft/" data-lang="ru" lang="ru">Русский</a><a href="../../../zh-CN/docs/craft/" data-lang="zh-CN" lang="zh-CN">简体中文</a><a href="../../../ja/docs/craft/" data-lang="ja" lang="ja" class="on">日本語</a><a href="../../../ko/docs/craft/" data-lang="ko" lang="ko">한국어</a><a href="../../../tr/docs/craft/" data-lang="tr" lang="tr">Türkçe</a><a href="../../../hi/docs/craft/" data-lang="hi" lang="hi">हिन्दी</a><a href="../../../id/docs/craft/" data-lang="id" lang="id">Bahasa Indonesia</a></div></details>
+<button class="tool" id="theme" type="button" aria-label="Theme"><span class="sun"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <circle cx="12" cy="12" r="4" />
+  <path d="M12 2v2" />
+  <path d="M12 20v2" />
+  <path d="m4.93 4.93 1.41 1.41" />
+  <path d="m17.66 17.66 1.41 1.41" />
+  <path d="M2 12h2" />
+  <path d="M20 12h2" />
+  <path d="m6.34 17.66-1.41 1.41" />
+  <path d="m19.07 4.93-1.41 1.41" />
+</svg></span><span class="moon"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
+</svg></span></button></header>
+<main data-copied="コピー済み"><div class="docs"><details class="side glass" open><summary><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M3 12h.01" />
+  <path d="M3 18h.01" />
+  <path d="M3 6h.01" />
+  <path d="M8 12h13" />
+  <path d="M8 18h13" />
+  <path d="M8 6h13" />
+</svg>制作の勘所</summary><nav><div class="group"><h4>はじめに</h4><a href="../../../ja/docs/overview/">概要</a><a href="../../../ja/docs/start/">はじめに</a></div><div class="group"><h4>スキル</h4><a href="../../../ja/docs/skill/">AI運用マニュアル</a><a href="../../../ja/docs/events/">イベントカタログ</a><a href="../../../ja/docs/identity/">アイデンティティ・レシピ</a><a href="../../../ja/docs/interview/">ヒアリング質問集</a><a href="../../../ja/docs/craft/" aria-current="page">制作の勘所</a><a href="../../../ja/docs/sources/">出典</a></div><div class="group"><h4>ガイド</h4><a href="../../../ja/docs/guide/">サウンドデザイン理論ガイド（アラビア語）</a><a href="../../../ja/docs/story/">サンプルの作り方</a><a href="../../../ja/docs/soundmap/">Clyro サウンドマップ</a></div><div class="group"><h4>プロジェクト</h4><a href="../../../ja/docs/arch/">アーキテクチャ</a><a href="../../../ja/docs/brand/">ブランドガイドライン</a><a href="../../../ja/docs/contrib/">貢献</a><a href="../../../ja/docs/changes/">変更履歴</a></div></nav></details>
+<article class="glass"><button class="copymd" type="button"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <rect width="14" height="14" x="8" y="8" rx="2" ry="2" />
+  <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" />
+</svg><span>Markdown でコピー</span></button><div class="md" lang="ja" dir="ltr"><h1>Craft：クライアントを理解し、サウンドを仕上げる</h1>
+<p>面接前と納品前に、これを読んでください。角括弧内の数字は<code>sources.md</code>を参照しています。
+数字のない行は、Resolui独自の作業手順です。</p>
+<h2>1. クライアントを理解する</h2>
+<p>曖昧な依頼は、創作の自由を意味しません [2]。音を選ぶ前に、クライアントが本当に求めているものを把握しましょう。</p>
+<p><strong>確認すること（まず映像から読み取り、不足していることだけを、質問は最大3つまで尋ねる）：</strong></p>
+<ul>
+<li>本質：この製品は何についてのものか、一文で言うと？ [1]</li>
+<li>感情：視聴者にどんな気持ちになってほしいか？ [1]</li>
+<li>美的方向性：映像の見た目に合うのはどんな音か（アニメ調、ミニマル、テクニカル）？ [1][2]</li>
+<li>音の役割：作品を牽引するのか、それとも音楽や声を支えるのか？ [2]</li>
+<li>再生環境：どこで、どんなスピーカーで再生するのか？ [1][3]</li>
+<li>参考例：あれば2-3件、それぞれのどんな点が気に入っているか [3]。</li>
+</ul>
+<p><strong>言葉だけでは伝わらない場合：</strong> 最も重要な3-4秒を、はっきり異なる2つの方向性で作り、クライアントに選んでもらいましょう。映像に合わせてスタイルを試すことで、共通のスタイルガイドが形づくられていきます [2]。</p>
+<p><strong>言葉遣いではなく、フィードバックを読み取りましょう。</strong> 「子どもっぽすぎる」は格調や明るさについてであり、「空虚」は奥行きや密度についてかもしれません。各バージョンで変更する点は1つにし、その内容を明示しましょう。</p>
+<p>曖昧な点がある場合は、長いレンダーに入る前に、短い段落で依頼内容を言い換えて確認しましょう。</p>
+<h2>この特定の動画の音声をマスタリングする</h2>
+<p><strong>ヒーローとなる瞬間を見極める。</strong> どの瞬間を必ず印象づけるか（ロゴ、結果、主なアクション）を決めます。それ以外の音はすべて
+それより控えめにします。</p>
+<p><strong>無音もデザインの一部です</strong> [1]。音は控えめに使います [1]。ビジュアルのスタイルによって、映像に必要な細かさが決まります。すっきりとしたミニマルな映像には音数を抑えたトラックが合い、細部が多すぎるとマスキングが起こります [2]。
+音楽にかき消される音は省きます [2]。</p>
+<p><strong>動きには動きを感じさせる音を付ける。</strong> トランジションには奥行きと動きの感覚が必要です。何かが通り過ぎるようなエンベロープにし、前進と後退を聞き分けられるようにします [1]。</p>
+<p><strong>繰り返しても耐えられる音にする。</strong> 繰り返し発生する音は、耳を疲れさせてはいけません [1]。タイピングが速いときは、キー音を1回ごとに少し小さくします [1]。</p>
+<p><strong>同期。</strong> 視聴者は、遅れた音よりも早い音に気づきます。放送のテストでは、検知の限界は早い音で約45 ms、遅い音で125 ms、許容範囲は早い音で約90 ms、遅い音で185 msでした [4]。これらは放送上の限界値であり、デザインの目標値ではありません。音が届くフレームを狙い、オフセットを+/-50 ms以内に保ち、迷ったときは早めではなく1フレーム遅らせます。わずかなずれでインタラクションの印象が変わることがあるため、試してみてください [1]。</p>
+<p><strong>小型スピーカー。</strong> スマートフォンのスピーカーは低域の再生が苦手なため、聞こえない帯域をフィルターで除去し、対象デバイスでテストします [1]。</p>
+<p><strong>ラウドネス。</strong> デフォルト値（-16.5 LUFS、-1.5 dBTP）は、短尺オンラインコンテンツの数値（最大-16 LUFS、-1 dBTP）に近い値です [5]。プラットフォームまたはクライアントの仕様がある場合は、常にそちらを優先します。</p>
+<p><strong>プレミアム感とは、抑制すること。</strong> イベント数を減らし、余韻を制御します。重要な瞬間に限り、リバーブを長めにしてもかまいません。ただし、次のイベントが始まる前に余韻が消えているようにします。</p>
+<h2>3. 納品前のセルフレビュー</h2>
+<ul>
+<li>すべてのサウンドが「画面上の何がこれを引き起こしたのか？」に答えている。</li>
+<li>主役となる瞬間が、飛び抜けすぎることなく、明らかに最も強くなっている。</li>
+<li>どのレイヤーをミュートしても何かが失われる。そうでなければ、そのレイヤーを削除する。</li>
+<li>余韻が次のイベントをぼやけさせない。</li>
+<li>3回続けて再生しても耳障りなものがない（ユーザーには確認を依頼する。測定するのはあなた、聴くのは相手）。</li>
+<li>レベルとオフセットが<code>verify.py</code>に合格している。</li>
+</ul>
+<p>UI音や通知音を確定する前に、しばらく繰り返し聴いてもらうようクライアントに依頼してください [1]。</p>
+</div><textarea class="raw" hidden>
+# Craft：クライアントを理解し、サウンドを仕上げる
+
+面接前と納品前に、これを読んでください。角括弧内の数字は`sources.md`を参照しています。
+数字のない行は、Resolui独自の作業手順です。
+
+## 1. クライアントを理解する
+
+曖昧な依頼は、創作の自由を意味しません [2]。音を選ぶ前に、クライアントが本当に求めているものを把握しましょう。
+
+**確認すること（まず映像から読み取り、不足していることだけを、質問は最大3つまで尋ねる）：**
+- 本質：この製品は何についてのものか、一文で言うと？ [1]
+- 感情：視聴者にどんな気持ちになってほしいか？ [1]
+- 美的方向性：映像の見た目に合うのはどんな音か（アニメ調、ミニマル、テクニカル）？ [1][2]
+- 音の役割：作品を牽引するのか、それとも音楽や声を支えるのか？ [2]
+- 再生環境：どこで、どんなスピーカーで再生するのか？ [1][3]
+- 参考例：あれば2-3件、それぞれのどんな点が気に入っているか [3]。
+
+**言葉だけでは伝わらない場合：** 最も重要な3-4秒を、はっきり異なる2つの方向性で作り、クライアントに選んでもらいましょう。映像に合わせてスタイルを試すことで、共通のスタイルガイドが形づくられていきます [2]。
+
+**言葉遣いではなく、フィードバックを読み取りましょう。** 「子どもっぽすぎる」は格調や明るさについてであり、「空虚」は奥行きや密度についてかもしれません。各バージョンで変更する点は1つにし、その内容を明示しましょう。
+
+曖昧な点がある場合は、長いレンダーに入る前に、短い段落で依頼内容を言い換えて確認しましょう。
+
+## この特定の動画の音声をマスタリングする
+
+**ヒーローとなる瞬間を見極める。** どの瞬間を必ず印象づけるか（ロゴ、結果、主なアクション）を決めます。それ以外の音はすべて
+それより控えめにします。
+
+**無音もデザインの一部です** [1]。音は控えめに使います [1]。ビジュアルのスタイルによって、映像に必要な細かさが決まります。すっきりとしたミニマルな映像には音数を抑えたトラックが合い、細部が多すぎるとマスキングが起こります [2]。
+音楽にかき消される音は省きます [2]。
+
+**動きには動きを感じさせる音を付ける。** トランジションには奥行きと動きの感覚が必要です。何かが通り過ぎるようなエンベロープにし、前進と後退を聞き分けられるようにします [1]。
+
+**繰り返しても耐えられる音にする。** 繰り返し発生する音は、耳を疲れさせてはいけません [1]。タイピングが速いときは、キー音を1回ごとに少し小さくします [1]。
+
+**同期。** 視聴者は、遅れた音よりも早い音に気づきます。放送のテストでは、検知の限界は早い音で約45 ms、遅い音で125 ms、許容範囲は早い音で約90 ms、遅い音で185 msでした [4]。これらは放送上の限界値であり、デザインの目標値ではありません。音が届くフレームを狙い、オフセットを+/-50 ms以内に保ち、迷ったときは早めではなく1フレーム遅らせます。わずかなずれでインタラクションの印象が変わることがあるため、試してみてください [1]。
+
+**小型スピーカー。** スマートフォンのスピーカーは低域の再生が苦手なため、聞こえない帯域をフィルターで除去し、対象デバイスでテストします [1]。
+
+**ラウドネス。** デフォルト値（-16.5 LUFS、-1.5 dBTP）は、短尺オンラインコンテンツの数値（最大-16 LUFS、-1 dBTP）に近い値です [5]。プラットフォームまたはクライアントの仕様がある場合は、常にそちらを優先します。
+
+**プレミアム感とは、抑制すること。** イベント数を減らし、余韻を制御します。重要な瞬間に限り、リバーブを長めにしてもかまいません。ただし、次のイベントが始まる前に余韻が消えているようにします。
+
+## 3. 納品前のセルフレビュー
+- すべてのサウンドが「画面上の何がこれを引き起こしたのか？」に答えている。
+- 主役となる瞬間が、飛び抜けすぎることなく、明らかに最も強くなっている。
+- どのレイヤーをミュートしても何かが失われる。そうでなければ、そのレイヤーを削除する。
+- 余韻が次のイベントをぼやけさせない。
+- 3回続けて再生しても耳障りなものがない（ユーザーには確認を依頼する。測定するのはあなた、聴くのは相手）。
+- レベルとオフセットが`verify.py`に合格している。
+
+UI音や通知音を確定する前に、しばらく繰り返し聴いてもらうようクライアントに依頼してください [1]。
+</textarea></article></div></main>
+<footer>Resolui, MIT License</footer>
+
+</body></html>

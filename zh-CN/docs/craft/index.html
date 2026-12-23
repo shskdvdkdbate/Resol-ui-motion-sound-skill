@@ -1,0 +1,221 @@
+<!doctype html><html lang="zh-CN" dir="ltr" data-theme="dark"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>技艺指南 | Resolui</title><meta name="description" content="AI 技能：生成柔和、逐帧同步的音效，全部合成。">
+<link rel="canonical" href="https://www.resolui.of.to/zh-CN/docs/craft/">
+<meta property="og:type" content="website"><meta property="og:url" content="https://www.resolui.of.to/zh-CN/docs/craft/"><meta property="og:title" content="Resolui | 让无声视频发声"><meta property="og:description" content="AI 技能：生成柔和、逐帧同步的音效，全部合成。"><meta property="og:image" content="https://raw.githubusercontent.com/Aymendjmax/resolui-social-cover/main/cover.png"><meta property="og:image:width" content="1280"><meta property="og:image:height" content="640"><meta name="twitter:card" content="summary_large_image">
+<script>try{var t=localStorage.getItem('t');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+<link rel="icon" href="../../../assets/icon.svg"><link rel="preload" href="../../../assets/fonts/sora-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../../assets/app.css"><script src="../../../assets/app.js" defer></script></head>
+<body>
+<div class="bg" aria-hidden="true"><i></i><i></i><i></i></div>
+<header class="glass"><a class="brand" href="../../../zh-CN/"><img class="logo-d" src="../../../assets/logo-dark.svg" alt="Resolui" width="112" height="32"><img class="logo-l" src="../../../assets/logo-light.svg" alt="Resolui" width="112" height="32"></a>
+<a class="tool" href="../../../zh-CN/docs/overview/" aria-label="文档"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 7v14" />
+  <path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z" />
+</svg><span class="wide">文档</span></a>
+<a class="tool" href="https://github.com/Aymendjmax/Resol-ui-motion-sound-skill" target="_blank" rel="noopener" aria-label="GitHub"><svg class="i" aria-hidden="true" fill="currentColor" fill-rule="evenodd" style="flex:none;line-height:1" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><title>Github</title><path d="M12 0c6.63 0 12 5.276 12 11.79-.001 5.067-3.29 9.567-8.175 11.187-.6.118-.825-.25-.825-.56 0-.398.015-1.665.015-3.242 0-1.105-.375-1.813-.81-2.181 2.67-.295 5.475-1.297 5.475-5.822 0-1.297-.465-2.344-1.23-3.169.12-.295.54-1.503-.12-3.125 0 0-1.005-.324-3.3 1.209a11.32 11.32 0 00-3-.398c-1.02 0-2.04.133-3 .398-2.295-1.518-3.3-1.209-3.3-1.209-.66 1.622-.24 2.83-.12 3.125-.765.825-1.23 1.887-1.23 3.169 0 4.51 2.79 5.527 5.46 5.822-.345.294-.66.81-.765 1.577-.69.31-2.415.81-3.495-.973-.225-.354-.9-1.223-1.845-1.209-1.005.015-.405.56.015.781.51.28 1.095 1.327 1.23 1.666.24.663 1.02 1.93 4.035 1.385 0 .988.015 1.916.015 2.196 0 .31-.225.664-.825.56C3.303 21.374-.003 16.867 0 11.791 0 5.276 5.37 0 12 0z"></path></svg><svg class="i star" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z" />
+</svg><span id="stars"></span></a>
+<details class="langs"><summary class="tool" aria-label="Language"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m5 8 6 6" />
+  <path d="m4 14 6-6 2-3" />
+  <path d="M2 5h12" />
+  <path d="M7 2h1" />
+  <path d="m22 22-5-10-5 10" />
+  <path d="M14 18h6" />
+</svg><span>ZH</span></summary><div class="menu"><a href="../../../en/docs/craft/" data-lang="en" lang="en">English</a><a href="../../../docs/craft/" data-lang="ar" lang="ar">العربية</a><a href="../../../es/docs/craft/" data-lang="es" lang="es">Español</a><a href="../../../fr/docs/craft/" data-lang="fr" lang="fr">Français</a><a href="../../../de/docs/craft/" data-lang="de" lang="de">Deutsch</a><a href="../../../pt-BR/docs/craft/" data-lang="pt-BR" lang="pt-BR">Português (BR)</a><a href="../../../ru/docs/craft/" data-lang="ru" lang="ru">Русский</a><a href="../../../zh-CN/docs/craft/" data-lang="zh-CN" lang="zh-CN" class="on">简体中文</a><a href="../../../ja/docs/craft/" data-lang="ja" lang="ja">日本語</a><a href="../../../ko/docs/craft/" data-lang="ko" lang="ko">한국어</a><a href="../../../tr/docs/craft/" data-lang="tr" lang="tr">Türkçe</a><a href="../../../hi/docs/craft/" data-lang="hi" lang="hi">हिन्दी</a><a href="../../../id/docs/craft/" data-lang="id" lang="id">Bahasa Indonesia</a></div></details>
+<button class="tool" id="theme" type="button" aria-label="Theme"><span class="sun"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <circle cx="12" cy="12" r="4" />
+  <path d="M12 2v2" />
+  <path d="M12 20v2" />
+  <path d="m4.93 4.93 1.41 1.41" />
+  <path d="m17.66 17.66 1.41 1.41" />
+  <path d="M2 12h2" />
+  <path d="M20 12h2" />
+  <path d="m6.34 17.66-1.41 1.41" />
+  <path d="m19.07 4.93-1.41 1.41" />
+</svg></span><span class="moon"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
+</svg></span></button></header>
+<main data-copied="已复制"><div class="docs"><details class="side glass" open><summary><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M3 12h.01" />
+  <path d="M3 18h.01" />
+  <path d="M3 6h.01" />
+  <path d="M8 12h13" />
+  <path d="M8 18h13" />
+  <path d="M8 6h13" />
+</svg>技艺指南</summary><nav><div class="group"><h4>从这里开始</h4><a href="../../../zh-CN/docs/overview/">概览</a><a href="../../../zh-CN/docs/start/">快速上手</a></div><div class="group"><h4>技能</h4><a href="../../../zh-CN/docs/skill/">AI 操作手册</a><a href="../../../zh-CN/docs/events/">事件目录</a><a href="../../../zh-CN/docs/identity/">品牌声音配方</a><a href="../../../zh-CN/docs/interview/">访谈问题库</a><a href="../../../zh-CN/docs/craft/" aria-current="page">技艺指南</a><a href="../../../zh-CN/docs/sources/">资料来源</a></div><div class="group"><h4>指南</h4><a href="../../../zh-CN/docs/guide/">声音设计理论指南（阿拉伯语）</a><a href="../../../zh-CN/docs/story/">示例是如何做成的</a><a href="../../../zh-CN/docs/soundmap/">Clyro 声音图</a></div><div class="group"><h4>项目</h4><a href="../../../zh-CN/docs/arch/">架构</a><a href="../../../zh-CN/docs/brand/">品牌指南</a><a href="../../../zh-CN/docs/contrib/">参与贡献</a><a href="../../../zh-CN/docs/changes/">更新日志</a></div></nav></details>
+<article class="glass"><button class="copymd" type="button"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <rect width="14" height="14" x="8" y="8" rx="2" ry="2" />
+  <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" />
+</svg><span>复制为 Markdown</span></button><div class="md" lang="zh-CN" dir="ltr"><h1>工艺：理解客户并完成声音制作</h1>
+<p>请在面试前和交付前各阅读一次。方括号中的数字指向 <code>sources.md</code>。
+没有编号的行是 Resolui 自己的工作规范。</p>
+<h2>1. 了解客户端</h2>
+<p>模糊的简报不等于创作自由 [2]。先弄清客户真正想要什么，再选择声音。</p>
+<p><strong>了解以下信息（先看视频，再只询问缺失的信息，最多 3 个问题）：</strong></p>
+<ul>
+<li>核心：用一句话概括，这个产品是做什么的？ [1]</li>
+<li>情绪：希望观众产生什么感受？ [1]</li>
+<li>美学风格：哪些声音与画面风格相配（卡通、极简、技术感）？ [1][2]</li>
+<li>声音的作用：声音是主导整个作品，还是配合音乐和人声？ [2]</li>
+<li>播放场景：作品会在哪里播放，使用什么扬声器？ [1][3]</li>
+<li>参考案例：如果客户有，提供 2-3 个案例，并说明他们各自喜欢哪些地方 [3]。</li>
+</ul>
+<p>**光靠语言无法说明时：**将最重要的 3-4 秒制作成两个明显不同的版本，让客户选择。结合画面尝试不同风格，才能共同建立风格指南 [2]。</p>
+<p><strong>理解反馈，而非拘泥于用词。</strong>“太幼稚”说的是风格调性和明亮度；“空”可能指空间感，也可能指声音密度。每个版本只改一项，并为其命名。</p>
+<p>**重述简报：**如果有任何含糊之处，在进行长时间渲染前，用一段简短的话重述简报。</p>
+<h2>2. 掌握这段特定视频的声音</h2>
+<p>**找到核心时刻。**确定必须突出的那个时刻（logo、结果、主要动作）。其他所有声音都
+要低于它。</p>
+<p><strong>静默也是设计的一部分</strong> [1]。谨慎使用声音 [1]。视觉风格决定作品需要多少细节：简洁的极简画面适合稀疏的音轨，细节过多则会造成掩蔽 [2]。
+跳过那些反正会被音乐盖过的声音 [2]。</p>
+<p>**让动作听起来像动作。**过渡需要有深度感和运动感，包络应像有什么东西掠过；前进和后退应能区分开来 [1]。</p>
+<p>**经得起重复。**反复出现的声音不能让耳朵感到疲劳 [1]。快速打字时，逐渐降低每个按键声的音量 [1]。</p>
+<p>**同步。**观众更容易察觉声音提前，而非延后：广播测试显示，提前约 45 ms、延后约 125 ms 时可被察觉；提前约 90 ms、延后约 185 ms 时仍可接受 [4]。这些是广播标准，不是设计目标。尽量对齐到画面出现的帧，将偏移控制在 +/-50 ms 以内；拿不准时，宁可晚一帧，也不要早一帧。细微的偏移也会改变交互的感受，因此不妨尝试 [1]。</p>
+<p>**小型扬声器。**手机扬声器对低频的还原效果较差，因此应滤除听不到的部分，并在目标设备上测试 [1]。</p>
+<p>**响度。**默认值 (-16.5 LUFS, -1.5 dBTP) 接近短视频在线内容常用的最高水平 -16 LUFS 和 -1 dBTP [5]。平台或客户的规格要求始终优先。</p>
+<p>**高级感意味着克制。**减少事件数量并控制尾音。关键时刻可以使用较长的混响，但前提是尾音在下一个事件发生前已经消退。</p>
+<h2>3. 交付前自我审查</h2>
+<ul>
+<li>每个声音都能回答“屏幕上发生了什么导致它出现？”</li>
+<li>主角时刻明显最突出，但不会突兀地跳出来。</li>
+<li>静音任何一层都会损失一些东西；否则就删除那一层。</li>
+<li>声音尾部不会模糊下一个事件。</li>
+<li>连续播放三次后，没有任何声音刺耳（请用户检查：你来测量，他们来听）。</li>
+<li>音量和偏移量通过 <code>verify.py</code>。</li>
+</ul>
+<p>在敲定之前，请客户先反复体验一段时间 UI 或通知音效 [1]。</p>
+</div><textarea class="raw" hidden>
+# 工艺：理解客户并完成声音制作
+
+请在面试前和交付前各阅读一次。方括号中的数字指向 `sources.md`。
+没有编号的行是 Resolui 自己的工作规范。
+
+## 1. 了解客户端
+
+模糊的简报不等于创作自由 [2]。先弄清客户真正想要什么，再选择声音。
+
+**了解以下信息（先看视频，再只询问缺失的信息，最多 3 个问题）：**
+- 核心：用一句话概括，这个产品是做什么的？ [1]
+- 情绪：希望观众产生什么感受？ [1]
+- 美学风格：哪些声音与画面风格相配（卡通、极简、技术感）？ [1][2]
+- 声音的作用：声音是主导整个作品，还是配合音乐和人声？ [2]
+- 播放场景：作品会在哪里播放，使用什么扬声器？ [1][3]
+- 参考案例：如果客户有，提供 2-3 个案例，并说明他们各自喜欢哪些地方 [3]。
+
+**光靠语言无法说明时：**将最重要的 3-4 秒制作成两个明显不同的版本，让客户选择。结合画面尝试不同风格，才能共同建立风格指南 [2]。
+
+**理解反馈，而非拘泥于用词。**“太幼稚”说的是风格调性和明亮度；“空”可能指空间感，也可能指声音密度。每个版本只改一项，并为其命名。
+
+**重述简报：**如果有任何含糊之处，在进行长时间渲染前，用一段简短的话重述简报。
+
+## 2. 掌握这段特定视频的声音
+
+**找到核心时刻。**确定必须突出的那个时刻（logo、结果、主要动作）。其他所有声音都
+要低于它。
+
+**静默也是设计的一部分** [1]。谨慎使用声音 [1]。视觉风格决定作品需要多少细节：简洁的极简画面适合稀疏的音轨，细节过多则会造成掩蔽 [2]。
+跳过那些反正会被音乐盖过的声音 [2]。
+
+**让动作听起来像动作。**过渡需要有深度感和运动感，包络应像有什么东西掠过；前进和后退应能区分开来 [1]。
+
+**经得起重复。**反复出现的声音不能让耳朵感到疲劳 [1]。快速打字时，逐渐降低每个按键声的音量 [1]。
+
+**同步。**观众更容易察觉声音提前，而非延后：广播测试显示，提前约 45 ms、延后约 125 ms 时可被察觉；提前约 90 ms、延后约 185 ms 时仍可接受 [4]。这些是广播标准，不是设计目标。尽量对齐到画面出现的帧，将偏移控制在 +/-50 ms 以内；拿不准时，宁可晚一帧，也不要早一帧。细微的偏移也会改变交互的感受，因此不妨尝试 [1]。
+
+**小型扬声器。**手机扬声器对低频的还原效果较差，因此应滤除听不到的部分，并在目标设备上测试 [1]。
+
+**响度。**默认值 (-16.5 LUFS, -1.5 dBTP) 接近短视频在线内容常用的最高水平 -16 LUFS 和 -1 dBTP [5]。平台或客户的规格要求始终优先。
+
+**高级感意味着克制。**减少事件数量并控制尾音。关键时刻可以使用较长的混响，但前提是尾音在下一个事件发生前已经消退。
+
+## 3. 交付前自我审查
+- 每个声音都能回答“屏幕上发生了什么导致它出现？”
+- 主角时刻明显最突出，但不会突兀地跳出来。
+- 静音任何一层都会损失一些东西；否则就删除那一层。
+- 声音尾部不会模糊下一个事件。
+- 连续播放三次后，没有任何声音刺耳（请用户检查：你来测量，他们来听）。
+- 音量和偏移量通过 `verify.py`。
+
+在敲定之前，请客户先反复体验一段时间 UI 或通知音效 [1]。
+</textarea></article></div></main>
+<footer>Resolui, MIT License</footer>
+
+</body></html>

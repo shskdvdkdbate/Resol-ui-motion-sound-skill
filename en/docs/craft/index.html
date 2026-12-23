@@ -1,0 +1,242 @@
+<!doctype html><html lang="en" dir="ltr" data-theme="dark"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Craft guide | Resolui</title><meta name="description" content="An AI skill that designs soft, frame-synced sound. Every sound is synthesized, no samples.">
+<link rel="canonical" href="https://www.resolui.of.to/en/docs/craft/">
+<meta property="og:type" content="website"><meta property="og:url" content="https://www.resolui.of.to/en/docs/craft/"><meta property="og:title" content="Resolui | Give silent video a voice"><meta property="og:description" content="An AI skill that designs soft, frame-synced sound. Every sound is synthesized, no samples."><meta property="og:image" content="https://raw.githubusercontent.com/Aymendjmax/resolui-social-cover/main/cover.png"><meta property="og:image:width" content="1280"><meta property="og:image:height" content="640"><meta name="twitter:card" content="summary_large_image">
+<script>try{var t=localStorage.getItem('t');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+<link rel="icon" href="../../../assets/icon.svg"><link rel="preload" href="../../../assets/fonts/sora-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../../assets/app.css"><script src="../../../assets/app.js" defer></script></head>
+<body>
+<div class="bg" aria-hidden="true"><i></i><i></i><i></i></div>
+<header class="glass"><a class="brand" href="../../../en/"><img class="logo-d" src="../../../assets/logo-dark.svg" alt="Resolui" width="112" height="32"><img class="logo-l" src="../../../assets/logo-light.svg" alt="Resolui" width="112" height="32"></a>
+<a class="tool" href="../../../en/docs/overview/" aria-label="Docs"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 7v14" />
+  <path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z" />
+</svg><span class="wide">Docs</span></a>
+<a class="tool" href="https://github.com/Aymendjmax/Resol-ui-motion-sound-skill" target="_blank" rel="noopener" aria-label="GitHub"><svg class="i" aria-hidden="true" fill="currentColor" fill-rule="evenodd" style="flex:none;line-height:1" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><title>Github</title><path d="M12 0c6.63 0 12 5.276 12 11.79-.001 5.067-3.29 9.567-8.175 11.187-.6.118-.825-.25-.825-.56 0-.398.015-1.665.015-3.242 0-1.105-.375-1.813-.81-2.181 2.67-.295 5.475-1.297 5.475-5.822 0-1.297-.465-2.344-1.23-3.169.12-.295.54-1.503-.12-3.125 0 0-1.005-.324-3.3 1.209a11.32 11.32 0 00-3-.398c-1.02 0-2.04.133-3 .398-2.295-1.518-3.3-1.209-3.3-1.209-.66 1.622-.24 2.83-.12 3.125-.765.825-1.23 1.887-1.23 3.169 0 4.51 2.79 5.527 5.46 5.822-.345.294-.66.81-.765 1.577-.69.31-2.415.81-3.495-.973-.225-.354-.9-1.223-1.845-1.209-1.005.015-.405.56.015.781.51.28 1.095 1.327 1.23 1.666.24.663 1.02 1.93 4.035 1.385 0 .988.015 1.916.015 2.196 0 .31-.225.664-.825.56C3.303 21.374-.003 16.867 0 11.791 0 5.276 5.37 0 12 0z"></path></svg><svg class="i star" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z" />
+</svg><span id="stars"></span></a>
+<details class="langs"><summary class="tool" aria-label="Language"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m5 8 6 6" />
+  <path d="m4 14 6-6 2-3" />
+  <path d="M2 5h12" />
+  <path d="M7 2h1" />
+  <path d="m22 22-5-10-5 10" />
+  <path d="M14 18h6" />
+</svg><span>EN</span></summary><div class="menu"><a href="../../../en/docs/craft/" data-lang="en" lang="en" class="on">English</a><a href="../../../docs/craft/" data-lang="ar" lang="ar">العربية</a><a href="../../../es/docs/craft/" data-lang="es" lang="es">Español</a><a href="../../../fr/docs/craft/" data-lang="fr" lang="fr">Français</a><a href="../../../de/docs/craft/" data-lang="de" lang="de">Deutsch</a><a href="../../../pt-BR/docs/craft/" data-lang="pt-BR" lang="pt-BR">Português (BR)</a><a href="../../../ru/docs/craft/" data-lang="ru" lang="ru">Русский</a><a href="../../../zh-CN/docs/craft/" data-lang="zh-CN" lang="zh-CN">简体中文</a><a href="../../../ja/docs/craft/" data-lang="ja" lang="ja">日本語</a><a href="../../../ko/docs/craft/" data-lang="ko" lang="ko">한국어</a><a href="../../../tr/docs/craft/" data-lang="tr" lang="tr">Türkçe</a><a href="../../../hi/docs/craft/" data-lang="hi" lang="hi">हिन्दी</a><a href="../../../id/docs/craft/" data-lang="id" lang="id">Bahasa Indonesia</a></div></details>
+<button class="tool" id="theme" type="button" aria-label="Theme"><span class="sun"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <circle cx="12" cy="12" r="4" />
+  <path d="M12 2v2" />
+  <path d="M12 20v2" />
+  <path d="m4.93 4.93 1.41 1.41" />
+  <path d="m17.66 17.66 1.41 1.41" />
+  <path d="M2 12h2" />
+  <path d="M20 12h2" />
+  <path d="m6.34 17.66-1.41 1.41" />
+  <path d="m19.07 4.93-1.41 1.41" />
+</svg></span><span class="moon"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
+</svg></span></button></header>
+<main data-copied="Copied"><div class="docs"><details class="side glass" open><summary><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M3 12h.01" />
+  <path d="M3 18h.01" />
+  <path d="M3 6h.01" />
+  <path d="M8 12h13" />
+  <path d="M8 18h13" />
+  <path d="M8 6h13" />
+</svg>Craft guide</summary><nav><div class="group"><h4>Start here</h4><a href="../../../en/docs/overview/">Overview</a><a href="../../../en/docs/start/">Getting started</a></div><div class="group"><h4>The skill</h4><a href="../../../en/docs/skill/">AI operating manual</a><a href="../../../en/docs/events/">Event catalog</a><a href="../../../en/docs/identity/">Identity recipes</a><a href="../../../en/docs/interview/">Interview question bank</a><a href="../../../en/docs/craft/" aria-current="page">Craft guide</a><a href="../../../en/docs/sources/">Sources</a></div><div class="group"><h4>Guides</h4><a href="../../../en/docs/guide/">Sound-design theory guide (Arabic)</a><a href="../../../en/docs/story/">How the example was made</a><a href="../../../en/docs/soundmap/">Clyro sound map</a></div><div class="group"><h4>Project</h4><a href="../../../en/docs/arch/">Architecture</a><a href="../../../en/docs/brand/">Brand guidelines</a><a href="../../../en/docs/contrib/">Contributing</a><a href="../../../en/docs/changes/">Changelog</a></div></nav></details>
+<article class="glass"><button class="copymd" type="button"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <rect width="14" height="14" x="8" y="8" rx="2" ry="2" />
+  <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" />
+</svg><span>Copy page as Markdown</span></button><div class="md" lang="en" dir="ltr"><h1>Craft: understanding the client and finishing the sound</h1>
+<p>Read this before the interview and again before delivery. Numbers in brackets point to <code>sources.md</code>.
+Lines without a number are Resolui's own working practice.</p>
+<h2>1. Understand the client</h2>
+<p>A vague brief is not creative freedom [2]. Get to what the client actually wants before choosing a sound.</p>
+<p><strong>Find out (from the video first, then ask only what is missing, at most 3 questions):</strong></p>
+<ul>
+<li>Essence: what is the product about, in one sentence? [1]</li>
+<li>Emotion: what should the viewer feel? [1]</li>
+<li>Aesthetic: which sounds would match the look (cartoon, minimal, technical)? [1][2]</li>
+<li>Role of sound: does it carry the piece, or support music and voice? [2]</li>
+<li>Destination: where will it play, and on what speakers? [1][3]</li>
+<li>References: if they have any, 2-3 of them, and what they like in each [3].</li>
+</ul>
+<p><strong>When words are not enough:</strong> render the most important 3-4 seconds in two clearly different directions and
+let the client pick. Trying styles against picture is how a shared style guide gets built [2].</p>
+<p><strong>Read the feedback, not the vocabulary.</strong> &quot;Too childish&quot; is about register and brightness; &quot;empty&quot; may be
+about depth or about density. Change one thing per version and name it.</p>
+<p><strong>Restate the brief</strong> in one short paragraph before a long render when anything is ambiguous.</p>
+<h2>2. Master the sound of this particular video</h2>
+<p><strong>Find the hero moment.</strong> Decide which one moment must land (logo, result, main action). Every other sound
+stays below it.</p>
+<p><strong>Silence is part of the design</strong> [1]. Use sound sparingly [1]. The visual style sets how much detail the
+piece needs: clean minimal pictures take a sparse track, and too much detail causes masking [2].
+Skip sounds that music would cover anyway [2].</p>
+<p><strong>Sound a movement like a movement.</strong> A transition needs a sense of depth and motion, with an envelope like
+something passing by; forward and back should be tellable apart [1].</p>
+<p><strong>Survive repetition.</strong> Sounds that recur must not tire the ear [1]. During fast typing, lower each key
+slightly [1].</p>
+<p><strong>Sync.</strong> Viewers notice early sound sooner than late sound: broadcast tests put detection at about 45 ms
+early and 125 ms late, and acceptability at about 90 ms early and 185 ms late [4]. Those are broadcast
+limits, not a design target. Aim at the arrival frame, keep offsets within +/-50 ms, and when in doubt be a
+frame late rather than early. Small shifts can change how an interaction feels, so try them [1].</p>
+<p><strong>Small speakers.</strong> Phone speakers reproduce low frequencies poorly, so filter what cannot be heard and test
+on the target device [1].</p>
+<p><strong>Loudness.</strong> The default (-16.5 LUFS, -1.5 dBTP) sits close to the short-form online figure of up to
+-16 LUFS with -1 dBTP [5]. A platform or client specification always wins.</p>
+<p><strong>Premium means restraint.</strong> Fewer events and controlled tails. A longer reverb is fine on a key moment only
+if the tail has faded before the next event.</p>
+<h2>3. Self-review before delivery</h2>
+<ul>
+<li>Every sound answers &quot;what on screen caused this?&quot;</li>
+<li>The hero moment is clearly the strongest, without jumping out.</li>
+<li>Muting any layer would lose something; otherwise delete that layer.</li>
+<li>Tails do not blur the next event.</li>
+<li>Nothing is harsh after three plays in a row (ask the user to check: you measure, they listen).</li>
+<li>Levels and offsets pass <code>verify.py</code>.</li>
+</ul>
+<p>Ask the client to live with repeated UI or notification sounds for a while before locking them [1].</p>
+</div><textarea class="raw" hidden># Craft: understanding the client and finishing the sound
+
+Read this before the interview and again before delivery. Numbers in brackets point to `sources.md`.
+Lines without a number are Resolui's own working practice.
+
+## 1. Understand the client
+
+A vague brief is not creative freedom [2]. Get to what the client actually wants before choosing a sound.
+
+**Find out (from the video first, then ask only what is missing, at most 3 questions):**
+- Essence: what is the product about, in one sentence? [1]
+- Emotion: what should the viewer feel? [1]
+- Aesthetic: which sounds would match the look (cartoon, minimal, technical)? [1][2]
+- Role of sound: does it carry the piece, or support music and voice? [2]
+- Destination: where will it play, and on what speakers? [1][3]
+- References: if they have any, 2-3 of them, and what they like in each [3].
+
+**When words are not enough:** render the most important 3-4 seconds in two clearly different directions and
+let the client pick. Trying styles against picture is how a shared style guide gets built [2].
+
+**Read the feedback, not the vocabulary.** &quot;Too childish&quot; is about register and brightness; &quot;empty&quot; may be
+about depth or about density. Change one thing per version and name it.
+
+**Restate the brief** in one short paragraph before a long render when anything is ambiguous.
+
+## 2. Master the sound of this particular video
+
+**Find the hero moment.** Decide which one moment must land (logo, result, main action). Every other sound
+stays below it.
+
+**Silence is part of the design** [1]. Use sound sparingly [1]. The visual style sets how much detail the
+piece needs: clean minimal pictures take a sparse track, and too much detail causes masking [2].
+Skip sounds that music would cover anyway [2].
+
+**Sound a movement like a movement.** A transition needs a sense of depth and motion, with an envelope like
+something passing by; forward and back should be tellable apart [1].
+
+**Survive repetition.** Sounds that recur must not tire the ear [1]. During fast typing, lower each key
+slightly [1].
+
+**Sync.** Viewers notice early sound sooner than late sound: broadcast tests put detection at about 45 ms
+early and 125 ms late, and acceptability at about 90 ms early and 185 ms late [4]. Those are broadcast
+limits, not a design target. Aim at the arrival frame, keep offsets within +/-50 ms, and when in doubt be a
+frame late rather than early. Small shifts can change how an interaction feels, so try them [1].
+
+**Small speakers.** Phone speakers reproduce low frequencies poorly, so filter what cannot be heard and test
+on the target device [1].
+
+**Loudness.** The default (-16.5 LUFS, -1.5 dBTP) sits close to the short-form online figure of up to
+-16 LUFS with -1 dBTP [5]. A platform or client specification always wins.
+
+**Premium means restraint.** Fewer events and controlled tails. A longer reverb is fine on a key moment only
+if the tail has faded before the next event.
+
+## 3. Self-review before delivery
+- Every sound answers &quot;what on screen caused this?&quot;
+- The hero moment is clearly the strongest, without jumping out.
+- Muting any layer would lose something; otherwise delete that layer.
+- Tails do not blur the next event.
+- Nothing is harsh after three plays in a row (ask the user to check: you measure, they listen).
+- Levels and offsets pass `verify.py`.
+
+Ask the client to live with repeated UI or notification sounds for a while before locking them [1].
+</textarea></article></div></main>
+<footer>Resolui, MIT License</footer>
+
+</body></html>

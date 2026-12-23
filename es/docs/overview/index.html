@@ -1,0 +1,449 @@
+<!doctype html><html lang="es" dir="ltr" data-theme="dark"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Resumen | Resolui</title><meta name="description" content="Una skill de IA que diseña sonido suave y sincronizado, sintetizado desde cero.">
+<link rel="canonical" href="https://www.resolui.of.to/es/docs/overview/">
+<meta property="og:type" content="website"><meta property="og:url" content="https://www.resolui.of.to/es/docs/overview/"><meta property="og:title" content="Resolui | Dale voz a tu video mudo"><meta property="og:description" content="Una skill de IA que diseña sonido suave y sincronizado, sintetizado desde cero."><meta property="og:image" content="https://raw.githubusercontent.com/Aymendjmax/resolui-social-cover/main/cover.png"><meta property="og:image:width" content="1280"><meta property="og:image:height" content="640"><meta name="twitter:card" content="summary_large_image">
+<script>try{var t=localStorage.getItem('t');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+<link rel="icon" href="../../../assets/icon.svg"><link rel="preload" href="../../../assets/fonts/sora-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../../assets/app.css"><script src="../../../assets/app.js" defer></script></head>
+<body>
+<div class="bg" aria-hidden="true"><i></i><i></i><i></i></div>
+<header class="glass"><a class="brand" href="../../../es/"><img class="logo-d" src="../../../assets/logo-dark.svg" alt="Resolui" width="112" height="32"><img class="logo-l" src="../../../assets/logo-light.svg" alt="Resolui" width="112" height="32"></a>
+<a class="tool" href="../../../es/docs/overview/" aria-label="Docs"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 7v14" />
+  <path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z" />
+</svg><span class="wide">Docs</span></a>
+<a class="tool" href="https://github.com/Aymendjmax/Resol-ui-motion-sound-skill" target="_blank" rel="noopener" aria-label="GitHub"><svg class="i" aria-hidden="true" fill="currentColor" fill-rule="evenodd" style="flex:none;line-height:1" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><title>Github</title><path d="M12 0c6.63 0 12 5.276 12 11.79-.001 5.067-3.29 9.567-8.175 11.187-.6.118-.825-.25-.825-.56 0-.398.015-1.665.015-3.242 0-1.105-.375-1.813-.81-2.181 2.67-.295 5.475-1.297 5.475-5.822 0-1.297-.465-2.344-1.23-3.169.12-.295.54-1.503-.12-3.125 0 0-1.005-.324-3.3 1.209a11.32 11.32 0 00-3-.398c-1.02 0-2.04.133-3 .398-2.295-1.518-3.3-1.209-3.3-1.209-.66 1.622-.24 2.83-.12 3.125-.765.825-1.23 1.887-1.23 3.169 0 4.51 2.79 5.527 5.46 5.822-.345.294-.66.81-.765 1.577-.69.31-2.415.81-3.495-.973-.225-.354-.9-1.223-1.845-1.209-1.005.015-.405.56.015.781.51.28 1.095 1.327 1.23 1.666.24.663 1.02 1.93 4.035 1.385 0 .988.015 1.916.015 2.196 0 .31-.225.664-.825.56C3.303 21.374-.003 16.867 0 11.791 0 5.276 5.37 0 12 0z"></path></svg><svg class="i star" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z" />
+</svg><span id="stars"></span></a>
+<details class="langs"><summary class="tool" aria-label="Language"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m5 8 6 6" />
+  <path d="m4 14 6-6 2-3" />
+  <path d="M2 5h12" />
+  <path d="M7 2h1" />
+  <path d="m22 22-5-10-5 10" />
+  <path d="M14 18h6" />
+</svg><span>ES</span></summary><div class="menu"><a href="../../../en/docs/overview/" data-lang="en" lang="en">English</a><a href="../../../docs/overview/" data-lang="ar" lang="ar">العربية</a><a href="../../../es/docs/overview/" data-lang="es" lang="es" class="on">Español</a><a href="../../../fr/docs/overview/" data-lang="fr" lang="fr">Français</a><a href="../../../de/docs/overview/" data-lang="de" lang="de">Deutsch</a><a href="../../../pt-BR/docs/overview/" data-lang="pt-BR" lang="pt-BR">Português (BR)</a><a href="../../../ru/docs/overview/" data-lang="ru" lang="ru">Русский</a><a href="../../../zh-CN/docs/overview/" data-lang="zh-CN" lang="zh-CN">简体中文</a><a href="../../../ja/docs/overview/" data-lang="ja" lang="ja">日本語</a><a href="../../../ko/docs/overview/" data-lang="ko" lang="ko">한국어</a><a href="../../../tr/docs/overview/" data-lang="tr" lang="tr">Türkçe</a><a href="../../../hi/docs/overview/" data-lang="hi" lang="hi">हिन्दी</a><a href="../../../id/docs/overview/" data-lang="id" lang="id">Bahasa Indonesia</a></div></details>
+<button class="tool" id="theme" type="button" aria-label="Theme"><span class="sun"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <circle cx="12" cy="12" r="4" />
+  <path d="M12 2v2" />
+  <path d="M12 20v2" />
+  <path d="m4.93 4.93 1.41 1.41" />
+  <path d="m17.66 17.66 1.41 1.41" />
+  <path d="M2 12h2" />
+  <path d="M20 12h2" />
+  <path d="m6.34 17.66-1.41 1.41" />
+  <path d="m19.07 4.93-1.41 1.41" />
+</svg></span><span class="moon"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
+</svg></span></button></header>
+<main data-copied="Copiado"><div class="docs"><details class="side glass" open><summary><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M3 12h.01" />
+  <path d="M3 18h.01" />
+  <path d="M3 6h.01" />
+  <path d="M8 12h13" />
+  <path d="M8 18h13" />
+  <path d="M8 6h13" />
+</svg>Resumen</summary><nav><div class="group"><h4>Empieza aquí</h4><a href="../../../es/docs/overview/" aria-current="page">Resumen</a><a href="../../../es/docs/start/">Primeros pasos</a></div><div class="group"><h4>La skill</h4><a href="../../../es/docs/skill/">Manual de operación para la IA</a><a href="../../../es/docs/events/">Catálogo de eventos</a><a href="../../../es/docs/identity/">Recetas de identidad</a><a href="../../../es/docs/interview/">Banco de preguntas de entrevista</a><a href="../../../es/docs/craft/">Guía del oficio</a><a href="../../../es/docs/sources/">Fuentes</a></div><div class="group"><h4>Guías</h4><a href="../../../es/docs/guide/">Guía teórica de diseño de sonido (árabe)</a><a href="../../../es/docs/story/">Cómo se hizo el ejemplo</a><a href="../../../es/docs/soundmap/">Mapa sonoro de Clyro</a></div><div class="group"><h4>Proyecto</h4><a href="../../../es/docs/arch/">Arquitectura</a><a href="../../../es/docs/brand/">Guía de marca</a><a href="../../../es/docs/contrib/">Contribuir</a><a href="../../../es/docs/changes/">Cambios</a></div></nav></details>
+<article class="glass"><button class="copymd" type="button"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <rect width="14" height="14" x="8" y="8" rx="2" ry="2" />
+  <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" />
+</svg><span>Copiar como Markdown</span></button><div class="md" lang="es" dir="ltr"><hr>
+<p><strong>Resolui</strong> enseña a una IA lo que hace un diseñador de sonido: entender una marca a partir de sus fotogramas, preguntar cómo debe <em>sentirse</em> el sonido, escribir una hoja de eventos precisa al fotograma, sintetizar cada sonido desde cero (sin muestras ni licencias), medir el resultado y entregar el vídeo con sonido.</p>
+<ul>
+<li><strong>Lee la imagen</strong> — picos de movimiento, escenas e identidad de cualquier vídeo mudo de UI, producto o motion.</li>
+<li><strong>Pide una sensación, no una ficha técnica</strong> — «como girar un engranaje nuevo y perfecto» basta.</li>
+<li><strong>Lo sintetiza todo</strong> — clics suaves, campanas de cristal, soplos de aire, calidez grave; una tonalidad, colas que se superponen.</li>
+<li><strong>Mide antes de entregar</strong> — LUFS, pico real, espectro y desfases de sincronía, verificados.</li>
+</ul>
+<h2>Escucha la diferencia</h2>
+<p>Misma pista de vídeo, audio nuevo: −16,5 LUFS, una tonalidad (pentatónica de Re mayor), 110 eventos de sonido. Mapa de sonido completo: <a href="../../../es/docs/soundmap/"><code>sound_map.md</code></a></p>
+<h2>Cómo funciona</h2>
+<pre class="mermaid" dir="ltr">flowchart LR
+  A[Interview] --&gt; B[Analyze video] --&gt; C[Event sheet] --&gt; D[Render] --&gt; E[Master] --&gt; F[Verify]
+  F -- fix --&gt; C
+</pre><p>Entrevista → análisis → hoja de eventos → render → masterización → verificación. Detalles: <a href="../../../es/docs/arch/">Arquitectura</a></p>
+<h2>Inicio rápido</h2>
+<p>Requiere Python 3.9+ y <code>ffmpeg</code>.</p>
+<div class="code" dir="ltr"><div class="bar"><span>bash</span><button class="cp" type="button"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <rect width="14" height="14" x="8" y="8" rx="2" ry="2" />
+  <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" />
+</svg><span>Copiar</span></button></div><pre><code class="hljs">pip install -r resolui/requirements.txt
+<span class="hljs-built_in">cd</span> resolui
+python scripts/render.py --project ../examples/clyro/events.json --palette soft_gear --out /tmp/raw.wav
+python scripts/master_mux.py --raw /tmp/raw.wav --video ../examples/clyro/source_silent.mp4 \
+       --out-wav /tmp/final.wav --out-video /tmp/result.mp4
+python scripts/verify.py /tmp/final.wav --png /tmp/qa.png</code></pre></div><p>→ <a href="../../../es/docs/start/">Primeros pasos</a></p>
+<h2>Úsalo como skill de IA</h2>
+<p>La carpeta <code>resolui/</code> es un skill autónomo. Su punto de entrada indica a la IA cómo entrevistar al usuario, analizar cualquier vídeo, elegir una paleta y entregar: <a href="../../../es/docs/skill/"><code>resolui/SKILL.md</code></a></p>
+<div class="code" dir="ltr"><div class="bar"><span>bash</span><button class="cp" type="button"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <rect width="14" height="14" x="8" y="8" rx="2" ry="2" />
+  <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" />
+</svg><span>Copiar</span></button></div><pre><code class="hljs"><span class="hljs-comment"># Claude Code (project: .claude/skills)</span>
+<span class="hljs-built_in">cp</span> -r resolui ~/.claude/skills/resolui-motion-sound
+<span class="hljs-comment"># create the parent folder first: mkdir -p &lt;skills folder&gt;</span>
+<span class="hljs-comment"># Codex (project: .agents/skills)</span>
+<span class="hljs-built_in">cp</span> -r resolui ~/.agents/skills/resolui-motion-sound
+<span class="hljs-comment"># Antigravity (project: .agents/skills)</span>
+<span class="hljs-built_in">cp</span> -r resolui ~/.gemini/config/skills/resolui-motion-sound
+<span class="hljs-comment"># Cursor</span>
+<span class="hljs-built_in">cp</span> -r resolui ~/.cursor/skills/resolui-motion-sound
+<span class="hljs-comment"># Other agents / claude.ai: zip the `resolui/` folder (or point the agent at resolui/SKILL.md)</span></code></pre></div><blockquote>
+<p><em>“Add soft, premium sound to this video — like turning a new, perfect gear.”</em></p>
+</blockquote>
+<h2>Paletas de identidad</h2>
+<div class="table"><table><thead>
+<tr>
+<th>Paleta</th>
+<th>Sensación</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>soft_gear</code></td>
+<td>Suave, redondeada, «un engranaje nuevo y perfecto»: clics de madera, campanas de cristal, capa grave cálida (por defecto)</td>
+</tr>
+<tr>
+<td><code>glass_minimal</code></td>
+<td>Aireada y limpia, estilo Apple: más cristal, cola larga y suave</td>
+</tr>
+<tr>
+<td><code>playful_pop</code></td>
+<td>Rebotona y amable: más aguda y brillante, cola corta y nítida</td>
+</tr>
+<tr>
+<td><code>premium_dark</code></td>
+<td>Grave, cálida y cinematográfica: contenida, cola larga, mucha profundidad</td>
+</tr>
+<tr>
+<td><code>mechanical_tech</code></td>
+<td>Precisa, táctil, sala seca: herramientas de desarrollo, hardware, automatización</td>
+</tr>
+</tbody>
+</table></div><h2>Mapa del repositorio</h2>
+<div class="code" dir="ltr"><div class="bar"><span>text</span><button class="cp" type="button"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <rect width="14" height="14" x="8" y="8" rx="2" ry="2" />
+  <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" />
+</svg><span>Copiar</span></button></div><pre><code class="hljs">Resol-ui-motion-sound-skill/
+├── resolui/                  # ← the skill (install this folder)
+│   ├── SKILL.md              #   AI operating manual (entry point)
+│   ├── references/           #   interview bank · identity recipes · event catalog · craft · sources
+│   ├── palettes/             #   soft_gear · glass_minimal · playful_pop · premium_dark · mechanical_tech
+│   ├── scripts/              #   analyze_video · draft_events · render · master_mux · verify · soundkit/
+│   └── requirements.txt
+├── examples/clyro/           # silent source · result v2 · events.json · sound_map · original scripts
+├── docs/                     # start/ · guides/ · project/ · i18n/&lt;lang&gt;/
+├── assets/                   # brand logos (light/dark, SVG + PNG) · media posters
+├── tests/                    # smoke tests (CI)
+├── tools/                    # brand-asset and README generators
+└── .github/                  # CI, issue and PR templates</code></pre></div><h2>Documentación</h2>
+<div class="table"><table><thead>
+<tr>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="../../../es/docs/skill/">Manual de operación para la IA</a></td>
+<td><a href="../../../es/docs/start/">Primeros pasos</a></td>
+</tr>
+<tr>
+<td><a href="../../../es/docs/interview/">Banco de preguntas de entrevista</a></td>
+<td><a href="../../../es/docs/arch/">Arquitectura</a></td>
+</tr>
+<tr>
+<td><a href="../../../es/docs/identity/">Recetas de identidad</a></td>
+<td><a href="../../../es/docs/story/">Cómo se hizo el ejemplo</a></td>
+</tr>
+<tr>
+<td><a href="../../../es/docs/events/">Catálogo de eventos</a></td>
+<td><a href="../../../es/docs/brand/">Guía de marca</a></td>
+</tr>
+<tr>
+<td><a href="../../../es/docs/guide/">Guía teórica de diseño de sonido (árabe)</a></td>
+<td></td>
+</tr>
+</tbody>
+</table></div><h2>Cómo se hizo el ejemplo (resumen)</h2>
+<ol>
+<li>Partimos de una larga guía de diseño de sonido y una metáfora: «como girar un engranaje nuevo y perfecto, suave y ligero».</li>
+<li>Leímos el vídeo fotograma a fotograma (picos de movimiento, montajes ampliados) antes de elegir un solo sonido.</li>
+<li>Renderizamos, medimos, vimos que la reverb sonaba más fuerte que el sonido directo y lo corregimos; luego añadimos una <em>capa de profundidad</em> grave tras una sola frase de feedback.</li>
+<li>Convertimos el script puntual en un motor de hojas de eventos + paletas + entrevista, para que cualquier vídeo siga el mismo camino.</li>
+</ol>
+<p><strong><a href="../../../es/docs/story/">Lee la historia completa →</a></strong></p>
+<h2>Marca</h2>
+<p>La marca de Resolui es <em>Re · Sol · Do</em>: dos notas huecas que esperan y una nota sólida que ya se asentó. Los logotipos se adaptan a los temas claro y oscuro. <a href="../../../es/docs/brand/">Guía de marca</a></p>
+<h2>Contribuir</h2>
+<p>Se agradecen nuevas paletas, recetas de eventos, traducciones e informes de errores — consulta <a href="../../../es/docs/contrib/">CONTRIBUTING.md</a>.</p>
+<h2>Licencia</h2>
+<p>MIT © colaboradores de Resolui. El texto del logotipo usa Google Sans (SIL OFL), convertido a trazados.</p>
+</div><textarea class="raw" hidden>&lt;div align=&quot;center&quot;&gt;
+
+&lt;picture&gt;
+  &lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;../../../assets/brand/resolui-logo-dark.svg&quot;&gt;
+  &lt;img alt=&quot;Resolui&quot; src=&quot;../../../assets/brand/resolui-logo-light.svg&quot; width=&quot;460&quot;&gt;
+&lt;/picture&gt;
+
+### Diseño de sonido suave y sincronizado al fotograma para cualquier vídeo mudo — como skill de IA.
+
+[English](../../../README.md) · [العربية](../../../docs/i18n/ar/README.md) · **Español** · [Français](../../../docs/i18n/fr/README.md) · [Deutsch](../../../docs/i18n/de/README.md) · [Português (BR)](../../../docs/i18n/pt-BR/README.md) · [Русский](../../../docs/i18n/ru/README.md) · [简体中文](../../../docs/i18n/zh-CN/README.md) · [日本語](../../../docs/i18n/ja/README.md) · [한국어](../../../docs/i18n/ko/README.md) · [Türkçe](../../../docs/i18n/tr/README.md) · [हिन्दी](../../../docs/i18n/hi/README.md) · [Bahasa Indonesia](../../../docs/i18n/id/README.md)
+
+![license](https://img.shields.io/badge/license-MIT-D26C14?labelColor=1F1B33) ![python](https://img.shields.io/badge/python-3.9%2B-D26C14?labelColor=1F1B33) ![AI skill](https://img.shields.io/badge/AI%20skill-ready-D26C14?labelColor=1F1B33) ![audio](https://img.shields.io/badge/audio-100%25%20synthesized-D26C14?labelColor=1F1B33) ![docs](https://img.shields.io/badge/docs-13%20languages-D26C14?labelColor=1F1B33)
+
+**[resolui.of.to](https://www.resolui.of.to/)**
+
+&lt;/div&gt;
+
+---
+
+**Resolui** enseña a una IA lo que hace un diseñador de sonido: entender una marca a partir de sus fotogramas, preguntar cómo debe *sentirse* el sonido, escribir una hoja de eventos precisa al fotograma, sintetizar cada sonido desde cero (sin muestras ni licencias), medir el resultado y entregar el vídeo con sonido.
+
+- 🎬 **Lee la imagen** — picos de movimiento, escenas e identidad de cualquier vídeo mudo de UI, producto o motion.
+- 🗣️ **Pide una sensación, no una ficha técnica** — «como girar un engranaje nuevo y perfecto» basta.
+- 🎹 **Lo sintetiza todo** — clics suaves, campanas de cristal, soplos de aire, calidez grave; una tonalidad, colas que se superponen.
+- 📏 **Mide antes de entregar** — LUFS, pico real, espectro y desfases de sincronía, verificados.
+
+## 🎧 Escucha la diferencia
+
+&lt;table&gt;
+&lt;tr&gt;
+&lt;td align=&quot;center&quot; width=&quot;50%&quot;&gt;
+&lt;a href=&quot;../../../examples/clyro/source_silent.mp4&quot;&gt;&lt;img src=&quot;../../../assets/media/poster-before.png&quot; alt=&quot;Antes — original mudo&quot;&gt;&lt;/a&gt;&lt;br&gt;
+&lt;b&gt;Antes — original mudo&lt;/b&gt;&lt;br&gt;
+&lt;a href=&quot;../../../examples/clyro/source_silent.mp4&quot;&gt;▶ Ver el original mudo&lt;/a&gt;
+&lt;/td&gt;
+&lt;td align=&quot;center&quot; width=&quot;50%&quot;&gt;
+&lt;a href=&quot;../../../examples/clyro/result_v2_with_sound.mp4&quot;&gt;&lt;img src=&quot;../../../assets/media/poster-after.png&quot; alt=&quot;Después — Resolui v2&quot;&gt;&lt;/a&gt;&lt;br&gt;
+&lt;b&gt;Después — Resolui v2&lt;/b&gt;&lt;br&gt;
+&lt;a href=&quot;../../../examples/clyro/result_v2_with_sound.mp4&quot;&gt;▶ Ver con sonido&lt;/a&gt;
+&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/table&gt;
+
+Misma pista de vídeo, audio nuevo: −16,5 LUFS, una tonalidad (pentatónica de Re mayor), 110 eventos de sonido. Mapa de sonido completo: [`sound_map.md`](../../../examples/clyro/sound_map.md)
+
+## 🧭 Cómo funciona
+
+```mermaid
+flowchart LR
+  A[Interview] --&gt; B[Analyze video] --&gt; C[Event sheet] --&gt; D[Render] --&gt; E[Master] --&gt; F[Verify]
+  F -- fix --&gt; C
+```
+
+Entrevista → análisis → hoja de eventos → render → masterización → verificación. Detalles: [Arquitectura](../../../docs/i18n/es/project/architecture.md)
+
+## 🚀 Inicio rápido
+
+Requiere Python 3.9+ y `ffmpeg`.
+
+```bash
+pip install -r resolui/requirements.txt
+cd resolui
+python scripts/render.py --project ../examples/clyro/events.json --palette soft_gear --out /tmp/raw.wav
+python scripts/master_mux.py --raw /tmp/raw.wav --video ../examples/clyro/source_silent.mp4 \
+       --out-wav /tmp/final.wav --out-video /tmp/result.mp4
+python scripts/verify.py /tmp/final.wav --png /tmp/qa.png
+```
+
+→ [Primeros pasos](../../../docs/i18n/es/start/getting-started.md)
+
+## 🧩 Úsalo como skill de IA
+
+La carpeta `resolui/` es un skill autónomo. Su punto de entrada indica a la IA cómo entrevistar al usuario, analizar cualquier vídeo, elegir una paleta y entregar: [`resolui/SKILL.md`](../../../resolui/SKILL.md)
+
+```bash
+# Claude Code (project: .claude/skills)
+cp -r resolui ~/.claude/skills/resolui-motion-sound
+# create the parent folder first: mkdir -p &lt;skills folder&gt;
+# Codex (project: .agents/skills)
+cp -r resolui ~/.agents/skills/resolui-motion-sound
+# Antigravity (project: .agents/skills)
+cp -r resolui ~/.gemini/config/skills/resolui-motion-sound
+# Cursor
+cp -r resolui ~/.cursor/skills/resolui-motion-sound
+# Other agents / claude.ai: zip the `resolui/` folder (or point the agent at resolui/SKILL.md)
+```
+
+&gt; *“Add soft, premium sound to this video — like turning a new, perfect gear.”*
+
+## 🎛️ Paletas de identidad
+
+| Paleta | Sensación |
+|---|---|
+| `soft_gear` | Suave, redondeada, «un engranaje nuevo y perfecto»: clics de madera, campanas de cristal, capa grave cálida (por defecto) |
+| `glass_minimal` | Aireada y limpia, estilo Apple: más cristal, cola larga y suave |
+| `playful_pop` | Rebotona y amable: más aguda y brillante, cola corta y nítida |
+| `premium_dark` | Grave, cálida y cinematográfica: contenida, cola larga, mucha profundidad |
+| `mechanical_tech` | Precisa, táctil, sala seca: herramientas de desarrollo, hardware, automatización |
+
+## 🗂️ Mapa del repositorio
+
+```text
+Resol-ui-motion-sound-skill/
+├── resolui/                  # ← the skill (install this folder)
+│   ├── SKILL.md              #   AI operating manual (entry point)
+│   ├── references/           #   interview bank · identity recipes · event catalog · craft · sources
+│   ├── palettes/             #   soft_gear · glass_minimal · playful_pop · premium_dark · mechanical_tech
+│   ├── scripts/              #   analyze_video · draft_events · render · master_mux · verify · soundkit/
+│   └── requirements.txt
+├── examples/clyro/           # silent source · result v2 · events.json · sound_map · original scripts
+├── docs/                     # start/ · guides/ · project/ · i18n/&lt;lang&gt;/
+├── assets/                   # brand logos (light/dark, SVG + PNG) · media posters
+├── tests/                    # smoke tests (CI)
+├── tools/                    # brand-asset and README generators
+└── .github/                  # CI, issue and PR templates
+```
+
+## 📚 Documentación
+
+| | |
+|---|---|
+| 🤖 [Manual de operación para la IA](../../../resolui/SKILL.md) | 🚀 [Primeros pasos](../../../docs/i18n/es/start/getting-started.md) |
+| 🎤 [Banco de preguntas de entrevista](../../../resolui/references/interview-question-bank.md) | 🏗️ [Arquitectura](../../../docs/i18n/es/project/architecture.md) |
+| 🎨 [Recetas de identidad](../../../resolui/references/identity-recipes.md) | 📖 [Cómo se hizo el ejemplo](../../../docs/i18n/es/guides/how-we-built-it.md) |
+| 🧾 [Catálogo de eventos](../../../resolui/references/event-catalog.md) | 🖼️ [Guía de marca](../../../docs/i18n/es/project/brand.md) |
+| 🎓 [Guía teórica de diseño de sonido (árabe)](../../../docs/guides/sound-design-guide-ar.md) | |
+
+## 🛠️ Cómo se hizo el ejemplo (resumen)
+
+1. Partimos de una larga guía de diseño de sonido y una metáfora: «como girar un engranaje nuevo y perfecto, suave y ligero».
+2. Leímos el vídeo fotograma a fotograma (picos de movimiento, montajes ampliados) antes de elegir un solo sonido.
+3. Renderizamos, medimos, vimos que la reverb sonaba más fuerte que el sonido directo y lo corregimos; luego añadimos una *capa de profundidad* grave tras una sola frase de feedback.
+4. Convertimos el script puntual en un motor de hojas de eventos + paletas + entrevista, para que cualquier vídeo siga el mismo camino.
+
+**[Lee la historia completa →](../../../docs/i18n/es/guides/how-we-built-it.md)**
+
+## 🎨 Marca
+
+La marca de Resolui es *Re · Sol · Do*: dos notas huecas que esperan y una nota sólida que ya se asentó. Los logotipos se adaptan a los temas claro y oscuro. [Guía de marca](../../../docs/i18n/es/project/brand.md)
+
+![brand sheet](../../../assets/brand/brand-sheet.png)
+
+## 🤝 Contribuir
+
+Se agradecen nuevas paletas, recetas de eventos, traducciones e informes de errores — consulta [CONTRIBUTING.md](../../../CONTRIBUTING.md).
+
+## 📄 Licencia
+
+MIT © colaboradores de Resolui. El texto del logotipo usa Google Sans (SIL OFL), convertido a trazados.
+
+&lt;div align=&quot;center&quot;&gt;
+
+&lt;sub&gt;Hecho con cariño para quienes quieren que un vídeo suene tan bien como se ve.&lt;/sub&gt;
+
+&lt;/div&gt;
+</textarea></article></div></main>
+<footer>Resolui, MIT License</footer>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11.4.1/dist/mermaid.min.js" defer></script>
+</body></html>

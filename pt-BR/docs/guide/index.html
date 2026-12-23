@@ -1,0 +1,1251 @@
+<!doctype html><html lang="pt-BR" dir="ltr" data-theme="dark"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Guia teórico de design de som (árabe) | Resolui</title><meta name="description" content="Uma skill de IA que cria som suave e sincronizado, todo sintetizado.">
+<link rel="canonical" href="https://www.resolui.of.to/pt-BR/docs/guide/">
+<meta property="og:type" content="website"><meta property="og:url" content="https://www.resolui.of.to/pt-BR/docs/guide/"><meta property="og:title" content="Resolui | Dê voz a vídeos mudos"><meta property="og:description" content="Uma skill de IA que cria som suave e sincronizado, todo sintetizado."><meta property="og:image" content="https://raw.githubusercontent.com/Aymendjmax/resolui-social-cover/main/cover.png"><meta property="og:image:width" content="1280"><meta property="og:image:height" content="640"><meta name="twitter:card" content="summary_large_image">
+<script>try{var t=localStorage.getItem('t');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+<link rel="icon" href="../../../assets/icon.svg"><link rel="preload" href="../../../assets/fonts/sora-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../../assets/app.css"><script src="../../../assets/app.js" defer></script></head>
+<body>
+<div class="bg" aria-hidden="true"><i></i><i></i><i></i></div>
+<header class="glass"><a class="brand" href="../../../pt-BR/"><img class="logo-d" src="../../../assets/logo-dark.svg" alt="Resolui" width="112" height="32"><img class="logo-l" src="../../../assets/logo-light.svg" alt="Resolui" width="112" height="32"></a>
+<a class="tool" href="../../../pt-BR/docs/overview/" aria-label="Docs"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 7v14" />
+  <path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z" />
+</svg><span class="wide">Docs</span></a>
+<a class="tool" href="https://github.com/Aymendjmax/Resol-ui-motion-sound-skill" target="_blank" rel="noopener" aria-label="GitHub"><svg class="i" aria-hidden="true" fill="currentColor" fill-rule="evenodd" style="flex:none;line-height:1" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><title>Github</title><path d="M12 0c6.63 0 12 5.276 12 11.79-.001 5.067-3.29 9.567-8.175 11.187-.6.118-.825-.25-.825-.56 0-.398.015-1.665.015-3.242 0-1.105-.375-1.813-.81-2.181 2.67-.295 5.475-1.297 5.475-5.822 0-1.297-.465-2.344-1.23-3.169.12-.295.54-1.503-.12-3.125 0 0-1.005-.324-3.3 1.209a11.32 11.32 0 00-3-.398c-1.02 0-2.04.133-3 .398-2.295-1.518-3.3-1.209-3.3-1.209-.66 1.622-.24 2.83-.12 3.125-.765.825-1.23 1.887-1.23 3.169 0 4.51 2.79 5.527 5.46 5.822-.345.294-.66.81-.765 1.577-.69.31-2.415.81-3.495-.973-.225-.354-.9-1.223-1.845-1.209-1.005.015-.405.56.015.781.51.28 1.095 1.327 1.23 1.666.24.663 1.02 1.93 4.035 1.385 0 .988.015 1.916.015 2.196 0 .31-.225.664-.825.56C3.303 21.374-.003 16.867 0 11.791 0 5.276 5.37 0 12 0z"></path></svg><svg class="i star" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z" />
+</svg><span id="stars"></span></a>
+<details class="langs"><summary class="tool" aria-label="Language"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m5 8 6 6" />
+  <path d="m4 14 6-6 2-3" />
+  <path d="M2 5h12" />
+  <path d="M7 2h1" />
+  <path d="m22 22-5-10-5 10" />
+  <path d="M14 18h6" />
+</svg><span>PT</span></summary><div class="menu"><a href="../../../en/docs/guide/" data-lang="en" lang="en">English</a><a href="../../../docs/guide/" data-lang="ar" lang="ar">العربية</a><a href="../../../es/docs/guide/" data-lang="es" lang="es">Español</a><a href="../../../fr/docs/guide/" data-lang="fr" lang="fr">Français</a><a href="../../../de/docs/guide/" data-lang="de" lang="de">Deutsch</a><a href="../../../pt-BR/docs/guide/" data-lang="pt-BR" lang="pt-BR" class="on">Português (BR)</a><a href="../../../ru/docs/guide/" data-lang="ru" lang="ru">Русский</a><a href="../../../zh-CN/docs/guide/" data-lang="zh-CN" lang="zh-CN">简体中文</a><a href="../../../ja/docs/guide/" data-lang="ja" lang="ja">日本語</a><a href="../../../ko/docs/guide/" data-lang="ko" lang="ko">한국어</a><a href="../../../tr/docs/guide/" data-lang="tr" lang="tr">Türkçe</a><a href="../../../hi/docs/guide/" data-lang="hi" lang="hi">हिन्दी</a><a href="../../../id/docs/guide/" data-lang="id" lang="id">Bahasa Indonesia</a></div></details>
+<button class="tool" id="theme" type="button" aria-label="Theme"><span class="sun"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <circle cx="12" cy="12" r="4" />
+  <path d="M12 2v2" />
+  <path d="M12 20v2" />
+  <path d="m4.93 4.93 1.41 1.41" />
+  <path d="m17.66 17.66 1.41 1.41" />
+  <path d="M2 12h2" />
+  <path d="M20 12h2" />
+  <path d="m6.34 17.66-1.41 1.41" />
+  <path d="m19.07 4.93-1.41 1.41" />
+</svg></span><span class="moon"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
+</svg></span></button></header>
+<main data-copied="Copiado"><div class="docs"><details class="side glass" open><summary><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M3 12h.01" />
+  <path d="M3 18h.01" />
+  <path d="M3 6h.01" />
+  <path d="M8 12h13" />
+  <path d="M8 18h13" />
+  <path d="M8 6h13" />
+</svg>Guia teórico de design de som (árabe)</summary><nav><div class="group"><h4>Comece aqui</h4><a href="../../../pt-BR/docs/overview/">Visão geral</a><a href="../../../pt-BR/docs/start/">Primeiros passos</a></div><div class="group"><h4>A skill</h4><a href="../../../pt-BR/docs/skill/">Manual de operação para a IA</a><a href="../../../pt-BR/docs/events/">Catálogo de eventos</a><a href="../../../pt-BR/docs/identity/">Receitas de identidade</a><a href="../../../pt-BR/docs/interview/">Banco de perguntas da entrevista</a><a href="../../../pt-BR/docs/craft/">Guia do ofício</a><a href="../../../pt-BR/docs/sources/">Fontes</a></div><div class="group"><h4>Guias</h4><a href="../../../pt-BR/docs/guide/" aria-current="page">Guia teórico de design de som (árabe)</a><a href="../../../pt-BR/docs/story/">Como o exemplo foi feito</a><a href="../../../pt-BR/docs/soundmap/">Mapa sonoro Clyro</a></div><div class="group"><h4>Projeto</h4><a href="../../../pt-BR/docs/arch/">Arquitetura</a><a href="../../../pt-BR/docs/brand/">Guia da marca</a><a href="../../../pt-BR/docs/contrib/">Contribuir</a><a href="../../../pt-BR/docs/changes/">Mudanças</a></div></nav></details>
+<article class="glass"><button class="copymd" type="button"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <rect width="14" height="14" x="8" y="8" rx="2" ry="2" />
+  <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" />
+</svg><span>Copiar como Markdown</span></button><div class="md" lang="pt-BR" dir="ltr"><p>O guia completo de design e criação de efeitos sonoros para anúncios de UI e motion graphics</p>
+<p>Modern Product Sound Design · UI Motion Graphics · Audio Production</p>
+<p>Versão: 1.0
+Idioma: árabe
+Objetivo: aprender a criar e projetar efeitos sonoros do zero, em vez de apenas baixar efeitos prontos.</p>
+<hr>
+<p>Sumário</p>
+<ol>
+<li>Que área vamos aprender?</li>
+<li>Entendendo a relação entre imagem e som</li>
+<li>Fundamentos do som que você precisa entender</li>
+<li>Famílias de efeitos sonoros</li>
+<li>Métodos de criação de som</li>
+<li>Criação de som por síntese eletrônica Synthesis</li>
+<li>Criação de som por gravação Foley &amp; Field Recording</li>
+<li>Construção de som em camadas Sound Layering</li>
+<li>Processamento de áudio Audio Processing</li>
+<li>Design de movimento sonoro Whoosh &amp; Sweep</li>
+<li>Design de sons para interfaces de usuário UI Sound Design</li>
+<li>Design da identidade sonora do produto</li>
+<li>Sincronização do som com o movimento Animation Sync</li>
+<li>Ferramentas e programas</li>
+<li>Fontes gratuitas de áudio</li>
+<li>Licenças e direitos de uso</li>
+<li>Organização da biblioteca de efeitos</li>
+<li>Fluxo de trabalho completo para produzir um anúncio</li>
+<li>Exercícios práticos passo a passo</li>
+<li>Mixagem e exportação</li>
+<li>Erros comuns</li>
+<li>Plano de treinamento do zero</li>
+<li>Exercícios práticos</li>
+<li>Critérios para avaliar o resultado</li>
+<li>Glossário de termos</li>
+<li>Lista de verificação final</li>
+<li>Referências</li>
+</ol>
+<hr>
+<ol>
+<li>Que área vamos aprender?</li>
+</ol>
+<p>A área abordada neste guia é uma combinação de várias disciplinas:</p>
+<ul>
+<li>Sound Design: design dos sons e criação de sua identidade.</li>
+<li>UI Sound Design: design dos sons de interação com interfaces.</li>
+<li>Product Sound Design: design do som que expressa a personalidade do produto digital.</li>
+<li>Motion Graphics Sound Design: design dos sons que acompanham movimentos, transições e elementos animados.</li>
+<li>Foley: gravação de sons realistas e seu uso na criação de novos efeitos.</li>
+<li>Sound Synthesis: geração de sons eletrônicos do zero.</li>
+<li>Audio Post-production: processamento, mixagem e preparação do áudio para o vídeo final.</li>
+</ul>
+<p>Essas disciplinas não são idênticas, mas se sobrepõem na produção de um anúncio digital profissional.</p>
+<p>1.1 Qual resultado queremos alcançar?</p>
+<p>Imagine um anúncio de um aplicativo:</p>
+<ul>
+<li>O logotipo do aplicativo aparece.</li>
+<li>Um cartão se move de um lado da tela.</li>
+<li>O usuário pressiona um botão.</li>
+<li>Uma nova janela aparece.</li>
+<li>Os números das estatísticas mudam rapidamente.</li>
+<li>O estado de um botão muda de OFF para ON.</li>
+<li>Uma mensagem de sucesso aparece.</li>
+<li>O anúncio termina com a exibição do logotipo.</li>
+</ul>
+<p>A tarefa não é adicionar um único som a todos esses eventos.</p>
+<p>A tarefa é criar um conjunto de sons coerente, cada um com uma função, uma personalidade e um timing adequado.</p>
+<p>Por exemplo:</p>
+<p>Evento visual| Ideia sonora
+Aparição do logotipo| Som curto e característico da marca
+Aparição de um cartão| Pop suave com sensação de movimento
+Pressionamento de um botão| Click ou Tap preciso
+Ativação de Toggle| Tick ou Switch
+Aparição de uma janela| Whoosh leve com Pop
+Contador animado| Digital Ticks ou Data Blips
+Sucesso da operação| Confirmation Tone
+Transição entre cenas| Sweep ou Transition
+Desaparecimento de um elemento| Reverse ou Soft Tail</p>
+<p>Esses são apenas exemplos; não há uma regra que diga que todo botão precisa emitir um som.</p>
+<p>1.2 O que torna um som bom?</p>
+<p>Um bom som nessa área deve ser:</p>
+<ol>
+<li>Claro: fácil de distinguir sem precisar aumentar muito o volume.</li>
+<li>Adequado: reflete a natureza do movimento que vemos.</li>
+<li>Coerente: pertence à mesma identidade sonora.</li>
+<li>Curto quando necessário: não se sobrepõe à cena.</li>
+<li>Com o timing correto: acontece no momento certo.</li>
+<li>Não irritante: não se torna cansativo quando repetido.</li>
+<li>Limpo: não contém ruído ou clipping não intencional.</li>
+</ol>
+<p>As diretrizes de design de som da Apple destacam a importância de o som ser adequado à estética do produto, claro e não irritante, além de ser usado com moderação. Elas também apontam que o silêncio é uma parte importante do design, e não apenas a ausência de som.</p>
+<hr>
+<ol start="2">
+<li>Entendendo a relação entre imagem e som</li>
+</ol>
+<p>Antes de criar qualquer som, você precisa entender o que está acontecendo visualmente.</p>
+<p>2.1 O som não é decoração</p>
+<p>O som desempenha diferentes funções:</p>
+<p>Primeira função: Feedback</p>
+<p>Informar ao espectador que um evento aconteceu.</p>
+<p>Exemplo: um Click após o pressionamento de um botão.</p>
+<p>Segunda função: Emphasis</p>
+<p>Destacar um evento visual importante.</p>
+<p>Exemplo: a aparição de um cartão principal é seguida por um Pop leve.</p>
+<p>Terceira função: Movement</p>
+<p>Dar ao movimento uma sensação de velocidade ou direção.</p>
+<p>Exemplo: a transição de uma janela da esquerda para a direita é acompanhada por um Sweep curto.</p>
+<p>Quarta função: Personality</p>
+<p>Dar personalidade sonora ao produto.</p>
+<p>Exemplo: um aplicativo financeiro pode usar sons limpos e precisos, enquanto um aplicativo criativo pode usar sons mais divertidos.</p>
+<p>Quinta função: Hierarchy</p>
+<p>Definir a importância dos elementos.</p>
+<p>Não faz sentido que o som de aparição de um botão pequeno tenha a mesma importância que o som de aparição do logotipo da empresa.</p>
+<p>2.2 Comece analisando o movimento</p>
+<p>Ao assistir ao anúncio, pergunte:</p>
+<ul>
+<li>Qual elemento se moveu?</li>
+<li>Ele apareceu de repente ou gradualmente?</li>
+<li>Moveu-se rápido ou devagar?</li>
+<li>Parou de repente ou de forma gradual?</li>
+<li>Houve uma colisão ou um contato?</li>
+<li>O elemento é pesado ou leve?</li>
+<li>O movimento é principal ou secundário?</li>
+<li>Precisamos mesmo de um som?</li>
+</ul>
+<p>Exemplo:</p>
+<p>Um cartão aparece de baixo e para no meio da tela.</p>
+<p>Análise:</p>
+<ol>
+<li>Início do movimento: precisa de uma sensação de impulso.</li>
+<li>Durante o movimento: pode precisar de um Whoosh suave.</li>
+<li>No momento da parada: pode precisar de um Pop ou Tap leve.</li>
+<li>Depois da parada: pode ser adicionado um Tail muito curto.</li>
+</ol>
+<p>Não é necessário usar sempre as quatro camadas.</p>
+<p>2.3 Sound Map</p>
+<p>O mapa de som é uma tabela que associa os eventos visuais aos sons.</p>
+<p>Exemplo:</p>
+<p>Tempo| Evento| Som| Prioridade
+00:00| Aparição do logotipo| Logo Sound| Alta
+00:01| Aparição do título| Soft Pop| Média
+00:02| Transição de tela| Whoosh| Média
+00:03| Pressionamento de um botão| Click| Alta
+00:04| Aparição do cartão| Pop + Tick| Média
+00:06| Movimento dos números| Data Blips| Baixa
+00:08| Mensagem de sucesso| Confirmation| Alta
+00:10| Fim do anúncio| Logo Sound| Alta</p>
+<p>Esse mapa evita a aleatoriedade e ajuda a distribuir os sons.</p>
+<hr>
+<ol start="3">
+<li>Fundamentos do som que você precisa entender</li>
+</ol>
+<p>Você não precisa estudar engenharia de áudio acadêmica antes de começar, mas há conceitos básicos que afetam diretamente a qualidade do seu trabalho.</p>
+<p>3.1 Frequency — frequência</p>
+<p>Frequência é o número de oscilações da onda sonora por segundo, medido em Hertz ou Hz.</p>
+<p>De forma simplificada:</p>
+<ul>
+<li>Frequência baixa: som grave.</li>
+<li>Frequência média: som mais nítido e presente.</li>
+<li>Frequência alta: som agudo ou brilhante.</li>
+</ul>
+<p>Exemplos aproximados:</p>
+<p>Faixa| Impressão comum
+20–100 Hz| Muito grave
+100–300 Hz| Corpo e preenchimento
+300–2000 Hz| Parte importante da clareza de muitos sons
+2000–6000 Hz| Detalhes e presença
+6000–12000 Hz| Brilho e detalhes agudos
+12000 Hz ou mais| Ar e detalhes agudos</p>
+<p>Essas divisões são aproximadas e não são limites fixos para todos os sons.</p>
+<p>Em efeitos de UI, as frequências médias e altas podem ser importantes para destacar os detalhes, enquanto as frequências baixas nem sempre são úteis, especialmente ao ouvir em alto-falantes pequenos de celular.</p>
+<p>3.2 Amplitude — amplitude</p>
+<p>A amplitude está relacionada à intensidade do sinal de áudio.</p>
+<p>Quanto maior a amplitude, maior o nível do sinal, mas isso não significa necessariamente que o som ficou melhor.</p>
+<p>Um som alto demais pode ser irritante ou causar Clipping.</p>
+<p>3.3 Decibel — decibel</p>
+<p>A unidade dB é usada para expressar os níveis de áudio ou suas variações.</p>
+<p>Nos programas digitais, você verá com frequência dBFS, uma medida do nível do sinal em relação ao limite digital máximo.</p>
+<ul>
+<li>0 dBFS é o limite máximo.</li>
+<li>Valores negativos indicam um nível mais baixo.</li>
+<li>Ultrapassar o limite digital causa Clipping.</li>
+</ul>
+<p>3.4 Waveform — forma de onda</p>
+<p>A onda é uma representação visual da variação do sinal de áudio ao longo do tempo.</p>
+<p>Algumas formas básicas:</p>
+<ul>
+<li>Sine Wave: onda suave e simples.</li>
+<li>Square Wave: onda rica em harmônicos, que dá um caráter digital ou agudo.</li>
+<li>Sawtooth Wave: onda rica em harmônicos.</li>
+<li>Triangle Wave: semelhante à onda senoidal, mas com um conteúdo harmônico diferente.</li>
+<li>Noise: sinal não periódico que contém uma ampla gama de componentes de frequência.</li>
+</ul>
+<p>Essas formas são importantes na geração de sons eletrônicos.</p>
+<p>3.5 Envelope — envelope do som</p>
+<p>O envelope descreve como o nível do som varia ao longo do tempo.</p>
+<p>Um dos modelos mais conhecidos é o ADSR:</p>
+<ul>
+<li>Attack: tempo que o som leva para atingir o nível de pico.</li>
+<li>Decay: queda do pico até o nível de sustentação.</li>
+<li>Sustain: nível do som enquanto o evento continua.</li>
+<li>Release: tempo que o som leva para desaparecer depois que o evento termina.</li>
+</ul>
+<p>Exemplo:</p>
+<p>Um Click curto pode ter um Attack muito rápido e um Release curto.</p>
+<p>Já o som de uma janela eletrônica pode ter um Attack rápido e um Release um pouco mais longo.</p>
+<p>3.6 Transient — transiente</p>
+<p>O Transient é a parte inicial e rápida do som, e muitas vezes ajuda a definir o momento em que ele acontece.</p>
+<p>Por exemplo:</p>
+<ul>
+<li>O início de um clique.</li>
+<li>Uma batida leve.</li>
+<li>Uma pequena colisão.</li>
+<li>O começo do som de uma tecla.</li>
+</ul>
+<p>Se o som for muito suave e não tiver um Transient nítido, pode parecer indefinido.</p>
+<p>Se for agudo demais, pode se tornar irritante.</p>
+<p>3.7 Timbre — timbre</p>
+<p>É o que faz dois sons parecerem diferentes, mesmo quando têm aproximadamente a mesma frequência e o mesmo nível.</p>
+<p>O som pode ser:</p>
+<ul>
+<li>Metálico.</li>
+<li>Vítreo.</li>
+<li>Plástico.</li>
+<li>Suave.</li>
+<li>Digital.</li>
+<li>Aéreo.</li>
+<li>Amadeirado.</li>
+<li>Mecânico.</li>
+</ul>
+<p>Escolher o timbre é um dos elementos mais importantes da identidade sonora de um produto.</p>
+<p>3.8 Pitch — altura sonora</p>
+<p>Pitch é a percepção de um som como mais agudo ou mais grave.</p>
+<p>Aumentar o Pitch pode deixar o som menor, mais leve ou mais agudo, enquanto reduzi-lo pode deixá-lo mais grave ou pesado.</p>
+<p>Mas o efeito depende do material original e do método de processamento.</p>
+<p>3.9 Duration — duração</p>
+<p>A duração é um elemento fundamental da identidade de um efeito.</p>
+<p>O mesmo som pode parecer:</p>
+<ul>
+<li>Rápido e direto quando é curto.</li>
+<li>Suave quando dura um pouco mais.</li>
+<li>Pesado quando tem uma cauda mais longa.</li>
+<li>Tenso quando aumenta gradualmente e depois é interrompido.</li>
+</ul>
+<p>Não existe uma duração única para todos os efeitos.</p>
+<hr>
+<ol start="4">
+<li>Famílias de efeitos sonoros</li>
+</ol>
+<p>Estas são as principais famílias de sons de que você precisará em anúncios de programas, aplicativos e motion graphics.</p>
+<p>4.1 Click / Tap / Tick</p>
+<p>Sons muito curtos que indicam interação ou contato.</p>
+<p>Usos:</p>
+<ul>
+<li>Pressionar um botão.</li>
+<li>Clicar em um elemento.</li>
+<li>Ativar uma opção.</li>
+<li>Selecionar um elemento.</li>
+<li>Confirmar uma pequena escolha.</li>
+</ul>
+<p>Características possíveis:</p>
+<ul>
+<li>Curta duração.</li>
+<li>Início nítido.</li>
+<li>Corpo sonoro pequeno.</li>
+<li>Cauda curta ou inexistente.</li>
+</ul>
+<p>Diferença aproximada:</p>
+<ul>
+<li>Click: clique.</li>
+<li>Tap: toque mais suave.</li>
+<li>Tick: som preciso, semelhante ao movimento de um pequeno mecanismo.</li>
+</ul>
+<p>4.2 Pop</p>
+<p>Som curto que dá a sensação de algo aparecendo ou se expandindo.</p>
+<p>Usos:</p>
+<ul>
+<li>Aparição de um cartão.</li>
+<li>Aparição de uma janela.</li>
+<li>Saída de um elemento de um botão.</li>
+<li>Aparição de uma notificação.</li>
+<li>Movimento de um elemento até sua posição.</li>
+</ul>
+<p>O Pop pode ser:</p>
+<ul>
+<li>Suave.</li>
+<li>Plástico.</li>
+<li>Digital.</li>
+<li>Aéreo.</li>
+<li>Um pouco grave.</li>
+</ul>
+<p>4.3 Confirmation Sounds</p>
+<p>Sons que confirmam o sucesso ou a conclusão de um evento.</p>
+<p>Usos:</p>
+<ul>
+<li>Sucesso de uma operação.</li>
+<li>Salvamento de um arquivo.</li>
+<li>Conclusão de um upload.</li>
+<li>Ativação de uma configuração.</li>
+<li>Login bem-sucedido.</li>
+</ul>
+<p>O som pode ser uma nota única ou duas notas curtas.</p>
+<p>O importante é que seja claro e diferente dos sons comuns de navegação.</p>
+<p>4.4 Whoosh / Sweep</p>
+<p>Sons de movimento e transição.</p>
+<p>Usos:</p>
+<ul>
+<li>Transição de cena.</li>
+<li>Movimento de um cartão.</li>
+<li>Entrada de um elemento pela lateral da tela.</li>
+<li>Saída de um elemento.</li>
+<li>Movimento de câmera.</li>
+<li>Movimento rápido de um título.</li>
+</ul>
+<p>O som pode ser:</p>
+<ul>
+<li>Air Whoosh.</li>
+<li>Digital Sweep.</li>
+<li>Soft Sweep.</li>
+<li>Reverse Sweep.</li>
+<li>Short Transition.</li>
+</ul>
+<p>4.5 Mechanical / Detent / Latch</p>
+<p>Sons que dão a sensação de um mecanismo mecânico.</p>
+<p>Usos:</p>
+<ul>
+<li>Toggle.</li>
+<li>Slider.</li>
+<li>Switch.</li>
+<li>Fixação de um cartão.</li>
+<li>Travamento ou abertura de um elemento.</li>
+<li>Movimento de uma interface com aparência tecnológica.</li>
+</ul>
+<p>Podem ser criados a partir de sons gravados ou de camadas sintetizadas.</p>
+<p>4.6 Digital Blips</p>
+<p>Sons eletrônicos curtos.</p>
+<p>Usos:</p>
+<ul>
+<li>Mudança dos números.</li>
+<li>Dados.</li>
+<li>Estatísticas.</li>
+<li>Exibição de informações.</li>
+<li>Interfaces de inteligência artificial.</li>
+<li>Carregamento.</li>
+<li>Movimento de indicadores.</li>
+</ul>
+<p>Podem ser uma nota curta ou uma sequência de notas.</p>
+<p>4.7 Data / Count-up</p>
+<p>Sons que acompanham a mudança dos números.</p>
+<p>Exemplo:</p>
+<p>Um contador passa de 0 a 1000.</p>
+<p>Você pode usar uma série de Ticks ou Blips cuja velocidade ou altura muda durante o movimento.</p>
+<p>Não faça necessariamente cada número emitir um som; isso pode virar ruído.</p>
+<p>4.8 Air / Texture</p>
+<p>Camadas sonoras leves que acrescentam uma sensação de movimento ou espaço.</p>
+<p>Por exemplo:</p>
+<ul>
+<li>Air.</li>
+<li>Soft Hiss.</li>
+<li>Subtle Noise.</li>
+<li>Texture.</li>
+<li>Light Rumble.</li>
+</ul>
+<p>Use com muito cuidado, geralmente em nível baixo.</p>
+<p>4.9 Reverse Sounds</p>
+<p>Sons que parecem puxar o movimento em direção a um momento específico.</p>
+<p>Às vezes são usados antes de:</p>
+<ul>
+<li>Aparição de um logotipo.</li>
+<li>Transição importante.</li>
+<li>Revelação de um elemento.</li>
+<li>Colisão visual.</li>
+<li>Início de uma cena.</li>
+</ul>
+<p>Podem ser produzidos invertendo outro som ou gerados a partir de Noise e Volume Envelope.</p>
+<p>4.10 Logo Stings</p>
+<p>Som curto que representa a marca.</p>
+<p>Não é apenas um impacto sonoro forte, mas uma assinatura sonora reconhecível.</p>
+<p>Pode ser composto de:</p>
+<ul>
+<li>Uma nota.</li>
+<li>Pop.</li>
+<li>Digital Blip.</li>
+<li>Camada aérea.</li>
+<li>Movimento curto de frequência.</li>
+</ul>
+<hr>
+<ol start="5">
+<li>Métodos de criação de som</li>
+</ol>
+<p>Há quatro métodos principais que você deve aprender.</p>
+<p>5.1 Synthesis — síntese</p>
+<p>Criar um som eletrônico do zero usando geradores de som.</p>
+<p>Indicado para:</p>
+<ul>
+<li>Clicks.</li>
+<li>Blips.</li>
+<li>Tones.</li>
+<li>Digital Pops.</li>
+<li>Sweeps.</li>
+<li>Rises.</li>
+<li>Alguns sons de movimento.</li>
+</ul>
+<p>5.2 Foley — gravação realista</p>
+<p>Gravar objetos reais e depois modificá-los.</p>
+<p>Por exemplo:</p>
+<ul>
+<li>Pressionar botões.</li>
+<li>Tocar em plástico.</li>
+<li>Abrir uma embalagem.</li>
+<li>Mexer em papel.</li>
+<li>Colidir com um objeto leve.</li>
+<li>Tocar em vidro.</li>
+<li>Mover uma chave.</li>
+</ul>
+<p>Uma gravação de algo comum pode parecer inadequada no início, mas, depois de cortada, modificada e processada, pode se tornar um excelente efeito digital.</p>
+<p>5.3 Sampling — uso de amostras</p>
+<p>Usar uma gravação existente e depois modificá-la.</p>
+<p>A fonte pode ser:</p>
+<ul>
+<li>Uma biblioteca gratuita.</li>
+<li>Sua gravação pessoal.</li>
+<li>Uma amostra licenciada.</li>
+<li>Um som gerado anteriormente.</li>
+</ul>
+<p>5.4 Layering — combinação de camadas</p>
+<p>Combinar mais de um som para criar um novo.</p>
+<p>Por exemplo:</p>
+<p>Click + Plastic Tap + Digital Tone = UI Click composto.</p>
+<p>Esse método é muito importante porque permite criar um som personalizado em vez de usar um arquivo pronto como está.</p>
+<hr>
+<ol start="6">
+<li>Criação de som por síntese eletrônica Synthesis</li>
+</ol>
+<p>Esta etapa vai ensinar você a criar sons mesmo quando não tem nenhum arquivo de áudio pronto.</p>
+<p>6.1 Ferramentas básicas</p>
+<p>Você pode usar o Audacity para gerar:</p>
+<ul>
+<li>Tone.</li>
+<li>Noise.</li>
+<li>Chirp.</li>
+<li>Silence.</li>
+<li>Rhythm.</li>
+<li>Pluck.</li>
+<li>Alguns tipos de efeitos adicionais por meio de Plugins.</li>
+</ul>
+<p>Consulte a lista oficial de geradores do Audacity:</p>
+<p><a href="https://www.audacityteam.org/manual/generators/">https://www.audacityteam.org/manual/generators/</a></p>
+<p>6.2 Criação de Digital Blip</p>
+<p>Objetivo: uma nota digital curta.</p>
+<p>Método:</p>
+<ol>
+<li>Abra o Audacity.</li>
+<li>Crie um novo projeto.</li>
+<li>Abra Generate e depois Tone.</li>
+<li>Escolha Sine para começar.</li>
+<li>Defina uma frequência adequada.</li>
+<li>Defina uma duração curta.</li>
+<li>Gere o som.</li>
+<li>Corte o início e o fim, se necessário.</li>
+<li>Use um Fade Out curto.</li>
+<li>Experimente alterar a frequência até chegar ao caráter desejado.</li>
+</ol>
+<p>Você também pode usar Square ou Triangle, mas eles podem soar mais agudos.</p>
+<p>Não trate um único valor de frequência como uma receita fixa; o ouvido é quem decide.</p>
+<p>6.3 Criação de Click eletrônico</p>
+<p>Objetivo: um som de clique digital.</p>
+<p>Método simplificado:</p>
+<ol>
+<li>Gere um Noise muito curto.</li>
+<li>Reduza sua duração.</li>
+<li>Faça com que o início seja rápido.</li>
+<li>Use um Fade Out rápido.</li>
+<li>Experimente um High-pass Filter para remover a parte grave indesejada.</li>
+<li>Adicione uma nota muito curta se quiser um caráter digital.</li>
+<li>Reduza o nível para que não fique agudo demais.</li>
+</ol>
+<p>O resultado depende da duração, do espectro e do formato do envelope.</p>
+<p>6.4 Criação de Pop</p>
+<p>Você pode começar com duas camadas:</p>
+<p>Camada 1: Body</p>
+<ul>
+<li>Nota curta grave ou média.</li>
+<li>Dá corpo ao som.</li>
+</ul>
+<p>Camada 2: Transient</p>
+<ul>
+<li>Click ou Noise curto.</li>
+<li>Dá clareza ao momento da aparição.</li>
+</ul>
+<p>Em seguida:</p>
+<ol>
+<li>Faça a camada aguda começar primeiro.</li>
+<li>Coloque o corpo logo depois ou junto dela.</li>
+<li>Corte a cauda
+<a href="https://www.audacityteam.org/">https://www.audacityteam.org/</a> <a href="https://www.reaper.fm/">https://www.reaper.fm/</a> <a href="https://www.blackmagicdesign.com/products/davinciresolve">https://www.blackmagicdesign.com/products/davinciresolve</a> <a href="https://github.com/Robj1925/free-sfx-library">https://github.com/Robj1925/free-sfx-library</a> <a href="https://kenney.nl/assets/interface-sounds">https://kenney.nl/assets/interface-sounds</a> <a href="https://kenney.nl/">https://kenney.nl/</a> <a href="https://freesound.org/">https://freesound.org/</a> <a href="https://pixabay.com/sound-effects/">https://pixabay.com/sound-effects/</a> <a href="https://developer.apple.com/videos/play/wwdc2017/803/">https://developer.apple.com/videos/play/wwdc2017/803/</a> <a href="https://www.acoustics.asn.au/conference_proceedings/AAS2025/papers/p125.pdf">https://www.acoustics.asn.au/conference_proceedings/AAS2025/papers/p125.pdf</a> <a href="https://onlinelibrary.wiley.com/doi/10.1155/hbe2/5925146">https://onlinelibrary.wiley.com/doi/10.1155/hbe2/5925146</a> <a href="https://pub.dega-akustik.de/ICA2019/data/articles/000354.pdf">https://pub.dega-akustik.de/ICA2019/data/articles/000354.pdf</a> <a href="https://m2.material.io/design/sound/about-sound.html">https://m2.material.io/design/sound/about-sound.html</a> <a href="https://design.samsung.com/global/contents/one-ui/download/oneui_design_guide_eng.pdf">https://design.samsung.com/global/contents/one-ui/download/oneui_design_guide_eng.pdf</a> <a href="https://www.audacityteam.org/manual/generators/">https://www.audacityteam.org/manual/generators/</a> <a href="https://www.audacityteam.org/manual/menu-bar/generate/">https://www.audacityteam.org/manual/menu-bar/generate/</a> <a href="https://www.audacityteam.org/manual/effects/noise-removal-and-repair/noise-reduction/">https://www.audacityteam.org/manual/effects/noise-removal-and-repair/noise-reduction/</a> <a href="https://support.audacityteam.org/audio-editing/reducing-dynamic-range-compressor-limiter">https://support.audacityteam.org/audio-editing/reducing-dynamic-range-compressor-limiter</a> <a href="https://github.com/Robj1925/free-sfx-library">https://github.com/Robj1925/free-sfx-library</a> <a href="https://kenney.nl/assets/interface-sounds">https://kenney.nl/assets/interface-sounds</a> <a href="https://freesound.org/">https://freesound.org/</a> <a href="https://freesound.org/help/faq/">https://freesound.org/help/faq/</a> <a href="https://pixabay.com/sound-effects/">https://pixabay.com/sound-effects/</a></li>
+</ol>
+</div><textarea class="raw" hidden>O guia completo de design e criação de efeitos sonoros para anúncios de UI e motion graphics
+
+Modern Product Sound Design · UI Motion Graphics · Audio Production
+
+Versão: 1.0
+Idioma: árabe
+Objetivo: aprender a criar e projetar efeitos sonoros do zero, em vez de apenas baixar efeitos prontos.
+
+---
+
+Sumário
+
+1. Que área vamos aprender?
+2. Entendendo a relação entre imagem e som
+3. Fundamentos do som que você precisa entender
+4. Famílias de efeitos sonoros
+5. Métodos de criação de som
+6. Criação de som por síntese eletrônica Synthesis
+7. Criação de som por gravação Foley &amp; Field Recording
+8. Construção de som em camadas Sound Layering
+9. Processamento de áudio Audio Processing
+10. Design de movimento sonoro Whoosh &amp; Sweep
+11. Design de sons para interfaces de usuário UI Sound Design
+12. Design da identidade sonora do produto
+13. Sincronização do som com o movimento Animation Sync
+14. Ferramentas e programas
+15. Fontes gratuitas de áudio
+16. Licenças e direitos de uso
+17. Organização da biblioteca de efeitos
+18. Fluxo de trabalho completo para produzir um anúncio
+19. Exercícios práticos passo a passo
+20. Mixagem e exportação
+21. Erros comuns
+22. Plano de treinamento do zero
+23. Exercícios práticos
+24. Critérios para avaliar o resultado
+25. Glossário de termos
+26. Lista de verificação final
+27. Referências
+
+---
+
+1. Que área vamos aprender?
+
+A área abordada neste guia é uma combinação de várias disciplinas:
+
+- Sound Design: design dos sons e criação de sua identidade.
+- UI Sound Design: design dos sons de interação com interfaces.
+- Product Sound Design: design do som que expressa a personalidade do produto digital.
+- Motion Graphics Sound Design: design dos sons que acompanham movimentos, transições e elementos animados.
+- Foley: gravação de sons realistas e seu uso na criação de novos efeitos.
+- Sound Synthesis: geração de sons eletrônicos do zero.
+- Audio Post-production: processamento, mixagem e preparação do áudio para o vídeo final.
+
+Essas disciplinas não são idênticas, mas se sobrepõem na produção de um anúncio digital profissional.
+
+1.1 Qual resultado queremos alcançar?
+
+Imagine um anúncio de um aplicativo:
+
+- O logotipo do aplicativo aparece.
+- Um cartão se move de um lado da tela.
+- O usuário pressiona um botão.
+- Uma nova janela aparece.
+- Os números das estatísticas mudam rapidamente.
+- O estado de um botão muda de OFF para ON.
+- Uma mensagem de sucesso aparece.
+- O anúncio termina com a exibição do logotipo.
+
+A tarefa não é adicionar um único som a todos esses eventos.
+
+A tarefa é criar um conjunto de sons coerente, cada um com uma função, uma personalidade e um timing adequado.
+
+Por exemplo:
+
+Evento visual| Ideia sonora
+Aparição do logotipo| Som curto e característico da marca
+Aparição de um cartão| Pop suave com sensação de movimento
+Pressionamento de um botão| Click ou Tap preciso
+Ativação de Toggle| Tick ou Switch
+Aparição de uma janela| Whoosh leve com Pop
+Contador animado| Digital Ticks ou Data Blips
+Sucesso da operação| Confirmation Tone
+Transição entre cenas| Sweep ou Transition
+Desaparecimento de um elemento| Reverse ou Soft Tail
+
+Esses são apenas exemplos; não há uma regra que diga que todo botão precisa emitir um som.
+
+1.2 O que torna um som bom?
+
+Um bom som nessa área deve ser:
+
+1. Claro: fácil de distinguir sem precisar aumentar muito o volume.
+2. Adequado: reflete a natureza do movimento que vemos.
+3. Coerente: pertence à mesma identidade sonora.
+4. Curto quando necessário: não se sobrepõe à cena.
+5. Com o timing correto: acontece no momento certo.
+6. Não irritante: não se torna cansativo quando repetido.
+7. Limpo: não contém ruído ou clipping não intencional.
+
+As diretrizes de design de som da Apple destacam a importância de o som ser adequado à estética do produto, claro e não irritante, além de ser usado com moderação. Elas também apontam que o silêncio é uma parte importante do design, e não apenas a ausência de som.
+
+---
+
+2. Entendendo a relação entre imagem e som
+
+Antes de criar qualquer som, você precisa entender o que está acontecendo visualmente.
+
+2.1 O som não é decoração
+
+O som desempenha diferentes funções:
+
+Primeira função: Feedback
+
+Informar ao espectador que um evento aconteceu.
+
+Exemplo: um Click após o pressionamento de um botão.
+
+Segunda função: Emphasis
+
+Destacar um evento visual importante.
+
+Exemplo: a aparição de um cartão principal é seguida por um Pop leve.
+
+Terceira função: Movement
+
+Dar ao movimento uma sensação de velocidade ou direção.
+
+Exemplo: a transição de uma janela da esquerda para a direita é acompanhada por um Sweep curto.
+
+Quarta função: Personality
+
+Dar personalidade sonora ao produto.
+
+Exemplo: um aplicativo financeiro pode usar sons limpos e precisos, enquanto um aplicativo criativo pode usar sons mais divertidos.
+
+Quinta função: Hierarchy
+
+Definir a importância dos elementos.
+
+Não faz sentido que o som de aparição de um botão pequeno tenha a mesma importância que o som de aparição do logotipo da empresa.
+
+2.2 Comece analisando o movimento
+
+Ao assistir ao anúncio, pergunte:
+
+- Qual elemento se moveu?
+- Ele apareceu de repente ou gradualmente?
+- Moveu-se rápido ou devagar?
+- Parou de repente ou de forma gradual?
+- Houve uma colisão ou um contato?
+- O elemento é pesado ou leve?
+- O movimento é principal ou secundário?
+- Precisamos mesmo de um som?
+
+Exemplo:
+
+Um cartão aparece de baixo e para no meio da tela.
+
+Análise:
+
+1. Início do movimento: precisa de uma sensação de impulso.
+2. Durante o movimento: pode precisar de um Whoosh suave.
+3. No momento da parada: pode precisar de um Pop ou Tap leve.
+4. Depois da parada: pode ser adicionado um Tail muito curto.
+
+Não é necessário usar sempre as quatro camadas.
+
+2.3 Sound Map
+
+O mapa de som é uma tabela que associa os eventos visuais aos sons.
+
+Exemplo:
+
+Tempo| Evento| Som| Prioridade
+00:00| Aparição do logotipo| Logo Sound| Alta
+00:01| Aparição do título| Soft Pop| Média
+00:02| Transição de tela| Whoosh| Média
+00:03| Pressionamento de um botão| Click| Alta
+00:04| Aparição do cartão| Pop + Tick| Média
+00:06| Movimento dos números| Data Blips| Baixa
+00:08| Mensagem de sucesso| Confirmation| Alta
+00:10| Fim do anúncio| Logo Sound| Alta
+
+Esse mapa evita a aleatoriedade e ajuda a distribuir os sons.
+
+---
+
+3. Fundamentos do som que você precisa entender
+
+Você não precisa estudar engenharia de áudio acadêmica antes de começar, mas há conceitos básicos que afetam diretamente a qualidade do seu trabalho.
+
+3.1 Frequency — frequência
+
+Frequência é o número de oscilações da onda sonora por segundo, medido em Hertz ou Hz.
+
+De forma simplificada:
+
+- Frequência baixa: som grave.
+- Frequência média: som mais nítido e presente.
+- Frequência alta: som agudo ou brilhante.
+
+Exemplos aproximados:
+
+Faixa| Impressão comum
+20–100 Hz| Muito grave
+100–300 Hz| Corpo e preenchimento
+300–2000 Hz| Parte importante da clareza de muitos sons
+2000–6000 Hz| Detalhes e presença
+6000–12000 Hz| Brilho e detalhes agudos
+12000 Hz ou mais| Ar e detalhes agudos
+
+Essas divisões são aproximadas e não são limites fixos para todos os sons.
+
+Em efeitos de UI, as frequências médias e altas podem ser importantes para destacar os detalhes, enquanto as frequências baixas nem sempre são úteis, especialmente ao ouvir em alto-falantes pequenos de celular.
+
+3.2 Amplitude — amplitude
+
+A amplitude está relacionada à intensidade do sinal de áudio.
+
+Quanto maior a amplitude, maior o nível do sinal, mas isso não significa necessariamente que o som ficou melhor.
+
+Um som alto demais pode ser irritante ou causar Clipping.
+
+3.3 Decibel — decibel
+
+A unidade dB é usada para expressar os níveis de áudio ou suas variações.
+
+Nos programas digitais, você verá com frequência dBFS, uma medida do nível do sinal em relação ao limite digital máximo.
+
+- 0 dBFS é o limite máximo.
+- Valores negativos indicam um nível mais baixo.
+- Ultrapassar o limite digital causa Clipping.
+
+3.4 Waveform — forma de onda
+
+A onda é uma representação visual da variação do sinal de áudio ao longo do tempo.
+
+Algumas formas básicas:
+
+- Sine Wave: onda suave e simples.
+- Square Wave: onda rica em harmônicos, que dá um caráter digital ou agudo.
+- Sawtooth Wave: onda rica em harmônicos.
+- Triangle Wave: semelhante à onda senoidal, mas com um conteúdo harmônico diferente.
+- Noise: sinal não periódico que contém uma ampla gama de componentes de frequência.
+
+Essas formas são importantes na geração de sons eletrônicos.
+
+3.5 Envelope — envelope do som
+
+O envelope descreve como o nível do som varia ao longo do tempo.
+
+Um dos modelos mais conhecidos é o ADSR:
+
+- Attack: tempo que o som leva para atingir o nível de pico.
+- Decay: queda do pico até o nível de sustentação.
+- Sustain: nível do som enquanto o evento continua.
+- Release: tempo que o som leva para desaparecer depois que o evento termina.
+
+Exemplo:
+
+Um Click curto pode ter um Attack muito rápido e um Release curto.
+
+Já o som de uma janela eletrônica pode ter um Attack rápido e um Release um pouco mais longo.
+
+3.6 Transient — transiente
+
+O Transient é a parte inicial e rápida do som, e muitas vezes ajuda a definir o momento em que ele acontece.
+
+Por exemplo:
+
+- O início de um clique.
+- Uma batida leve.
+- Uma pequena colisão.
+- O começo do som de uma tecla.
+
+Se o som for muito suave e não tiver um Transient nítido, pode parecer indefinido.
+
+Se for agudo demais, pode se tornar irritante.
+
+3.7 Timbre — timbre
+
+É o que faz dois sons parecerem diferentes, mesmo quando têm aproximadamente a mesma frequência e o mesmo nível.
+
+O som pode ser:
+
+- Metálico.
+- Vítreo.
+- Plástico.
+- Suave.
+- Digital.
+- Aéreo.
+- Amadeirado.
+- Mecânico.
+
+Escolher o timbre é um dos elementos mais importantes da identidade sonora de um produto.
+
+3.8 Pitch — altura sonora
+
+Pitch é a percepção de um som como mais agudo ou mais grave.
+
+Aumentar o Pitch pode deixar o som menor, mais leve ou mais agudo, enquanto reduzi-lo pode deixá-lo mais grave ou pesado.
+
+Mas o efeito depende do material original e do método de processamento.
+
+3.9 Duration — duração
+
+A duração é um elemento fundamental da identidade de um efeito.
+
+O mesmo som pode parecer:
+
+- Rápido e direto quando é curto.
+- Suave quando dura um pouco mais.
+- Pesado quando tem uma cauda mais longa.
+- Tenso quando aumenta gradualmente e depois é interrompido.
+
+Não existe uma duração única para todos os efeitos.
+
+---
+
+4. Famílias de efeitos sonoros
+
+Estas são as principais famílias de sons de que você precisará em anúncios de programas, aplicativos e motion graphics.
+
+4.1 Click / Tap / Tick
+
+Sons muito curtos que indicam interação ou contato.
+
+Usos:
+
+- Pressionar um botão.
+- Clicar em um elemento.
+- Ativar uma opção.
+- Selecionar um elemento.
+- Confirmar uma pequena escolha.
+
+Características possíveis:
+
+- Curta duração.
+- Início nítido.
+- Corpo sonoro pequeno.
+- Cauda curta ou inexistente.
+
+Diferença aproximada:
+
+- Click: clique.
+- Tap: toque mais suave.
+- Tick: som preciso, semelhante ao movimento de um pequeno mecanismo.
+
+4.2 Pop
+
+Som curto que dá a sensação de algo aparecendo ou se expandindo.
+
+Usos:
+
+- Aparição de um cartão.
+- Aparição de uma janela.
+- Saída de um elemento de um botão.
+- Aparição de uma notificação.
+- Movimento de um elemento até sua posição.
+
+O Pop pode ser:
+
+- Suave.
+- Plástico.
+- Digital.
+- Aéreo.
+- Um pouco grave.
+
+4.3 Confirmation Sounds
+
+Sons que confirmam o sucesso ou a conclusão de um evento.
+
+Usos:
+
+- Sucesso de uma operação.
+- Salvamento de um arquivo.
+- Conclusão de um upload.
+- Ativação de uma configuração.
+- Login bem-sucedido.
+
+O som pode ser uma nota única ou duas notas curtas.
+
+O importante é que seja claro e diferente dos sons comuns de navegação.
+
+4.4 Whoosh / Sweep
+
+Sons de movimento e transição.
+
+Usos:
+
+- Transição de cena.
+- Movimento de um cartão.
+- Entrada de um elemento pela lateral da tela.
+- Saída de um elemento.
+- Movimento de câmera.
+- Movimento rápido de um título.
+
+O som pode ser:
+
+- Air Whoosh.
+- Digital Sweep.
+- Soft Sweep.
+- Reverse Sweep.
+- Short Transition.
+
+4.5 Mechanical / Detent / Latch
+
+Sons que dão a sensação de um mecanismo mecânico.
+
+Usos:
+
+- Toggle.
+- Slider.
+- Switch.
+- Fixação de um cartão.
+- Travamento ou abertura de um elemento.
+- Movimento de uma interface com aparência tecnológica.
+
+Podem ser criados a partir de sons gravados ou de camadas sintetizadas.
+
+4.6 Digital Blips
+
+Sons eletrônicos curtos.
+
+Usos:
+
+- Mudança dos números.
+- Dados.
+- Estatísticas.
+- Exibição de informações.
+- Interfaces de inteligência artificial.
+- Carregamento.
+- Movimento de indicadores.
+
+Podem ser uma nota curta ou uma sequência de notas.
+
+4.7 Data / Count-up
+
+Sons que acompanham a mudança dos números.
+
+Exemplo:
+
+Um contador passa de 0 a 1000.
+
+Você pode usar uma série de Ticks ou Blips cuja velocidade ou altura muda durante o movimento.
+
+Não faça necessariamente cada número emitir um som; isso pode virar ruído.
+
+4.8 Air / Texture
+
+Camadas sonoras leves que acrescentam uma sensação de movimento ou espaço.
+
+Por exemplo:
+
+- Air.
+- Soft Hiss.
+- Subtle Noise.
+- Texture.
+- Light Rumble.
+
+Use com muito cuidado, geralmente em nível baixo.
+
+4.9 Reverse Sounds
+
+Sons que parecem puxar o movimento em direção a um momento específico.
+
+Às vezes são usados antes de:
+
+- Aparição de um logotipo.
+- Transição importante.
+- Revelação de um elemento.
+- Colisão visual.
+- Início de uma cena.
+
+Podem ser produzidos invertendo outro som ou gerados a partir de Noise e Volume Envelope.
+
+4.10 Logo Stings
+
+Som curto que representa a marca.
+
+Não é apenas um impacto sonoro forte, mas uma assinatura sonora reconhecível.
+
+Pode ser composto de:
+
+- Uma nota.
+- Pop.
+- Digital Blip.
+- Camada aérea.
+- Movimento curto de frequência.
+
+---
+
+5. Métodos de criação de som
+
+Há quatro métodos principais que você deve aprender.
+
+5.1 Synthesis — síntese
+
+Criar um som eletrônico do zero usando geradores de som.
+
+Indicado para:
+
+- Clicks.
+- Blips.
+- Tones.
+- Digital Pops.
+- Sweeps.
+- Rises.
+- Alguns sons de movimento.
+
+5.2 Foley — gravação realista
+
+Gravar objetos reais e depois modificá-los.
+
+Por exemplo:
+
+- Pressionar botões.
+- Tocar em plástico.
+- Abrir uma embalagem.
+- Mexer em papel.
+- Colidir com um objeto leve.
+- Tocar em vidro.
+- Mover uma chave.
+
+Uma gravação de algo comum pode parecer inadequada no início, mas, depois de cortada, modificada e processada, pode se tornar um excelente efeito digital.
+
+5.3 Sampling — uso de amostras
+
+Usar uma gravação existente e depois modificá-la.
+
+A fonte pode ser:
+
+- Uma biblioteca gratuita.
+- Sua gravação pessoal.
+- Uma amostra licenciada.
+- Um som gerado anteriormente.
+
+5.4 Layering — combinação de camadas
+
+Combinar mais de um som para criar um novo.
+
+Por exemplo:
+
+Click + Plastic Tap + Digital Tone = UI Click composto.
+
+Esse método é muito importante porque permite criar um som personalizado em vez de usar um arquivo pronto como está.
+
+---
+
+6. Criação de som por síntese eletrônica Synthesis
+
+Esta etapa vai ensinar você a criar sons mesmo quando não tem nenhum arquivo de áudio pronto.
+
+6.1 Ferramentas básicas
+
+Você pode usar o Audacity para gerar:
+
+- Tone.
+- Noise.
+- Chirp.
+- Silence.
+- Rhythm.
+- Pluck.
+- Alguns tipos de efeitos adicionais por meio de Plugins.
+
+Consulte a lista oficial de geradores do Audacity:
+
+https://www.audacityteam.org/manual/generators/
+
+6.2 Criação de Digital Blip
+
+Objetivo: uma nota digital curta.
+
+Método:
+
+1. Abra o Audacity.
+2. Crie um novo projeto.
+3. Abra Generate e depois Tone.
+4. Escolha Sine para começar.
+5. Defina uma frequência adequada.
+6. Defina uma duração curta.
+7. Gere o som.
+8. Corte o início e o fim, se necessário.
+9. Use um Fade Out curto.
+10. Experimente alterar a frequência até chegar ao caráter desejado.
+
+Você também pode usar Square ou Triangle, mas eles podem soar mais agudos.
+
+Não trate um único valor de frequência como uma receita fixa; o ouvido é quem decide.
+
+6.3 Criação de Click eletrônico
+
+Objetivo: um som de clique digital.
+
+Método simplificado:
+
+1. Gere um Noise muito curto.
+2. Reduza sua duração.
+3. Faça com que o início seja rápido.
+4. Use um Fade Out rápido.
+5. Experimente um High-pass Filter para remover a parte grave indesejada.
+6. Adicione uma nota muito curta se quiser um caráter digital.
+7. Reduza o nível para que não fique agudo demais.
+
+O resultado depende da duração, do espectro e do formato do envelope.
+
+6.4 Criação de Pop
+
+Você pode começar com duas camadas:
+
+Camada 1: Body
+
+- Nota curta grave ou média.
+- Dá corpo ao som.
+
+Camada 2: Transient
+
+- Click ou Noise curto.
+- Dá clareza ao momento da aparição.
+
+Em seguida:
+
+1. Faça a camada aguda começar primeiro.
+2. Coloque o corpo logo depois ou junto dela.
+3. Corte a cauda
+https://www.audacityteam.org/ https://www.reaper.fm/ https://www.blackmagicdesign.com/products/davinciresolve https://github.com/Robj1925/free-sfx-library https://kenney.nl/assets/interface-sounds https://kenney.nl/ https://freesound.org/ https://pixabay.com/sound-effects/ https://developer.apple.com/videos/play/wwdc2017/803/ https://www.acoustics.asn.au/conference_proceedings/AAS2025/papers/p125.pdf https://onlinelibrary.wiley.com/doi/10.1155/hbe2/5925146 https://pub.dega-akustik.de/ICA2019/data/articles/000354.pdf https://m2.material.io/design/sound/about-sound.html https://design.samsung.com/global/contents/one-ui/download/oneui_design_guide_eng.pdf https://www.audacityteam.org/manual/generators/ https://www.audacityteam.org/manual/menu-bar/generate/ https://www.audacityteam.org/manual/effects/noise-removal-and-repair/noise-reduction/ https://support.audacityteam.org/audio-editing/reducing-dynamic-range-compressor-limiter https://github.com/Robj1925/free-sfx-library https://kenney.nl/assets/interface-sounds https://freesound.org/ https://freesound.org/help/faq/ https://pixabay.com/sound-effects/</textarea></article></div></main>
+<footer>Resolui, MIT License</footer>
+
+</body></html>

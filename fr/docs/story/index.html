@@ -1,0 +1,331 @@
+<!doctype html><html lang="fr" dir="ltr" data-theme="dark"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Comment l'exemple a été fait | Resolui</title><meta name="description" content="Une compétence IA pour un son doux et synchronisé, entièrement synthétisé.">
+<link rel="canonical" href="https://www.resolui.of.to/fr/docs/story/">
+<meta property="og:type" content="website"><meta property="og:url" content="https://www.resolui.of.to/fr/docs/story/"><meta property="og:title" content="Resolui | Donnez une voix aux vidéos muettes"><meta property="og:description" content="Une compétence IA pour un son doux et synchronisé, entièrement synthétisé."><meta property="og:image" content="https://raw.githubusercontent.com/Aymendjmax/resolui-social-cover/main/cover.png"><meta property="og:image:width" content="1280"><meta property="og:image:height" content="640"><meta name="twitter:card" content="summary_large_image">
+<script>try{var t=localStorage.getItem('t');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+<link rel="icon" href="../../../assets/icon.svg"><link rel="preload" href="../../../assets/fonts/sora-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../../assets/app.css"><script src="../../../assets/app.js" defer></script></head>
+<body>
+<div class="bg" aria-hidden="true"><i></i><i></i><i></i></div>
+<header class="glass"><a class="brand" href="../../../fr/"><img class="logo-d" src="../../../assets/logo-dark.svg" alt="Resolui" width="112" height="32"><img class="logo-l" src="../../../assets/logo-light.svg" alt="Resolui" width="112" height="32"></a>
+<a class="tool" href="../../../fr/docs/overview/" aria-label="Docs"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 7v14" />
+  <path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z" />
+</svg><span class="wide">Docs</span></a>
+<a class="tool" href="https://github.com/Aymendjmax/Resol-ui-motion-sound-skill" target="_blank" rel="noopener" aria-label="GitHub"><svg class="i" aria-hidden="true" fill="currentColor" fill-rule="evenodd" style="flex:none;line-height:1" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><title>Github</title><path d="M12 0c6.63 0 12 5.276 12 11.79-.001 5.067-3.29 9.567-8.175 11.187-.6.118-.825-.25-.825-.56 0-.398.015-1.665.015-3.242 0-1.105-.375-1.813-.81-2.181 2.67-.295 5.475-1.297 5.475-5.822 0-1.297-.465-2.344-1.23-3.169.12-.295.54-1.503-.12-3.125 0 0-1.005-.324-3.3 1.209a11.32 11.32 0 00-3-.398c-1.02 0-2.04.133-3 .398-2.295-1.518-3.3-1.209-3.3-1.209-.66 1.622-.24 2.83-.12 3.125-.765.825-1.23 1.887-1.23 3.169 0 4.51 2.79 5.527 5.46 5.822-.345.294-.66.81-.765 1.577-.69.31-2.415.81-3.495-.973-.225-.354-.9-1.223-1.845-1.209-1.005.015-.405.56.015.781.51.28 1.095 1.327 1.23 1.666.24.663 1.02 1.93 4.035 1.385 0 .988.015 1.916.015 2.196 0 .31-.225.664-.825.56C3.303 21.374-.003 16.867 0 11.791 0 5.276 5.37 0 12 0z"></path></svg><svg class="i star" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z" />
+</svg><span id="stars"></span></a>
+<details class="langs"><summary class="tool" aria-label="Language"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m5 8 6 6" />
+  <path d="m4 14 6-6 2-3" />
+  <path d="M2 5h12" />
+  <path d="M7 2h1" />
+  <path d="m22 22-5-10-5 10" />
+  <path d="M14 18h6" />
+</svg><span>FR</span></summary><div class="menu"><a href="../../../en/docs/story/" data-lang="en" lang="en">English</a><a href="../../../docs/story/" data-lang="ar" lang="ar">العربية</a><a href="../../../es/docs/story/" data-lang="es" lang="es">Español</a><a href="../../../fr/docs/story/" data-lang="fr" lang="fr" class="on">Français</a><a href="../../../de/docs/story/" data-lang="de" lang="de">Deutsch</a><a href="../../../pt-BR/docs/story/" data-lang="pt-BR" lang="pt-BR">Português (BR)</a><a href="../../../ru/docs/story/" data-lang="ru" lang="ru">Русский</a><a href="../../../zh-CN/docs/story/" data-lang="zh-CN" lang="zh-CN">简体中文</a><a href="../../../ja/docs/story/" data-lang="ja" lang="ja">日本語</a><a href="../../../ko/docs/story/" data-lang="ko" lang="ko">한국어</a><a href="../../../tr/docs/story/" data-lang="tr" lang="tr">Türkçe</a><a href="../../../hi/docs/story/" data-lang="hi" lang="hi">हिन्दी</a><a href="../../../id/docs/story/" data-lang="id" lang="id">Bahasa Indonesia</a></div></details>
+<button class="tool" id="theme" type="button" aria-label="Theme"><span class="sun"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <circle cx="12" cy="12" r="4" />
+  <path d="M12 2v2" />
+  <path d="M12 20v2" />
+  <path d="m4.93 4.93 1.41 1.41" />
+  <path d="m17.66 17.66 1.41 1.41" />
+  <path d="M2 12h2" />
+  <path d="M20 12h2" />
+  <path d="m6.34 17.66-1.41 1.41" />
+  <path d="m19.07 4.93-1.41 1.41" />
+</svg></span><span class="moon"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
+</svg></span></button></header>
+<main data-copied="Copié"><div class="docs"><details class="side glass" open><summary><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M3 12h.01" />
+  <path d="M3 18h.01" />
+  <path d="M3 6h.01" />
+  <path d="M8 12h13" />
+  <path d="M8 18h13" />
+  <path d="M8 6h13" />
+</svg>Comment l'exemple a été fait</summary><nav><div class="group"><h4>Commencer</h4><a href="../../../fr/docs/overview/">Aperçu</a><a href="../../../fr/docs/start/">Prise en main</a></div><div class="group"><h4>La compétence</h4><a href="../../../fr/docs/skill/">Manuel d'exploitation pour l'IA</a><a href="../../../fr/docs/events/">Catalogue d'événements</a><a href="../../../fr/docs/identity/">Recettes d'identité</a><a href="../../../fr/docs/interview/">Banque de questions d'entretien</a><a href="../../../fr/docs/craft/">Guide du métier</a><a href="../../../fr/docs/sources/">Sources</a></div><div class="group"><h4>Guides</h4><a href="../../../fr/docs/guide/">Guide théorique du sound design (arabe)</a><a href="../../../fr/docs/story/" aria-current="page">Comment l'exemple a été fait</a><a href="../../../fr/docs/soundmap/">Carte sonore Clyro</a></div><div class="group"><h4>Projet</h4><a href="../../../fr/docs/arch/">Architecture</a><a href="../../../fr/docs/brand/">Charte de marque</a><a href="../../../fr/docs/contrib/">Contribuer</a><a href="../../../fr/docs/changes/">Journal</a></div></nav></details>
+<article class="glass"><button class="copymd" type="button"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <rect width="14" height="14" x="8" y="8" rx="2" ry="2" />
+  <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" />
+</svg><span>Copier en Markdown</span></button><div class="md" lang="fr" dir="ltr"><h1>Comment l’exemple a été fait</h1>
+<p><strong>D’un guide théorique de 63 Ko et d’une publicité muette de 17 secondes à une compétence IA réutilisable : résumé de la vraie séance de travail.</strong></p>
+<h2>Le résultat en chiffres</h2>
+<div class="table"><table><thead>
+<tr>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Source</td>
+<td>publicité produit de 17,48 s · 1276×718 · 30 i/s, sans audio utile (<a href="https://github.com/Aymendjmax/Resol-ui-motion-sound-skill/blob/main/examples/clyro/source_silent.mp4"><code>source_silent.mp4</code></a>)</td>
+</tr>
+<tr>
+<td>Résultat</td>
+<td><a href="https://github.com/Aymendjmax/Resol-ui-motion-sound-skill/blob/main/examples/clyro/result_v2_with_sound.mp4"><code>result_v2_with_sound.mp4</code></a> : flux vidéo copié intact, nouvel audio</td>
+</tr>
+<tr>
+<td>Événements</td>
+<td>110 événements sonores (≈ 75 principaux + 35 de profondeur), une tonalité, une nappe</td>
+</tr>
+<tr>
+<td>Volume</td>
+<td>−16,5 LUFS intégré · LRA ≈ 6 LU · crête vraie −1,7 dBFS</td>
+</tr>
+<tr>
+<td>Synchro</td>
+<td>les attaques tombent à ±50 ms des pics de mouvement (les verrous après frappe sont volontairement plus tardifs)</td>
+</tr>
+<tr>
+<td>Temps de rendu</td>
+<td>≈ 3 secondes sur un processeur de portable</td>
+</tr>
+</tbody>
+</table></div><h2>Le parcours en sept étapes</h2>
+<h3>1 · Partir de la théorie, pas de préréglages</h3>
+<p>La séance a commencé avec un long guide de sound design (<a href="../../../fr/docs/guide/"><code>sound-design-guide-ar.md</code></a>) et une consigne : <em>comprendre l’idée, puis chercher davantage autour de ce qu’enseigne ce guide.</em> La recherche a ajouté trois choses décisives : les principes <strong>« concevoir le son à partir du mouvement »</strong> de la conférence <em>Designing Sound</em> d’Apple, le <strong>minutage audio à l’image près</strong> tel qu’il se fait dans Remotion, et les <strong>usages de volume</strong> pour les vidéos courtes (−14…−16 LUFS, crête ≤ −1 dBFS ; une convention, pas une règle).</p>
+<h3>2 · Obtenir la métaphore, pas les spécifications</h3>
+<p>L’utilisateur n’a pas parlé de fréquences. Il a dit en substance : <em>comprends d’abord la marque, puis fais des sons très doux, confortables, style 2026, fluides, qui se chevauchent, « comme si tu tournais un engrenage neuf, mécaniquement parfait ».</em> Cette phrase est devenue le brief et l’origine de l’<strong>étape d’entretien</strong> : on décrit un son par des <em>objets et des ressentis</em>, l’IA doit donc demander l’objet.</p>
+<h3>3 · Lire la vidéo comme une partition</h3>
+<p>Sans rien entendre, l’IA a construit une « partition » de l’image :</p>
+<ol>
+<li>planches toutes les 0,5 s pour comprendre l’histoire ;</li>
+<li><strong>énergie de mouvement image par image</strong> pour trouver les instants exacts (une coupe franche ≈ 100, un élément qui se pose ≈ 10, un changement de texte ≈ 3) ;</li>
+<li>montages zoomés (10 images autour d’une seconde) pour trancher les cas ambigus, comme une pastille bleue qui <em>grandit</em> jusqu’à l’écran, sans coupe.</li>
+</ol>
+<p>Identité lue : crème et bleu électrique, police arrondie, mascotte nuage, cartes vitreuses → <em>amical, moderne, calme</em>.</p>
+<h3>4 · Concevoir un petit langage sonore</h3>
+<p>Une tonalité (pentatonique de ré majeur) pour que tout chevauchement soit consonant, et une grammaire :</p>
+<div class="table"><table><thead>
+<tr>
+<th>Image</th>
+<th>Son</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>un élément apparaît</td>
+<td>pop doux + detent de bois + petit éclat de verre</td>
+</tr>
+<tr>
+<td>mot tapé</td>
+<td>tics discrets → clic de « verrou » montant (un degré de plus par mot)</td>
+</tr>
+<tr>
+<td>transition plein écran</td>
+<td>whoosh montant → accord inversé qui <em>finit</em> sur la coupe → impact d’oreiller</td>
+</tr>
+<tr>
+<td>chargement 0→100 %</td>
+<td>cliquet qui accélère comme le compteur</td>
+</tr>
+<tr>
+<td>logo</td>
+<td>cliquet décéléré → <strong>verrou</strong> sur l’image de révélation → accord Dadd9 chaud</td>
+</tr>
+<tr>
+<td>l’ancienne méthode (facture)</td>
+<td>plus grave, plus sec, papier : le contraste éclaire la solution</td>
+</tr>
+<tr>
+<td>liant</td>
+<td>une nappe qui change d’accord par section et enfle aux transitions</td>
+</tr>
+</tbody>
+</table></div><h3>5 · Rendre → mesurer → corriger</h3>
+<p>Tout est synthétisé avec NumPy/SciPy. Le premier rendu semblait bon sur le papier et a échoué aux mesures, d’où la vérification intégrée à la compétence :</p>
+<div class="table"><table><thead>
+<tr>
+<th>Constat</th>
+<th>Correction</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>réverbération <em>plus forte que le son direct</em> (−20 contre −33 dB RMS)</td>
+<td>effet ramené à ≈ −8 dB</td>
+</tr>
+<tr>
+<td>le moment « seven apps » bondissait de +9 dB</td>
+<td>chaque plink −3 dB, accord −2 dB</td>
+</tr>
+<tr>
+<td>nappe inaudible à −47 dBFS</td>
+<td>remontée à −23 dB sous les événements</td>
+</tr>
+<tr>
+<td>limiteur à plus de 2 dB</td>
+<td>baisser les événements les plus forts</td>
+</tr>
+</tbody>
+</table></div><p>Master final : gain vers −16,5 LUFS, limiteur à −1,5 dBFS, WAV 24 bits/48 kHz, AAC 256k avec le flux vidéo intact.</p>
+<h3>6 · Une phrase de retour a donné la v2</h3>
+<p>La réaction à la v1 : <em>« excellent »</em>, plus une demande précise : <em>ajouter de petits sons doux, différents du ton un peu haut, qui changent la profondeur.</em> → une <strong>couche de profondeur</strong> (<code>tock</code>, <code>bloom</code> et pulsations ≥ 90 Hz) sous les moments clés. La bande 80–300 Hz est passée de −6,3 à −4,4 dB avec des aigus un peu plus bas : plus chaud, pas plus fort.</p>
+<h3>7 · En faire un produit</h3>
+<p>Le script ponctuel est devenu un <strong>moteur à feuilles d’événements</strong> : <code>events.json</code> (quoi et quand) + une <strong>palette</strong> (la voix de la marque) → rendu. Puis le guide, les questions, les recettes et le mode d’emploi ont été écrits pour qu’une autre IA répète le processus sur <em>n’importe quelle</em> vidéo muette. Enfin le projet a reçu son identité : <strong>Resolui</strong>.</p>
+<h2>Ce qu’il faut retenir</h2>
+<ol>
+<li><strong>Demander une métaphore</strong>, pas des paramètres.</li>
+<li><strong>Regarder d’abord</strong> : pics et images avant tout son.</li>
+<li><strong>Une tonalité, une grammaire</strong>, peu de voix, attaques douces.</li>
+<li><strong>Tout mesurer</strong> : ne jamais livrer sans mesure.</li>
+<li><strong>Itérer avec une phrase concrète</strong> et garder les versions.</li>
+</ol>
+<h3>Modèle de prompt qui reproduit cette méthode</h3>
+<blockquote>
+<p><em>Voici une vidéo muette et notre guide de sound design. Comprends d’abord l’identité à partir des images. Puis conçois un son doux, confortable, actuel, fluide, comme <strong>[votre métaphore]</strong>. Synchronise-le au mouvement, masterise à −16,5 LUFS et donne-moi la vidéo sonorisée plus le WAV.</em></p>
+</blockquote>
+</div><textarea class="raw" hidden># Comment l’exemple a été fait
+
+**D’un guide théorique de 63 Ko et d’une publicité muette de 17 secondes à une compétence IA réutilisable : résumé de la vraie séance de travail.**
+
+## Le résultat en chiffres
+
+| | |
+|---|---|
+| Source | publicité produit de 17,48 s · 1276×718 · 30 i/s, sans audio utile ([`source_silent.mp4`](../../../../examples/clyro/source_silent.mp4)) |
+| Résultat | [`result_v2_with_sound.mp4`](../../../../examples/clyro/result_v2_with_sound.mp4) : flux vidéo copié intact, nouvel audio |
+| Événements | 110 événements sonores (≈ 75 principaux + 35 de profondeur), une tonalité, une nappe |
+| Volume | −16,5 LUFS intégré · LRA ≈ 6 LU · crête vraie −1,7 dBFS |
+| Synchro | les attaques tombent à ±50 ms des pics de mouvement (les verrous après frappe sont volontairement plus tardifs) |
+| Temps de rendu | ≈ 3 secondes sur un processeur de portable |
+
+## Le parcours en sept étapes
+
+### 1 · Partir de la théorie, pas de préréglages
+La séance a commencé avec un long guide de sound design ([`sound-design-guide-ar.md`](../../../guides/sound-design-guide-ar.md)) et une consigne : *comprendre l’idée, puis chercher davantage autour de ce qu’enseigne ce guide.* La recherche a ajouté trois choses décisives : les principes **« concevoir le son à partir du mouvement »** de la conférence *Designing Sound* d’Apple, le **minutage audio à l’image près** tel qu’il se fait dans Remotion, et les **usages de volume** pour les vidéos courtes (−14…−16 LUFS, crête ≤ −1 dBFS ; une convention, pas une règle).
+
+### 2 · Obtenir la métaphore, pas les spécifications
+L’utilisateur n’a pas parlé de fréquences. Il a dit en substance : *comprends d’abord la marque, puis fais des sons très doux, confortables, style 2026, fluides, qui se chevauchent, « comme si tu tournais un engrenage neuf, mécaniquement parfait ».* Cette phrase est devenue le brief et l’origine de l’**étape d’entretien** : on décrit un son par des *objets et des ressentis*, l’IA doit donc demander l’objet.
+
+### 3 · Lire la vidéo comme une partition
+Sans rien entendre, l’IA a construit une « partition » de l’image :
+1. planches toutes les 0,5 s pour comprendre l’histoire ;
+2. **énergie de mouvement image par image** pour trouver les instants exacts (une coupe franche ≈ 100, un élément qui se pose ≈ 10, un changement de texte ≈ 3) ;
+3. montages zoomés (10 images autour d’une seconde) pour trancher les cas ambigus, comme une pastille bleue qui *grandit* jusqu’à l’écran, sans coupe.
+
+Identité lue : crème et bleu électrique, police arrondie, mascotte nuage, cartes vitreuses → *amical, moderne, calme*.
+
+### 4 · Concevoir un petit langage sonore
+Une tonalité (pentatonique de ré majeur) pour que tout chevauchement soit consonant, et une grammaire :
+
+| Image | Son |
+|---|---|
+| un élément apparaît | pop doux + detent de bois + petit éclat de verre |
+| mot tapé | tics discrets → clic de « verrou » montant (un degré de plus par mot) |
+| transition plein écran | whoosh montant → accord inversé qui *finit* sur la coupe → impact d’oreiller |
+| chargement 0→100 % | cliquet qui accélère comme le compteur |
+| logo | cliquet décéléré → **verrou** sur l’image de révélation → accord Dadd9 chaud |
+| l’ancienne méthode (facture) | plus grave, plus sec, papier : le contraste éclaire la solution |
+| liant | une nappe qui change d’accord par section et enfle aux transitions |
+
+### 5 · Rendre → mesurer → corriger
+Tout est synthétisé avec NumPy/SciPy. Le premier rendu semblait bon sur le papier et a échoué aux mesures, d’où la vérification intégrée à la compétence :
+
+| Constat | Correction |
+|---|---|
+| réverbération *plus forte que le son direct* (−20 contre −33 dB RMS) | effet ramené à ≈ −8 dB |
+| le moment « seven apps » bondissait de +9 dB | chaque plink −3 dB, accord −2 dB |
+| nappe inaudible à −47 dBFS | remontée à −23 dB sous les événements |
+| limiteur à plus de 2 dB | baisser les événements les plus forts |
+
+Master final : gain vers −16,5 LUFS, limiteur à −1,5 dBFS, WAV 24 bits/48 kHz, AAC 256k avec le flux vidéo intact.
+
+### 6 · Une phrase de retour a donné la v2
+La réaction à la v1 : *« excellent »*, plus une demande précise : *ajouter de petits sons doux, différents du ton un peu haut, qui changent la profondeur.* → une **couche de profondeur** (`tock`, `bloom` et pulsations ≥ 90 Hz) sous les moments clés. La bande 80–300 Hz est passée de −6,3 à −4,4 dB avec des aigus un peu plus bas : plus chaud, pas plus fort.
+
+### 7 · En faire un produit
+Le script ponctuel est devenu un **moteur à feuilles d’événements** : `events.json` (quoi et quand) + une **palette** (la voix de la marque) → rendu. Puis le guide, les questions, les recettes et le mode d’emploi ont été écrits pour qu’une autre IA répète le processus sur *n’importe quelle* vidéo muette. Enfin le projet a reçu son identité : **Resolui**.
+
+## Ce qu’il faut retenir
+
+1. **Demander une métaphore**, pas des paramètres.
+2. **Regarder d’abord** : pics et images avant tout son.
+3. **Une tonalité, une grammaire**, peu de voix, attaques douces.
+4. **Tout mesurer** : ne jamais livrer sans mesure.
+5. **Itérer avec une phrase concrète** et garder les versions.
+
+### Modèle de prompt qui reproduit cette méthode
+&gt; *Voici une vidéo muette et notre guide de sound design. Comprends d’abord l’identité à partir des images. Puis conçois un son doux, confortable, actuel, fluide, comme **[votre métaphore]**. Synchronise-le au mouvement, masterise à −16,5 LUFS et donne-moi la vidéo sonorisée plus le WAV.*
+</textarea></article></div></main>
+<footer>Resolui, MIT License</footer>
+
+</body></html>

@@ -1,0 +1,357 @@
+<!doctype html><html lang="zh-CN" dir="ltr" data-theme="dark"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>事件目录 | Resolui</title><meta name="description" content="AI 技能：生成柔和、逐帧同步的音效，全部合成。">
+<link rel="canonical" href="https://www.resolui.of.to/zh-CN/docs/events/">
+<meta property="og:type" content="website"><meta property="og:url" content="https://www.resolui.of.to/zh-CN/docs/events/"><meta property="og:title" content="Resolui | 让无声视频发声"><meta property="og:description" content="AI 技能：生成柔和、逐帧同步的音效，全部合成。"><meta property="og:image" content="https://raw.githubusercontent.com/Aymendjmax/resolui-social-cover/main/cover.png"><meta property="og:image:width" content="1280"><meta property="og:image:height" content="640"><meta name="twitter:card" content="summary_large_image">
+<script>try{var t=localStorage.getItem('t');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+<link rel="icon" href="../../../assets/icon.svg"><link rel="preload" href="../../../assets/fonts/sora-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../../assets/app.css"><script src="../../../assets/app.js" defer></script></head>
+<body>
+<div class="bg" aria-hidden="true"><i></i><i></i><i></i></div>
+<header class="glass"><a class="brand" href="../../../zh-CN/"><img class="logo-d" src="../../../assets/logo-dark.svg" alt="Resolui" width="112" height="32"><img class="logo-l" src="../../../assets/logo-light.svg" alt="Resolui" width="112" height="32"></a>
+<a class="tool" href="../../../zh-CN/docs/overview/" aria-label="文档"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 7v14" />
+  <path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z" />
+</svg><span class="wide">文档</span></a>
+<a class="tool" href="https://github.com/Aymendjmax/Resol-ui-motion-sound-skill" target="_blank" rel="noopener" aria-label="GitHub"><svg class="i" aria-hidden="true" fill="currentColor" fill-rule="evenodd" style="flex:none;line-height:1" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><title>Github</title><path d="M12 0c6.63 0 12 5.276 12 11.79-.001 5.067-3.29 9.567-8.175 11.187-.6.118-.825-.25-.825-.56 0-.398.015-1.665.015-3.242 0-1.105-.375-1.813-.81-2.181 2.67-.295 5.475-1.297 5.475-5.822 0-1.297-.465-2.344-1.23-3.169.12-.295.54-1.503-.12-3.125 0 0-1.005-.324-3.3 1.209a11.32 11.32 0 00-3-.398c-1.02 0-2.04.133-3 .398-2.295-1.518-3.3-1.209-3.3-1.209-.66 1.622-.24 2.83-.12 3.125-.765.825-1.23 1.887-1.23 3.169 0 4.51 2.79 5.527 5.46 5.822-.345.294-.66.81-.765 1.577-.69.31-2.415.81-3.495-.973-.225-.354-.9-1.223-1.845-1.209-1.005.015-.405.56.015.781.51.28 1.095 1.327 1.23 1.666.24.663 1.02 1.93 4.035 1.385 0 .988.015 1.916.015 2.196 0 .31-.225.664-.825.56C3.303 21.374-.003 16.867 0 11.791 0 5.276 5.37 0 12 0z"></path></svg><svg class="i star" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z" />
+</svg><span id="stars"></span></a>
+<details class="langs"><summary class="tool" aria-label="Language"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m5 8 6 6" />
+  <path d="m4 14 6-6 2-3" />
+  <path d="M2 5h12" />
+  <path d="M7 2h1" />
+  <path d="m22 22-5-10-5 10" />
+  <path d="M14 18h6" />
+</svg><span>ZH</span></summary><div class="menu"><a href="../../../en/docs/events/" data-lang="en" lang="en">English</a><a href="../../../docs/events/" data-lang="ar" lang="ar">العربية</a><a href="../../../es/docs/events/" data-lang="es" lang="es">Español</a><a href="../../../fr/docs/events/" data-lang="fr" lang="fr">Français</a><a href="../../../de/docs/events/" data-lang="de" lang="de">Deutsch</a><a href="../../../pt-BR/docs/events/" data-lang="pt-BR" lang="pt-BR">Português (BR)</a><a href="../../../ru/docs/events/" data-lang="ru" lang="ru">Русский</a><a href="../../../zh-CN/docs/events/" data-lang="zh-CN" lang="zh-CN" class="on">简体中文</a><a href="../../../ja/docs/events/" data-lang="ja" lang="ja">日本語</a><a href="../../../ko/docs/events/" data-lang="ko" lang="ko">한국어</a><a href="../../../tr/docs/events/" data-lang="tr" lang="tr">Türkçe</a><a href="../../../hi/docs/events/" data-lang="hi" lang="hi">हिन्दी</a><a href="../../../id/docs/events/" data-lang="id" lang="id">Bahasa Indonesia</a></div></details>
+<button class="tool" id="theme" type="button" aria-label="Theme"><span class="sun"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <circle cx="12" cy="12" r="4" />
+  <path d="M12 2v2" />
+  <path d="M12 20v2" />
+  <path d="m4.93 4.93 1.41 1.41" />
+  <path d="m17.66 17.66 1.41 1.41" />
+  <path d="M2 12h2" />
+  <path d="M20 12h2" />
+  <path d="m6.34 17.66-1.41 1.41" />
+  <path d="m19.07 4.93-1.41 1.41" />
+</svg></span><span class="moon"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
+</svg></span></button></header>
+<main data-copied="已复制"><div class="docs"><details class="side glass" open><summary><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M3 12h.01" />
+  <path d="M3 18h.01" />
+  <path d="M3 6h.01" />
+  <path d="M8 12h13" />
+  <path d="M8 18h13" />
+  <path d="M8 6h13" />
+</svg>事件目录</summary><nav><div class="group"><h4>从这里开始</h4><a href="../../../zh-CN/docs/overview/">概览</a><a href="../../../zh-CN/docs/start/">快速上手</a></div><div class="group"><h4>技能</h4><a href="../../../zh-CN/docs/skill/">AI 操作手册</a><a href="../../../zh-CN/docs/events/" aria-current="page">事件目录</a><a href="../../../zh-CN/docs/identity/">品牌声音配方</a><a href="../../../zh-CN/docs/interview/">访谈问题库</a><a href="../../../zh-CN/docs/craft/">技艺指南</a><a href="../../../zh-CN/docs/sources/">资料来源</a></div><div class="group"><h4>指南</h4><a href="../../../zh-CN/docs/guide/">声音设计理论指南（阿拉伯语）</a><a href="../../../zh-CN/docs/story/">示例是如何做成的</a><a href="../../../zh-CN/docs/soundmap/">Clyro 声音图</a></div><div class="group"><h4>项目</h4><a href="../../../zh-CN/docs/arch/">架构</a><a href="../../../zh-CN/docs/brand/">品牌指南</a><a href="../../../zh-CN/docs/contrib/">参与贡献</a><a href="../../../zh-CN/docs/changes/">更新日志</a></div></nav></details>
+<article class="glass"><button class="copymd" type="button"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <rect width="14" height="14" x="8" y="8" rx="2" ry="2" />
+  <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" />
+</svg><span>复制为 Markdown</span></button><div class="md" lang="zh-CN" dir="ltr"><h1>事件目录（<code>scripts/soundkit/render.py</code>）</h1>
+<p>所有事件：<code>{&quot;t&quot;: seconds, &quot;fx&quot;: &quot;...&quot;, &quot;db&quot;: level, ...}</code>。常见可选字段：
+<code>pan</code>（−1 为左 … +1 为右，或 <code>[from,to]</code> 在声音的持续时间内扫动） · <code>rv</code> 长混响发送量（0–1） ·
+<code>rs</code> 短混响室发送量（0–1） · <code>layer</code> <code>&quot;main&quot;|&quot;depth&quot;</code> · <code>reverse:true</code>（声音被反向播放并在 <code>t</code> <strong>结束</strong>） ·
+<code>skip:true</code> · <code>_c</code> 注释 · 音符名称采用科学音高记法（<code>D5</code>、<code>F#4</code>、<code>Bb3</code>）或原始 Hz 值。
+调色板 <code>transpose</code> 会统一移动所有音符名称（以及 <code>gliss</code> 中的 Hz 值）。</p>
+<h2>有音高 / 触觉（主层）</h2>
+<div class="table"><table><thead>
+<tr>
+<th>fx</th>
+<th>参数</th>
+<th>音效</th>
+<th>典型分贝</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>detent</code></td>
+<td><code>note</code>, <code>vel</code>(0–1), <code>dur</code>(.5), <code>wood</code>, <code>bright</code></td>
+<td>轻柔精准的齿轮咔嗒声：木质敲击声 + 调音后的铃声 + 气流声</td>
+<td>−29…−18</td>
+</tr>
+<tr>
+<td><code>bell</code></td>
+<td><code>note</code>, <code>dur</code>(1.6), <code>bright</code>, <code>detune</code></td>
+<td>玻璃铃声，立体声微失谐</td>
+<td>−36…−22</td>
+</tr>
+<tr>
+<td><code>chord</code></td>
+<td><code>notes[]</code>, <code>dur</code>, <code>bright</code></td>
+<td>多个铃声叠加（绽放感；当 <code>reverse</code> 时带反向闪烁音效）</td>
+<td>−29…−22</td>
+</tr>
+<tr>
+<td><code>plink</code></td>
+<td><code>note</code>, <code>dur</code>(.7)</td>
+<td>短促的玻璃质感拨弦声，用于项目/图块</td>
+<td>−29…−22</td>
+</tr>
+<tr>
+<td><code>pop</code></td>
+<td><code>note</code>, <code>dur</code>(.25)</td>
+<td>圆润的气泡爆裂声（向上滑音）</td>
+<td>−27…−19</td>
+</tr>
+<tr>
+<td><code>keytick</code></td>
+<td><code>note</code>, <code>vel</code></td>
+<td>轻柔细微的键盘滴答声</td>
+<td>−29…−24</td>
+</tr>
+<tr>
+<td><code>paper</code></td>
+<td><code>dur</code></td>
+<td>轻柔的纸张沙沙声（3-4 次短促声）</td>
+<td>−30…−26</td>
+</tr>
+</tbody>
+</table></div><h2>运动</h2>
+<div class="table"><table><thead>
+<tr>
+<th>fx</th>
+<th>参数</th>
+<th>声音</th>
+<th>db</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>whoosh</code></td>
+<td><code>dur</code>, <code>f0</code>, <code>f1</code>, <code>peak</code>(0–1 最响点的位置), <code>q</code>(.8)</td>
+<td>噪声经过滑动带通滤波 = 气流扫频。切换前上扫（峰值 .8–.95），之后下扫（峰值 .25）</td>
+<td>−36…−17</td>
+</tr>
+<tr>
+<td><code>gliss</code></td>
+<td><code>f0</code>,<code>f1</code>（Hz 或音符）, <code>dur</code>, <code>peak</code>, <code>vib</code></td>
+<td>音调滑动（闪烁上升音，磁力牵引）</td>
+<td>−34…−28</td>
+</tr>
+</tbody>
+</table></div><h2>深度（低沉、温暖；保持 ≥ ~90 Hz）— 使用 <code>&quot;layer&quot;:&quot;depth&quot;</code></h2>
+<div class="table"><table><thead>
+<tr>
+<th>fx</th>
+<th>参数</th>
+<th>声音</th>
+<th>db</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>thump</code></td>
+<td><code>f0</code>(120), <code>f1</code>(52), <code>dur</code></td>
+<td>柔和的枕头撞击声，在 260 Hz 处低通</td>
+<td>−25…−17</td>
+</tr>
+<tr>
+<td><code>tock</code></td>
+<td><code>note</code>(D3…D4), <code>dur</code></td>
+<td>温暖圆润的木质音色</td>
+<td>−37…−25</td>
+</tr>
+<tr>
+<td><code>bloom</code></td>
+<td><code>note</code>, <code>dur</code>, <code>attack</code></td>
+<td>缓慢渐强的低音（上扬音效 / 标志下的气息声）</td>
+<td>−33…−26</td>
+</tr>
+<tr>
+<td><code>pulses</code></td>
+<td><code>t_start</code>,<code>t_end</code>,<code>count</code> 或 <code>times[]</code>, <code>pool[]</code>, <code>dur</code>, <code>pan[]</code></td>
+<td>一串嗒嗒声</td>
+<td>−37</td>
+</tr>
+</tbody>
+</table></div><h2>生成器（扩展为多种声音）</h2>
+<div class="table"><table><thead>
+<tr>
+<th>fx</th>
+<th>参数</th>
+<th>用途</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>typed</code></td>
+<td><code>times[]</code> 或 <code>t_start,t_end,count</code>、<code>pool[]</code>（注释）、<code>lock_note</code>、<code>lock_t</code>、<code>lock_bell_note</code>、<code>pan[]</code>、<code>db</code></td>
+<td>每输入一个单词：轻柔的滴答声 + 渐强的“锁定”卡嗒声和铃声</td>
+</tr>
+<tr>
+<td><code>text_burst</code></td>
+<td><code>text</code>、<code>t_start</code>、<code>t_end</code>、<code>pool[]</code>、<code>space_note</code>、<code>pan[]</code></td>
+<td>快速输入一句话；空格处会发出更低沉、更有力的滴答声</td>
+</tr>
+<tr>
+<td><code>ratchet_decel</code></td>
+<td><code>end_t</code>、<code>note</code>、<code>dt0</code>(.085)、<code>ratio</code>(.8)、<code>min_dt</code>、<code>vel0</code>,<code>vel1</code>、<code>db0</code>、<code>db1</code></td>
+<td>点击声逐渐放慢，并恰好落在 <code>end_t</code>（徽标锁定）上</td>
+</tr>
+<tr>
+<td><code>progress</code></td>
+<td><code>points[[t,pct]…]</code>、<code>step</code>(2.5)、<code>scale[]</code>、<code>db0</code>,<code>db1</code>、<code>pan[]</code>；或 <code>voice:&quot;tock&quot;</code>、<code>base_note</code>、<code>rise</code></td>
+<td>每 N % 发出一次滴答声，遵循 REAL 计数器曲线：进度条加速时，滴答声也会加速</td>
+</tr>
+</tbody>
+</table></div><h2>焊盘床（顶层 <code>pad</code>）</h2>
+<div class="code" dir="ltr"><div class="bar"><span>json</span><button class="cp" type="button"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <rect width="14" height="14" x="8" y="8" rx="2" ry="2" />
+  <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" />
+</svg><span>复制</span></button></div><pre><code class="hljs"><span class="hljs-attr">&quot;pad&quot;</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span><span class="hljs-attr">&quot;chords&quot;</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span><span class="hljs-attr">&quot;A&quot;</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">{</span><span class="hljs-attr">&quot;notes&quot;</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">[</span><span class="hljs-string">&quot;D3&quot;</span><span class="hljs-punctuation">,</span><span class="hljs-string">&quot;A3&quot;</span><span class="hljs-punctuation">,</span><span class="hljs-string">&quot;E4&quot;</span><span class="hljs-punctuation">,</span><span class="hljs-string">&quot;F#4&quot;</span><span class="hljs-punctuation">]</span><span class="hljs-punctuation">,</span> <span class="hljs-attr">&quot;gate&quot;</span><span class="hljs-punctuation">:</span> <span class="hljs-punctuation">[</span><span class="hljs-punctuation">[</span><span class="hljs-number">0</span><span class="hljs-punctuation">,</span><span class="hljs-number">1</span><span class="hljs-punctuation">]</span><span class="hljs-punctuation">,</span><span class="hljs-punctuation">[</span><span class="hljs-number">5.2</span><span class="hljs-punctuation">,</span><span class="hljs-number">1</span><span class="hljs-punctuation">]</span><span class="hljs-punctuation">,</span><span class="hljs-punctuation">[</span><span class="hljs-number">5.9</span><span class="hljs-punctuation">,</span><span class="hljs-number">0</span><span class="hljs-punctuation">]</span><span class="hljs-punctuation">,</span><span class="hljs-punctuation">[</span><span class="hljs-number">30</span><span class="hljs-punctuation">,</span><span class="hljs-number">1</span><span class="hljs-punctuation">]</span><span class="hljs-punctuation">]</span><span class="hljs-punctuation">}</span><span class="hljs-punctuation">}</span><span class="hljs-punctuation">,</span>
+        <span class="hljs-attr">&quot;level&quot;</span><span class="hljs-punctuation">:</span>  <span class="hljs-punctuation">[</span><span class="hljs-punctuation">[</span><span class="hljs-number">0</span><span class="hljs-punctuation">,</span><span class="hljs-number">0</span><span class="hljs-punctuation">]</span><span class="hljs-punctuation">,</span><span class="hljs-punctuation">[</span><span class="hljs-number">1.2</span><span class="hljs-punctuation">,</span><span class="hljs-number">.45</span><span class="hljs-punctuation">]</span><span class="hljs-punctuation">,</span><span class="hljs-punctuation">[</span><span class="hljs-number">5.34</span><span class="hljs-punctuation">,</span><span class="hljs-number">1.0</span><span class="hljs-punctuation">]</span><span class="hljs-punctuation">,</span><span class="hljs-punctuation">[</span><span class="hljs-number">17.5</span><span class="hljs-punctuation">,</span><span class="hljs-number">.15</span><span class="hljs-punctuation">]</span><span class="hljs-punctuation">,</span><span class="hljs-punctuation">[</span><span class="hljs-number">30</span><span class="hljs-punctuation">,</span><span class="hljs-number">0</span><span class="hljs-punctuation">]</span><span class="hljs-punctuation">]</span><span class="hljs-punctuation">}</span></code></pre></div><p><code>gate</code> = 每个和弦的 0..1 包络点（和弦交叉淡化）；<code>level</code> = 整体渐强曲线（在转场和 logo 处达到峰值）。
+Palette <code>pad_db</code> 设置背景音相对于事件的音量（默认 −23）。</p>
+<h1>时间约定</h1>
+<ul>
+<li><code>t</code> 是以秒为单位的视频时间线。30 fps 下 1 帧 = 33 ms。让撞击声落在到达帧上（±1 帧）。</li>
+<li>预备音（渐强音、反向和弦）在撞击前 0.3–0.6 s 开始，并在撞击时结束；将 <code>reverse:true</code> 与 <code>t</code> = 撞击时间一起使用。</li>
+<li>打字后的锁定/强调音可以有意地比最后一个字母延迟 20–40 ms。</li>
+<li>将一次撞击的分层音效错开 5–40 ms（定位音 → 和弦 → 闪光音），避免它们糊成一团。</li>
+</ul>
+</div><textarea class="raw" hidden>
+# 事件目录（`scripts/soundkit/render.py`）
+
+所有事件：`{&quot;t&quot;: seconds, &quot;fx&quot;: &quot;...&quot;, &quot;db&quot;: level, ...}`。常见可选字段：
+`pan`（−1 为左 … +1 为右，或 `[from,to]` 在声音的持续时间内扫动） · `rv` 长混响发送量（0–1） ·
+`rs` 短混响室发送量（0–1） · `layer` `&quot;main&quot;|&quot;depth&quot;` · `reverse:true`（声音被反向播放并在 `t` **结束**） ·
+`skip:true` · `_c` 注释 · 音符名称采用科学音高记法（`D5`、`F#4`、`Bb3`）或原始 Hz 值。
+调色板 `transpose` 会统一移动所有音符名称（以及 `gliss` 中的 Hz 值）。
+
+## 有音高 / 触觉（主层）
+| fx | 参数 | 音效 | 典型分贝 |
+|----|-----------|-------|-----------|
+| `detent` | `note`, `vel`(0–1), `dur`(.5), `wood`, `bright` | 轻柔精准的齿轮咔嗒声：木质敲击声 + 调音后的铃声 + 气流声 | −29…−18 |
+| `bell` | `note`, `dur`(1.6), `bright`, `detune` | 玻璃铃声，立体声微失谐 | −36…−22 |
+| `chord` | `notes[]`, `dur`, `bright` | 多个铃声叠加（绽放感；当 `reverse` 时带反向闪烁音效） | −29…−22 |
+| `plink` | `note`, `dur`(.7) | 短促的玻璃质感拨弦声，用于项目/图块 | −29…−22 |
+| `pop` | `note`, `dur`(.25) | 圆润的气泡爆裂声（向上滑音） | −27…−19 |
+| `keytick` | `note`, `vel` | 轻柔细微的键盘滴答声 | −29…−24 |
+| `paper` | `dur` | 轻柔的纸张沙沙声（3-4 次短促声） | −30…−26 |
+
+## 运动
+| fx | 参数 | 声音 | db |
+|----|-----------|-------|----|
+| `whoosh` | `dur`, `f0`, `f1`, `peak`(0–1 最响点的位置), `q`(.8) | 噪声经过滑动带通滤波 = 气流扫频。切换前上扫（峰值 .8–.95），之后下扫（峰值 .25） | −36…−17 |
+| `gliss` | `f0`,`f1`（Hz 或音符）, `dur`, `peak`, `vib` | 音调滑动（闪烁上升音，磁力牵引） | −34…−28 |
+
+## 深度（低沉、温暖；保持 ≥ ~90 Hz）— 使用 `&quot;layer&quot;:&quot;depth&quot;`
+| fx | 参数 | 声音 | db |
+|----|-----------|-------|----|
+| `thump` | `f0`(120), `f1`(52), `dur` | 柔和的枕头撞击声，在 260 Hz 处低通 | −25…−17 |
+| `tock` | `note`(D3…D4), `dur` | 温暖圆润的木质音色 | −37…−25 |
+| `bloom` | `note`, `dur`, `attack` | 缓慢渐强的低音（上扬音效 / 标志下的气息声） | −33…−26 |
+| `pulses` | `t_start`,`t_end`,`count` 或 `times[]`, `pool[]`, `dur`, `pan[]` | 一串嗒嗒声 | −37 |
+
+## 生成器（扩展为多种声音）
+| fx | 参数 | 用途 |
+|----|-----------|-----|
+| `typed` | `times[]` 或 `t_start,t_end,count`、`pool[]`（注释）、`lock_note`、`lock_t`、`lock_bell_note`、`pan[]`、`db` | 每输入一个单词：轻柔的滴答声 + 渐强的“锁定”卡嗒声和铃声 |
+| `text_burst` | `text`、`t_start`、`t_end`、`pool[]`、`space_note`、`pan[]` | 快速输入一句话；空格处会发出更低沉、更有力的滴答声 |
+| `ratchet_decel` | `end_t`、`note`、`dt0`(.085)、`ratio`(.8)、`min_dt`、`vel0`,`vel1`、`db0`、`db1` | 点击声逐渐放慢，并恰好落在 `end_t`（徽标锁定）上 |
+| `progress` | `points[[t,pct]…]`、`step`(2.5)、`scale[]`、`db0`,`db1`、`pan[]`；或 `voice:&quot;tock&quot;`、`base_note`、`rise` | 每 N % 发出一次滴答声，遵循 REAL 计数器曲线：进度条加速时，滴答声也会加速 |
+
+## 焊盘床（顶层 `pad`）
+```json
+&quot;pad&quot;: {&quot;chords&quot;: {&quot;A&quot;: {&quot;notes&quot;: [&quot;D3&quot;,&quot;A3&quot;,&quot;E4&quot;,&quot;F#4&quot;], &quot;gate&quot;: [[0,1],[5.2,1],[5.9,0],[30,1]]}},
+        &quot;level&quot;:  [[0,0],[1.2,.45],[5.34,1.0],[17.5,.15],[30,0]]}
+```
+`gate` = 每个和弦的 0..1 包络点（和弦交叉淡化）；`level` = 整体渐强曲线（在转场和 logo 处达到峰值）。
+Palette `pad_db` 设置背景音相对于事件的音量（默认 −23）。
+
+# 时间约定
+- `t` 是以秒为单位的视频时间线。30 fps 下 1 帧 = 33 ms。让撞击声落在到达帧上（±1 帧）。
+- 预备音（渐强音、反向和弦）在撞击前 0.3–0.6 s 开始，并在撞击时结束；将 `reverse:true` 与 `t` = 撞击时间一起使用。
+- 打字后的锁定/强调音可以有意地比最后一个字母延迟 20–40 ms。
+- 将一次撞击的分层音效错开 5–40 ms（定位音 → 和弦 → 闪光音），避免它们糊成一团。
+</textarea></article></div></main>
+<footer>Resolui, MIT License</footer>
+
+</body></html>

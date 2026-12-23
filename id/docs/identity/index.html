@@ -1,0 +1,484 @@
+<!doctype html><html lang="id" dir="ltr" data-theme="dark"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Resep identitas | Resolui</title><meta name="description" content="Skill AI untuk suara lembut yang sinkron per frame, sepenuhnya disintesis.">
+<link rel="canonical" href="https://www.resolui.of.to/id/docs/identity/">
+<meta property="og:type" content="website"><meta property="og:url" content="https://www.resolui.of.to/id/docs/identity/"><meta property="og:title" content="Resolui | Beri suara pada video bisu"><meta property="og:description" content="Skill AI untuk suara lembut yang sinkron per frame, sepenuhnya disintesis."><meta property="og:image" content="https://raw.githubusercontent.com/Aymendjmax/resolui-social-cover/main/cover.png"><meta property="og:image:width" content="1280"><meta property="og:image:height" content="640"><meta name="twitter:card" content="summary_large_image">
+<script>try{var t=localStorage.getItem('t');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+<link rel="icon" href="../../../assets/icon.svg"><link rel="preload" href="../../../assets/fonts/sora-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../../assets/app.css"><script src="../../../assets/app.js" defer></script></head>
+<body>
+<div class="bg" aria-hidden="true"><i></i><i></i><i></i></div>
+<header class="glass"><a class="brand" href="../../../id/"><img class="logo-d" src="../../../assets/logo-dark.svg" alt="Resolui" width="112" height="32"><img class="logo-l" src="../../../assets/logo-light.svg" alt="Resolui" width="112" height="32"></a>
+<a class="tool" href="../../../id/docs/overview/" aria-label="Dokumen"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 7v14" />
+  <path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z" />
+</svg><span class="wide">Dokumen</span></a>
+<a class="tool" href="https://github.com/Aymendjmax/Resol-ui-motion-sound-skill" target="_blank" rel="noopener" aria-label="GitHub"><svg class="i" aria-hidden="true" fill="currentColor" fill-rule="evenodd" style="flex:none;line-height:1" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><title>Github</title><path d="M12 0c6.63 0 12 5.276 12 11.79-.001 5.067-3.29 9.567-8.175 11.187-.6.118-.825-.25-.825-.56 0-.398.015-1.665.015-3.242 0-1.105-.375-1.813-.81-2.181 2.67-.295 5.475-1.297 5.475-5.822 0-1.297-.465-2.344-1.23-3.169.12-.295.54-1.503-.12-3.125 0 0-1.005-.324-3.3 1.209a11.32 11.32 0 00-3-.398c-1.02 0-2.04.133-3 .398-2.295-1.518-3.3-1.209-3.3-1.209-.66 1.622-.24 2.83-.12 3.125-.765.825-1.23 1.887-1.23 3.169 0 4.51 2.79 5.527 5.46 5.822-.345.294-.66.81-.765 1.577-.69.31-2.415.81-3.495-.973-.225-.354-.9-1.223-1.845-1.209-1.005.015-.405.56.015.781.51.28 1.095 1.327 1.23 1.666.24.663 1.02 1.93 4.035 1.385 0 .988.015 1.916.015 2.196 0 .31-.225.664-.825.56C3.303 21.374-.003 16.867 0 11.791 0 5.276 5.37 0 12 0z"></path></svg><svg class="i star" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z" />
+</svg><span id="stars"></span></a>
+<details class="langs"><summary class="tool" aria-label="Language"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m5 8 6 6" />
+  <path d="m4 14 6-6 2-3" />
+  <path d="M2 5h12" />
+  <path d="M7 2h1" />
+  <path d="m22 22-5-10-5 10" />
+  <path d="M14 18h6" />
+</svg><span>ID</span></summary><div class="menu"><a href="../../../en/docs/identity/" data-lang="en" lang="en">English</a><a href="../../../docs/identity/" data-lang="ar" lang="ar">العربية</a><a href="../../../es/docs/identity/" data-lang="es" lang="es">Español</a><a href="../../../fr/docs/identity/" data-lang="fr" lang="fr">Français</a><a href="../../../de/docs/identity/" data-lang="de" lang="de">Deutsch</a><a href="../../../pt-BR/docs/identity/" data-lang="pt-BR" lang="pt-BR">Português (BR)</a><a href="../../../ru/docs/identity/" data-lang="ru" lang="ru">Русский</a><a href="../../../zh-CN/docs/identity/" data-lang="zh-CN" lang="zh-CN">简体中文</a><a href="../../../ja/docs/identity/" data-lang="ja" lang="ja">日本語</a><a href="../../../ko/docs/identity/" data-lang="ko" lang="ko">한국어</a><a href="../../../tr/docs/identity/" data-lang="tr" lang="tr">Türkçe</a><a href="../../../hi/docs/identity/" data-lang="hi" lang="hi">हिन्दी</a><a href="../../../id/docs/identity/" data-lang="id" lang="id" class="on">Bahasa Indonesia</a></div></details>
+<button class="tool" id="theme" type="button" aria-label="Theme"><span class="sun"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <circle cx="12" cy="12" r="4" />
+  <path d="M12 2v2" />
+  <path d="M12 20v2" />
+  <path d="m4.93 4.93 1.41 1.41" />
+  <path d="m17.66 17.66 1.41 1.41" />
+  <path d="M2 12h2" />
+  <path d="M20 12h2" />
+  <path d="m6.34 17.66-1.41 1.41" />
+  <path d="m19.07 4.93-1.41 1.41" />
+</svg></span><span class="moon"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
+</svg></span></button></header>
+<main data-copied="Tersalin"><div class="docs"><details class="side glass" open><summary><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M3 12h.01" />
+  <path d="M3 18h.01" />
+  <path d="M3 6h.01" />
+  <path d="M8 12h13" />
+  <path d="M8 18h13" />
+  <path d="M8 6h13" />
+</svg>Resep identitas</summary><nav><div class="group"><h4>Mulai di sini</h4><a href="../../../id/docs/overview/">Ringkasan</a><a href="../../../id/docs/start/">Memulai</a></div><div class="group"><h4>Skill</h4><a href="../../../id/docs/skill/">Panduan operasi untuk AI</a><a href="../../../id/docs/events/">Katalog peristiwa</a><a href="../../../id/docs/identity/" aria-current="page">Resep identitas</a><a href="../../../id/docs/interview/">Bank pertanyaan wawancara</a><a href="../../../id/docs/craft/">Panduan kriya</a><a href="../../../id/docs/sources/">Sumber</a></div><div class="group"><h4>Panduan</h4><a href="../../../id/docs/guide/">Panduan teori desain suara (Arab)</a><a href="../../../id/docs/story/">Bagaimana contoh ini dibuat</a><a href="../../../id/docs/soundmap/">Peta suara Clyro</a></div><div class="group"><h4>Proyek</h4><a href="../../../id/docs/arch/">Arsitektur</a><a href="../../../id/docs/brand/">Pedoman merek</a><a href="../../../id/docs/contrib/">Kontribusi</a><a href="../../../id/docs/changes/">Catatan perubahan</a></div></nav></details>
+<article class="glass"><button class="copymd" type="button"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <rect width="14" height="14" x="8" y="8" rx="2" ry="2" />
+  <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" />
+</svg><span>Salin sebagai Markdown</span></button><div class="md" lang="id" dir="ltr"><h1>Formula identitas — dari merek hingga suara</h1>
+<p>Gunakan ini setelah Anda <em>melihat</em> videonya. Pilih baris yang paling sesuai, mulai dari paletnya, lalu sesuaikan dengan detail
+yang diberikan pengguna (metafora, kepadatan, kedalaman). Setiap baris adalah titik awal, bukan aturan.</p>
+<h2>1. Matriks cepat</h2>
+<div class="table"><table><thead>
+<tr>
+<th>Identitas (yang Anda lihat / siapa mereka)</th>
+<th>Palet</th>
+<th>Nada dasar (transpose dari D)</th>
+<th>Kepadatan</th>
+<th>Akor pad</th>
+<th>Momen khas</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>AI/SaaS yang ramah, krem/biru, tipografi membulat (referensi Clyro)</td>
+<td><code>soft_gear</code></td>
+<td>D (0)</td>
+<td>mengalir</td>
+<td>Dadd9 → Bm7 → Gadd9 → Dadd9</td>
+<td>kata-kata yang diketik menanjak; logo = kunci ratchet</td>
+</tr>
+<tr>
+<td>Fintech / perbankan / kepercayaan</td>
+<td><code>glass_minimal</code></td>
+<td>F (+3)</td>
+<td>tenang</td>
+<td>Fadd9 → Dm7</td>
+<td>transaksi berhasil = dua bunyi lonceng menaik</td>
+</tr>
+<tr>
+<td>Produktivitas / catatan / kalender</td>
+<td><code>glass_minimal</code></td>
+<td>E (+2)</td>
+<td>tenang-mengalir</td>
+<td>Eadd9 → C#m7</td>
+<td>kotak centang = detent lembut tunggal+gemerlap</td>
+</tr>
+<tr>
+<td>Kesehatan / kebugaran / meditasi</td>
+<td><code>glass_minimal</code> + <code>master.lp 11000</code></td>
+<td>C (−2)</td>
+<td>tenang</td>
+<td>pad panjang, hampir tanpa detak</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Aplikasi konsumen / sosial / anak-anak</td>
+<td><code>playful_pop</code></td>
+<td>G (+5)</td>
+<td>kaya</td>
+<td>Gadd9 → Em7</td>
+<td>bunyi pop dengan luncuran naik, rangkaian plink</td>
+</tr>
+<tr>
+<td>Gim / alat kreatif / aplikasi musik</td>
+<td><code>playful_pop</code> + <code>wood 1.0</code></td>
+<td>A (+7)</td>
+<td>kaya</td>
+<td>Aadd9 → F#m7</td>
+<td>semburat dampak saat ditampilkan</td>
+</tr>
+<tr>
+<td>E-commerce / marketplace</td>
+<td><code>soft_gear</code> (+2 plink)</td>
+<td>D / E</td>
+<td>mengalir</td>
+<td>Dadd9</td>
+<td>&quot;tambahkan ke keranjang&quot; = detent+akor; item = rangkaian plink</td>
+</tr>
+<tr>
+<td>Alat pengembang / CLI / API / infrastruktur</td>
+<td><code>mechanical_tech</code></td>
+<td>D (0)</td>
+<td>mengalir, presisi</td>
+<td>Dsus2</td>
+<td>mengetik = text_burst, deploy = ratchet progres</td>
+</tr>
+<tr>
+<td>Agen AI / otomatisasi / futuristik</td>
+<td><code>mechanical_tech</code> + gliss risers</td>
+<td>D (0)</td>
+<td>mengalir</td>
+<td>Dadd9</td>
+<td><code>gliss</code> riser berkilau sebelum setiap penampilan</td>
+</tr>
+<tr>
+<td>SaaS mewah / otomotif / sinematik</td>
+<td><code>premium_dark</code></td>
+<td>A (−5)</td>
+<td>tenang</td>
+<td>Am(add9) → Fmaj7</td>
+<td>satu semburat besar dan lambat per adegan</td>
+</tr>
+<tr>
+<td>Real estat / perjalanan / gaya hidup</td>
+<td><code>glass_minimal</code></td>
+<td>F (+3)</td>
+<td>tenang</td>
+<td>Fmaj7</td>
+<td>whoosh + akor lembut tiap pergantian adegan</td>
+</tr>
+<tr>
+<td>Layar acara / konferensi</td>
+<td>apa pun, <code>lufs −18</code></td>
+<td>sesuai merek</td>
+<td>tenang</td>
+<td>sesuai merek</td>
+<td>hindari dentuman &lt;90 Hz; gema ruangan dapat menggandakannya</td>
+</tr>
+<tr>
+<td>Berita / editorial / visualisasi data</td>
+<td><code>mechanical_tech</code> (kering)</td>
+<td>D</td>
+<td>tenang</td>
+<td>tanpa pad atau pad sangat pelan</td>
+<td>penghitung = <code>progress</code>, grafik = plink per batang</td>
+</tr>
+</tbody>
+</table></div><h2>2. Cara membaca identitas dan mengubahnya menjadi parameter</h2>
+<div class="table"><table><thead>
+<tr>
+<th>Bukti visual</th>
+<th>Makna</th>
+<th>Parameter</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Font geometris membulat, latar pastel / krem</td>
+<td>ramah, lembut</td>
+<td><code>bright 0.9–1.0</code>, <code>wood 0.5–0.7</code>, ekor agak panjang</td>
+</tr>
+<tr>
+<td>Biru elektrik / ungu pekat</td>
+<td>modern, energik</td>
+<td>pertahankan mayor pentatonik, kilauan diperbolehkan</td>
+</tr>
+<tr>
+<td>Hitam/emas, serif, pudar perlahan</td>
+<td>mewah</td>
+<td>transpose −3…−6, <code>bright 0.5–0.7</code>, <code>long_rt 3</code>, lebih sedikit event</td>
+</tr>
+<tr>
+<td>Monospace, UI terminal</td>
+<td>developer</td>
+<td><code>mechanical_tech</code>, <code>text_burst</code> untuk mengetik</td>
+</tr>
+<tr>
+<td>Efek memantul yang berlebihan, stiker, emoji</td>
+<td>ceria</td>
+<td><code>playful_pop</code>, rangkaian plink, ekor lebih pendek</td>
+</tr>
+<tr>
+<td>Blur berat / depth-of-field</td>
+<td>ringan</td>
+<td>lebih banyak <code>whoosh</code> (lembut), reverb ditingkatkan</td>
+</tr>
+<tr>
+<td>Potongan keras / glitch</td>
+<td>menghentak</td>
+<td>thump+detent, <code>long_wet</code> ↓, sedikit reverse</td>
+</tr>
+<tr>
+<td>Maskot / karakter</td>
+<td>kepribadian</td>
+<td>beri <em>suara</em>: motif unik 2 nada (pop + bell 5 nada lebih tinggi) yang digunakan kembali setiap kali karakter itu muncul</td>
+</tr>
+<tr>
+<td>Penghitung panjang / dasbor</td>
+<td>data</td>
+<td><code>progress</code>; satu bunyi untuk setiap KPI yang muncul</td>
+</tr>
+</tbody>
+</table></div><h2>3. Membuat palet khusus</h2>
+<p>Salin <code>palettes/soft_gear.json</code> lalu ubah:</p>
+<div class="table"><table><thead>
+<tr>
+<th>Kolom</th>
+<th>Efek</th>
+<th>Rentang / saran</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>transpose</code></td>
+<td>semiton, menggeser seluruh dunia tonal</td>
+<td>−7…+7 (D adalah nada dasar acuan)</td>
+</tr>
+<tr>
+<td><code>main_gain_db</code> / <code>depth_gain_db</code></td>
+<td>keseimbangan lapisan atas dan bawah</td>
+<td>−6…+3</td>
+</tr>
+<tr>
+<td><code>depth_enabled</code></td>
+<td>hilangkan lapisan bawah</td>
+<td>false = hanya lapang</td>
+</tr>
+<tr>
+<td><code>reverb.long_rt</code> / <code>long_wet</code></td>
+<td>panjang &amp; kadar ekor suara</td>
+<td>rt 0.6–3.2 s, wet 0.5–1.2 (≥1.3 menjadi keruh)</td>
+</tr>
+<tr>
+<td><code>reverb.short_rt</code> / <code>short_wet</code></td>
+<td>ruang di sekitar bunyi detak</td>
+<td>0.15–0.35 / 0.5–0.9</td>
+</tr>
+<tr>
+<td><code>pad_db</code>, <code>pad_lowpass</code></td>
+<td>kenyaringan / kegelapan lapisan dasar</td>
+<td>−30…−20, 900–2200 Hz</td>
+</tr>
+<tr>
+<td><code>voice.wood</code></td>
+<td>bunyi ketukan pada detent</td>
+<td>0.2 (kaca) … 1.0 (taktil)</td>
+</tr>
+<tr>
+<td><code>voice.bright</code></td>
+<td>konten frekuensi tinggi pada lonceng/detak</td>
+<td>0.6 (gelap) … 1.4 (berkilau)</td>
+</tr>
+<tr>
+<td><code>voice.bell_detune</code></td>
+<td>lebar stereo lonceng</td>
+<td>0.0015…0.004</td>
+</tr>
+<tr>
+<td><code>master.hp / lp</code></td>
+<td>penyaringan</td>
+<td>hp 50–60, lp 9.5–16 kHz</td>
+</tr>
+<tr>
+<td><code>master.lufs</code></td>
+<td>kenyaringan target</td>
+<td>−18 (bioskop) … −14 (media sosial)</td>
+</tr>
+</tbody>
+</table></div><p>Teruskan dengan <code>--palette path/to/my.json</code>. Kolom yang tidak Anda sertakan akan menggunakan nilai cadangan <code>soft_gear</code>.</p>
+<h2>4. Tangga Nada (ganti kumpulan nada dengan mengedit nama not di lembar, atau cukup gunakan <code>transpose</code>)</h2>
+<div class="table"><table><thead>
+<tr>
+<th>Suasana</th>
+<th>Tangga nada (dimulai dari nada dasar)</th>
+<th>Akor pad</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>hangat, bersahabat, optimistis (default)</td>
+<td>D E F</td>
+<td></td>
+</tr>
+</tbody>
+</table></div><h2>A B (pentatonik mayor) | Dadd9, Gadd9, Bm7 |</h2>
+<p>| lapang, penuh mimpi | D E F</p>
+<h2>G</h2>
+<p>| tenang, agak muram | D E F A (pentatonik bernuansa minor) → pentatonik B minor B D E F
+| tegang, berkelas (sinematik) | A C D E G (pentatonik minor) | Am(add9), Fmaj7 |
+Jangan pernah mencampur dua kunci dalam satu video. Bagian-bagian yang kontras (&quot;cara lama&quot;) mengubah <em>akor pad dan register</em>, bukan kuncinya.</p>
+<p><strong>A. &quot;Demo aplikasi fintech, tepercaya, tenang, mirip Apple.&quot;</strong> Palet <code>glass_minimal</code> (F). Peristiwa: akor lembut saat saldo ditampilkan,
+satu detent+kilau pada setiap konfirmasi, 2 lonceng yang meninggi pada &quot;pembayaran berhasil&quot;, tanpa bunyi tik, <code>depth_gain_db −4</code>. ~-16.5 LUFS.</p>
+<p><strong>B. &quot;Reel trailer peluncur game, seru, energik, untuk Instagram.&quot;</strong> <code>playful_pop</code> (+5), <code>master.lufs −14</code>, rangkaian bunyi plink pada
+setiap pembalikan kartu, ratchet_decel menuju penguncian judul, <code>main_gain_db +1</code>, 9:16 → hentakan pemikat pada 0.3 s.</p>
+<p><strong>C. &quot;Konfigurator EV mewah, dalam dan sinematik.&quot;</strong> <code>premium_dark</code>, total 6–8 peristiwa, mekarnya nada selama 3 s pada setiap perubahan warna,
+<code>depth_gain_db +2</code>, <code>long_rt 3.0</code>, tanpa kilau di atas A5.</p>
+<p><strong>D. &quot;Peluncuran CLI pengembang, presisi, dominan bunyi ketikan.&quot;</strong> <code>mechanical_tech</code>, <code>text_burst</code> untuk setiap baris perintah, <code>progress</code>
+untuk instalasi, satu penguncian+akor terakhir pada logo, hampir tanpa gema.</p>
+<p>bunyi ding bergaya notifikasi pada setiap gerakan · 3+ tombol berbeda · reverb lebih keras daripada suara kering · frekuensi tinggi di atas 4 kHz lebih keras
+daripada porsi −18 dB · apa pun di bawah 80 Hz · sampel/timbre yang sama untuk tindakan berbeda · bunyi pukulan pada setiap bingkai blur ·
+mencocokkan suara dengan <em>makna teks</em> alih-alih <em>gerakan</em> · menyerahkan tanpa mengukur.</p>
+</div><textarea class="raw" hidden>
+# Formula identitas — dari merek hingga suara
+
+Gunakan ini setelah Anda *melihat* videonya. Pilih baris yang paling sesuai, mulai dari paletnya, lalu sesuaikan dengan detail
+yang diberikan pengguna (metafora, kepadatan, kedalaman). Setiap baris adalah titik awal, bukan aturan.
+
+## 1. Matriks cepat
+| Identitas (yang Anda lihat / siapa mereka) | Palet | Nada dasar (transpose dari D) | Kepadatan | Akor pad | Momen khas |
+|---|---|---|---|---|---|
+| AI/SaaS yang ramah, krem/biru, tipografi membulat (referensi Clyro) | `soft_gear` | D (0) | mengalir | Dadd9 → Bm7 → Gadd9 → Dadd9 | kata-kata yang diketik menanjak; logo = kunci ratchet |
+| Fintech / perbankan / kepercayaan | `glass_minimal` | F (+3) | tenang | Fadd9 → Dm7 | transaksi berhasil = dua bunyi lonceng menaik |
+| Produktivitas / catatan / kalender | `glass_minimal` | E (+2) | tenang-mengalir | Eadd9 → C#m7 | kotak centang = detent lembut tunggal+gemerlap |
+| Kesehatan / kebugaran / meditasi | `glass_minimal` + `master.lp 11000` | C (−2) | tenang | pad panjang, hampir tanpa detak | — |
+| Aplikasi konsumen / sosial / anak-anak | `playful_pop` | G (+5) | kaya | Gadd9 → Em7 | bunyi pop dengan luncuran naik, rangkaian plink |
+| Gim / alat kreatif / aplikasi musik | `playful_pop` + `wood 1.0` | A (+7) | kaya | Aadd9 → F#m7 | semburat dampak saat ditampilkan |
+| E-commerce / marketplace | `soft_gear` (+2 plink) | D / E | mengalir | Dadd9 | &quot;tambahkan ke keranjang&quot; = detent+akor; item = rangkaian plink |
+| Alat pengembang / CLI / API / infrastruktur | `mechanical_tech` | D (0) | mengalir, presisi | Dsus2 | mengetik = text_burst, deploy = ratchet progres |
+| Agen AI / otomatisasi / futuristik | `mechanical_tech` + gliss risers | D (0) | mengalir | Dadd9 | `gliss` riser berkilau sebelum setiap penampilan |
+| SaaS mewah / otomotif / sinematik | `premium_dark` | A (−5) | tenang | Am(add9) → Fmaj7 | satu semburat besar dan lambat per adegan |
+| Real estat / perjalanan / gaya hidup | `glass_minimal` | F (+3) | tenang | Fmaj7 | whoosh + akor lembut tiap pergantian adegan |
+| Layar acara / konferensi | apa pun, `lufs −18` | sesuai merek | tenang | sesuai merek | hindari dentuman &lt;90 Hz; gema ruangan dapat menggandakannya |
+| Berita / editorial / visualisasi data | `mechanical_tech` (kering) | D | tenang | tanpa pad atau pad sangat pelan | penghitung = `progress`, grafik = plink per batang |
+
+## 2. Cara membaca identitas dan mengubahnya menjadi parameter
+| Bukti visual | Makna | Parameter |
+|---|---|---|
+| Font geometris membulat, latar pastel / krem | ramah, lembut | `bright 0.9–1.0`, `wood 0.5–0.7`, ekor agak panjang |
+| Biru elektrik / ungu pekat | modern, energik | pertahankan mayor pentatonik, kilauan diperbolehkan |
+| Hitam/emas, serif, pudar perlahan | mewah | transpose −3…−6, `bright 0.5–0.7`, `long_rt 3`, lebih sedikit event |
+| Monospace, UI terminal | developer | `mechanical_tech`, `text_burst` untuk mengetik |
+| Efek memantul yang berlebihan, stiker, emoji | ceria | `playful_pop`, rangkaian plink, ekor lebih pendek |
+| Blur berat / depth-of-field | ringan | lebih banyak `whoosh` (lembut), reverb ditingkatkan |
+| Potongan keras / glitch | menghentak | thump+detent, `long_wet` ↓, sedikit reverse |
+| Maskot / karakter | kepribadian | beri *suara*: motif unik 2 nada (pop + bell 5 nada lebih tinggi) yang digunakan kembali setiap kali karakter itu muncul |
+| Penghitung panjang / dasbor | data | `progress`; satu bunyi untuk setiap KPI yang muncul |
+
+## 3. Membuat palet khusus
+Salin `palettes/soft_gear.json` lalu ubah:
+| Kolom | Efek | Rentang / saran |
+|---|---|---|
+| `transpose` | semiton, menggeser seluruh dunia tonal | −7…+7 (D adalah nada dasar acuan) |
+| `main_gain_db` / `depth_gain_db` | keseimbangan lapisan atas dan bawah | −6…+3 |
+| `depth_enabled` | hilangkan lapisan bawah | false = hanya lapang |
+| `reverb.long_rt` / `long_wet` | panjang &amp; kadar ekor suara | rt 0.6–3.2 s, wet 0.5–1.2 (≥1.3 menjadi keruh) |
+| `reverb.short_rt` / `short_wet` | ruang di sekitar bunyi detak | 0.15–0.35 / 0.5–0.9 |
+| `pad_db`, `pad_lowpass` | kenyaringan / kegelapan lapisan dasar | −30…−20, 900–2200 Hz |
+| `voice.wood` | bunyi ketukan pada detent | 0.2 (kaca) … 1.0 (taktil) |
+| `voice.bright` | konten frekuensi tinggi pada lonceng/detak | 0.6 (gelap) … 1.4 (berkilau) |
+| `voice.bell_detune` | lebar stereo lonceng | 0.0015…0.004 |
+| `master.hp / lp` | penyaringan | hp 50–60, lp 9.5–16 kHz |
+| `master.lufs` | kenyaringan target | −18 (bioskop) … −14 (media sosial) |
+
+Teruskan dengan `--palette path/to/my.json`. Kolom yang tidak Anda sertakan akan menggunakan nilai cadangan `soft_gear`.
+
+## 4. Tangga Nada (ganti kumpulan nada dengan mengedit nama not di lembar, atau cukup gunakan `transpose`)
+| Suasana | Tangga nada (dimulai dari nada dasar) | Akor pad |
+|---|---|---|
+| hangat, bersahabat, optimistis (default) | D E F
+## A B (pentatonik mayor) | Dadd9, Gadd9, Bm7 |
+| lapang, penuh mimpi | D E F
+## G
+| tenang, agak muram | D E F A (pentatonik bernuansa minor) → pentatonik B minor B D E F
+| tegang, berkelas (sinematik) | A C D E G (pentatonik minor) | Am(add9), Fmaj7 |
+Jangan pernah mencampur dua kunci dalam satu video. Bagian-bagian yang kontras (&quot;cara lama&quot;) mengubah *akor pad dan register*, bukan kuncinya.
+
+**A. &quot;Demo aplikasi fintech, tepercaya, tenang, mirip Apple.&quot;** Palet `glass_minimal` (F). Peristiwa: akor lembut saat saldo ditampilkan,
+satu detent+kilau pada setiap konfirmasi, 2 lonceng yang meninggi pada &quot;pembayaran berhasil&quot;, tanpa bunyi tik, `depth_gain_db −4`. ~-16.5 LUFS.
+
+**B. &quot;Reel trailer peluncur game, seru, energik, untuk Instagram.&quot;** `playful_pop` (+5), `master.lufs −14`, rangkaian bunyi plink pada
+setiap pembalikan kartu, ratchet_decel menuju penguncian judul, `main_gain_db +1`, 9:16 → hentakan pemikat pada 0.3 s.
+
+**C. &quot;Konfigurator EV mewah, dalam dan sinematik.&quot;** `premium_dark`, total 6–8 peristiwa, mekarnya nada selama 3 s pada setiap perubahan warna,
+`depth_gain_db +2`, `long_rt 3.0`, tanpa kilau di atas A5.
+
+**D. &quot;Peluncuran CLI pengembang, presisi, dominan bunyi ketikan.&quot;** `mechanical_tech`, `text_burst` untuk setiap baris perintah, `progress`
+untuk instalasi, satu penguncian+akor terakhir pada logo, hampir tanpa gema.
+
+bunyi ding bergaya notifikasi pada setiap gerakan · 3+ tombol berbeda · reverb lebih keras daripada suara kering · frekuensi tinggi di atas 4 kHz lebih keras
+daripada porsi −18 dB · apa pun di bawah 80 Hz · sampel/timbre yang sama untuk tindakan berbeda · bunyi pukulan pada setiap bingkai blur ·
+mencocokkan suara dengan *makna teks* alih-alih *gerakan* · menyerahkan tanpa mengukur.
+</textarea></article></div></main>
+<footer>Resolui, MIT License</footer>
+
+</body></html>

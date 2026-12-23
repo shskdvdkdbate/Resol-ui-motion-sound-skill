@@ -1,0 +1,859 @@
+<!doctype html><html lang="ja" dir="ltr" data-theme="dark"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>サウンドデザイン理論ガイド（アラビア語） | Resolui</title><meta name="description" content="フレーム単位で同期する柔らかな音を合成する AI スキル。">
+<link rel="canonical" href="https://www.resolui.of.to/ja/docs/guide/">
+<meta property="og:type" content="website"><meta property="og:url" content="https://www.resolui.of.to/ja/docs/guide/"><meta property="og:title" content="Resolui | 無音の動画に音を"><meta property="og:description" content="フレーム単位で同期する柔らかな音を合成する AI スキル。"><meta property="og:image" content="https://raw.githubusercontent.com/Aymendjmax/resolui-social-cover/main/cover.png"><meta property="og:image:width" content="1280"><meta property="og:image:height" content="640"><meta name="twitter:card" content="summary_large_image">
+<script>try{var t=localStorage.getItem('t');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+<link rel="icon" href="../../../assets/icon.svg"><link rel="preload" href="../../../assets/fonts/sora-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../../assets/app.css"><script src="../../../assets/app.js" defer></script></head>
+<body>
+<div class="bg" aria-hidden="true"><i></i><i></i><i></i></div>
+<header class="glass"><a class="brand" href="../../../ja/"><img class="logo-d" src="../../../assets/logo-dark.svg" alt="Resolui" width="112" height="32"><img class="logo-l" src="../../../assets/logo-light.svg" alt="Resolui" width="112" height="32"></a>
+<a class="tool" href="../../../ja/docs/overview/" aria-label="ドキュメント"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 7v14" />
+  <path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z" />
+</svg><span class="wide">ドキュメント</span></a>
+<a class="tool" href="https://github.com/Aymendjmax/Resol-ui-motion-sound-skill" target="_blank" rel="noopener" aria-label="GitHub"><svg class="i" aria-hidden="true" fill="currentColor" fill-rule="evenodd" style="flex:none;line-height:1" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><title>Github</title><path d="M12 0c6.63 0 12 5.276 12 11.79-.001 5.067-3.29 9.567-8.175 11.187-.6.118-.825-.25-.825-.56 0-.398.015-1.665.015-3.242 0-1.105-.375-1.813-.81-2.181 2.67-.295 5.475-1.297 5.475-5.822 0-1.297-.465-2.344-1.23-3.169.12-.295.54-1.503-.12-3.125 0 0-1.005-.324-3.3 1.209a11.32 11.32 0 00-3-.398c-1.02 0-2.04.133-3 .398-2.295-1.518-3.3-1.209-3.3-1.209-.66 1.622-.24 2.83-.12 3.125-.765.825-1.23 1.887-1.23 3.169 0 4.51 2.79 5.527 5.46 5.822-.345.294-.66.81-.765 1.577-.69.31-2.415.81-3.495-.973-.225-.354-.9-1.223-1.845-1.209-1.005.015-.405.56.015.781.51.28 1.095 1.327 1.23 1.666.24.663 1.02 1.93 4.035 1.385 0 .988.015 1.916.015 2.196 0 .31-.225.664-.825.56C3.303 21.374-.003 16.867 0 11.791 0 5.276 5.37 0 12 0z"></path></svg><svg class="i star" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z" />
+</svg><span id="stars"></span></a>
+<details class="langs"><summary class="tool" aria-label="Language"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m5 8 6 6" />
+  <path d="m4 14 6-6 2-3" />
+  <path d="M2 5h12" />
+  <path d="M7 2h1" />
+  <path d="m22 22-5-10-5 10" />
+  <path d="M14 18h6" />
+</svg><span>JA</span></summary><div class="menu"><a href="../../../en/docs/guide/" data-lang="en" lang="en">English</a><a href="../../../docs/guide/" data-lang="ar" lang="ar">العربية</a><a href="../../../es/docs/guide/" data-lang="es" lang="es">Español</a><a href="../../../fr/docs/guide/" data-lang="fr" lang="fr">Français</a><a href="../../../de/docs/guide/" data-lang="de" lang="de">Deutsch</a><a href="../../../pt-BR/docs/guide/" data-lang="pt-BR" lang="pt-BR">Português (BR)</a><a href="../../../ru/docs/guide/" data-lang="ru" lang="ru">Русский</a><a href="../../../zh-CN/docs/guide/" data-lang="zh-CN" lang="zh-CN">简体中文</a><a href="../../../ja/docs/guide/" data-lang="ja" lang="ja" class="on">日本語</a><a href="../../../ko/docs/guide/" data-lang="ko" lang="ko">한국어</a><a href="../../../tr/docs/guide/" data-lang="tr" lang="tr">Türkçe</a><a href="../../../hi/docs/guide/" data-lang="hi" lang="hi">हिन्दी</a><a href="../../../id/docs/guide/" data-lang="id" lang="id">Bahasa Indonesia</a></div></details>
+<button class="tool" id="theme" type="button" aria-label="Theme"><span class="sun"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <circle cx="12" cy="12" r="4" />
+  <path d="M12 2v2" />
+  <path d="M12 20v2" />
+  <path d="m4.93 4.93 1.41 1.41" />
+  <path d="m17.66 17.66 1.41 1.41" />
+  <path d="M2 12h2" />
+  <path d="M20 12h2" />
+  <path d="m6.34 17.66-1.41 1.41" />
+  <path d="m19.07 4.93-1.41 1.41" />
+</svg></span><span class="moon"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
+</svg></span></button></header>
+<main data-copied="コピー済み"><div class="docs"><details class="side glass" open><summary><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M3 12h.01" />
+  <path d="M3 18h.01" />
+  <path d="M3 6h.01" />
+  <path d="M8 12h13" />
+  <path d="M8 18h13" />
+  <path d="M8 6h13" />
+</svg>サウンドデザイン理論ガイド（アラビア語）</summary><nav><div class="group"><h4>はじめに</h4><a href="../../../ja/docs/overview/">概要</a><a href="../../../ja/docs/start/">はじめに</a></div><div class="group"><h4>スキル</h4><a href="../../../ja/docs/skill/">AI運用マニュアル</a><a href="../../../ja/docs/events/">イベントカタログ</a><a href="../../../ja/docs/identity/">アイデンティティ・レシピ</a><a href="../../../ja/docs/interview/">ヒアリング質問集</a><a href="../../../ja/docs/craft/">制作の勘所</a><a href="../../../ja/docs/sources/">出典</a></div><div class="group"><h4>ガイド</h4><a href="../../../ja/docs/guide/" aria-current="page">サウンドデザイン理論ガイド（アラビア語）</a><a href="../../../ja/docs/story/">サンプルの作り方</a><a href="../../../ja/docs/soundmap/">Clyro サウンドマップ</a></div><div class="group"><h4>プロジェクト</h4><a href="../../../ja/docs/arch/">アーキテクチャ</a><a href="../../../ja/docs/brand/">ブランドガイドライン</a><a href="../../../ja/docs/contrib/">貢献</a><a href="../../../ja/docs/changes/">変更履歴</a></div></nav></details>
+<article class="glass"><button class="copymd" type="button"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <rect width="14" height="14" x="8" y="8" rx="2" ry="2" />
+  <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" />
+</svg><span>Markdown でコピー</span></button><div class="md" lang="ja" dir="ltr"><p>UI広告およびモーショングラフィックス向けサウンドエフェクトのデザインと制作に関する包括ガイド</p>
+<p>Modern Product Sound Design · UI Motion Graphics · Audio Production</p>
+<p>バージョン: 1.0
+言語: アラビア語
+目的: サウンドエフェクトのデザインと制作をゼロから学び、既製のサウンドエフェクトをダウンロードするだけにとどまらないこと。</p>
+<hr>
+<p>目次</p>
+<ol>
+<li>どの分野を学ぶのか？</li>
+<li>映像と音の関係を理解する</li>
+<li>理解しておくべき音の基礎</li>
+<li>サウンドエフェクトの種類</li>
+<li>音を作る方法</li>
+<li>電子音の生成による音作り Synthesis</li>
+<li>録音による音作り Foley &amp; Field Recording</li>
+<li>レイヤーによる音作り Sound Layering</li>
+<li>音の処理 Audio Processing</li>
+<li>音の動きのデザイン Whoosh &amp; Sweep</li>
+<li>ユーザーインターフェースのサウンドデザイン UI Sound Design</li>
+<li>製品のサウンドアイデンティティのデザイン</li>
+<li>動きに合わせた音の同期 Animation Sync</li>
+<li>ツールとソフトウェア</li>
+<li>無料の音源</li>
+<li>ライセンスと使用権</li>
+<li>サウンドエフェクトライブラリの整理</li>
+<li>広告制作の全ワークフロー</li>
+<li>手順を追った実践例</li>
+<li>ミキシングと書き出し</li>
+<li>よくある間違い</li>
+<li>ゼロから始めるトレーニング計画</li>
+<li>実践演習</li>
+<li>結果の評価基準</li>
+<li>用語集</li>
+<li>最終チェックリスト</li>
+<li>参考資料</li>
+</ol>
+<hr>
+<ol>
+<li>どの分野を学ぶのか？</li>
+</ol>
+<p>このガイドが対象とする分野は、いくつかの専門領域を組み合わせたものです。</p>
+<ul>
+<li>Sound Design: 音をデザインし、そのアイデンティティを作ること。</li>
+<li>UI Sound Design: インターフェースとのインタラクション音をデザインすること。</li>
+<li>Product Sound Design: デジタル製品の個性を表現する音をデザインすること。</li>
+<li>Motion Graphics Sound Design: 動き、トランジション、アニメーション要素に伴う音をデザインすること。</li>
+<li>Foley: 現実の音を録音し、新たなエフェクトの制作に活用すること。</li>
+<li>Sound Synthesis: 電子音をゼロから生成すること。</li>
+<li>Audio Post-production: 音を処理してミキシングし、最終的な動画用に仕上げること。</li>
+</ul>
+<p>これらの専門領域は同じものではありませんが、プロ品質のデジタル広告制作では互いに重なり合います。</p>
+<p>1.1 どのような結果を目指すのか？</p>
+<p>アプリの広告を想像してみてください。</p>
+<ul>
+<li>アプリのロゴが表示される。</li>
+<li>カードが画面の端から動いてくる。</li>
+<li>ユーザーがボタンを押す。</li>
+<li>新しいウィンドウが表示される。</li>
+<li>統計の数字が素早く変化する。</li>
+<li>ボタンの状態が OFF から ON に変わる。</li>
+<li>成功メッセージが表示される。</li>
+<li>最後にロゴが表示されて広告が終わる。</li>
+</ul>
+<p>これらすべてのイベントに、音を一つずつ追加すればよいというわけではありません。</p>
+<p>必要なのは、役割、個性、適切なタイミングを備えた、調和のとれた音の一群をデザインすることです。</p>
+<p>たとえば：</p>
+<p>視覚上のイベント| 音のアイデア
+ロゴの表示| ブランドを印象づける短い音
+カードの表示| 動きの感覚を伴うソフトな Pop
+ボタンの押下| 明瞭な Click または Tap
+Toggle の切り替え| Tick または Switch
+ウィンドウの表示| 軽い Whoosh と Pop
+カウンターの動き| Digital Ticks または Data Blips
+操作の成功| Confirmation Tone
+シーン間のトランジション| Sweep または Transition
+要素の消失| Reverse または Soft Tail</p>
+<p>これらはあくまで例です。すべてのボタンから音を鳴らさなければならない、というルールはありません。</p>
+<p>1.2 良い音とは？</p>
+<p>この分野で良い音とは、次のような音です。</p>
+<ol>
+<li>明瞭である: 音量を大きくしなくても聞き分けられる。</li>
+<li>適切である: 目に見える動きの性質を反映している。</li>
+<li>調和している: 同じサウンドアイデンティティに属している。</li>
+<li>必要に応じて短い: シーンを圧倒しない。</li>
+<li>タイミングが正確である: 適切な瞬間に鳴る。</li>
+<li>耳障りでない: 繰り返されても疲れない。</li>
+<li>クリーンである: ノイズや意図しない音割れがない。</li>
+</ol>
+<p>Appleのサウンドデザインガイドラインでは、音が製品の美的感覚に合い、明瞭で耳障りでなく、控えめに使われることの重要性が強調されています。また、無音は単に音がない状態ではなく、デザインにおける重要な要素だとされています。</p>
+<hr>
+<ol start="2">
+<li>映像と音の関係を理解する</li>
+</ol>
+<p>音を作り始める前に、映像で何が起きているかを理解する必要があります。</p>
+<p>2.1 音は飾りではない</p>
+<p>音にはさまざまな役割があります。</p>
+<p>役割その1: Feedback</p>
+<p>イベントが起きたことを視聴者に知らせます。</p>
+<p>例: ボタンを押すと Click が鳴る。</p>
+<p>役割その2: Emphasis</p>
+<p>重要な視覚イベントを際立たせます。</p>
+<p>例: 主役となるカードの表示に、軽い Pop を添える。</p>
+<p>役割その3: Movement</p>
+<p>動きに速度や方向の感覚を与えます。</p>
+<p>例: ウィンドウが左から右へ移動するときに、短い Sweep を添える。</p>
+<p>役割その4: Personality</p>
+<p>製品に音の個性を与えます。</p>
+<p>例: 金融アプリならクリーンで正確な音、クリエイティブ系アプリならもっと遊び心のある音を使う。</p>
+<p>役割その5: Hierarchy</p>
+<p>要素の重要度を示します。</p>
+<p>小さなボタンが表示される音と、企業ロゴが表示される音が同じ大きさであるのは不自然です。</p>
+<p>2.2 動きの分析から始める</p>
+<p>広告を見ながら、次のことを考えましょう。</p>
+<ul>
+<li>何が動いたか？</li>
+<li>突然現れたのか、徐々に現れたのか？</li>
+<li>速く動いたのか、ゆっくり動いたのか？</li>
+<li>急に止まったのか、徐々に止まったのか？</li>
+<li>衝突や接触があったか？</li>
+<li>要素は重いか、軽いか？</li>
+<li>動きは主要なものか、補助的なものか？</li>
+<li>本当に音が必要か？</li>
+</ul>
+<p>例：</p>
+<p>カードが下から現れ、画面の中央で止まる。</p>
+<p>分析：</p>
+<ol>
+<li>動きの開始: 動き出す感覚が必要。</li>
+<li>移動中: ソフトな Whoosh が必要かもしれない。</li>
+<li>停止する瞬間: Pop または軽い Tap が必要かもしれない。</li>
+<li>停止後: ごく短い Tail を加えてもよい。</li>
+</ol>
+<p>常に4つすべてのレイヤーを使う必要はありません。</p>
+<p>2.3 Sound Map</p>
+<p>Sound Map は、視覚イベントと音を対応づけた表です。</p>
+<p>例：</p>
+<p>タイミング| イベント| 音| 優先度
+00:00| ロゴの表示| Logo Sound| 高
+00:01| タイトルの表示| Soft Pop| 中
+00:02| 画面のトランジション| Whoosh| 中
+00:03| ボタンの押下| Click| 高
+00:04| カードの表示| Pop + Tick| 中
+00:06| 数字の動き| Data Blips| 低
+00:08| 成功メッセージ| Confirmation| 高
+00:10| 広告の終了| Logo Sound| 高</p>
+<p>このマップを作ることで、音が場当たり的になるのを防ぎ、音の配置を考えやすくなります。</p>
+<hr>
+<ol start="3">
+<li>理解しておくべき音の基礎</li>
+</ol>
+<p>作業を始める前に、音響工学を専門的に学ぶ必要はありません。ただし、制作の質に直接影響する基本的な概念があります。</p>
+<p>3.1 Frequency — 周波数</p>
+<p>周波数は、音波が1秒間に振動する回数で、Hertz または Hz で表されます。</p>
+<p>簡単に言うと：</p>
+<ul>
+<li>低い周波数: 低く深い音。</li>
+<li>中程度の周波数: より明瞭で存在感のある音。</li>
+<li>高い周波数: 鋭く、または明るい音。</li>
+</ul>
+<p>おおよその例：</p>
+<p>範囲| 一般的な印象
+20–100 Hz| 非常に低く深い
+100–300 Hz| 音の厚みと豊かさ
+300–2000 Hz| 多くの音の明瞭さを左右する重要な部分
+2000–6000 Hz| ディテールと存在感
+6000–12000 Hz| 明るさと鋭いディテール
+12000 Hz 以上| 空気感と高域のディテール</p>
+<p>これらの区分はおおよそのもので、すべての音に当てはまる固定の境界ではありません。</p>
+<p>UIエフェクトでは、中高域がディテールを際立たせるうえで重要なことがあります。一方、特に小型のスマートフォン用スピーカーで聴く場合、低域は必ずしも役に立つとは限りません。</p>
+<p>3.2 Amplitude — 振幅</p>
+<p>振幅は、音声信号の強さに関係します。</p>
+<p>振幅が大きくなるほど信号レベルは上がりますが、大きくすれば必ず音が良くなるわけではありません。</p>
+<p>音が大きすぎると耳障りになったり、Clipping が発生したりすることがあります。</p>
+<p>3.3 Decibel — デシベル</p>
+<p>音量レベルやその変化を表す単位として、dB が使われます。</p>
+<p>デジタルオーディオソフトウェアでは、デジタル上限に対する信号レベルを表す dBFS をよく目にします。</p>
+<ul>
+<li>0 dBFS は上限です。</li>
+<li>負の値は、それより低いレベルを意味します。</li>
+<li>デジタル上限を超えると Clipping が発生します。</li>
+</ul>
+<p>3.4 Waveform — 波形</p>
+<p>波形は、時間の経過に伴う音声信号の変化を視覚的に表したものです。</p>
+<p>基本的な波形には次のようなものがあります。</p>
+<ul>
+<li>Sine Wave: 滑らかで単純な波形。</li>
+<li>Square Wave: 倍音が豊富で、デジタル的、または鋭い印象を与える波形。</li>
+<li>Sawtooth Wave: 倍音が豊富な波形。</li>
+<li>Triangle Wave: サイン波に似ていますが、倍音成分が異なる波形。</li>
+<li>Noise: 周期性のない信号で、広い周波数成分を含む。</li>
+</ul>
+<p>これらの波形は、電子音の生成で重要です。</p>
+<p>3.5 Envelope — 音のエンベロープ</p>
+<p>エンベロープは、時間の経過に伴って音量レベルがどのように変化するかを表します。</p>
+<p>よく知られたモデルに ADSR があります。</p>
+<ul>
+<li>Attack: 音がピークレベルに達するまでの時間。</li>
+<li>Decay: ピークからサステインレベルまで下がる時間。</li>
+<li>Sustain: イベントが続いている間の音量レベル。</li>
+<li>Release: イベント終了後、音が消えるまでの時間。</li>
+</ul>
+<p>例：</p>
+<p>短い Click は、非常に速い Attack と短い Release を持つ場合があります。</p>
+<p>電子的なウィンドウ音には、速い Attack と、やや長めの Release が適している場合があります。</p>
+<p>3.6 Transient — 音の立ち上がり</p>
+<p>Transient は音の最初の急激な部分で、音が鳴った瞬間をはっきりさせるのに役立つことがよくあります。</p>
+<p>たとえば：</p>
+<ul>
+<li>クリックの立ち上がり。</li>
+<li>軽い打撃音。</li>
+<li>小さな衝突音。</li>
+<li>キー音の立ち上がり。</li>
+</ul>
+<p>Transient がはっきりせず音が柔らかすぎると、音の輪郭が曖昧になることがあります。</p>
+<p>逆に鋭すぎると、耳障りになることがあります。</p>
+<p>3.7 Timbre — 音色</p>
+<p>Timbre は、2つの音の周波数や音量がほぼ同じでも、異なる音に聞こえる理由となる要素です。</p>
+<p>音色には次のようなものがあります。</p>
+<ul>
+<li>金属的。</li>
+<li>ガラスのような。</li>
+<li>プラスチックのような。</li>
+<li>滑らか。</li>
+<li>デジタル的。</li>
+<li>空気のような。</li>
+<li>木のような。</li>
+<li>機械的。</li>
+</ul>
+<p>音色の選択は、製品のアイデンティティを作る最も重要な要素の一つです。</p>
+<p>3.8 Pitch — 音の高さ</p>
+<p>Pitch は、音の高低に関する感覚です。</p>
+<p>Pitch を上げると、音が小さく、軽く、鋭く感じられることがあります。下げると、より深く、重く感じられることがあります。</p>
+<p>ただし、効果は元の素材や処理方法によって異なります。</p>
+<p>3.9 Duration — 長さ</p>
+<p>長さは、サウンドエフェクトのアイデンティティを形作る基本要素です。</p>
+<p>同じ音でも：</p>
+<ul>
+<li>短くすると、素早く直接的に感じられる。</li>
+<li>少し長くすると、柔らかく感じられる。</li>
+<li>Tail を長くすると、重く感じられる。</li>
+<li>徐々に高くなってから途切れると、緊張感が生まれる。</li>
+</ul>
+<p>すべてのエフェクトに共通する決まった長さはありません。</p>
+<hr>
+<ol start="4">
+<li>サウンドエフェクトの種類</li>
+</ol>
+<p>ソフトウェアやアプリの広告、モーショングラフィックスで必要となる、主なサウンドエフェクトの種類を紹介します。</p>
+<p>4.1 Click / Tap / Tick</p>
+<p>インタラクションや接触を示す非常に短い音です。</p>
+<p>用途：</p>
+<ul>
+<li>ボタンを押す。</li>
+<li>要素をクリックする。</li>
+<li>オプションを有効にする。</li>
+<li>要素を選択する。</li>
+<li>小さな選択を確定する。</li>
+</ul>
+<p>考えられる特徴：</p>
+<ul>
+<li>短い。</li>
+<li>立ち上がりが明瞭。</li>
+<li>音の本体が小さい。</li>
+<li>Tail は短いか、まったくない。</li>
+</ul>
+<p>おおよその違い：</p>
+<ul>
+<li>Click: クリック音。</li>
+<li>Tap: より柔らかいタッチ音。</li>
+<li>Tick: 小さな機械の動きを思わせる、精密な音。</li>
+</ul>
+<p>4.2 Pop</p>
+<p>何かが現れたり、膨らんだりする感覚を与える短い音です。</p>
+<p>用途：</p>
+<ul>
+<li>カードの表示。</li>
+<li>ウィンドウの表示。</li>
+<li>ボタンから要素が飛び出す動き。</li>
+<li>通知の表示。</li>
+<li>要素が所定の位置に移動する動き。</li>
+</ul>
+<p>Pop には次のような種類があります。</p>
+<ul>
+<li>ソフト。</li>
+<li>プラスチックのような音。</li>
+<li>デジタル的。</li>
+<li>空気のような音。</li>
+<li>やや低く深い音。</li>
+</ul>
+<p>4.3 Confirmation Sounds</p>
+<p>イベントの成功や完了を確認する音です。</p>
+<p>用途：</p>
+<ul>
+<li>操作の成功。</li>
+<li>ファイルの保存。</li>
+<li>アップロードの完了。</li>
+<li>設定の有効化。</li>
+<li>ログインの成功。</li>
+</ul>
+<p>音は1つの音色でも、短い2音でも構いません。</p>
+<p>重要なのは、明瞭で、通常のナビゲーション音とは異なることです。</p>
+<p>4.4 Whoosh / Sweep</p>
+<p>動きやトランジションの音です。</p>
+<p>用途：</p>
+<ul>
+<li>シーンのトランジション。</li>
+<li>カードの動き。</li>
+<li>画面端からの要素の登場。</li>
+<li>要素の退出。</li>
+<li>カメラの移動。</li>
+<li>タイトルの素早い動き。</li>
+</ul>
+<p>音の種類には次のようなものがあります。</p>
+<ul>
+<li>Air Whoosh。</li>
+<li>Digital Sweep。</li>
+<li>Soft Sweep。</li>
+<li>Reverse Sweep。</li>
+<li>Short Transition。</li>
+</ul>
+<p>4.5 Mechanical / Detent / Latch
+<a href="https://www.audacityteam.org/manual/generators/">https://www.audacityteam.org/manual/generators/</a> <a href="https://www.audacityteam.org/">https://www.audacityteam.org/</a> <a href="https://www.reaper.fm/">https://www.reaper.fm/</a> <a href="https://www.blackmagicdesign.com/products/davinciresolve">https://www.blackmagicdesign.com/products/davinciresolve</a> <a href="https://github.com/Robj1925/free-sfx-library">https://github.com/Robj1925/free-sfx-library</a> <a href="https://kenney.nl/assets/interface-sounds">https://kenney.nl/assets/interface-sounds</a> <a href="https://kenney.nl/">https://kenney.nl/</a> <a href="https://freesound.org/">https://freesound.org/</a> <a href="https://pixabay.com/sound-effects/">https://pixabay.com/sound-effects/</a> <a href="https://developer.apple.com/videos/play/wwdc2017/803/">https://developer.apple.com/videos/play/wwdc2017/803/</a> <a href="https://www.acoustics.asn.au/conference_proceedings/AAS2025/papers/p125.pdf">https://www.acoustics.asn.au/conference_proceedings/AAS2025/papers/p125.pdf</a> <a href="https://onlinelibrary.wiley.com/doi/10.1155/hbe2/5925146">https://onlinelibrary.wiley.com/doi/10.1155/hbe2/5925146</a> <a href="https://pub.dega-akustik.de/ICA2019/data/articles/000354.pdf">https://pub.dega-akustik.de/ICA2019/data/articles/000354.pdf</a> <a href="https://m2.material.io/design/sound/about-sound.html">https://m2.material.io/design/sound/about-sound.html</a> <a href="https://design.samsung.com/global/contents/one-ui/download/oneui_design_guide_eng.pdf">https://design.samsung.com/global/contents/one-ui/download/oneui_design_guide_eng.pdf</a> <a href="https://www.audacityteam.org/manual/generators/">https://www.audacityteam.org/manual/generators/</a> <a href="https://www.audacityteam.org/manual/menu-bar/generate/">https://www.audacityteam.org/manual/menu-bar/generate/</a> <a href="https://www.audacityteam.org/manual/effects/noise-removal-and-repair/noise-reduction/">https://www.audacityteam.org/manual/effects/noise-removal-and-repair/noise-reduction/</a> <a href="https://support.audacityteam.org/audio-editing/reducing-dynamic-range-compressor-limiter">https://support.audacityteam.org/audio-editing/reducing-dynamic-range-compressor-limiter</a> <a href="https://github.com/Robj1925/free-sfx-library">https://github.com/Robj1925/free-sfx-library</a> <a href="https://kenney.nl/assets/interface-sounds">https://kenney.nl/assets/interface-sounds</a> <a href="https://freesound.org/">https://freesound.org/</a> <a href="https://freesound.org/help/faq/">https://freesound.org/help/faq/</a> <a href="https://pixabay.com/sound-effects/">https://pixabay.com/sound-effects/</a></p>
+</div><textarea class="raw" hidden>UI広告およびモーショングラフィックス向けサウンドエフェクトのデザインと制作に関する包括ガイド
+
+Modern Product Sound Design · UI Motion Graphics · Audio Production
+
+バージョン: 1.0
+言語: アラビア語
+目的: サウンドエフェクトのデザインと制作をゼロから学び、既製のサウンドエフェクトをダウンロードするだけにとどまらないこと。
+
+---
+
+目次
+
+1. どの分野を学ぶのか？
+2. 映像と音の関係を理解する
+3. 理解しておくべき音の基礎
+4. サウンドエフェクトの種類
+5. 音を作る方法
+6. 電子音の生成による音作り Synthesis
+7. 録音による音作り Foley &amp; Field Recording
+8. レイヤーによる音作り Sound Layering
+9. 音の処理 Audio Processing
+10. 音の動きのデザイン Whoosh &amp; Sweep
+11. ユーザーインターフェースのサウンドデザイン UI Sound Design
+12. 製品のサウンドアイデンティティのデザイン
+13. 動きに合わせた音の同期 Animation Sync
+14. ツールとソフトウェア
+15. 無料の音源
+16. ライセンスと使用権
+17. サウンドエフェクトライブラリの整理
+18. 広告制作の全ワークフロー
+19. 手順を追った実践例
+20. ミキシングと書き出し
+21. よくある間違い
+22. ゼロから始めるトレーニング計画
+23. 実践演習
+24. 結果の評価基準
+25. 用語集
+26. 最終チェックリスト
+27. 参考資料
+
+---
+
+1. どの分野を学ぶのか？
+
+このガイドが対象とする分野は、いくつかの専門領域を組み合わせたものです。
+
+- Sound Design: 音をデザインし、そのアイデンティティを作ること。
+- UI Sound Design: インターフェースとのインタラクション音をデザインすること。
+- Product Sound Design: デジタル製品の個性を表現する音をデザインすること。
+- Motion Graphics Sound Design: 動き、トランジション、アニメーション要素に伴う音をデザインすること。
+- Foley: 現実の音を録音し、新たなエフェクトの制作に活用すること。
+- Sound Synthesis: 電子音をゼロから生成すること。
+- Audio Post-production: 音を処理してミキシングし、最終的な動画用に仕上げること。
+
+これらの専門領域は同じものではありませんが、プロ品質のデジタル広告制作では互いに重なり合います。
+
+1.1 どのような結果を目指すのか？
+
+アプリの広告を想像してみてください。
+
+- アプリのロゴが表示される。
+- カードが画面の端から動いてくる。
+- ユーザーがボタンを押す。
+- 新しいウィンドウが表示される。
+- 統計の数字が素早く変化する。
+- ボタンの状態が OFF から ON に変わる。
+- 成功メッセージが表示される。
+- 最後にロゴが表示されて広告が終わる。
+
+これらすべてのイベントに、音を一つずつ追加すればよいというわけではありません。
+
+必要なのは、役割、個性、適切なタイミングを備えた、調和のとれた音の一群をデザインすることです。
+
+たとえば：
+
+視覚上のイベント| 音のアイデア
+ロゴの表示| ブランドを印象づける短い音
+カードの表示| 動きの感覚を伴うソフトな Pop
+ボタンの押下| 明瞭な Click または Tap
+Toggle の切り替え| Tick または Switch
+ウィンドウの表示| 軽い Whoosh と Pop
+カウンターの動き| Digital Ticks または Data Blips
+操作の成功| Confirmation Tone
+シーン間のトランジション| Sweep または Transition
+要素の消失| Reverse または Soft Tail
+
+これらはあくまで例です。すべてのボタンから音を鳴らさなければならない、というルールはありません。
+
+1.2 良い音とは？
+
+この分野で良い音とは、次のような音です。
+
+1. 明瞭である: 音量を大きくしなくても聞き分けられる。
+2. 適切である: 目に見える動きの性質を反映している。
+3. 調和している: 同じサウンドアイデンティティに属している。
+4. 必要に応じて短い: シーンを圧倒しない。
+5. タイミングが正確である: 適切な瞬間に鳴る。
+6. 耳障りでない: 繰り返されても疲れない。
+7. クリーンである: ノイズや意図しない音割れがない。
+
+Appleのサウンドデザインガイドラインでは、音が製品の美的感覚に合い、明瞭で耳障りでなく、控えめに使われることの重要性が強調されています。また、無音は単に音がない状態ではなく、デザインにおける重要な要素だとされています。
+
+---
+
+2. 映像と音の関係を理解する
+
+音を作り始める前に、映像で何が起きているかを理解する必要があります。
+
+2.1 音は飾りではない
+
+音にはさまざまな役割があります。
+
+役割その1: Feedback
+
+イベントが起きたことを視聴者に知らせます。
+
+例: ボタンを押すと Click が鳴る。
+
+役割その2: Emphasis
+
+重要な視覚イベントを際立たせます。
+
+例: 主役となるカードの表示に、軽い Pop を添える。
+
+役割その3: Movement
+
+動きに速度や方向の感覚を与えます。
+
+例: ウィンドウが左から右へ移動するときに、短い Sweep を添える。
+
+役割その4: Personality
+
+製品に音の個性を与えます。
+
+例: 金融アプリならクリーンで正確な音、クリエイティブ系アプリならもっと遊び心のある音を使う。
+
+役割その5: Hierarchy
+
+要素の重要度を示します。
+
+小さなボタンが表示される音と、企業ロゴが表示される音が同じ大きさであるのは不自然です。
+
+2.2 動きの分析から始める
+
+広告を見ながら、次のことを考えましょう。
+
+- 何が動いたか？
+- 突然現れたのか、徐々に現れたのか？
+- 速く動いたのか、ゆっくり動いたのか？
+- 急に止まったのか、徐々に止まったのか？
+- 衝突や接触があったか？
+- 要素は重いか、軽いか？
+- 動きは主要なものか、補助的なものか？
+- 本当に音が必要か？
+
+例：
+
+カードが下から現れ、画面の中央で止まる。
+
+分析：
+
+1. 動きの開始: 動き出す感覚が必要。
+2. 移動中: ソフトな Whoosh が必要かもしれない。
+3. 停止する瞬間: Pop または軽い Tap が必要かもしれない。
+4. 停止後: ごく短い Tail を加えてもよい。
+
+常に4つすべてのレイヤーを使う必要はありません。
+
+2.3 Sound Map
+
+Sound Map は、視覚イベントと音を対応づけた表です。
+
+例：
+
+タイミング| イベント| 音| 優先度
+00:00| ロゴの表示| Logo Sound| 高
+00:01| タイトルの表示| Soft Pop| 中
+00:02| 画面のトランジション| Whoosh| 中
+00:03| ボタンの押下| Click| 高
+00:04| カードの表示| Pop + Tick| 中
+00:06| 数字の動き| Data Blips| 低
+00:08| 成功メッセージ| Confirmation| 高
+00:10| 広告の終了| Logo Sound| 高
+
+このマップを作ることで、音が場当たり的になるのを防ぎ、音の配置を考えやすくなります。
+
+---
+
+3. 理解しておくべき音の基礎
+
+作業を始める前に、音響工学を専門的に学ぶ必要はありません。ただし、制作の質に直接影響する基本的な概念があります。
+
+3.1 Frequency — 周波数
+
+周波数は、音波が1秒間に振動する回数で、Hertz または Hz で表されます。
+
+簡単に言うと：
+
+- 低い周波数: 低く深い音。
+- 中程度の周波数: より明瞭で存在感のある音。
+- 高い周波数: 鋭く、または明るい音。
+
+おおよその例：
+
+範囲| 一般的な印象
+20–100 Hz| 非常に低く深い
+100–300 Hz| 音の厚みと豊かさ
+300–2000 Hz| 多くの音の明瞭さを左右する重要な部分
+2000–6000 Hz| ディテールと存在感
+6000–12000 Hz| 明るさと鋭いディテール
+12000 Hz 以上| 空気感と高域のディテール
+
+これらの区分はおおよそのもので、すべての音に当てはまる固定の境界ではありません。
+
+UIエフェクトでは、中高域がディテールを際立たせるうえで重要なことがあります。一方、特に小型のスマートフォン用スピーカーで聴く場合、低域は必ずしも役に立つとは限りません。
+
+3.2 Amplitude — 振幅
+
+振幅は、音声信号の強さに関係します。
+
+振幅が大きくなるほど信号レベルは上がりますが、大きくすれば必ず音が良くなるわけではありません。
+
+音が大きすぎると耳障りになったり、Clipping が発生したりすることがあります。
+
+3.3 Decibel — デシベル
+
+音量レベルやその変化を表す単位として、dB が使われます。
+
+デジタルオーディオソフトウェアでは、デジタル上限に対する信号レベルを表す dBFS をよく目にします。
+
+- 0 dBFS は上限です。
+- 負の値は、それより低いレベルを意味します。
+- デジタル上限を超えると Clipping が発生します。
+
+3.4 Waveform — 波形
+
+波形は、時間の経過に伴う音声信号の変化を視覚的に表したものです。
+
+基本的な波形には次のようなものがあります。
+
+- Sine Wave: 滑らかで単純な波形。
+- Square Wave: 倍音が豊富で、デジタル的、または鋭い印象を与える波形。
+- Sawtooth Wave: 倍音が豊富な波形。
+- Triangle Wave: サイン波に似ていますが、倍音成分が異なる波形。
+- Noise: 周期性のない信号で、広い周波数成分を含む。
+
+これらの波形は、電子音の生成で重要です。
+
+3.5 Envelope — 音のエンベロープ
+
+エンベロープは、時間の経過に伴って音量レベルがどのように変化するかを表します。
+
+よく知られたモデルに ADSR があります。
+
+- Attack: 音がピークレベルに達するまでの時間。
+- Decay: ピークからサステインレベルまで下がる時間。
+- Sustain: イベントが続いている間の音量レベル。
+- Release: イベント終了後、音が消えるまでの時間。
+
+例：
+
+短い Click は、非常に速い Attack と短い Release を持つ場合があります。
+
+電子的なウィンドウ音には、速い Attack と、やや長めの Release が適している場合があります。
+
+3.6 Transient — 音の立ち上がり
+
+Transient は音の最初の急激な部分で、音が鳴った瞬間をはっきりさせるのに役立つことがよくあります。
+
+たとえば：
+
+- クリックの立ち上がり。
+- 軽い打撃音。
+- 小さな衝突音。
+- キー音の立ち上がり。
+
+Transient がはっきりせず音が柔らかすぎると、音の輪郭が曖昧になることがあります。
+
+逆に鋭すぎると、耳障りになることがあります。
+
+3.7 Timbre — 音色
+
+Timbre は、2つの音の周波数や音量がほぼ同じでも、異なる音に聞こえる理由となる要素です。
+
+音色には次のようなものがあります。
+
+- 金属的。
+- ガラスのような。
+- プラスチックのような。
+- 滑らか。
+- デジタル的。
+- 空気のような。
+- 木のような。
+- 機械的。
+
+音色の選択は、製品のアイデンティティを作る最も重要な要素の一つです。
+
+3.8 Pitch — 音の高さ
+
+Pitch は、音の高低に関する感覚です。
+
+Pitch を上げると、音が小さく、軽く、鋭く感じられることがあります。下げると、より深く、重く感じられることがあります。
+
+ただし、効果は元の素材や処理方法によって異なります。
+
+3.9 Duration — 長さ
+
+長さは、サウンドエフェクトのアイデンティティを形作る基本要素です。
+
+同じ音でも：
+
+- 短くすると、素早く直接的に感じられる。
+- 少し長くすると、柔らかく感じられる。
+- Tail を長くすると、重く感じられる。
+- 徐々に高くなってから途切れると、緊張感が生まれる。
+
+すべてのエフェクトに共通する決まった長さはありません。
+
+---
+
+4. サウンドエフェクトの種類
+
+ソフトウェアやアプリの広告、モーショングラフィックスで必要となる、主なサウンドエフェクトの種類を紹介します。
+
+4.1 Click / Tap / Tick
+
+インタラクションや接触を示す非常に短い音です。
+
+用途：
+
+- ボタンを押す。
+- 要素をクリックする。
+- オプションを有効にする。
+- 要素を選択する。
+- 小さな選択を確定する。
+
+考えられる特徴：
+
+- 短い。
+- 立ち上がりが明瞭。
+- 音の本体が小さい。
+- Tail は短いか、まったくない。
+
+おおよその違い：
+
+- Click: クリック音。
+- Tap: より柔らかいタッチ音。
+- Tick: 小さな機械の動きを思わせる、精密な音。
+
+4.2 Pop
+
+何かが現れたり、膨らんだりする感覚を与える短い音です。
+
+用途：
+
+- カードの表示。
+- ウィンドウの表示。
+- ボタンから要素が飛び出す動き。
+- 通知の表示。
+- 要素が所定の位置に移動する動き。
+
+Pop には次のような種類があります。
+
+- ソフト。
+- プラスチックのような音。
+- デジタル的。
+- 空気のような音。
+- やや低く深い音。
+
+4.3 Confirmation Sounds
+
+イベントの成功や完了を確認する音です。
+
+用途：
+
+- 操作の成功。
+- ファイルの保存。
+- アップロードの完了。
+- 設定の有効化。
+- ログインの成功。
+
+音は1つの音色でも、短い2音でも構いません。
+
+重要なのは、明瞭で、通常のナビゲーション音とは異なることです。
+
+4.4 Whoosh / Sweep
+
+動きやトランジションの音です。
+
+用途：
+
+- シーンのトランジション。
+- カードの動き。
+- 画面端からの要素の登場。
+- 要素の退出。
+- カメラの移動。
+- タイトルの素早い動き。
+
+音の種類には次のようなものがあります。
+
+- Air Whoosh。
+- Digital Sweep。
+- Soft Sweep。
+- Reverse Sweep。
+- Short Transition。
+
+4.5 Mechanical / Detent / Latch
+https://www.audacityteam.org/manual/generators/ https://www.audacityteam.org/ https://www.reaper.fm/ https://www.blackmagicdesign.com/products/davinciresolve https://github.com/Robj1925/free-sfx-library https://kenney.nl/assets/interface-sounds https://kenney.nl/ https://freesound.org/ https://pixabay.com/sound-effects/ https://developer.apple.com/videos/play/wwdc2017/803/ https://www.acoustics.asn.au/conference_proceedings/AAS2025/papers/p125.pdf https://onlinelibrary.wiley.com/doi/10.1155/hbe2/5925146 https://pub.dega-akustik.de/ICA2019/data/articles/000354.pdf https://m2.material.io/design/sound/about-sound.html https://design.samsung.com/global/contents/one-ui/download/oneui_design_guide_eng.pdf https://www.audacityteam.org/manual/generators/ https://www.audacityteam.org/manual/menu-bar/generate/ https://www.audacityteam.org/manual/effects/noise-removal-and-repair/noise-reduction/ https://support.audacityteam.org/audio-editing/reducing-dynamic-range-compressor-limiter https://github.com/Robj1925/free-sfx-library https://kenney.nl/assets/interface-sounds https://freesound.org/ https://freesound.org/help/faq/ https://pixabay.com/sound-effects/</textarea></article></div></main>
+<footer>Resolui, MIT License</footer>
+
+</body></html>

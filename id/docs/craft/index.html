@@ -1,0 +1,239 @@
+<!doctype html><html lang="id" dir="ltr" data-theme="dark"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Panduan kriya | Resolui</title><meta name="description" content="Skill AI untuk suara lembut yang sinkron per frame, sepenuhnya disintesis.">
+<link rel="canonical" href="https://www.resolui.of.to/id/docs/craft/">
+<meta property="og:type" content="website"><meta property="og:url" content="https://www.resolui.of.to/id/docs/craft/"><meta property="og:title" content="Resolui | Beri suara pada video bisu"><meta property="og:description" content="Skill AI untuk suara lembut yang sinkron per frame, sepenuhnya disintesis."><meta property="og:image" content="https://raw.githubusercontent.com/Aymendjmax/resolui-social-cover/main/cover.png"><meta property="og:image:width" content="1280"><meta property="og:image:height" content="640"><meta name="twitter:card" content="summary_large_image">
+<script>try{var t=localStorage.getItem('t');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+<link rel="icon" href="../../../assets/icon.svg"><link rel="preload" href="../../../assets/fonts/sora-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../../assets/app.css"><script src="../../../assets/app.js" defer></script></head>
+<body>
+<div class="bg" aria-hidden="true"><i></i><i></i><i></i></div>
+<header class="glass"><a class="brand" href="../../../id/"><img class="logo-d" src="../../../assets/logo-dark.svg" alt="Resolui" width="112" height="32"><img class="logo-l" src="../../../assets/logo-light.svg" alt="Resolui" width="112" height="32"></a>
+<a class="tool" href="../../../id/docs/overview/" aria-label="Dokumen"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 7v14" />
+  <path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z" />
+</svg><span class="wide">Dokumen</span></a>
+<a class="tool" href="https://github.com/Aymendjmax/Resol-ui-motion-sound-skill" target="_blank" rel="noopener" aria-label="GitHub"><svg class="i" aria-hidden="true" fill="currentColor" fill-rule="evenodd" style="flex:none;line-height:1" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><title>Github</title><path d="M12 0c6.63 0 12 5.276 12 11.79-.001 5.067-3.29 9.567-8.175 11.187-.6.118-.825-.25-.825-.56 0-.398.015-1.665.015-3.242 0-1.105-.375-1.813-.81-2.181 2.67-.295 5.475-1.297 5.475-5.822 0-1.297-.465-2.344-1.23-3.169.12-.295.54-1.503-.12-3.125 0 0-1.005-.324-3.3 1.209a11.32 11.32 0 00-3-.398c-1.02 0-2.04.133-3 .398-2.295-1.518-3.3-1.209-3.3-1.209-.66 1.622-.24 2.83-.12 3.125-.765.825-1.23 1.887-1.23 3.169 0 4.51 2.79 5.527 5.46 5.822-.345.294-.66.81-.765 1.577-.69.31-2.415.81-3.495-.973-.225-.354-.9-1.223-1.845-1.209-1.005.015-.405.56.015.781.51.28 1.095 1.327 1.23 1.666.24.663 1.02 1.93 4.035 1.385 0 .988.015 1.916.015 2.196 0 .31-.225.664-.825.56C3.303 21.374-.003 16.867 0 11.791 0 5.276 5.37 0 12 0z"></path></svg><svg class="i star" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z" />
+</svg><span id="stars"></span></a>
+<details class="langs"><summary class="tool" aria-label="Language"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m5 8 6 6" />
+  <path d="m4 14 6-6 2-3" />
+  <path d="M2 5h12" />
+  <path d="M7 2h1" />
+  <path d="m22 22-5-10-5 10" />
+  <path d="M14 18h6" />
+</svg><span>ID</span></summary><div class="menu"><a href="../../../en/docs/craft/" data-lang="en" lang="en">English</a><a href="../../../docs/craft/" data-lang="ar" lang="ar">العربية</a><a href="../../../es/docs/craft/" data-lang="es" lang="es">Español</a><a href="../../../fr/docs/craft/" data-lang="fr" lang="fr">Français</a><a href="../../../de/docs/craft/" data-lang="de" lang="de">Deutsch</a><a href="../../../pt-BR/docs/craft/" data-lang="pt-BR" lang="pt-BR">Português (BR)</a><a href="../../../ru/docs/craft/" data-lang="ru" lang="ru">Русский</a><a href="../../../zh-CN/docs/craft/" data-lang="zh-CN" lang="zh-CN">简体中文</a><a href="../../../ja/docs/craft/" data-lang="ja" lang="ja">日本語</a><a href="../../../ko/docs/craft/" data-lang="ko" lang="ko">한국어</a><a href="../../../tr/docs/craft/" data-lang="tr" lang="tr">Türkçe</a><a href="../../../hi/docs/craft/" data-lang="hi" lang="hi">हिन्दी</a><a href="../../../id/docs/craft/" data-lang="id" lang="id" class="on">Bahasa Indonesia</a></div></details>
+<button class="tool" id="theme" type="button" aria-label="Theme"><span class="sun"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <circle cx="12" cy="12" r="4" />
+  <path d="M12 2v2" />
+  <path d="M12 20v2" />
+  <path d="m4.93 4.93 1.41 1.41" />
+  <path d="m17.66 17.66 1.41 1.41" />
+  <path d="M2 12h2" />
+  <path d="M20 12h2" />
+  <path d="m6.34 17.66-1.41 1.41" />
+  <path d="m19.07 4.93-1.41 1.41" />
+</svg></span><span class="moon"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
+</svg></span></button></header>
+<main data-copied="Tersalin"><div class="docs"><details class="side glass" open><summary><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M3 12h.01" />
+  <path d="M3 18h.01" />
+  <path d="M3 6h.01" />
+  <path d="M8 12h13" />
+  <path d="M8 18h13" />
+  <path d="M8 6h13" />
+</svg>Panduan kriya</summary><nav><div class="group"><h4>Mulai di sini</h4><a href="../../../id/docs/overview/">Ringkasan</a><a href="../../../id/docs/start/">Memulai</a></div><div class="group"><h4>Skill</h4><a href="../../../id/docs/skill/">Panduan operasi untuk AI</a><a href="../../../id/docs/events/">Katalog peristiwa</a><a href="../../../id/docs/identity/">Resep identitas</a><a href="../../../id/docs/interview/">Bank pertanyaan wawancara</a><a href="../../../id/docs/craft/" aria-current="page">Panduan kriya</a><a href="../../../id/docs/sources/">Sumber</a></div><div class="group"><h4>Panduan</h4><a href="../../../id/docs/guide/">Panduan teori desain suara (Arab)</a><a href="../../../id/docs/story/">Bagaimana contoh ini dibuat</a><a href="../../../id/docs/soundmap/">Peta suara Clyro</a></div><div class="group"><h4>Proyek</h4><a href="../../../id/docs/arch/">Arsitektur</a><a href="../../../id/docs/brand/">Pedoman merek</a><a href="../../../id/docs/contrib/">Kontribusi</a><a href="../../../id/docs/changes/">Catatan perubahan</a></div></nav></details>
+<article class="glass"><button class="copymd" type="button"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <rect width="14" height="14" x="8" y="8" rx="2" ry="2" />
+  <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" />
+</svg><span>Salin sebagai Markdown</span></button><div class="md" lang="id" dir="ltr"><h1>Craft: memahami klien dan menyempurnakan suara</h1>
+<p>Baca ini sebelum wawancara dan sekali lagi sebelum penyerahan. Angka dalam tanda kurung siku merujuk ke <code>sources.md</code>.
+Baris tanpa angka merupakan praktik kerja Resolui sendiri.</p>
+<h2>1. Pahami klien</h2>
+<p>Brief yang samar bukanlah kebebasan berkreasi [2]. Cari tahu apa yang sebenarnya diinginkan klien sebelum memilih suara.</p>
+<p><strong>Cari tahu (dari videonya terlebih dahulu, lalu tanyakan hanya hal yang belum jelas, maksimal 3 pertanyaan):</strong></p>
+<ul>
+<li>Esensi: produk ini tentang apa, dalam satu kalimat? [1]</li>
+<li>Emosi: apa yang seharusnya dirasakan penonton? [1]</li>
+<li>Estetika: suara seperti apa yang sesuai dengan tampilannya (kartun, minimalis, teknis)? [1][2]</li>
+<li>Peran suara: apakah suara menjadi elemen utama, atau mendukung musik dan suara? [2]</li>
+<li>Tujuan: di mana video akan diputar, dan melalui speaker apa? [1][3]</li>
+<li>Referensi: jika ada, 2-3 referensi, serta hal yang mereka sukai dari masing-masing [3].</li>
+</ul>
+<p><strong>Saat kata-kata tidak cukup:</strong> buat render 3-4 detik paling penting dalam dua arah yang jelas berbeda, lalu
+biarkan klien memilih. Mencoba berbagai gaya dengan visual adalah cara membangun panduan gaya bersama [2].</p>
+<p><strong>Cermati masukan, bukan pilihan katanya.</strong> &quot;Terlalu kekanak-kanakan&quot; berkaitan dengan corak dan kecerahan; &quot;kosong&quot; mungkin berkaitan dengan kedalaman atau kepadatan. Ubah satu hal pada tiap versi dan beri nama.</p>
+<p><strong>Nyatakan kembali brief</strong> dalam satu paragraf singkat sebelum membuat render panjang jika ada hal yang ambigu.</p>
+<h2>2. Kuasai suara dari video tertentu ini</h2>
+<p><strong>Temukan momen utama.</strong> Tentukan satu momen yang harus terasa kuat (logo, hasil, aksi utama). Semua suara lainnya
+harus berada di bawahnya.</p>
+<p><strong>Keheningan adalah bagian dari desain</strong> [1]. Gunakan suara seperlunya [1]. Gaya visual menentukan seberapa banyak detail yang
+dibutuhkan karya tersebut: gambar minimalis yang bersih cocok dengan trek yang sederhana, dan terlalu banyak detail menimbulkan masking [2].
+Lewati suara yang toh akan tertutup oleh musik [2].</p>
+<p><strong>Bunyikan gerakan seperti gerakan.</strong> Transisi membutuhkan kesan kedalaman dan gerakan, dengan envelope seperti
+sesuatu yang melintas; gerakan maju dan mundur harus dapat dibedakan [1].</p>
+<p><strong>Tahan pengulangan.</strong> Suara yang berulang tidak boleh membuat telinga lelah [1]. Saat mengetik cepat, kecilkan volume setiap tombol
+sedikit [1].</p>
+<p><strong>Sinkronisasi.</strong> Penonton lebih cepat menyadari suara yang datang lebih awal daripada yang terlambat: pengujian siaran menunjukkan deteksi pada sekitar 45 ms lebih awal dan 125 ms lebih lambat, serta tingkat penerimaan pada sekitar 90 ms lebih awal dan 185 ms lebih lambat [4]. Itu adalah batas siaran,
+bukan sasaran desain. Bidik frame saat suara tiba, jaga offset dalam +/-50 ms, dan jika ragu, lebih baik terlambat satu
+frame daripada lebih awal. Pergeseran kecil dapat mengubah kesan suatu interaksi, jadi cobalah [1].</p>
+<p><strong>Speaker kecil.</strong> Speaker ponsel mereproduksi frekuensi rendah dengan buruk, jadi saring frekuensi yang tidak dapat terdengar dan uji
+pada perangkat sasaran [1].</p>
+<p><strong>Loudness.</strong> Setelan default (-16.5 LUFS, -1.5 dBTP) mendekati angka untuk konten online berdurasi pendek, yaitu hingga
+-16 LUFS dengan -1 dBTP [5]. Spesifikasi platform atau klien selalu diutamakan.</p>
+<p><strong>Premium berarti menahan diri.</strong> Lebih sedikit event dan tail yang terkendali. Reverb yang lebih panjang boleh digunakan pada momen utama hanya
+jika tail-nya sudah memudar sebelum event berikutnya tiba.</p>
+<h2>3. Tinjauan mandiri sebelum penyerahan</h2>
+<ul>
+<li>Setiap suara menjawab pertanyaan &quot;apa yang terjadi di layar hingga menimbulkan suara ini?&quot;</li>
+<li>Momen utama jelas paling kuat, tanpa terlalu menonjol.</li>
+<li>Membisukan lapisan mana pun akan menghilangkan sesuatu; jika tidak, hapus lapisan tersebut.</li>
+<li>Ekor suara tidak mengaburkan peristiwa berikutnya.</li>
+<li>Tidak ada yang terdengar kasar setelah diputar tiga kali berturut-turut (minta pengguna memeriksa: Anda mengukur, mereka mendengarkan).</li>
+<li>Level dan offset memenuhi <code>verify.py</code>.</li>
+</ul>
+<p>Minta klien mencoba menggunakan suara UI atau notifikasi yang berulang selama beberapa waktu sebelum menetapkannya [1].</p>
+</div><textarea class="raw" hidden>
+# Craft: memahami klien dan menyempurnakan suara
+
+Baca ini sebelum wawancara dan sekali lagi sebelum penyerahan. Angka dalam tanda kurung siku merujuk ke `sources.md`.
+Baris tanpa angka merupakan praktik kerja Resolui sendiri.
+
+## 1. Pahami klien
+
+Brief yang samar bukanlah kebebasan berkreasi [2]. Cari tahu apa yang sebenarnya diinginkan klien sebelum memilih suara.
+
+**Cari tahu (dari videonya terlebih dahulu, lalu tanyakan hanya hal yang belum jelas, maksimal 3 pertanyaan):**
+- Esensi: produk ini tentang apa, dalam satu kalimat? [1]
+- Emosi: apa yang seharusnya dirasakan penonton? [1]
+- Estetika: suara seperti apa yang sesuai dengan tampilannya (kartun, minimalis, teknis)? [1][2]
+- Peran suara: apakah suara menjadi elemen utama, atau mendukung musik dan suara? [2]
+- Tujuan: di mana video akan diputar, dan melalui speaker apa? [1][3]
+- Referensi: jika ada, 2-3 referensi, serta hal yang mereka sukai dari masing-masing [3].
+
+**Saat kata-kata tidak cukup:** buat render 3-4 detik paling penting dalam dua arah yang jelas berbeda, lalu
+biarkan klien memilih. Mencoba berbagai gaya dengan visual adalah cara membangun panduan gaya bersama [2].
+
+**Cermati masukan, bukan pilihan katanya.** &quot;Terlalu kekanak-kanakan&quot; berkaitan dengan corak dan kecerahan; &quot;kosong&quot; mungkin berkaitan dengan kedalaman atau kepadatan. Ubah satu hal pada tiap versi dan beri nama.
+
+**Nyatakan kembali brief** dalam satu paragraf singkat sebelum membuat render panjang jika ada hal yang ambigu.
+
+## 2. Kuasai suara dari video tertentu ini
+
+**Temukan momen utama.** Tentukan satu momen yang harus terasa kuat (logo, hasil, aksi utama). Semua suara lainnya
+harus berada di bawahnya.
+
+**Keheningan adalah bagian dari desain** [1]. Gunakan suara seperlunya [1]. Gaya visual menentukan seberapa banyak detail yang
+dibutuhkan karya tersebut: gambar minimalis yang bersih cocok dengan trek yang sederhana, dan terlalu banyak detail menimbulkan masking [2].
+Lewati suara yang toh akan tertutup oleh musik [2].
+
+**Bunyikan gerakan seperti gerakan.** Transisi membutuhkan kesan kedalaman dan gerakan, dengan envelope seperti
+sesuatu yang melintas; gerakan maju dan mundur harus dapat dibedakan [1].
+
+**Tahan pengulangan.** Suara yang berulang tidak boleh membuat telinga lelah [1]. Saat mengetik cepat, kecilkan volume setiap tombol
+sedikit [1].
+
+**Sinkronisasi.** Penonton lebih cepat menyadari suara yang datang lebih awal daripada yang terlambat: pengujian siaran menunjukkan deteksi pada sekitar 45 ms lebih awal dan 125 ms lebih lambat, serta tingkat penerimaan pada sekitar 90 ms lebih awal dan 185 ms lebih lambat [4]. Itu adalah batas siaran,
+bukan sasaran desain. Bidik frame saat suara tiba, jaga offset dalam +/-50 ms, dan jika ragu, lebih baik terlambat satu
+frame daripada lebih awal. Pergeseran kecil dapat mengubah kesan suatu interaksi, jadi cobalah [1].
+
+**Speaker kecil.** Speaker ponsel mereproduksi frekuensi rendah dengan buruk, jadi saring frekuensi yang tidak dapat terdengar dan uji
+pada perangkat sasaran [1].
+
+**Loudness.** Setelan default (-16.5 LUFS, -1.5 dBTP) mendekati angka untuk konten online berdurasi pendek, yaitu hingga
+-16 LUFS dengan -1 dBTP [5]. Spesifikasi platform atau klien selalu diutamakan.
+
+**Premium berarti menahan diri.** Lebih sedikit event dan tail yang terkendali. Reverb yang lebih panjang boleh digunakan pada momen utama hanya
+jika tail-nya sudah memudar sebelum event berikutnya tiba.
+
+## 3. Tinjauan mandiri sebelum penyerahan
+- Setiap suara menjawab pertanyaan &quot;apa yang terjadi di layar hingga menimbulkan suara ini?&quot;
+- Momen utama jelas paling kuat, tanpa terlalu menonjol.
+- Membisukan lapisan mana pun akan menghilangkan sesuatu; jika tidak, hapus lapisan tersebut.
+- Ekor suara tidak mengaburkan peristiwa berikutnya.
+- Tidak ada yang terdengar kasar setelah diputar tiga kali berturut-turut (minta pengguna memeriksa: Anda mengukur, mereka mendengarkan).
+- Level dan offset memenuhi `verify.py`.
+
+Minta klien mencoba menggunakan suara UI atau notifikasi yang berulang selama beberapa waktu sebelum menetapkannya [1].
+</textarea></article></div></main>
+<footer>Resolui, MIT License</footer>
+
+</body></html>

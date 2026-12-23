@@ -1,0 +1,351 @@
+<!doctype html><html lang="ar" dir="rtl" data-theme="dark"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>كيف صُنع المثال | Resolui</title><meta name="description" content="مهارة ذكاء اصطناعي تصمم صوتاً ناعماً متزامناً مع كل إطار. كل صوت مولّد برمجياً دون عينات.">
+<link rel="canonical" href="https://www.resolui.of.to/docs/story/">
+<meta property="og:type" content="website"><meta property="og:url" content="https://www.resolui.of.to/docs/story/"><meta property="og:title" content="Resolui | امنح الفيديو الصامت صوتاً"><meta property="og:description" content="مهارة ذكاء اصطناعي تصمم صوتاً ناعماً متزامناً مع كل إطار. كل صوت مولّد برمجياً دون عينات."><meta property="og:image" content="https://raw.githubusercontent.com/Aymendjmax/resolui-social-cover/main/cover.png"><meta property="og:image:width" content="1280"><meta property="og:image:height" content="640"><meta name="twitter:card" content="summary_large_image">
+<script>try{var t=localStorage.getItem('t');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+<link rel="icon" href="../../assets/icon.svg"><link rel="preload" href="../../assets/fonts/ibm-plex-sans-arabic-arabic-400-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/app.css"><script src="../../assets/app.js" defer></script></head>
+<body>
+<div class="bg" aria-hidden="true"><i></i><i></i><i></i></div>
+<header class="glass"><a class="brand" href="../../"><img class="logo-d" src="../../assets/logo-dark.svg" alt="Resolui" width="112" height="32"><img class="logo-l" src="../../assets/logo-light.svg" alt="Resolui" width="112" height="32"></a>
+<a class="tool" href="../../docs/overview/" aria-label="التوثيق"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 7v14" />
+  <path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z" />
+</svg><span class="wide">التوثيق</span></a>
+<a class="tool" href="https://github.com/Aymendjmax/Resol-ui-motion-sound-skill" target="_blank" rel="noopener" aria-label="GitHub"><svg class="i" aria-hidden="true" fill="currentColor" fill-rule="evenodd" style="flex:none;line-height:1" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><title>Github</title><path d="M12 0c6.63 0 12 5.276 12 11.79-.001 5.067-3.29 9.567-8.175 11.187-.6.118-.825-.25-.825-.56 0-.398.015-1.665.015-3.242 0-1.105-.375-1.813-.81-2.181 2.67-.295 5.475-1.297 5.475-5.822 0-1.297-.465-2.344-1.23-3.169.12-.295.54-1.503-.12-3.125 0 0-1.005-.324-3.3 1.209a11.32 11.32 0 00-3-.398c-1.02 0-2.04.133-3 .398-2.295-1.518-3.3-1.209-3.3-1.209-.66 1.622-.24 2.83-.12 3.125-.765.825-1.23 1.887-1.23 3.169 0 4.51 2.79 5.527 5.46 5.822-.345.294-.66.81-.765 1.577-.69.31-2.415.81-3.495-.973-.225-.354-.9-1.223-1.845-1.209-1.005.015-.405.56.015.781.51.28 1.095 1.327 1.23 1.666.24.663 1.02 1.93 4.035 1.385 0 .988.015 1.916.015 2.196 0 .31-.225.664-.825.56C3.303 21.374-.003 16.867 0 11.791 0 5.276 5.37 0 12 0z"></path></svg><svg class="i star" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z" />
+</svg><span id="stars"></span></a>
+<details class="langs"><summary class="tool" aria-label="Language"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m5 8 6 6" />
+  <path d="m4 14 6-6 2-3" />
+  <path d="M2 5h12" />
+  <path d="M7 2h1" />
+  <path d="m22 22-5-10-5 10" />
+  <path d="M14 18h6" />
+</svg><span>AR</span></summary><div class="menu"><a href="../../en/docs/story/" data-lang="en" lang="en">English</a><a href="../../docs/story/" data-lang="ar" lang="ar" class="on">العربية</a><a href="../../es/docs/story/" data-lang="es" lang="es">Español</a><a href="../../fr/docs/story/" data-lang="fr" lang="fr">Français</a><a href="../../de/docs/story/" data-lang="de" lang="de">Deutsch</a><a href="../../pt-BR/docs/story/" data-lang="pt-BR" lang="pt-BR">Português (BR)</a><a href="../../ru/docs/story/" data-lang="ru" lang="ru">Русский</a><a href="../../zh-CN/docs/story/" data-lang="zh-CN" lang="zh-CN">简体中文</a><a href="../../ja/docs/story/" data-lang="ja" lang="ja">日本語</a><a href="../../ko/docs/story/" data-lang="ko" lang="ko">한국어</a><a href="../../tr/docs/story/" data-lang="tr" lang="tr">Türkçe</a><a href="../../hi/docs/story/" data-lang="hi" lang="hi">हिन्दी</a><a href="../../id/docs/story/" data-lang="id" lang="id">Bahasa Indonesia</a></div></details>
+<button class="tool" id="theme" type="button" aria-label="Theme"><span class="sun"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <circle cx="12" cy="12" r="4" />
+  <path d="M12 2v2" />
+  <path d="M12 20v2" />
+  <path d="m4.93 4.93 1.41 1.41" />
+  <path d="m17.66 17.66 1.41 1.41" />
+  <path d="M2 12h2" />
+  <path d="M20 12h2" />
+  <path d="m6.34 17.66-1.41 1.41" />
+  <path d="m19.07 4.93-1.41 1.41" />
+</svg></span><span class="moon"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
+</svg></span></button></header>
+<main data-copied="تم النسخ"><div class="docs"><details class="side glass" open><summary><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M3 12h.01" />
+  <path d="M3 18h.01" />
+  <path d="M3 6h.01" />
+  <path d="M8 12h13" />
+  <path d="M8 18h13" />
+  <path d="M8 6h13" />
+</svg>كيف صُنع المثال</summary><nav><div class="group"><h4>ابدأ من هنا</h4><a href="../../docs/overview/">نظرة عامة</a><a href="../../docs/start/">البدء السريع</a></div><div class="group"><h4>المهارة</h4><a href="../../docs/skill/">دليل تشغيل الـ AI</a><a href="../../docs/events/">كتالوج الأحداث</a><a href="../../docs/identity/">وصفات الهويات</a><a href="../../docs/interview/">بنك أسئلة الاستجواب</a><a href="../../docs/craft/">فن الإتقان وفهم العميل</a><a href="../../docs/sources/">المصادر</a></div><div class="group"><h4>الأدلة</h4><a href="../../docs/guide/">الدليل الشامل لتصميم الصوت (عربي)</a><a href="../../docs/story/" aria-current="page">كيف صُنع المثال</a><a href="../../docs/soundmap/">خريطة صوت Clyro</a></div><div class="group"><h4>المشروع</h4><a href="../../docs/arch/">البنية</a><a href="../../docs/brand/">دليل الهوية البصرية</a><a href="../../docs/contrib/">المساهمة</a><a href="../../docs/changes/">سجل التغييرات</a></div></nav></details>
+<article class="glass"><button class="copymd" type="button"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <rect width="14" height="14" x="8" y="8" rx="2" ry="2" />
+  <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" />
+</svg><span>نسخ الصفحة بصيغة Markdown</span></button><div class="md" lang="ar" dir="rtl"><hr>
+<h2>النتيجة بالأرقام</h2>
+<div class="table"><table><thead>
+<tr>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>المصدر</td>
+<td>إعلان منتج مدته 17.48 ثانية · 1276×718 · 30 إطاراً/ث، بلا صوت مفيد (<a href="https://github.com/Aymendjmax/Resol-ui-motion-sound-skill/blob/main/examples/clyro/source_silent.mp4"><code>source_silent.mp4</code></a>)</td>
+</tr>
+<tr>
+<td>النتيجة</td>
+<td><a href="https://github.com/Aymendjmax/Resol-ui-motion-sound-skill/blob/main/examples/clyro/result_v2_with_sound.mp4"><code>result_v2_with_sound.mp4</code></a> — مسار الفيديو منسوخ كما هو، والصوت جديد</td>
+</tr>
+<tr>
+<td>الأحداث</td>
+<td>110 أحداث صوتية (طبقة رئيسية + طبقة عمق)، مقام موسيقي واحد، وطبقة خلفية (pad)</td>
+</tr>
+<tr>
+<td>الجهارة</td>
+<td>‎−16.5 LUFS‎ · LRA ≈ 6 · ذروة حقيقية ‎−1.7 dBFS‎</td>
+</tr>
+<tr>
+<td>التزامن</td>
+<td>الأصوات تقع ضمن ±50 مللي ثانية من قمم الحركة المقيسة (نقرات «القفل» بعد الكتابة متأخرة عمداً)</td>
+</tr>
+<tr>
+<td>زمن التصيير</td>
+<td>≈ 3 ثوانٍ على معالج عادي</td>
+</tr>
+</tbody>
+</table></div><h2>الرحلة في سبع خطوات</h2>
+<h3>1 · ابدأ من النظرية لا من القوالب</h3>
+<p>بدأت الجلسة بدليل شامل لتصميم المؤثرات الصوتية (<a href="../../docs/guide/"><code>sound-design-guide-ar.md</code></a>) وتعليمة واحدة:
+<em>افهم الفكرة ثم ابحث أكثر بناءً على ما يقوله هذا الدليل.</em> أضاف البحث ثلاثة أشياء شكّلت كل ما بعدها: مبادئ «صمّم الصوت من الحركة»
+(قليل، ناعم، مرتبط بالتفاعل) من محاضرة Apple <em>Designing Sound</em>، وتوقيت الصوت بالإطارات كما في Remotion، وعُرف الجهارة للفيديو القصير
+(‎−14…−16 LUFS‎ وذروة ≤ ‎−1 dBFS‎، وهو عُرف وليس قانوناً).</p>
+<h3>2 · اطلب الاستعارة لا المواصفات</h3>
+<p>لم يصف المستخدم ترددات. قال ما معناه: <em>افهم الهوية أولاً، ثم اصنع صوتيات ناعمة جداً ومريحة بأسلوب 2026 — سلسة ومتداخلة — كأنك تُدير ترساً جديداً مثالياً هندسياً بصوت خفيف ناعم.</em>
+هذه الجملة الواحدة صارت المرجع التصميمي، ومنها وُلدت خطوة <strong>الاستجواب</strong> في السكيل: الناس يصفون الصوت بالأشياء والمشاعر، فعلى الـ AI أن يسأل عن «الشيء».</p>
+<h3>3 · اقرأ الفيديو كأنه نوتة</h3>
+<p>دون سماع شيء، بُنيت «نوتة» للصورة:</p>
+<ol>
+<li>لوحات لقطات كل 0.5 ثانية لفهم القصة (متجر يبني نفسه ← «وظّف مطوّراً» ← «سبعة تطبيقات» ← أمر نصي ← نقل ← شعار)؛</li>
+<li><strong>طاقة الحركة لكل إطار</strong> لإيجاد اللحظات بدقة (القطع الحاد ≈ 100، هبوط عنصر ≈ 10، تبديل نص ≈ 3)؛</li>
+<li>لقطات مكبّرة (10 إطارات حول ثانية واحدة) لحسم اللحظات الملتبسة.</li>
+</ol>
+<p>الهوية كما قُرئت من اللقطات: كريمي وأزرق كهربائي، خط مستدير، شخصية سحابة ودودة، بطاقات واجهة زجاجية ← <em>ودود، عصري، هادئ</em>.</p>
+<h3>4 · صمّم لغة صوتية صغيرة</h3>
+<p>مقام واحد (بنتاتونيك ري الكبير) فلا يتنافر أي تداخل، وقواعد ثابتة:</p>
+<div class="table"><table><thead>
+<tr>
+<th>في الصورة</th>
+<th>في الصوت</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ظهور عنصر</td>
+<td>فقاعة ناعمة + نقرة ترس خشبية + لمعة زجاجية صغيرة</td>
+</tr>
+<tr>
+<td>كتابة كلمة</td>
+<td>نقرات مفاتيح هادئة ← نقرة «قفل» تصعد درجة مع كل كلمة</td>
+</tr>
+<tr>
+<td>انتقال بملء الشاشة</td>
+<td>همسة هواء صاعدة ← وتر معكوس <strong>ينتهي</strong> عند القطع ← دقّة وسادة</td>
+</tr>
+<tr>
+<td>شريط التحميل 0→100٪</td>
+<td>ترس يتسارع تماماً كعدّاد النسبة</td>
+</tr>
+<tr>
+<td>الشعار</td>
+<td>نقرات تتباطأ ← <strong>قفل</strong> على إطار الظهور ← وتر دافئ</td>
+</tr>
+<tr>
+<td>«الطريقة القديمة» (الفاتورة)</td>
+<td>أخفض وأجفّ مع حفيف ورق — التباين يجعل الحل أسطع</td>
+</tr>
+<tr>
+<td>الغراء</td>
+<td>طبقة خلفية تتبدّل بتبدّل المشاهد وتنتفخ عند الانتقالات</td>
+</tr>
+</tbody>
+</table></div><h3>5 · صيِّر ← قِس ← أصلح</h3>
+<p>كل شيء مُولَّد بـ NumPy/SciPy (بلا عيّنات ولا حقوق). التصيير الأول بدا جيداً على الورق وفشل في القياس، ولهذا صار التحقق جزءاً من السكيل:</p>
+<div class="table"><table><thead>
+<tr>
+<th>ما ظهر</th>
+<th>الإصلاح</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>الصدى كان <strong>أعلى من الصوت المباشر</strong> (‎−20 مقابل −33 dB‎) فصار الصوت موحلاً</td>
+<td>خُفّض الصدى بنحو 8 dB</td>
+</tr>
+<tr>
+<td>لحظة «سبعة تطبيقات» قفزت 9 dB</td>
+<td>كل نغمة −3 dB والوتر −2 dB</td>
+</tr>
+<tr>
+<td>الطبقة الخلفية عند ‎−47 dBFS‎ لا تُسمع</td>
+<td>رُفعت إلى ‎−23 dB‎ تحت الأحداث</td>
+</tr>
+<tr>
+<td>الـ limiter يعمل أكثر من 2 dB</td>
+<td>خُفّضت أعلى الأحداث بدل الاتكال عليه</td>
+</tr>
+</tbody>
+</table></div><h3>6 · جملة واحدة صنعت v2</h3>
+<p>ردّ المستخدم على النسخة الأولى: «ممتازة» مع طلب دقيق: <em>أضف أصواتاً صغيرة ناعمة مختلفة عن النبرة المرتفعة قليلاً، تغيّر العمق.</em> ← <strong>طبقة عمق</strong> (نقرات <code>tock</code> دافئة وانتفاخات منخفضة ≥ 90 هرتز) تحت اللحظات المفتاحية. صار الصوت أدفأ لا أعلى.</p>
+<h3>7 · حوّله إلى منتج</h3>
+<p>تحوّل السكربت الواحد إلى <strong>محرك خرائط أحداث</strong>: <code>events.json</code> (ماذا يحدث ومتى) + <strong>Palette</strong> (كيف تبدو هوية العلامة صوتياً). ثم كُتب الدليل وأسئلة الاستجواب ووصفات الهويات ودليل التشغيل ليكرر أي AI العملية على <strong>أي</strong> فيديو صامت. وأخيراً نال المشروع هويته: <strong>Resolui</strong> — نغمتان مجوّفتان (<em>ري</em>، <em>صول</em>) تنتظران ونغمة مصمتة (<em>دو</em>) استقرت؛ وهو الإحساس الذي يصنعه السكيل للفيديو.</p>
+<h2>ما تأخذه من هذه الجلسة</h2>
+<ol>
+<li><strong>اطلب استعارة</strong> لا بارامترات.</li>
+<li><strong>انظر أولاً</strong>: قمم الحركة والإطارات قبل أي صوت.</li>
+<li><strong>مقام واحد وقواعد واحدة</strong> وعدد قليل من الأصوات وبدايات ناعمة.</li>
+<li><strong>قِس كل شيء</strong> (LUFS، الطيف، فروق التوقيت).</li>
+<li><strong>كرّر بجملة واحدة محددة</strong> (&quot;أعمق&quot;، &quot;أنعم&quot;) واحتفظ بالنسخ.</li>
+</ol>
+<h3>قالب التعليمة التي أعادت إنتاج العمل</h3>
+<blockquote>
+<p><em>هذا فيديو بلا صوت ودليلنا لتصميم الصوت. افهم هوية العلامة من اللقطات أولاً، ثم صمّم صوتاً ناعماً مريحاً وعصرياً — سلساً ومتداخلاً — كأنه <strong>[استعارتك]</strong>. زامنه مع الحركة، واضبطه على ‎−16.5 LUFS‎، وسلّمني الفيديو بالصوت وملف WAV.</em></p>
+</blockquote>
+</div><textarea class="raw" hidden>&lt;div align=&quot;center&quot;&gt;
+&lt;picture&gt;
+  &lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;../../../../assets/brand/resolui-logo-dark.svg&quot;&gt;
+  &lt;img alt=&quot;Resolui&quot; src=&quot;../../../../assets/brand/resolui-logo-light.svg&quot; width=&quot;300&quot;&gt;
+&lt;/picture&gt;
+
+# كيف صُنع المثال
+
+**من دليل نظري طويل وإعلان صامت مدته 17 ثانية إلى سكيل ذكاء اصطناعي قابل لإعادة الاستخدام — ملخص لجلسة العمل الحقيقية.**
+
+[← العودة إلى README](../README.md) · [English](../../../guides/how-we-built-it.md)
+&lt;/div&gt;
+
+&lt;div dir=&quot;rtl&quot; align=&quot;right&quot;&gt;
+
+---
+
+## النتيجة بالأرقام
+
+| | |
+|---|---|
+| المصدر | إعلان منتج مدته 17.48 ثانية · 1276×718 · 30 إطاراً/ث، بلا صوت مفيد ([`source_silent.mp4`](../../../../examples/clyro/source_silent.mp4)) |
+| النتيجة | [`result_v2_with_sound.mp4`](../../../../examples/clyro/result_v2_with_sound.mp4) — مسار الفيديو منسوخ كما هو، والصوت جديد |
+| الأحداث | 110 أحداث صوتية (طبقة رئيسية + طبقة عمق)، مقام موسيقي واحد، وطبقة خلفية (pad) |
+| الجهارة | ‎−16.5 LUFS‎ · LRA ≈ 6 · ذروة حقيقية ‎−1.7 dBFS‎ |
+| التزامن | الأصوات تقع ضمن ±50 مللي ثانية من قمم الحركة المقيسة (نقرات «القفل» بعد الكتابة متأخرة عمداً) |
+| زمن التصيير | ≈ 3 ثوانٍ على معالج عادي |
+
+## الرحلة في سبع خطوات
+
+### 1 · ابدأ من النظرية لا من القوالب
+بدأت الجلسة بدليل شامل لتصميم المؤثرات الصوتية ([`sound-design-guide-ar.md`](../../../guides/sound-design-guide-ar.md)) وتعليمة واحدة:
+*افهم الفكرة ثم ابحث أكثر بناءً على ما يقوله هذا الدليل.* أضاف البحث ثلاثة أشياء شكّلت كل ما بعدها: مبادئ «صمّم الصوت من الحركة»
+(قليل، ناعم، مرتبط بالتفاعل) من محاضرة Apple *Designing Sound*، وتوقيت الصوت بالإطارات كما في Remotion، وعُرف الجهارة للفيديو القصير
+(‎−14…−16 LUFS‎ وذروة ≤ ‎−1 dBFS‎، وهو عُرف وليس قانوناً).
+
+### 2 · اطلب الاستعارة لا المواصفات
+لم يصف المستخدم ترددات. قال ما معناه: *افهم الهوية أولاً، ثم اصنع صوتيات ناعمة جداً ومريحة بأسلوب 2026 — سلسة ومتداخلة — كأنك تُدير ترساً جديداً مثالياً هندسياً بصوت خفيف ناعم.*
+هذه الجملة الواحدة صارت المرجع التصميمي، ومنها وُلدت خطوة **الاستجواب** في السكيل: الناس يصفون الصوت بالأشياء والمشاعر، فعلى الـ AI أن يسأل عن «الشيء».
+
+### 3 · اقرأ الفيديو كأنه نوتة
+دون سماع شيء، بُنيت «نوتة» للصورة:
+1. لوحات لقطات كل 0.5 ثانية لفهم القصة (متجر يبني نفسه ← «وظّف مطوّراً» ← «سبعة تطبيقات» ← أمر نصي ← نقل ← شعار)؛
+2. **طاقة الحركة لكل إطار** لإيجاد اللحظات بدقة (القطع الحاد ≈ 100، هبوط عنصر ≈ 10، تبديل نص ≈ 3)؛
+3. لقطات مكبّرة (10 إطارات حول ثانية واحدة) لحسم اللحظات الملتبسة.
+
+الهوية كما قُرئت من اللقطات: كريمي وأزرق كهربائي، خط مستدير، شخصية سحابة ودودة، بطاقات واجهة زجاجية ← *ودود، عصري، هادئ*.
+
+### 4 · صمّم لغة صوتية صغيرة
+مقام واحد (بنتاتونيك ري الكبير) فلا يتنافر أي تداخل، وقواعد ثابتة:
+
+| في الصورة | في الصوت |
+|---|---|
+| ظهور عنصر | فقاعة ناعمة + نقرة ترس خشبية + لمعة زجاجية صغيرة |
+| كتابة كلمة | نقرات مفاتيح هادئة ← نقرة «قفل» تصعد درجة مع كل كلمة |
+| انتقال بملء الشاشة | همسة هواء صاعدة ← وتر معكوس **ينتهي** عند القطع ← دقّة وسادة |
+| شريط التحميل 0→100٪ | ترس يتسارع تماماً كعدّاد النسبة |
+| الشعار | نقرات تتباطأ ← **قفل** على إطار الظهور ← وتر دافئ |
+| «الطريقة القديمة» (الفاتورة) | أخفض وأجفّ مع حفيف ورق — التباين يجعل الحل أسطع |
+| الغراء | طبقة خلفية تتبدّل بتبدّل المشاهد وتنتفخ عند الانتقالات |
+
+### 5 · صيِّر ← قِس ← أصلح
+كل شيء مُولَّد بـ NumPy/SciPy (بلا عيّنات ولا حقوق). التصيير الأول بدا جيداً على الورق وفشل في القياس، ولهذا صار التحقق جزءاً من السكيل:
+
+| ما ظهر | الإصلاح |
+|---|---|
+| الصدى كان **أعلى من الصوت المباشر** (‎−20 مقابل −33 dB‎) فصار الصوت موحلاً | خُفّض الصدى بنحو 8 dB |
+| لحظة «سبعة تطبيقات» قفزت 9 dB | كل نغمة −3 dB والوتر −2 dB |
+| الطبقة الخلفية عند ‎−47 dBFS‎ لا تُسمع | رُفعت إلى ‎−23 dB‎ تحت الأحداث |
+| الـ limiter يعمل أكثر من 2 dB | خُفّضت أعلى الأحداث بدل الاتكال عليه |
+
+![طيف الصوت النهائي مع قمم الحركة](../../../../assets/media/qa-spectrogram.png)
+
+### 6 · جملة واحدة صنعت v2
+ردّ المستخدم على النسخة الأولى: «ممتازة» مع طلب دقيق: *أضف أصواتاً صغيرة ناعمة مختلفة عن النبرة المرتفعة قليلاً، تغيّر العمق.* ← **طبقة عمق** (نقرات `tock` دافئة وانتفاخات منخفضة ≥ 90 هرتز) تحت اللحظات المفتاحية. صار الصوت أدفأ لا أعلى.
+
+### 7 · حوّله إلى منتج
+تحوّل السكربت الواحد إلى **محرك خرائط أحداث**: `events.json` (ماذا يحدث ومتى) + **Palette** (كيف تبدو هوية العلامة صوتياً). ثم كُتب الدليل وأسئلة الاستجواب ووصفات الهويات ودليل التشغيل ليكرر أي AI العملية على **أي** فيديو صامت. وأخيراً نال المشروع هويته: **Resolui** — نغمتان مجوّفتان (*ري*، *صول*) تنتظران ونغمة مصمتة (*دو*) استقرت؛ وهو الإحساس الذي يصنعه السكيل للفيديو.
+
+## ما تأخذه من هذه الجلسة
+1. **اطلب استعارة** لا بارامترات.
+2. **انظر أولاً**: قمم الحركة والإطارات قبل أي صوت.
+3. **مقام واحد وقواعد واحدة** وعدد قليل من الأصوات وبدايات ناعمة.
+4. **قِس كل شيء** (LUFS، الطيف، فروق التوقيت).
+5. **كرّر بجملة واحدة محددة** (&quot;أعمق&quot;، &quot;أنعم&quot;) واحتفظ بالنسخ.
+
+### قالب التعليمة التي أعادت إنتاج العمل
+&gt; *هذا فيديو بلا صوت ودليلنا لتصميم الصوت. افهم هوية العلامة من اللقطات أولاً، ثم صمّم صوتاً ناعماً مريحاً وعصرياً — سلساً ومتداخلاً — كأنه **[استعارتك]**. زامنه مع الحركة، واضبطه على ‎−16.5 LUFS‎، وسلّمني الفيديو بالصوت وملف WAV.*
+
+&lt;/div&gt;
+</textarea></article></div></main>
+<footer>Resolui, MIT License</footer>
+
+</body></html>

@@ -1,0 +1,1216 @@
+<!doctype html><html lang="id" dir="ltr" data-theme="dark"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Panduan teori desain suara (Arab) | Resolui</title><meta name="description" content="Skill AI untuk suara lembut yang sinkron per frame, sepenuhnya disintesis.">
+<link rel="canonical" href="https://www.resolui.of.to/id/docs/guide/">
+<meta property="og:type" content="website"><meta property="og:url" content="https://www.resolui.of.to/id/docs/guide/"><meta property="og:title" content="Resolui | Beri suara pada video bisu"><meta property="og:description" content="Skill AI untuk suara lembut yang sinkron per frame, sepenuhnya disintesis."><meta property="og:image" content="https://raw.githubusercontent.com/Aymendjmax/resolui-social-cover/main/cover.png"><meta property="og:image:width" content="1280"><meta property="og:image:height" content="640"><meta name="twitter:card" content="summary_large_image">
+<script>try{var t=localStorage.getItem('t');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+<link rel="icon" href="../../../assets/icon.svg"><link rel="preload" href="../../../assets/fonts/sora-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../../assets/app.css"><script src="../../../assets/app.js" defer></script></head>
+<body>
+<div class="bg" aria-hidden="true"><i></i><i></i><i></i></div>
+<header class="glass"><a class="brand" href="../../../id/"><img class="logo-d" src="../../../assets/logo-dark.svg" alt="Resolui" width="112" height="32"><img class="logo-l" src="../../../assets/logo-light.svg" alt="Resolui" width="112" height="32"></a>
+<a class="tool" href="../../../id/docs/overview/" aria-label="Dokumen"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 7v14" />
+  <path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z" />
+</svg><span class="wide">Dokumen</span></a>
+<a class="tool" href="https://github.com/Aymendjmax/Resol-ui-motion-sound-skill" target="_blank" rel="noopener" aria-label="GitHub"><svg class="i" aria-hidden="true" fill="currentColor" fill-rule="evenodd" style="flex:none;line-height:1" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><title>Github</title><path d="M12 0c6.63 0 12 5.276 12 11.79-.001 5.067-3.29 9.567-8.175 11.187-.6.118-.825-.25-.825-.56 0-.398.015-1.665.015-3.242 0-1.105-.375-1.813-.81-2.181 2.67-.295 5.475-1.297 5.475-5.822 0-1.297-.465-2.344-1.23-3.169.12-.295.54-1.503-.12-3.125 0 0-1.005-.324-3.3 1.209a11.32 11.32 0 00-3-.398c-1.02 0-2.04.133-3 .398-2.295-1.518-3.3-1.209-3.3-1.209-.66 1.622-.24 2.83-.12 3.125-.765.825-1.23 1.887-1.23 3.169 0 4.51 2.79 5.527 5.46 5.822-.345.294-.66.81-.765 1.577-.69.31-2.415.81-3.495-.973-.225-.354-.9-1.223-1.845-1.209-1.005.015-.405.56.015.781.51.28 1.095 1.327 1.23 1.666.24.663 1.02 1.93 4.035 1.385 0 .988.015 1.916.015 2.196 0 .31-.225.664-.825.56C3.303 21.374-.003 16.867 0 11.791 0 5.276 5.37 0 12 0z"></path></svg><svg class="i star" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z" />
+</svg><span id="stars"></span></a>
+<details class="langs"><summary class="tool" aria-label="Language"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m5 8 6 6" />
+  <path d="m4 14 6-6 2-3" />
+  <path d="M2 5h12" />
+  <path d="M7 2h1" />
+  <path d="m22 22-5-10-5 10" />
+  <path d="M14 18h6" />
+</svg><span>ID</span></summary><div class="menu"><a href="../../../en/docs/guide/" data-lang="en" lang="en">English</a><a href="../../../docs/guide/" data-lang="ar" lang="ar">العربية</a><a href="../../../es/docs/guide/" data-lang="es" lang="es">Español</a><a href="../../../fr/docs/guide/" data-lang="fr" lang="fr">Français</a><a href="../../../de/docs/guide/" data-lang="de" lang="de">Deutsch</a><a href="../../../pt-BR/docs/guide/" data-lang="pt-BR" lang="pt-BR">Português (BR)</a><a href="../../../ru/docs/guide/" data-lang="ru" lang="ru">Русский</a><a href="../../../zh-CN/docs/guide/" data-lang="zh-CN" lang="zh-CN">简体中文</a><a href="../../../ja/docs/guide/" data-lang="ja" lang="ja">日本語</a><a href="../../../ko/docs/guide/" data-lang="ko" lang="ko">한국어</a><a href="../../../tr/docs/guide/" data-lang="tr" lang="tr">Türkçe</a><a href="../../../hi/docs/guide/" data-lang="hi" lang="hi">हिन्दी</a><a href="../../../id/docs/guide/" data-lang="id" lang="id" class="on">Bahasa Indonesia</a></div></details>
+<button class="tool" id="theme" type="button" aria-label="Theme"><span class="sun"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <circle cx="12" cy="12" r="4" />
+  <path d="M12 2v2" />
+  <path d="M12 20v2" />
+  <path d="m4.93 4.93 1.41 1.41" />
+  <path d="m17.66 17.66 1.41 1.41" />
+  <path d="M2 12h2" />
+  <path d="M20 12h2" />
+  <path d="m6.34 17.66-1.41 1.41" />
+  <path d="m19.07 4.93-1.41 1.41" />
+</svg></span><span class="moon"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
+</svg></span></button></header>
+<main data-copied="Tersalin"><div class="docs"><details class="side glass" open><summary><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M3 12h.01" />
+  <path d="M3 18h.01" />
+  <path d="M3 6h.01" />
+  <path d="M8 12h13" />
+  <path d="M8 18h13" />
+  <path d="M8 6h13" />
+</svg>Panduan teori desain suara (Arab)</summary><nav><div class="group"><h4>Mulai di sini</h4><a href="../../../id/docs/overview/">Ringkasan</a><a href="../../../id/docs/start/">Memulai</a></div><div class="group"><h4>Skill</h4><a href="../../../id/docs/skill/">Panduan operasi untuk AI</a><a href="../../../id/docs/events/">Katalog peristiwa</a><a href="../../../id/docs/identity/">Resep identitas</a><a href="../../../id/docs/interview/">Bank pertanyaan wawancara</a><a href="../../../id/docs/craft/">Panduan kriya</a><a href="../../../id/docs/sources/">Sumber</a></div><div class="group"><h4>Panduan</h4><a href="../../../id/docs/guide/" aria-current="page">Panduan teori desain suara (Arab)</a><a href="../../../id/docs/story/">Bagaimana contoh ini dibuat</a><a href="../../../id/docs/soundmap/">Peta suara Clyro</a></div><div class="group"><h4>Proyek</h4><a href="../../../id/docs/arch/">Arsitektur</a><a href="../../../id/docs/brand/">Pedoman merek</a><a href="../../../id/docs/contrib/">Kontribusi</a><a href="../../../id/docs/changes/">Catatan perubahan</a></div></nav></details>
+<article class="glass"><button class="copymd" type="button"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <rect width="14" height="14" x="8" y="8" rx="2" ry="2" />
+  <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" />
+</svg><span>Salin sebagai Markdown</span></button><div class="md" lang="id" dir="ltr"><p>Panduan Lengkap Mendesain dan Membuat Efek Suara untuk Iklan UI dan Motion Graphics</p>
+<p>Desain Suara Produk Modern · UI Motion Graphics · Produksi Audio</p>
+<p>Edisi: 1.0
+Bahasa: Arab
+Tujuan: Belajar mendesain dan membuat efek suara dari nol, bukan sekadar mengunduh efek siap pakai.</p>
+<hr>
+<p>Daftar Isi</p>
+<ol>
+<li>Bidang apa yang kita pelajari?</li>
+<li>Memahami hubungan antara gambar dan suara</li>
+<li>Dasar-dasar suara yang perlu dipahami</li>
+<li>Keluarga efek suara</li>
+<li>Cara membuat suara</li>
+<li>Membuat suara dengan sintesis elektronik Synthesis</li>
+<li>Membuat suara melalui rekaman Foley &amp; Field Recording</li>
+<li>Membangun suara dari lapisan Sound Layering</li>
+<li>Pemrosesan audio Audio Processing</li>
+<li>Mendesain gerakan suara Whoosh &amp; Sweep</li>
+<li>Mendesain suara antarmuka pengguna UI Sound Design</li>
+<li>Mendesain identitas suara produk</li>
+<li>Menyinkronkan suara dengan gerakan Animation Sync</li>
+<li>Alat dan perangkat lunak</li>
+<li>Sumber suara gratis</li>
+<li>Lisensi dan hak penggunaan</li>
+<li>Mengatur pustaka efek</li>
+<li>Alur kerja lengkap untuk memproduksi iklan</li>
+<li>Praktik langkah demi langkah</li>
+<li>Mixing dan ekspor</li>
+<li>Kesalahan umum</li>
+<li>Rencana latihan dari nol</li>
+<li>Latihan praktis</li>
+<li>Kriteria penilaian hasil</li>
+<li>Glosarium istilah</li>
+<li>Daftar periksa akhir</li>
+<li>Referensi</li>
+</ol>
+<hr>
+<ol>
+<li>Bidang apa yang kita pelajari?</li>
+</ol>
+<p>Bidang yang menjadi sasaran panduan ini merupakan gabungan dari beberapa disiplin:</p>
+<ul>
+<li>Sound Design: merancang suara dan membangun identitasnya.</li>
+<li>UI Sound Design: merancang suara interaksi dengan antarmuka.</li>
+<li>Product Sound Design: merancang suara yang mencerminkan karakter produk digital.</li>
+<li>Motion Graphics Sound Design: merancang suara yang menyertai gerakan, transisi, dan elemen bergerak.</li>
+<li>Foley: merekam suara nyata dan menggunakannya untuk membuat efek baru.</li>
+<li>Sound Synthesis: menghasilkan suara elektronik dari nol.</li>
+<li>Audio Post-production: memproses dan mencampur suara, serta menyiapkannya untuk video akhir.</li>
+</ul>
+<p>Disiplin-disiplin ini tidak sama, tetapi saling berkaitan dalam produksi iklan digital profesional.</p>
+<p>1.1 Hasil apa yang ingin kita capai?</p>
+<p>Bayangkan sebuah iklan aplikasi:</p>
+<ul>
+<li>Logo aplikasi muncul.</li>
+<li>Sebuah kartu bergerak dari sisi layar.</li>
+<li>Pengguna menekan sebuah tombol.</li>
+<li>Jendela baru muncul.</li>
+<li>Angka statistik berubah dengan cepat.</li>
+<li>Status tombol berubah dari OFF menjadi ON.</li>
+<li>Pesan sukses muncul.</li>
+<li>Iklan berakhir dengan munculnya logo.</li>
+</ul>
+<p>Yang diperlukan bukanlah menambahkan satu suara untuk setiap peristiwa ini.</p>
+<p>Yang diperlukan adalah merancang sekumpulan suara yang selaras, masing-masing dengan fungsi, karakter, dan waktu yang sesuai.</p>
+<p>Contohnya:</p>
+<p>Peristiwa visual| Gagasan suara
+Logo muncul| Suara singkat khas merek
+Kartu muncul| Pop lembut dengan kesan gerakan
+Tombol ditekan| Click atau Tap yang presisi
+Toggle diaktifkan| Tick atau Switch
+Jendela muncul| Whoosh ringan dengan Pop
+Penghitung bergerak| Digital Ticks atau Data Blips
+Operasi berhasil| Confirmation Tone
+Transisi antarscene| Sweep atau Transition
+Elemen menghilang| Reverse atau Soft Tail</p>
+<p>Ini hanyalah contoh; tidak ada aturan yang menyatakan bahwa setiap tombol harus mengeluarkan suara.</p>
+<p>1.2 Apa yang membuat suara bagus?</p>
+<p>Suara yang bagus di bidang ini harus:</p>
+<ol>
+<li>Jelas: dapat dibedakan tanpa perlu menaikkan volume terlalu tinggi.</li>
+<li>Sesuai: mencerminkan jenis gerakan yang kita lihat.</li>
+<li>Selaras: menjadi bagian dari identitas suara yang sama.</li>
+<li>Singkat bila perlu: tidak mendominasi scene.</li>
+<li>Tepat waktu: terjadi pada momen yang tepat.</li>
+<li>Tidak mengganggu: tidak melelahkan saat diulang.</li>
+<li>Bersih: tidak mengandung noise atau clipping yang tidak disengaja.</li>
+</ol>
+<p>Panduan desain suara Apple menekankan pentingnya suara yang sesuai dengan estetika produk, jelas, tidak mengganggu, dan digunakan secukupnya. Panduan tersebut juga menunjukkan bahwa keheningan merupakan bagian penting dari desain, bukan sekadar ketiadaan suara.</p>
+<hr>
+<ol start="2">
+<li>Memahami hubungan antara gambar dan suara</li>
+</ol>
+<p>Sebelum membuat suara apa pun, Anda harus memahami apa yang terjadi secara visual.</p>
+<p>2.1 Suara bukan hiasan</p>
+<p>Suara memiliki berbagai fungsi:</p>
+<p>Fungsi pertama: Feedback</p>
+<p>Memberi tahu penonton bahwa suatu peristiwa telah terjadi.</p>
+<p>Contoh: Tombol ditekan, lalu terdengar Click.</p>
+<p>Fungsi kedua: Emphasis</p>
+<p>Menegaskan peristiwa visual yang penting.</p>
+<p>Contoh: Kartu utama muncul, lalu terdengar Pop ringan.</p>
+<p>Fungsi ketiga: Movement</p>
+<p>Memberi kesan kecepatan atau arah pada gerakan.</p>
+<p>Contoh: Jendela berpindah dari kiri ke kanan, lalu terdengar Sweep singkat.</p>
+<p>Fungsi keempat: Personality</p>
+<p>Memberi karakter suara pada produk.</p>
+<p>Contoh: Aplikasi keuangan mungkin menggunakan suara yang bersih dan presisi, sedangkan aplikasi kreatif mungkin menggunakan suara yang lebih ceria.</p>
+<p>Fungsi kelima: Hierarchy</p>
+<p>Menunjukkan tingkat kepentingan elemen.</p>
+<p>Tidak masuk akal jika suara kemunculan tombol kecil setara dengan suara kemunculan logo perusahaan.</p>
+<p>2.2 Mulai dengan menganalisis gerakan</p>
+<p>Saat menonton iklan, tanyakan:</p>
+<ul>
+<li>Elemen apa yang bergerak?</li>
+<li>Apakah muncul tiba-tiba atau secara bertahap?</li>
+<li>Apakah bergerak cepat atau lambat?</li>
+<li>Apakah berhenti tiba-tiba atau secara bertahap?</li>
+<li>Apakah terjadi benturan atau sentuhan?</li>
+<li>Apakah elemennya berat atau ringan?</li>
+<li>Apakah gerakannya utama atau sekunder?</li>
+<li>Apakah suara benar-benar diperlukan?</li>
+</ul>
+<p>Contoh:</p>
+<p>Sebuah kartu muncul dari bawah dan berhenti di tengah layar.</p>
+<p>Analisis:</p>
+<ol>
+<li>Awal gerakan: perlu kesan mulai bergerak.</li>
+<li>Selama gerakan: mungkin perlu Whoosh lembut.</li>
+<li>Saat berhenti: mungkin perlu Pop atau Tap ringan.</li>
+<li>Setelah berhenti: bisa ditambahkan Tail yang sangat singkat.</li>
+</ol>
+<p>Tidak selalu perlu menggunakan keempat lapisan tersebut.</p>
+<p>2.3 Sound Map</p>
+<p>Peta suara adalah tabel yang menghubungkan peristiwa visual dengan suara.</p>
+<p>Contoh:</p>
+<p>Waktu| Peristiwa| Suara| Prioritas
+00:00| Logo muncul| Logo Sound| Tinggi
+00:01| Judul muncul| Soft Pop| Sedang
+00:02| Layar bertransisi| Whoosh| Sedang
+00:03| Tombol ditekan| Click| Tinggi
+00:04| Kartu muncul| Pop + Tick| Sedang
+00:06| Angka bergerak| Data Blips| Rendah
+00:08| Pesan sukses| Confirmation| Tinggi
+00:10| Iklan berakhir| Logo Sound| Tinggi</p>
+<p>Peta ini mencegah penggunaan suara secara acak dan membantu mendistribusikannya.</p>
+<hr>
+<ol start="3">
+<li>Dasar-dasar suara yang perlu dipahami</li>
+</ol>
+<p>Anda tidak perlu mempelajari teknik audio secara akademis sebelum mulai, tetapi ada konsep dasar yang akan langsung memengaruhi kualitas pekerjaan Anda.</p>
+<p>3.1 Frequency — frekuensi</p>
+<p>Frekuensi adalah jumlah getaran gelombang suara per detik, diukur dalam satuan Hertz atau Hz.</p>
+<p>Secara sederhana:</p>
+<ul>
+<li>Frekuensi rendah: suara dalam.</li>
+<li>Frekuensi menengah: suara yang lebih jelas dan menonjol.</li>
+<li>Frekuensi tinggi: suara tajam atau berkilau.</li>
+</ul>
+<p>Contoh perkiraan:</p>
+<p>Rentang| Kesan umum
+20–100 Hz| Sangat dalam
+100–300 Hz| Bobot dan kepenuhan
+300–2000 Hz| Bagian penting dari kejernihan banyak suara
+2000–6000 Hz| Detail dan kehadiran
+6000–12000 Hz| Kilau dan detail yang tajam
+12000 Hz ke atas| Udara dan detail tinggi</p>
+<p>Rentang ini merupakan pembagian perkiraan, bukan batas tetap untuk semua suara.</p>
+<p>Dalam efek UI, frekuensi menengah dan tinggi mungkin penting untuk menampilkan detail, sedangkan frekuensi rendah tidak selalu berguna, terutama saat didengarkan melalui speaker ponsel kecil.</p>
+<p>3.2 Amplitude — amplitudo</p>
+<p>Amplitudo berkaitan dengan kekuatan sinyal audio.</p>
+<p>Semakin tinggi amplitudo, semakin tinggi level sinyal, tetapi level yang lebih tinggi tidak serta-merta membuat suara lebih bagus.</p>
+<p>Suara yang terlalu keras dapat mengganggu atau menyebabkan Clipping.</p>
+<p>3.3 Decibel — desibel</p>
+<p>Satuan dB digunakan untuk menyatakan level suara atau perubahannya.</p>
+<p>Dalam perangkat lunak digital, Anda biasanya akan melihat dBFS, yaitu ukuran level sinyal relatif terhadap batas digital tertinggi.</p>
+<ul>
+<li>0 dBFS adalah batas tertinggi.</li>
+<li>Nilai negatif menunjukkan level yang lebih rendah.</li>
+<li>Melebihi batas digital akan menyebabkan Clipping.</li>
+</ul>
+<p>3.4 Waveform — bentuk gelombang</p>
+<p>Gelombang adalah representasi visual perubahan sinyal audio seiring waktu.</p>
+<p>Beberapa bentuk dasar:</p>
+<ul>
+<li>Sine Wave: gelombang halus dan sederhana.</li>
+<li>Square Wave: gelombang kaya harmonik yang memberi kesan digital atau tajam.</li>
+<li>Sawtooth Wave: gelombang kaya harmonik.</li>
+<li>Triangle Wave: mirip gelombang sinus, tetapi dengan kandungan harmonik yang berbeda.</li>
+<li>Noise: sinyal nonperiodik yang mengandung rentang komponen frekuensi yang luas.</li>
+</ul>
+<p>Bentuk-bentuk ini penting saat menghasilkan suara elektronik.</p>
+<p>3.5 Envelope — selubung suara</p>
+<p>Envelope menjelaskan bagaimana level suara berubah seiring waktu.</p>
+<p>Salah satu model yang paling dikenal adalah ADSR:</p>
+<ul>
+<li>Attack: waktu yang diperlukan suara untuk mencapai level puncak.</li>
+<li>Decay: penurunan dari puncak ke level sustain.</li>
+<li>Sustain: level suara saat peristiwa berlangsung.</li>
+<li>Release: waktu yang diperlukan suara untuk menghilang setelah peristiwa berakhir.</li>
+</ul>
+<p>Contoh:</p>
+<p>Click singkat mungkin memiliki Attack yang sangat cepat dan Release yang singkat.</p>
+<p>Sementara itu, suara jendela elektronik mungkin memiliki Attack yang cepat dengan Release yang sedikit lebih panjang.</p>
+<p>3.6 Transient — awal yang tajam</p>
+<p>Transient adalah bagian awal suara yang berlangsung cepat dan sering membantu menandai kapan suara terjadi.</p>
+<p>Contohnya:</p>
+<ul>
+<li>Awal bunyi klik.</li>
+<li>Pukulan ringan.</li>
+<li>Benturan kecil.</li>
+<li>Awal bunyi tombol.</li>
+</ul>
+<p>Jika suara terlalu lembut tanpa Transient yang jelas, suara itu mungkin terasa kurang tegas.</p>
+<p>Jika terlalu tajam, suara itu bisa menjadi mengganggu.</p>
+<p>3.7 Timbre — karakter suara</p>
+<p>Timbre adalah hal yang membuat dua suara terdengar berbeda meskipun frekuensi dan levelnya kurang lebih sama.</p>
+<p>Suara dapat terdengar:</p>
+<ul>
+<li>Metalik.</li>
+<li>Seperti kaca.</li>
+<li>Plastik.</li>
+<li>Lembut.</li>
+<li>Digital.</li>
+<li>Berangin.</li>
+<li>Seperti kayu.</li>
+<li>Mekanis.</li>
+</ul>
+<p>Memilih karakter suara adalah salah satu unsur terpenting dalam membangun identitas produk.</p>
+<p>3.8 Pitch — tinggi nada</p>
+<p>Pitch adalah persepsi terhadap tinggi atau rendahnya suara.</p>
+<p>Menaikkan Pitch dapat membuat suara terdengar lebih kecil, ringan, atau tajam, sedangkan menurunkannya dapat membuat suara terdengar lebih dalam atau berat.</p>
+<p>Namun, efeknya bergantung pada materi sumber dan cara pemrosesannya.</p>
+<p>3.9 Duration — durasi</p>
+<p>Durasi merupakan unsur penting dalam identitas efek.</p>
+<p>Suara yang sama dapat terdengar:</p>
+<ul>
+<li>Cepat dan langsung saat durasinya singkat.</li>
+<li>Lembut saat sedikit lebih panjang.</li>
+<li>Berat saat memiliki ekor yang lebih panjang.</li>
+<li>Menegangkan saat naik secara bertahap lalu terputus.</li>
+</ul>
+<p>Tidak ada durasi seragam untuk semua efek.</p>
+<hr>
+<ol start="4">
+<li>Keluarga efek suara</li>
+</ol>
+<p>Inilah keluarga suara utama yang akan Anda perlukan dalam iklan perangkat lunak, aplikasi, dan motion graphics.</p>
+<p>4.1 Click / Tap / Tick</p>
+<p>Suara sangat singkat yang menandakan interaksi atau sentuhan.</p>
+<p>Penggunaan:</p>
+<ul>
+<li>Menekan tombol.</li>
+<li>Mengeklik elemen.</li>
+<li>Mengaktifkan opsi.</li>
+<li>Memilih elemen.</li>
+<li>Mengonfirmasi pilihan kecil.</li>
+</ul>
+<p>Karakteristik yang mungkin dimiliki:</p>
+<ul>
+<li>Durasi singkat.</li>
+<li>Awal yang jelas.</li>
+<li>Tubuh suara kecil.</li>
+<li>Ekor terbatas atau tidak ada.</li>
+</ul>
+<p>Perbedaan secara umum:</p>
+<ul>
+<li>Click: bunyi klik.</li>
+<li>Tap: sentuhan yang lebih lembut.</li>
+<li>Tick: suara presisi seperti gerakan mekanis kecil.</li>
+</ul>
+<p>4.2 Pop</p>
+<p>Suara singkat yang memberi kesan sesuatu muncul atau mengembang.</p>
+<p>Penggunaan:</p>
+<ul>
+<li>Kartu muncul.</li>
+<li>Jendela muncul.</li>
+<li>Elemen keluar dari tombol.</li>
+<li>Notifikasi muncul.</li>
+<li>Elemen berpindah ke posisinya.</li>
+</ul>
+<p>Pop dapat terdengar:</p>
+<ul>
+<li>Lembut.</li>
+<li>Seperti plastik.</li>
+<li>Digital.</li>
+<li>Berangin.</li>
+<li>Sedikit dalam.</li>
+</ul>
+<p>4.3 Confirmation Sounds</p>
+<p>Suara konfirmasi bahwa suatu peristiwa berhasil atau selesai.</p>
+<p>Penggunaan:</p>
+<ul>
+<li>Operasi berhasil.</li>
+<li>File tersimpan.</li>
+<li>Pengunggahan selesai.</li>
+<li>Pengaturan diaktifkan.</li>
+<li>Login berhasil.</li>
+</ul>
+<p>Suara dapat berupa satu atau dua nada singkat.</p>
+<p>Yang penting, suaranya harus jelas dan berbeda dari suara navigasi biasa.</p>
+<p>4.4 Whoosh / Sweep</p>
+<p>Suara gerakan dan transisi.</p>
+<p>Penggunaan:</p>
+<ul>
+<li>Transisi scene.</li>
+<li>Gerakan kartu.</li>
+<li>Elemen masuk dari sisi layar.</li>
+<li>Elemen keluar.</li>
+<li>Gerakan kamera.</li>
+<li>Gerakan judul yang cepat.</li>
+</ul>
+<p>Suara dapat berupa:</p>
+<ul>
+<li>Air Whoosh.</li>
+<li>Digital Sweep.</li>
+<li>Soft Sweep.</li>
+<li>Reverse Sweep.</li>
+<li>Short Transition.</li>
+</ul>
+<p>4.5 Mechanical / Detent / Latch</p>
+<p>Suara yang memberi kesan adanya mekanisme mekanis.</p>
+<p>Penggunaan:</p>
+<ul>
+<li>Toggle.</li>
+<li>Slider.</li>
+<li>Switch.</li>
+<li>Kartu terkunci di posisinya.</li>
+<li>Elemen dikunci atau dibuka.</li>
+<li>Gerakan antarmuka bernuansa teknis.</li>
+</ul>
+<p>Suara ini dapat dibuat dari rekaman atau lapisan sintetis.</p>
+<p>4.6 Digital Blips</p>
+<p>Suara elektronik singkat.</p>
+<p>Penggunaan:</p>
+<ul>
+<li>Perubahan angka.</li>
+<li>Data.</li>
+<li>Statistik.</li>
+<li>Informasi yang muncul.</li>
+<li>Antarmuka kecerdasan buatan.</li>
+<li>Pemuatan.</li>
+<li>Gerakan indikator.</li>
+</ul>
+<p>Suara dapat berupa nada singkat atau rangkaian nada berurutan.</p>
+<p>4.7 Data / Count-up</p>
+<p>Suara yang menyertai perubahan angka.</p>
+<p>Contoh:</p>
+<p>Penghitung bergerak dari 0 hingga 1000.</p>
+<p>Anda dapat menggunakan serangkaian Ticks atau Blips yang berubah kecepatan atau pitch-nya selama gerakan.</p>
+<p>Tidak perlu membuat setiap angka mengeluarkan suara; itu bisa berubah menjadi noise.</p>
+<p>4.8 Air / Texture</p>
+<p>Lapisan suara ringan yang menambah kesan gerakan atau ruang.</p>
+<p>Contohnya:</p>
+<ul>
+<li>Air.</li>
+<li>Soft Hiss.</li>
+<li>Subtle Noise.</li>
+<li>Texture.</li>
+<li>Light Rumble.</li>
+</ul>
+<p>Gunakan dengan sangat hati-hati dan biasanya pada level rendah.</p>
+<p>4.9 Reverse Sounds</p>
+<p>Suara yang terdengar seperti menarik gerakan menuju momen tertentu.</p>
+<p>Terkadang digunakan sebelum:</p>
+<ul>
+<li>Logo muncul.</li>
+<li>Transisi penting.</li>
+<li>Elemen ditampilkan.</li>
+<li>Benturan visual.</li>
+<li>Awal scene.</li>
+</ul>
+<p>Suara ini dapat dibuat dengan membalik suara lain atau menghasilkan Noise dan Volume Envelope.</p>
+<p>4.10 Logo Stings</p>
+<p>Suara singkat yang mewakili merek.</p>
+<p>Bukan sekadar hentakan suara yang kuat; melainkan tanda tangan suara yang dapat dikenali.</p>
+<p>Suara ini dapat terdiri dari:</p>
+<ul>
+<li>Nada.</li>
+<li>Pop.</li>
+<li>Digital Blip.</li>
+<li>Lapisan berangin.</li>
+<li>Gerakan frekuensi singkat.</li>
+</ul>
+<hr>
+<ol start="5">
+<li>Cara membuat suara</li>
+</ol>
+<p>Ada empat cara utama yang harus Anda pelajari.</p>
+<p>5.1 Synthesis — sintesis</p>
+<p>Membuat suara elektronik dari nol menggunakan generator suara.</p>
+<p>Cocok untuk:</p>
+<ul>
+<li>Clicks.</li>
+<li>Blips.</li>
+<li>Tones.</li>
+<li>Digital Pops.</li>
+<li>Sweeps.</li>
+<li>Rises.</li>
+<li>Beberapa jenis suara gerakan.</li>
+</ul>
+<p>5.2 Foley — rekaman nyata</p>
+<p>Merekam benda nyata lalu memodifikasinya.</p>
+<p>Contohnya:</p>
+<ul>
+<li>Menekan tombol.</li>
+<li>Menyentuh plastik.</li>
+<li>Membuka wadah.</li>
+<li>Menggerakkan kertas.</li>
+<li>Membenturkan benda ringan.</li>
+<li>Menyentuh kaca.</li>
+<li>Menggerakkan kunci.</li>
+</ul>
+<p>Rekaman benda biasa mungkin awalnya terasa tidak cocok, tetapi setelah dipotong, dimodifikasi, dan diproses, rekaman itu bisa menjadi efek digital yang sangat bagus.</p>
+<p>5.3 Sampling — menggunakan sampel</p>
+<p>Menggunakan rekaman yang sudah ada lalu memodifikasinya.</p>
+<p>Sumbernya dapat berupa:</p>
+<ul>
+<li>Pustaka gratis.</li>
+<li>Rekaman pribadi Anda.</li>
+<li>Sampel berlisensi.</li>
+<li>Suara yang sebelumnya dihasilkan.</li>
+</ul>
+<p>5.4 Layering — menggabungkan lapisan</p>
+<p>Menggabungkan lebih dari satu suara untuk membentuk suara baru.</p>
+<p>Contohnya:</p>
+<p>Click + Plastic Tap + Digital Tone = UI Click gabungan.</p>
+<p>Cara ini sangat penting karena memungkinkan Anda membuat suara khusus, alih-alih menggunakan file siap pakai apa adanya.</p>
+<hr>
+<ol start="6">
+<li>Membuat suara dengan sintesis elektronik Synthesis</li>
+</ol>
+<p>Bagian ini akan mengajarkan cara membuat suara bahkan ketika Anda tidak memiliki file audio siap pakai.</p>
+<p>6.1 Alat dasar</p>
+<p>Program Audacity dapat digunakan untuk menghasilkan:</p>
+<ul>
+<li>Tone.</li>
+<li>Noise.</li>
+<li>Chirp.</li>
+<li>Silence.</li>
+<li>Rhythm.</li>
+<li>Pluck.</li>
+<li>Beberapa jenis efek tambahan melalui Plugins.</li>
+</ul>
+<p>Lihat daftar generator resmi Audacity:</p>
+<p><a href="https://www.audacityteam.org/manual/generators/">https://www.audacityteam.org/manual/generators/</a></p>
+<p>6.2 Membuat Digital Blip</p>
+<p>Tujuan: nada digital yang singkat.</p>
+<p>Cara:</p>
+<ol>
+<li>Buka Audacity.</li>
+<li>Buat proyek baru.</li>
+<li>Buka Generate lalu Tone.</li>
+<li>Pilih Sine sebagai awal.</li>
+<li>Tentukan frekuensi yang sesuai.</li>
+<li>Buat durasinya singkat.</li>
+<li>Hasilkan suara.</li>
+<li>Potong bagian awal dan akhir jika perlu.</li>
+<li>Gunakan Fade Out singkat.</li>
+<li>Coba ubah frekuensi sampai mendapatkan karakter yang sesuai.</li>
+</ol>
+<p>Anda juga dapat menggunakan Square atau Triangle, tetapi keduanya mungkin terdengar lebih tajam.</p>
+<p>Jangan menganggap satu nilai frekuensi sebagai resep tetap; telinga Anda yang menentukan.</p>
+<p>6.3 Membuat Click elektronik</p>
+<p>Tujuan: bunyi klik digital.</p>
+<p>Cara sederhana:</p>
+<ol>
+<li>Buat Noise yang sangat singkat.</li>
+<li>Pangkas durasinya.</li>
+<li>Buat awalnya cepat.</li>
+<li>Gunakan Fade Out cepat.</li>
+<li>Coba High-pass Filter untuk menghilangkan bagian rendah yang tidak diperlukan.</li>
+<li>Tambahkan nada yang sangat singkat jika menginginkan karakter digital.</li>
+<li>Turunkan levelnya agar tidak terdengar tajam.</li>
+</ol>
+<p>Hasilnya bergantung pada durasi, spektrum, dan bentuk selubungnya.</p>
+<p>6.4 Membuat Pop
+<a href="https://www.audacityteam.org/">https://www.audacityteam.org/</a> <a href="https://www.reaper.fm/">https://www.reaper.fm/</a> <a href="https://www.blackmagicdesign.com/products/davinciresolve">https://www.blackmagicdesign.com/products/davinciresolve</a> <a href="https://github.com/Robj1925/free-sfx-library">https://github.com/Robj1925/free-sfx-library</a> <a href="https://kenney.nl/assets/interface-sounds">https://kenney.nl/assets/interface-sounds</a> <a href="https://kenney.nl/">https://kenney.nl/</a> <a href="https://freesound.org/">https://freesound.org/</a> <a href="https://pixabay.com/sound-effects/">https://pixabay.com/sound-effects/</a> <a href="https://developer.apple.com/videos/play/wwdc2017/803/">https://developer.apple.com/videos/play/wwdc2017/803/</a> <a href="https://www.acoustics.asn.au/conference_proceedings/AAS2025/papers/p125.pdf">https://www.acoustics.asn.au/conference_proceedings/AAS2025/papers/p125.pdf</a> <a href="https://onlinelibrary.wiley.com/doi/10.1155/hbe2/5925146">https://onlinelibrary.wiley.com/doi/10.1155/hbe2/5925146</a> <a href="https://pub.dega-akustik.de/ICA2019/data/articles/000354.pdf">https://pub.dega-akustik.de/ICA2019/data/articles/000354.pdf</a> <a href="https://m2.material.io/design/sound/about-sound.html">https://m2.material.io/design/sound/about-sound.html</a> <a href="https://design.samsung.com/global/contents/one-ui/download/oneui_design_guide_eng.pdf">https://design.samsung.com/global/contents/one-ui/download/oneui_design_guide_eng.pdf</a> <a href="https://www.audacityteam.org/manual/generators/">https://www.audacityteam.org/manual/generators/</a> <a href="https://www.audacityteam.org/manual/menu-bar/generate/">https://www.audacityteam.org/manual/menu-bar/generate/</a> <a href="https://www.audacityteam.org/manual/effects/noise-removal-and-repair/noise-reduction/">https://www.audacityteam.org/manual/effects/noise-removal-and-repair/noise-reduction/</a> <a href="https://support.audacityteam.org/audio-editing/reducing-dynamic-range-compressor-limiter">https://support.audacityteam.org/audio-editing/reducing-dynamic-range-compressor-limiter</a> <a href="https://github.com/Robj1925/free-sfx-library">https://github.com/Robj1925/free-sfx-library</a> <a href="https://kenney.nl/assets/interface-sounds">https://kenney.nl/assets/interface-sounds</a> <a href="https://freesound.org/">https://freesound.org/</a> <a href="https://freesound.org/help/faq/">https://freesound.org/help/faq/</a> <a href="https://pixabay.com/sound-effects/">https://pixabay.com/sound-effects/</a></p>
+</div><textarea class="raw" hidden>Panduan Lengkap Mendesain dan Membuat Efek Suara untuk Iklan UI dan Motion Graphics
+
+Desain Suara Produk Modern · UI Motion Graphics · Produksi Audio
+
+Edisi: 1.0
+Bahasa: Arab
+Tujuan: Belajar mendesain dan membuat efek suara dari nol, bukan sekadar mengunduh efek siap pakai.
+
+---
+
+Daftar Isi
+
+1. Bidang apa yang kita pelajari?
+2. Memahami hubungan antara gambar dan suara
+3. Dasar-dasar suara yang perlu dipahami
+4. Keluarga efek suara
+5. Cara membuat suara
+6. Membuat suara dengan sintesis elektronik Synthesis
+7. Membuat suara melalui rekaman Foley &amp; Field Recording
+8. Membangun suara dari lapisan Sound Layering
+9. Pemrosesan audio Audio Processing
+10. Mendesain gerakan suara Whoosh &amp; Sweep
+11. Mendesain suara antarmuka pengguna UI Sound Design
+12. Mendesain identitas suara produk
+13. Menyinkronkan suara dengan gerakan Animation Sync
+14. Alat dan perangkat lunak
+15. Sumber suara gratis
+16. Lisensi dan hak penggunaan
+17. Mengatur pustaka efek
+18. Alur kerja lengkap untuk memproduksi iklan
+19. Praktik langkah demi langkah
+20. Mixing dan ekspor
+21. Kesalahan umum
+22. Rencana latihan dari nol
+23. Latihan praktis
+24. Kriteria penilaian hasil
+25. Glosarium istilah
+26. Daftar periksa akhir
+27. Referensi
+
+---
+
+1. Bidang apa yang kita pelajari?
+
+Bidang yang menjadi sasaran panduan ini merupakan gabungan dari beberapa disiplin:
+
+- Sound Design: merancang suara dan membangun identitasnya.
+- UI Sound Design: merancang suara interaksi dengan antarmuka.
+- Product Sound Design: merancang suara yang mencerminkan karakter produk digital.
+- Motion Graphics Sound Design: merancang suara yang menyertai gerakan, transisi, dan elemen bergerak.
+- Foley: merekam suara nyata dan menggunakannya untuk membuat efek baru.
+- Sound Synthesis: menghasilkan suara elektronik dari nol.
+- Audio Post-production: memproses dan mencampur suara, serta menyiapkannya untuk video akhir.
+
+Disiplin-disiplin ini tidak sama, tetapi saling berkaitan dalam produksi iklan digital profesional.
+
+1.1 Hasil apa yang ingin kita capai?
+
+Bayangkan sebuah iklan aplikasi:
+
+- Logo aplikasi muncul.
+- Sebuah kartu bergerak dari sisi layar.
+- Pengguna menekan sebuah tombol.
+- Jendela baru muncul.
+- Angka statistik berubah dengan cepat.
+- Status tombol berubah dari OFF menjadi ON.
+- Pesan sukses muncul.
+- Iklan berakhir dengan munculnya logo.
+
+Yang diperlukan bukanlah menambahkan satu suara untuk setiap peristiwa ini.
+
+Yang diperlukan adalah merancang sekumpulan suara yang selaras, masing-masing dengan fungsi, karakter, dan waktu yang sesuai.
+
+Contohnya:
+
+Peristiwa visual| Gagasan suara
+Logo muncul| Suara singkat khas merek
+Kartu muncul| Pop lembut dengan kesan gerakan
+Tombol ditekan| Click atau Tap yang presisi
+Toggle diaktifkan| Tick atau Switch
+Jendela muncul| Whoosh ringan dengan Pop
+Penghitung bergerak| Digital Ticks atau Data Blips
+Operasi berhasil| Confirmation Tone
+Transisi antarscene| Sweep atau Transition
+Elemen menghilang| Reverse atau Soft Tail
+
+Ini hanyalah contoh; tidak ada aturan yang menyatakan bahwa setiap tombol harus mengeluarkan suara.
+
+1.2 Apa yang membuat suara bagus?
+
+Suara yang bagus di bidang ini harus:
+
+1. Jelas: dapat dibedakan tanpa perlu menaikkan volume terlalu tinggi.
+2. Sesuai: mencerminkan jenis gerakan yang kita lihat.
+3. Selaras: menjadi bagian dari identitas suara yang sama.
+4. Singkat bila perlu: tidak mendominasi scene.
+5. Tepat waktu: terjadi pada momen yang tepat.
+6. Tidak mengganggu: tidak melelahkan saat diulang.
+7. Bersih: tidak mengandung noise atau clipping yang tidak disengaja.
+
+Panduan desain suara Apple menekankan pentingnya suara yang sesuai dengan estetika produk, jelas, tidak mengganggu, dan digunakan secukupnya. Panduan tersebut juga menunjukkan bahwa keheningan merupakan bagian penting dari desain, bukan sekadar ketiadaan suara.
+
+---
+
+2. Memahami hubungan antara gambar dan suara
+
+Sebelum membuat suara apa pun, Anda harus memahami apa yang terjadi secara visual.
+
+2.1 Suara bukan hiasan
+
+Suara memiliki berbagai fungsi:
+
+Fungsi pertama: Feedback
+
+Memberi tahu penonton bahwa suatu peristiwa telah terjadi.
+
+Contoh: Tombol ditekan, lalu terdengar Click.
+
+Fungsi kedua: Emphasis
+
+Menegaskan peristiwa visual yang penting.
+
+Contoh: Kartu utama muncul, lalu terdengar Pop ringan.
+
+Fungsi ketiga: Movement
+
+Memberi kesan kecepatan atau arah pada gerakan.
+
+Contoh: Jendela berpindah dari kiri ke kanan, lalu terdengar Sweep singkat.
+
+Fungsi keempat: Personality
+
+Memberi karakter suara pada produk.
+
+Contoh: Aplikasi keuangan mungkin menggunakan suara yang bersih dan presisi, sedangkan aplikasi kreatif mungkin menggunakan suara yang lebih ceria.
+
+Fungsi kelima: Hierarchy
+
+Menunjukkan tingkat kepentingan elemen.
+
+Tidak masuk akal jika suara kemunculan tombol kecil setara dengan suara kemunculan logo perusahaan.
+
+2.2 Mulai dengan menganalisis gerakan
+
+Saat menonton iklan, tanyakan:
+
+- Elemen apa yang bergerak?
+- Apakah muncul tiba-tiba atau secara bertahap?
+- Apakah bergerak cepat atau lambat?
+- Apakah berhenti tiba-tiba atau secara bertahap?
+- Apakah terjadi benturan atau sentuhan?
+- Apakah elemennya berat atau ringan?
+- Apakah gerakannya utama atau sekunder?
+- Apakah suara benar-benar diperlukan?
+
+Contoh:
+
+Sebuah kartu muncul dari bawah dan berhenti di tengah layar.
+
+Analisis:
+
+1. Awal gerakan: perlu kesan mulai bergerak.
+2. Selama gerakan: mungkin perlu Whoosh lembut.
+3. Saat berhenti: mungkin perlu Pop atau Tap ringan.
+4. Setelah berhenti: bisa ditambahkan Tail yang sangat singkat.
+
+Tidak selalu perlu menggunakan keempat lapisan tersebut.
+
+2.3 Sound Map
+
+Peta suara adalah tabel yang menghubungkan peristiwa visual dengan suara.
+
+Contoh:
+
+Waktu| Peristiwa| Suara| Prioritas
+00:00| Logo muncul| Logo Sound| Tinggi
+00:01| Judul muncul| Soft Pop| Sedang
+00:02| Layar bertransisi| Whoosh| Sedang
+00:03| Tombol ditekan| Click| Tinggi
+00:04| Kartu muncul| Pop + Tick| Sedang
+00:06| Angka bergerak| Data Blips| Rendah
+00:08| Pesan sukses| Confirmation| Tinggi
+00:10| Iklan berakhir| Logo Sound| Tinggi
+
+Peta ini mencegah penggunaan suara secara acak dan membantu mendistribusikannya.
+
+---
+
+3. Dasar-dasar suara yang perlu dipahami
+
+Anda tidak perlu mempelajari teknik audio secara akademis sebelum mulai, tetapi ada konsep dasar yang akan langsung memengaruhi kualitas pekerjaan Anda.
+
+3.1 Frequency — frekuensi
+
+Frekuensi adalah jumlah getaran gelombang suara per detik, diukur dalam satuan Hertz atau Hz.
+
+Secara sederhana:
+
+- Frekuensi rendah: suara dalam.
+- Frekuensi menengah: suara yang lebih jelas dan menonjol.
+- Frekuensi tinggi: suara tajam atau berkilau.
+
+Contoh perkiraan:
+
+Rentang| Kesan umum
+20–100 Hz| Sangat dalam
+100–300 Hz| Bobot dan kepenuhan
+300–2000 Hz| Bagian penting dari kejernihan banyak suara
+2000–6000 Hz| Detail dan kehadiran
+6000–12000 Hz| Kilau dan detail yang tajam
+12000 Hz ke atas| Udara dan detail tinggi
+
+Rentang ini merupakan pembagian perkiraan, bukan batas tetap untuk semua suara.
+
+Dalam efek UI, frekuensi menengah dan tinggi mungkin penting untuk menampilkan detail, sedangkan frekuensi rendah tidak selalu berguna, terutama saat didengarkan melalui speaker ponsel kecil.
+
+3.2 Amplitude — amplitudo
+
+Amplitudo berkaitan dengan kekuatan sinyal audio.
+
+Semakin tinggi amplitudo, semakin tinggi level sinyal, tetapi level yang lebih tinggi tidak serta-merta membuat suara lebih bagus.
+
+Suara yang terlalu keras dapat mengganggu atau menyebabkan Clipping.
+
+3.3 Decibel — desibel
+
+Satuan dB digunakan untuk menyatakan level suara atau perubahannya.
+
+Dalam perangkat lunak digital, Anda biasanya akan melihat dBFS, yaitu ukuran level sinyal relatif terhadap batas digital tertinggi.
+
+- 0 dBFS adalah batas tertinggi.
+- Nilai negatif menunjukkan level yang lebih rendah.
+- Melebihi batas digital akan menyebabkan Clipping.
+
+3.4 Waveform — bentuk gelombang
+
+Gelombang adalah representasi visual perubahan sinyal audio seiring waktu.
+
+Beberapa bentuk dasar:
+
+- Sine Wave: gelombang halus dan sederhana.
+- Square Wave: gelombang kaya harmonik yang memberi kesan digital atau tajam.
+- Sawtooth Wave: gelombang kaya harmonik.
+- Triangle Wave: mirip gelombang sinus, tetapi dengan kandungan harmonik yang berbeda.
+- Noise: sinyal nonperiodik yang mengandung rentang komponen frekuensi yang luas.
+
+Bentuk-bentuk ini penting saat menghasilkan suara elektronik.
+
+3.5 Envelope — selubung suara
+
+Envelope menjelaskan bagaimana level suara berubah seiring waktu.
+
+Salah satu model yang paling dikenal adalah ADSR:
+
+- Attack: waktu yang diperlukan suara untuk mencapai level puncak.
+- Decay: penurunan dari puncak ke level sustain.
+- Sustain: level suara saat peristiwa berlangsung.
+- Release: waktu yang diperlukan suara untuk menghilang setelah peristiwa berakhir.
+
+Contoh:
+
+Click singkat mungkin memiliki Attack yang sangat cepat dan Release yang singkat.
+
+Sementara itu, suara jendela elektronik mungkin memiliki Attack yang cepat dengan Release yang sedikit lebih panjang.
+
+3.6 Transient — awal yang tajam
+
+Transient adalah bagian awal suara yang berlangsung cepat dan sering membantu menandai kapan suara terjadi.
+
+Contohnya:
+
+- Awal bunyi klik.
+- Pukulan ringan.
+- Benturan kecil.
+- Awal bunyi tombol.
+
+Jika suara terlalu lembut tanpa Transient yang jelas, suara itu mungkin terasa kurang tegas.
+
+Jika terlalu tajam, suara itu bisa menjadi mengganggu.
+
+3.7 Timbre — karakter suara
+
+Timbre adalah hal yang membuat dua suara terdengar berbeda meskipun frekuensi dan levelnya kurang lebih sama.
+
+Suara dapat terdengar:
+
+- Metalik.
+- Seperti kaca.
+- Plastik.
+- Lembut.
+- Digital.
+- Berangin.
+- Seperti kayu.
+- Mekanis.
+
+Memilih karakter suara adalah salah satu unsur terpenting dalam membangun identitas produk.
+
+3.8 Pitch — tinggi nada
+
+Pitch adalah persepsi terhadap tinggi atau rendahnya suara.
+
+Menaikkan Pitch dapat membuat suara terdengar lebih kecil, ringan, atau tajam, sedangkan menurunkannya dapat membuat suara terdengar lebih dalam atau berat.
+
+Namun, efeknya bergantung pada materi sumber dan cara pemrosesannya.
+
+3.9 Duration — durasi
+
+Durasi merupakan unsur penting dalam identitas efek.
+
+Suara yang sama dapat terdengar:
+
+- Cepat dan langsung saat durasinya singkat.
+- Lembut saat sedikit lebih panjang.
+- Berat saat memiliki ekor yang lebih panjang.
+- Menegangkan saat naik secara bertahap lalu terputus.
+
+Tidak ada durasi seragam untuk semua efek.
+
+---
+
+4. Keluarga efek suara
+
+Inilah keluarga suara utama yang akan Anda perlukan dalam iklan perangkat lunak, aplikasi, dan motion graphics.
+
+4.1 Click / Tap / Tick
+
+Suara sangat singkat yang menandakan interaksi atau sentuhan.
+
+Penggunaan:
+
+- Menekan tombol.
+- Mengeklik elemen.
+- Mengaktifkan opsi.
+- Memilih elemen.
+- Mengonfirmasi pilihan kecil.
+
+Karakteristik yang mungkin dimiliki:
+
+- Durasi singkat.
+- Awal yang jelas.
+- Tubuh suara kecil.
+- Ekor terbatas atau tidak ada.
+
+Perbedaan secara umum:
+
+- Click: bunyi klik.
+- Tap: sentuhan yang lebih lembut.
+- Tick: suara presisi seperti gerakan mekanis kecil.
+
+4.2 Pop
+
+Suara singkat yang memberi kesan sesuatu muncul atau mengembang.
+
+Penggunaan:
+
+- Kartu muncul.
+- Jendela muncul.
+- Elemen keluar dari tombol.
+- Notifikasi muncul.
+- Elemen berpindah ke posisinya.
+
+Pop dapat terdengar:
+
+- Lembut.
+- Seperti plastik.
+- Digital.
+- Berangin.
+- Sedikit dalam.
+
+4.3 Confirmation Sounds
+
+Suara konfirmasi bahwa suatu peristiwa berhasil atau selesai.
+
+Penggunaan:
+
+- Operasi berhasil.
+- File tersimpan.
+- Pengunggahan selesai.
+- Pengaturan diaktifkan.
+- Login berhasil.
+
+Suara dapat berupa satu atau dua nada singkat.
+
+Yang penting, suaranya harus jelas dan berbeda dari suara navigasi biasa.
+
+4.4 Whoosh / Sweep
+
+Suara gerakan dan transisi.
+
+Penggunaan:
+
+- Transisi scene.
+- Gerakan kartu.
+- Elemen masuk dari sisi layar.
+- Elemen keluar.
+- Gerakan kamera.
+- Gerakan judul yang cepat.
+
+Suara dapat berupa:
+
+- Air Whoosh.
+- Digital Sweep.
+- Soft Sweep.
+- Reverse Sweep.
+- Short Transition.
+
+4.5 Mechanical / Detent / Latch
+
+Suara yang memberi kesan adanya mekanisme mekanis.
+
+Penggunaan:
+
+- Toggle.
+- Slider.
+- Switch.
+- Kartu terkunci di posisinya.
+- Elemen dikunci atau dibuka.
+- Gerakan antarmuka bernuansa teknis.
+
+Suara ini dapat dibuat dari rekaman atau lapisan sintetis.
+
+4.6 Digital Blips
+
+Suara elektronik singkat.
+
+Penggunaan:
+
+- Perubahan angka.
+- Data.
+- Statistik.
+- Informasi yang muncul.
+- Antarmuka kecerdasan buatan.
+- Pemuatan.
+- Gerakan indikator.
+
+Suara dapat berupa nada singkat atau rangkaian nada berurutan.
+
+4.7 Data / Count-up
+
+Suara yang menyertai perubahan angka.
+
+Contoh:
+
+Penghitung bergerak dari 0 hingga 1000.
+
+Anda dapat menggunakan serangkaian Ticks atau Blips yang berubah kecepatan atau pitch-nya selama gerakan.
+
+Tidak perlu membuat setiap angka mengeluarkan suara; itu bisa berubah menjadi noise.
+
+4.8 Air / Texture
+
+Lapisan suara ringan yang menambah kesan gerakan atau ruang.
+
+Contohnya:
+
+- Air.
+- Soft Hiss.
+- Subtle Noise.
+- Texture.
+- Light Rumble.
+
+Gunakan dengan sangat hati-hati dan biasanya pada level rendah.
+
+4.9 Reverse Sounds
+
+Suara yang terdengar seperti menarik gerakan menuju momen tertentu.
+
+Terkadang digunakan sebelum:
+
+- Logo muncul.
+- Transisi penting.
+- Elemen ditampilkan.
+- Benturan visual.
+- Awal scene.
+
+Suara ini dapat dibuat dengan membalik suara lain atau menghasilkan Noise dan Volume Envelope.
+
+4.10 Logo Stings
+
+Suara singkat yang mewakili merek.
+
+Bukan sekadar hentakan suara yang kuat; melainkan tanda tangan suara yang dapat dikenali.
+
+Suara ini dapat terdiri dari:
+
+- Nada.
+- Pop.
+- Digital Blip.
+- Lapisan berangin.
+- Gerakan frekuensi singkat.
+
+---
+
+5. Cara membuat suara
+
+Ada empat cara utama yang harus Anda pelajari.
+
+5.1 Synthesis — sintesis
+
+Membuat suara elektronik dari nol menggunakan generator suara.
+
+Cocok untuk:
+
+- Clicks.
+- Blips.
+- Tones.
+- Digital Pops.
+- Sweeps.
+- Rises.
+- Beberapa jenis suara gerakan.
+
+5.2 Foley — rekaman nyata
+
+Merekam benda nyata lalu memodifikasinya.
+
+Contohnya:
+
+- Menekan tombol.
+- Menyentuh plastik.
+- Membuka wadah.
+- Menggerakkan kertas.
+- Membenturkan benda ringan.
+- Menyentuh kaca.
+- Menggerakkan kunci.
+
+Rekaman benda biasa mungkin awalnya terasa tidak cocok, tetapi setelah dipotong, dimodifikasi, dan diproses, rekaman itu bisa menjadi efek digital yang sangat bagus.
+
+5.3 Sampling — menggunakan sampel
+
+Menggunakan rekaman yang sudah ada lalu memodifikasinya.
+
+Sumbernya dapat berupa:
+
+- Pustaka gratis.
+- Rekaman pribadi Anda.
+- Sampel berlisensi.
+- Suara yang sebelumnya dihasilkan.
+
+5.4 Layering — menggabungkan lapisan
+
+Menggabungkan lebih dari satu suara untuk membentuk suara baru.
+
+Contohnya:
+
+Click + Plastic Tap + Digital Tone = UI Click gabungan.
+
+Cara ini sangat penting karena memungkinkan Anda membuat suara khusus, alih-alih menggunakan file siap pakai apa adanya.
+
+---
+
+6. Membuat suara dengan sintesis elektronik Synthesis
+
+Bagian ini akan mengajarkan cara membuat suara bahkan ketika Anda tidak memiliki file audio siap pakai.
+
+6.1 Alat dasar
+
+Program Audacity dapat digunakan untuk menghasilkan:
+
+- Tone.
+- Noise.
+- Chirp.
+- Silence.
+- Rhythm.
+- Pluck.
+- Beberapa jenis efek tambahan melalui Plugins.
+
+Lihat daftar generator resmi Audacity:
+
+https://www.audacityteam.org/manual/generators/
+
+6.2 Membuat Digital Blip
+
+Tujuan: nada digital yang singkat.
+
+Cara:
+
+1. Buka Audacity.
+2. Buat proyek baru.
+3. Buka Generate lalu Tone.
+4. Pilih Sine sebagai awal.
+5. Tentukan frekuensi yang sesuai.
+6. Buat durasinya singkat.
+7. Hasilkan suara.
+8. Potong bagian awal dan akhir jika perlu.
+9. Gunakan Fade Out singkat.
+10. Coba ubah frekuensi sampai mendapatkan karakter yang sesuai.
+
+Anda juga dapat menggunakan Square atau Triangle, tetapi keduanya mungkin terdengar lebih tajam.
+
+Jangan menganggap satu nilai frekuensi sebagai resep tetap; telinga Anda yang menentukan.
+
+6.3 Membuat Click elektronik
+
+Tujuan: bunyi klik digital.
+
+Cara sederhana:
+
+1. Buat Noise yang sangat singkat.
+2. Pangkas durasinya.
+3. Buat awalnya cepat.
+4. Gunakan Fade Out cepat.
+5. Coba High-pass Filter untuk menghilangkan bagian rendah yang tidak diperlukan.
+6. Tambahkan nada yang sangat singkat jika menginginkan karakter digital.
+7. Turunkan levelnya agar tidak terdengar tajam.
+
+Hasilnya bergantung pada durasi, spektrum, dan bentuk selubungnya.
+
+6.4 Membuat Pop
+https://www.audacityteam.org/ https://www.reaper.fm/ https://www.blackmagicdesign.com/products/davinciresolve https://github.com/Robj1925/free-sfx-library https://kenney.nl/assets/interface-sounds https://kenney.nl/ https://freesound.org/ https://pixabay.com/sound-effects/ https://developer.apple.com/videos/play/wwdc2017/803/ https://www.acoustics.asn.au/conference_proceedings/AAS2025/papers/p125.pdf https://onlinelibrary.wiley.com/doi/10.1155/hbe2/5925146 https://pub.dega-akustik.de/ICA2019/data/articles/000354.pdf https://m2.material.io/design/sound/about-sound.html https://design.samsung.com/global/contents/one-ui/download/oneui_design_guide_eng.pdf https://www.audacityteam.org/manual/generators/ https://www.audacityteam.org/manual/menu-bar/generate/ https://www.audacityteam.org/manual/effects/noise-removal-and-repair/noise-reduction/ https://support.audacityteam.org/audio-editing/reducing-dynamic-range-compressor-limiter https://github.com/Robj1925/free-sfx-library https://kenney.nl/assets/interface-sounds https://freesound.org/ https://freesound.org/help/faq/ https://pixabay.com/sound-effects/</textarea></article></div></main>
+<footer>Resolui, MIT License</footer>
+
+</body></html>

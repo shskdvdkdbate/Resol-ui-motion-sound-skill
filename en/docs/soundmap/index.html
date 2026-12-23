@@ -1,0 +1,301 @@
+<!doctype html><html lang="en" dir="ltr" data-theme="dark"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Clyro sound map | Resolui</title><meta name="description" content="An AI skill that designs soft, frame-synced sound. Every sound is synthesized, no samples.">
+<link rel="canonical" href="https://www.resolui.of.to/en/docs/soundmap/">
+<meta property="og:type" content="website"><meta property="og:url" content="https://www.resolui.of.to/en/docs/soundmap/"><meta property="og:title" content="Resolui | Give silent video a voice"><meta property="og:description" content="An AI skill that designs soft, frame-synced sound. Every sound is synthesized, no samples."><meta property="og:image" content="https://raw.githubusercontent.com/Aymendjmax/resolui-social-cover/main/cover.png"><meta property="og:image:width" content="1280"><meta property="og:image:height" content="640"><meta name="twitter:card" content="summary_large_image">
+<script>try{var t=localStorage.getItem('t');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+<link rel="icon" href="../../../assets/icon.svg"><link rel="preload" href="../../../assets/fonts/sora-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../../assets/app.css"><script src="../../../assets/app.js" defer></script></head>
+<body>
+<div class="bg" aria-hidden="true"><i></i><i></i><i></i></div>
+<header class="glass"><a class="brand" href="../../../en/"><img class="logo-d" src="../../../assets/logo-dark.svg" alt="Resolui" width="112" height="32"><img class="logo-l" src="../../../assets/logo-light.svg" alt="Resolui" width="112" height="32"></a>
+<a class="tool" href="../../../en/docs/overview/" aria-label="Docs"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 7v14" />
+  <path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z" />
+</svg><span class="wide">Docs</span></a>
+<a class="tool" href="https://github.com/Aymendjmax/Resol-ui-motion-sound-skill" target="_blank" rel="noopener" aria-label="GitHub"><svg class="i" aria-hidden="true" fill="currentColor" fill-rule="evenodd" style="flex:none;line-height:1" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><title>Github</title><path d="M12 0c6.63 0 12 5.276 12 11.79-.001 5.067-3.29 9.567-8.175 11.187-.6.118-.825-.25-.825-.56 0-.398.015-1.665.015-3.242 0-1.105-.375-1.813-.81-2.181 2.67-.295 5.475-1.297 5.475-5.822 0-1.297-.465-2.344-1.23-3.169.12-.295.54-1.503-.12-3.125 0 0-1.005-.324-3.3 1.209a11.32 11.32 0 00-3-.398c-1.02 0-2.04.133-3 .398-2.295-1.518-3.3-1.209-3.3-1.209-.66 1.622-.24 2.83-.12 3.125-.765.825-1.23 1.887-1.23 3.169 0 4.51 2.79 5.527 5.46 5.822-.345.294-.66.81-.765 1.577-.69.31-2.415.81-3.495-.973-.225-.354-.9-1.223-1.845-1.209-1.005.015-.405.56.015.781.51.28 1.095 1.327 1.23 1.666.24.663 1.02 1.93 4.035 1.385 0 .988.015 1.916.015 2.196 0 .31-.225.664-.825.56C3.303 21.374-.003 16.867 0 11.791 0 5.276 5.37 0 12 0z"></path></svg><svg class="i star" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z" />
+</svg><span id="stars"></span></a>
+<details class="langs"><summary class="tool" aria-label="Language"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m5 8 6 6" />
+  <path d="m4 14 6-6 2-3" />
+  <path d="M2 5h12" />
+  <path d="M7 2h1" />
+  <path d="m22 22-5-10-5 10" />
+  <path d="M14 18h6" />
+</svg><span>EN</span></summary><div class="menu"><a href="../../../en/docs/soundmap/" data-lang="en" lang="en" class="on">English</a><a href="../../../docs/soundmap/" data-lang="ar" lang="ar">العربية</a><a href="../../../es/docs/soundmap/" data-lang="es" lang="es">Español</a><a href="../../../fr/docs/soundmap/" data-lang="fr" lang="fr">Français</a><a href="../../../de/docs/soundmap/" data-lang="de" lang="de">Deutsch</a><a href="../../../pt-BR/docs/soundmap/" data-lang="pt-BR" lang="pt-BR">Português (BR)</a><a href="../../../ru/docs/soundmap/" data-lang="ru" lang="ru">Русский</a><a href="../../../zh-CN/docs/soundmap/" data-lang="zh-CN" lang="zh-CN">简体中文</a><a href="../../../ja/docs/soundmap/" data-lang="ja" lang="ja">日本語</a><a href="../../../ko/docs/soundmap/" data-lang="ko" lang="ko">한국어</a><a href="../../../tr/docs/soundmap/" data-lang="tr" lang="tr">Türkçe</a><a href="../../../hi/docs/soundmap/" data-lang="hi" lang="hi">हिन्दी</a><a href="../../../id/docs/soundmap/" data-lang="id" lang="id">Bahasa Indonesia</a></div></details>
+<button class="tool" id="theme" type="button" aria-label="Theme"><span class="sun"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <circle cx="12" cy="12" r="4" />
+  <path d="M12 2v2" />
+  <path d="M12 20v2" />
+  <path d="m4.93 4.93 1.41 1.41" />
+  <path d="m17.66 17.66 1.41 1.41" />
+  <path d="M2 12h2" />
+  <path d="M20 12h2" />
+  <path d="m6.34 17.66-1.41 1.41" />
+  <path d="m19.07 4.93-1.41 1.41" />
+</svg></span><span class="moon"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
+</svg></span></button></header>
+<main data-copied="Copied"><div class="docs"><details class="side glass" open><summary><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M3 12h.01" />
+  <path d="M3 18h.01" />
+  <path d="M3 6h.01" />
+  <path d="M8 12h13" />
+  <path d="M8 18h13" />
+  <path d="M8 6h13" />
+</svg>Clyro sound map</summary><nav><div class="group"><h4>Start here</h4><a href="../../../en/docs/overview/">Overview</a><a href="../../../en/docs/start/">Getting started</a></div><div class="group"><h4>The skill</h4><a href="../../../en/docs/skill/">AI operating manual</a><a href="../../../en/docs/events/">Event catalog</a><a href="../../../en/docs/identity/">Identity recipes</a><a href="../../../en/docs/interview/">Interview question bank</a><a href="../../../en/docs/craft/">Craft guide</a><a href="../../../en/docs/sources/">Sources</a></div><div class="group"><h4>Guides</h4><a href="../../../en/docs/guide/">Sound-design theory guide (Arabic)</a><a href="../../../en/docs/story/">How the example was made</a><a href="../../../en/docs/soundmap/" aria-current="page">Clyro sound map</a></div><div class="group"><h4>Project</h4><a href="../../../en/docs/arch/">Architecture</a><a href="../../../en/docs/brand/">Brand guidelines</a><a href="../../../en/docs/contrib/">Contributing</a><a href="../../../en/docs/changes/">Changelog</a></div></nav></details>
+<article class="glass"><button class="copymd" type="button"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <rect width="14" height="14" x="8" y="8" rx="2" ry="2" />
+  <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" />
+</svg><span>Copy page as Markdown</span></button><div class="md" lang="en" dir="ltr"><h1>Clyro 17.5 s ad — the sound map that produced the reference</h1>
+<p>Identity read from the video: <strong>Clyro</strong> — &quot;the store that builds itself&quot;: cream (#FFFBEF) + electric blue, rounded grotesk
+type, a hand-drawn cloud mascot with two eyes, soft glassy UI cards (Shopify/Woo/eBay/Amazon/Wix tiles), a prompt pill,
+a transfer progress bar, credit tag @eth.motion. Brief from the user: <em>&quot;soft, comfortable, 2026 style; like turning a new,
+perfect, engineered gear, light and smooth; overlapping perfectly&quot;</em>, later <em>&quot;add small soft sounds, lower than the current
+slightly high tone, to change the depth&quot;</em>. → palette <code>soft_gear</code>, D-major pentatonic, main layer + depth layer, −16.5 LUFS.</p>
+<div class="table"><table><thead>
+<tr>
+<th>Time (s)</th>
+<th>Picture</th>
+<th>Sound (main layer)</th>
+<th>Depth layer (v2)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0.00–0.17</td>
+<td>&quot;the store&quot; fades in</td>
+<td>air breath, low bell D4, first soft tick A4</td>
+<td>—</td>
+</tr>
+<tr>
+<td>0.72 / 0.90</td>
+<td>&quot;that&quot;, then blue &quot;builds&quot; pill pops</td>
+<td>tick B4 / pop+detent E5 + sparkle E6</td>
+<td>tock D3</td>
+</tr>
+<tr>
+<td>1.45 / 1.77</td>
+<td>mascot icon pops in the pill / &quot;itself.&quot; lands</td>
+<td>pop+bell A5, sparkle D6 / detent D5 + slide</td>
+<td>tock A3 / G3</td>
+</tr>
+<tr>
+<td>2.08–2.55</td>
+<td>pill grows into the full blue screen</td>
+<td>rising whoosh, reverse shimmer INTO the cut, thump+detent at 2.52, chord bloom</td>
+<td>thump (main)</td>
+</tr>
+<tr>
+<td>2.60–2.90</td>
+<td>&quot;sells&quot; typed</td>
+<td>5 soft ticks → lock A5 (+ bell A6)</td>
+<td>tock D3</td>
+</tr>
+<tr>
+<td>3.44–3.78</td>
+<td>list scrolls, &quot;automates&quot; typed</td>
+<td>whoosh 3.34, 9 ticks → lock B5</td>
+<td>tock A3</td>
+</tr>
+<tr>
+<td>4.50–4.76</td>
+<td>&quot;grows&quot; typed</td>
+<td>whoosh 4.34, 5 ticks → lock D6</td>
+<td>tock D4</td>
+</tr>
+<tr>
+<td>4.80–5.45</td>
+<td>cloud mascot rises, swallows screen, recedes</td>
+<td>riser 4.80, reverse chord, pillow thump 5.32, bloom chord, down-sweep</td>
+<td>warm D3 bloom from 4.90</td>
+</tr>
+<tr>
+<td>5.56–6.23</td>
+<td>&quot;hire a developer&quot; typed (old way)</td>
+<td>quieter, lower ticks; locks at A4</td>
+<td>—</td>
+</tr>
+<tr>
+<td>6.44–6.74</td>
+<td>invoice appears</td>
+<td>paper rustle + pop F#4 + settle tick</td>
+<td>low tock F#3 (lower = older)</td>
+</tr>
+<tr>
+<td>7.00–7.45</td>
+<td>→ &quot;seven apps every month.&quot;</td>
+<td>dissolve whoosh; 7 plinks climbing F#5…A6 (one per tile, panned by position); chord</td>
+<td>3 low bubbles + bloom</td>
+</tr>
+<tr>
+<td>7.98–8.45</td>
+<td>app grid + prompt pill</td>
+<td>whoosh; 5 grid ticks; pop C5 + bell E5; glide</td>
+<td>tock G3</td>
+</tr>
+<tr>
+<td>9.05–9.66</td>
+<td>cursor arrives, selects Shopify, grabs</td>
+<td>air glide from right; click A5 (9.30); grab A4 (9.62)</td>
+<td>click/grab bodies</td>
+</tr>
+<tr>
+<td>9.66–10.30</td>
+<td>drags icon into the pill</td>
+<td>magnetic gliss + whoosh; SNAP D5 at 10.27 + chord + plink</td>
+<td>snap body + bloom</td>
+</tr>
+<tr>
+<td>11.25–11.95</td>
+<td>&quot;bring my stuff from shopify&quot; typed</td>
+<td>27 soft ticks (spaces lower)</td>
+<td>low pulse under every 3rd char</td>
+</tr>
+<tr>
+<td>12.42–12.86</td>
+<td>prompt dissolves, loader appears</td>
+<td>whoosh, 2 rising bells (D5→A5), detent, pop</td>
+<td>send body</td>
+</tr>
+<tr>
+<td>12.90–13.70</td>
+<td>&quot;Transferring… 0→100 %&quot;</td>
+<td>40 ticks following the real % curve, rising D5→A6 (slow → blur-fast)</td>
+<td>low heartbeat speeding up</td>
+</tr>
+<tr>
+<td>13.62–13.86</td>
+<td>100 % done, bar slides out</td>
+<td>down-whoosh; bells A5, D6, sparkle F#6</td>
+<td>A3 bloom</td>
+</tr>
+<tr>
+<td>14.41–15.02</td>
+<td>Clyro logo</td>
+<td>decelerating ratchet → LOCK D5 at 14.86, reverse chord, warm D add9 chord, sparkles</td>
+<td>D3 bloom under the chord</td>
+</tr>
+<tr>
+<td>15.71–15.74</td>
+<td>@eth.motion tag</td>
+<td>pop + detent + tiny bell</td>
+<td>tock A3</td>
+</tr>
+</tbody>
+</table></div><p>Pad bed: Dadd9 (0–5.2) → Bm7 (5.9–7.0, the &quot;old way&quot;) → Gadd9 (7.7–12.6) → Dadd9 (13.4–end), swelling at 2.5, 5.3, 14.9.
+Final: −16.5 LUFS integrated, LRA ≈ 6 LU, true-peak −1.7 dBFS; 80–300 Hz −4.5 dB, 4–12 kHz −21 dB (relative to total).</p>
+</div><textarea class="raw" hidden># Clyro 17.5 s ad — the sound map that produced the reference
+
+Identity read from the video: **Clyro** — &quot;the store that builds itself&quot;: cream (#FFFBEF) + electric blue, rounded grotesk
+type, a hand-drawn cloud mascot with two eyes, soft glassy UI cards (Shopify/Woo/eBay/Amazon/Wix tiles), a prompt pill,
+a transfer progress bar, credit tag @eth.motion. Brief from the user: *&quot;soft, comfortable, 2026 style; like turning a new,
+perfect, engineered gear, light and smooth; overlapping perfectly&quot;*, later *&quot;add small soft sounds, lower than the current
+slightly high tone, to change the depth&quot;*. → palette `soft_gear`, D-major pentatonic, main layer + depth layer, −16.5 LUFS.
+
+| Time (s) | Picture | Sound (main layer) | Depth layer (v2) |
+|---|---|---|---|
+| 0.00–0.17 | &quot;the store&quot; fades in | air breath, low bell D4, first soft tick A4 | — |
+| 0.72 / 0.90 | &quot;that&quot;, then blue &quot;builds&quot; pill pops | tick B4 / pop+detent E5 + sparkle E6 | tock D3 |
+| 1.45 / 1.77 | mascot icon pops in the pill / &quot;itself.&quot; lands | pop+bell A5, sparkle D6 / detent D5 + slide | tock A3 / G3 |
+| 2.08–2.55 | pill grows into the full blue screen | rising whoosh, reverse shimmer INTO the cut, thump+detent at 2.52, chord bloom | thump (main) |
+| 2.60–2.90 | &quot;sells&quot; typed | 5 soft ticks → lock A5 (+ bell A6) | tock D3 |
+| 3.44–3.78 | list scrolls, &quot;automates&quot; typed | whoosh 3.34, 9 ticks → lock B5 | tock A3 |
+| 4.50–4.76 | &quot;grows&quot; typed | whoosh 4.34, 5 ticks → lock D6 | tock D4 |
+| 4.80–5.45 | cloud mascot rises, swallows screen, recedes | riser 4.80, reverse chord, pillow thump 5.32, bloom chord, down-sweep | warm D3 bloom from 4.90 |
+| 5.56–6.23 | &quot;hire a developer&quot; typed (old way) | quieter, lower ticks; locks at A4 | — |
+| 6.44–6.74 | invoice appears | paper rustle + pop F#4 + settle tick | low tock F#3 (lower = older) |
+| 7.00–7.45 | → &quot;seven apps every month.&quot; | dissolve whoosh; 7 plinks climbing F#5…A6 (one per tile, panned by position); chord | 3 low bubbles + bloom |
+| 7.98–8.45 | app grid + prompt pill | whoosh; 5 grid ticks; pop C5 + bell E5; glide | tock G3 |
+| 9.05–9.66 | cursor arrives, selects Shopify, grabs | air glide from right; click A5 (9.30); grab A4 (9.62) | click/grab bodies |
+| 9.66–10.30 | drags icon into the pill | magnetic gliss + whoosh; SNAP D5 at 10.27 + chord + plink | snap body + bloom |
+| 11.25–11.95 | &quot;bring my stuff from shopify&quot; typed | 27 soft ticks (spaces lower) | low pulse under every 3rd char |
+| 12.42–12.86 | prompt dissolves, loader appears | whoosh, 2 rising bells (D5→A5), detent, pop | send body |
+| 12.90–13.70 | &quot;Transferring… 0→100 %&quot; | 40 ticks following the real % curve, rising D5→A6 (slow → blur-fast) | low heartbeat speeding up |
+| 13.62–13.86 | 100 % done, bar slides out | down-whoosh; bells A5, D6, sparkle F#6 | A3 bloom |
+| 14.41–15.02 | Clyro logo | decelerating ratchet → LOCK D5 at 14.86, reverse chord, warm D add9 chord, sparkles | D3 bloom under the chord |
+| 15.71–15.74 | @eth.motion tag | pop + detent + tiny bell | tock A3 |
+
+Pad bed: Dadd9 (0–5.2) → Bm7 (5.9–7.0, the &quot;old way&quot;) → Gadd9 (7.7–12.6) → Dadd9 (13.4–end), swelling at 2.5, 5.3, 14.9.
+Final: −16.5 LUFS integrated, LRA ≈ 6 LU, true-peak −1.7 dBFS; 80–300 Hz −4.5 dB, 4–12 kHz −21 dB (relative to total).
+</textarea></article></div></main>
+<footer>Resolui, MIT License</footer>
+
+</body></html>

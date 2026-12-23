@@ -1,0 +1,484 @@
+<!doctype html><html lang="es" dir="ltr" data-theme="dark"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Recetas de identidad | Resolui</title><meta name="description" content="Una skill de IA que diseña sonido suave y sincronizado, sintetizado desde cero.">
+<link rel="canonical" href="https://www.resolui.of.to/es/docs/identity/">
+<meta property="og:type" content="website"><meta property="og:url" content="https://www.resolui.of.to/es/docs/identity/"><meta property="og:title" content="Resolui | Dale voz a tu video mudo"><meta property="og:description" content="Una skill de IA que diseña sonido suave y sincronizado, sintetizado desde cero."><meta property="og:image" content="https://raw.githubusercontent.com/Aymendjmax/resolui-social-cover/main/cover.png"><meta property="og:image:width" content="1280"><meta property="og:image:height" content="640"><meta name="twitter:card" content="summary_large_image">
+<script>try{var t=localStorage.getItem('t');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+<link rel="icon" href="../../../assets/icon.svg"><link rel="preload" href="../../../assets/fonts/sora-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../../assets/app.css"><script src="../../../assets/app.js" defer></script></head>
+<body>
+<div class="bg" aria-hidden="true"><i></i><i></i><i></i></div>
+<header class="glass"><a class="brand" href="../../../es/"><img class="logo-d" src="../../../assets/logo-dark.svg" alt="Resolui" width="112" height="32"><img class="logo-l" src="../../../assets/logo-light.svg" alt="Resolui" width="112" height="32"></a>
+<a class="tool" href="../../../es/docs/overview/" aria-label="Docs"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 7v14" />
+  <path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z" />
+</svg><span class="wide">Docs</span></a>
+<a class="tool" href="https://github.com/Aymendjmax/Resol-ui-motion-sound-skill" target="_blank" rel="noopener" aria-label="GitHub"><svg class="i" aria-hidden="true" fill="currentColor" fill-rule="evenodd" style="flex:none;line-height:1" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><title>Github</title><path d="M12 0c6.63 0 12 5.276 12 11.79-.001 5.067-3.29 9.567-8.175 11.187-.6.118-.825-.25-.825-.56 0-.398.015-1.665.015-3.242 0-1.105-.375-1.813-.81-2.181 2.67-.295 5.475-1.297 5.475-5.822 0-1.297-.465-2.344-1.23-3.169.12-.295.54-1.503-.12-3.125 0 0-1.005-.324-3.3 1.209a11.32 11.32 0 00-3-.398c-1.02 0-2.04.133-3 .398-2.295-1.518-3.3-1.209-3.3-1.209-.66 1.622-.24 2.83-.12 3.125-.765.825-1.23 1.887-1.23 3.169 0 4.51 2.79 5.527 5.46 5.822-.345.294-.66.81-.765 1.577-.69.31-2.415.81-3.495-.973-.225-.354-.9-1.223-1.845-1.209-1.005.015-.405.56.015.781.51.28 1.095 1.327 1.23 1.666.24.663 1.02 1.93 4.035 1.385 0 .988.015 1.916.015 2.196 0 .31-.225.664-.825.56C3.303 21.374-.003 16.867 0 11.791 0 5.276 5.37 0 12 0z"></path></svg><svg class="i star" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z" />
+</svg><span id="stars"></span></a>
+<details class="langs"><summary class="tool" aria-label="Language"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m5 8 6 6" />
+  <path d="m4 14 6-6 2-3" />
+  <path d="M2 5h12" />
+  <path d="M7 2h1" />
+  <path d="m22 22-5-10-5 10" />
+  <path d="M14 18h6" />
+</svg><span>ES</span></summary><div class="menu"><a href="../../../en/docs/identity/" data-lang="en" lang="en">English</a><a href="../../../docs/identity/" data-lang="ar" lang="ar">العربية</a><a href="../../../es/docs/identity/" data-lang="es" lang="es" class="on">Español</a><a href="../../../fr/docs/identity/" data-lang="fr" lang="fr">Français</a><a href="../../../de/docs/identity/" data-lang="de" lang="de">Deutsch</a><a href="../../../pt-BR/docs/identity/" data-lang="pt-BR" lang="pt-BR">Português (BR)</a><a href="../../../ru/docs/identity/" data-lang="ru" lang="ru">Русский</a><a href="../../../zh-CN/docs/identity/" data-lang="zh-CN" lang="zh-CN">简体中文</a><a href="../../../ja/docs/identity/" data-lang="ja" lang="ja">日本語</a><a href="../../../ko/docs/identity/" data-lang="ko" lang="ko">한국어</a><a href="../../../tr/docs/identity/" data-lang="tr" lang="tr">Türkçe</a><a href="../../../hi/docs/identity/" data-lang="hi" lang="hi">हिन्दी</a><a href="../../../id/docs/identity/" data-lang="id" lang="id">Bahasa Indonesia</a></div></details>
+<button class="tool" id="theme" type="button" aria-label="Theme"><span class="sun"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <circle cx="12" cy="12" r="4" />
+  <path d="M12 2v2" />
+  <path d="M12 20v2" />
+  <path d="m4.93 4.93 1.41 1.41" />
+  <path d="m17.66 17.66 1.41 1.41" />
+  <path d="M2 12h2" />
+  <path d="M20 12h2" />
+  <path d="m6.34 17.66-1.41 1.41" />
+  <path d="m19.07 4.93-1.41 1.41" />
+</svg></span><span class="moon"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
+</svg></span></button></header>
+<main data-copied="Copiado"><div class="docs"><details class="side glass" open><summary><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M3 12h.01" />
+  <path d="M3 18h.01" />
+  <path d="M3 6h.01" />
+  <path d="M8 12h13" />
+  <path d="M8 18h13" />
+  <path d="M8 6h13" />
+</svg>Recetas de identidad</summary><nav><div class="group"><h4>Empieza aquí</h4><a href="../../../es/docs/overview/">Resumen</a><a href="../../../es/docs/start/">Primeros pasos</a></div><div class="group"><h4>La skill</h4><a href="../../../es/docs/skill/">Manual de operación para la IA</a><a href="../../../es/docs/events/">Catálogo de eventos</a><a href="../../../es/docs/identity/" aria-current="page">Recetas de identidad</a><a href="../../../es/docs/interview/">Banco de preguntas de entrevista</a><a href="../../../es/docs/craft/">Guía del oficio</a><a href="../../../es/docs/sources/">Fuentes</a></div><div class="group"><h4>Guías</h4><a href="../../../es/docs/guide/">Guía teórica de diseño de sonido (árabe)</a><a href="../../../es/docs/story/">Cómo se hizo el ejemplo</a><a href="../../../es/docs/soundmap/">Mapa sonoro de Clyro</a></div><div class="group"><h4>Proyecto</h4><a href="../../../es/docs/arch/">Arquitectura</a><a href="../../../es/docs/brand/">Guía de marca</a><a href="../../../es/docs/contrib/">Contribuir</a><a href="../../../es/docs/changes/">Cambios</a></div></nav></details>
+<article class="glass"><button class="copymd" type="button"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <rect width="14" height="14" x="8" y="8" rx="2" ry="2" />
+  <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" />
+</svg><span>Copiar como Markdown</span></button><div class="md" lang="es" dir="ltr"><h1>Recetas de identidad — de la marca al sonido</h1>
+<p>Úsalo después de haber <em>visto</em> el video. Elige la fila más parecida, parte de su paleta y luego adáptala a los detalles
+que haya indicado el usuario (metáfora, densidad, profundidad). Cada fila es un punto de partida, no una regla.</p>
+<h2>1. Matriz rápida</h2>
+<div class="table"><table><thead>
+<tr>
+<th>Identidad (lo que ves / quién es)</th>
+<th>Paleta</th>
+<th>Tonalidad (transposición desde D)</th>
+<th>Densidad</th>
+<th>Acordes de pad</th>
+<th>Momento distintivo</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>IA/SaaS amigable, crema/azul, tipografía redondeada (la referencia de Clyro)</td>
+<td><code>soft_gear</code></td>
+<td>D (0)</td>
+<td>fluida</td>
+<td>Dadd9 → Bm7 → Gadd9 → Dadd9</td>
+<td>las palabras tecleadas ascienden; el logo = cierre de trinquete</td>
+</tr>
+<tr>
+<td>Fintech / banca / confianza</td>
+<td><code>glass_minimal</code></td>
+<td>F (+3)</td>
+<td>tranquila</td>
+<td>Fadd9 → Dm7</td>
+<td>éxito de transacción = dos campanas ascendentes</td>
+</tr>
+<tr>
+<td>Productividad / notas / calendario</td>
+<td><code>glass_minimal</code></td>
+<td>E (+2)</td>
+<td>tranquila-fluida</td>
+<td>Eadd9 → C#m7</td>
+<td>casilla marcada = un solo clic suave+destello</td>
+</tr>
+<tr>
+<td>Salud / bienestar / meditación</td>
+<td><code>glass_minimal</code> + <code>master.lp 11000</code></td>
+<td>C (−2)</td>
+<td>tranquila</td>
+<td>Cadd9 → Am7</td>
+<td>pads largos, casi sin clics</td>
+</tr>
+<tr>
+<td>Aplicación de consumo / redes sociales / infantil</td>
+<td><code>playful_pop</code></td>
+<td>G (+5)</td>
+<td>rica</td>
+<td>Gadd9 → Em7</td>
+<td>sonidos emergentes con deslizamiento ascendente, series de notas brillantes</td>
+</tr>
+<tr>
+<td>Juegos / herramientas creativas / aplicaciones de música</td>
+<td><code>playful_pop</code> + <code>wood 1.0</code></td>
+<td>A (+7)</td>
+<td>rica</td>
+<td>Aadd9 → F#m7</td>
+<td>crescendo de impacto al revelarse</td>
+</tr>
+<tr>
+<td>Comercio electrónico / marketplace</td>
+<td><code>soft_gear</code> (+2 sonidos de notas)</td>
+<td>D / E</td>
+<td>fluida</td>
+<td>Dadd9</td>
+<td>«añadir al carrito» = clic+acorde; artículos = series de notas brillantes</td>
+</tr>
+<tr>
+<td>Herramientas para desarrolladores / CLI / API / infraestructura</td>
+<td><code>mechanical_tech</code></td>
+<td>D (0)</td>
+<td>fluida, precisa</td>
+<td>Dsus2</td>
+<td>escritura = text_burst, implementación = trinquete de progreso</td>
+</tr>
+<tr>
+<td>Agente de IA / automatización / futurista</td>
+<td><code>mechanical_tech</code> + gliss ascendentes</td>
+<td>D (0)</td>
+<td>fluida</td>
+<td>Dadd9</td>
+<td><code>gliss</code> crescendo brillante ascendente antes de cada revelación</td>
+</tr>
+<tr>
+<td>Lujo / automoción / SaaS cinematográfico</td>
+<td><code>premium_dark</code></td>
+<td>A (−5)</td>
+<td>tranquila</td>
+<td>Am(add9) → Fmaj7</td>
+<td>un único crescendo lento y enorme por escena</td>
+</tr>
+<tr>
+<td>Bienes raíces / viajes / estilo de vida</td>
+<td><code>glass_minimal</code></td>
+<td>F (+3)</td>
+<td>tranquila</td>
+<td>Fmaj7</td>
+<td>barrido + acorde suave por cambio de escena</td>
+</tr>
+<tr>
+<td>Pantalla de evento / conferencia</td>
+<td>cualquiera, <code>lufs −18</code></td>
+<td>según la marca</td>
+<td>tranquila</td>
+<td>según la marca</td>
+<td>evitar graves retumbantes &lt;90 Hz; la reverberación de la sala puede duplicarse</td>
+</tr>
+<tr>
+<td>Noticias / editorial / visualización de datos</td>
+<td><code>mechanical_tech</code> (seco)</td>
+<td>D</td>
+<td>tranquila</td>
+<td>ninguno o pad muy bajo</td>
+<td>contadores = <code>progress</code>, gráficos = una nota brillante por barra</td>
+</tr>
+</tbody>
+</table></div><h2>2. Cómo leer la identidad y convertirla en parámetros</h2>
+<div class="table"><table><thead>
+<tr>
+<th>Evidencia visual</th>
+<th>Significado</th>
+<th>Parámetro</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Tipografía geométrica redondeada, fondos pastel / crema</td>
+<td>amigable, suave</td>
+<td><code>bright 0.9–1.0</code>, <code>wood 0.5–0.7</code>, cola algo larga</td>
+</tr>
+<tr>
+<td>Azul eléctrico / morado saturados</td>
+<td>moderno, enérgico</td>
+<td>mantener la escala mayor pentatónica, se permiten destellos</td>
+</tr>
+<tr>
+<td>Negro/dorado, tipografía serif, fundidos lentos</td>
+<td>lujo</td>
+<td>transponer −3…−6, <code>bright 0.5–0.7</code>, <code>long_rt 3</code>, menos eventos</td>
+</tr>
+<tr>
+<td>Monoespaciado, interfaz de terminal</td>
+<td>desarrollador</td>
+<td><code>mechanical_tech</code>, <code>text_burst</code> para escribir</td>
+</tr>
+<tr>
+<td>Rebote con sobreimpulso, pegatinas, emojis</td>
+<td>juguetón</td>
+<td><code>playful_pop</code>, secuencias de plinks, cola más corta</td>
+</tr>
+<tr>
+<td>Desenfoque intenso / profundidad de campo</td>
+<td>etéreo</td>
+<td>más <code>whoosh</code> (suave), subir la reverberación</td>
+</tr>
+<tr>
+<td>Cortes bruscos / glitch</td>
+<td>contundente</td>
+<td>golpe+detente, <code>long_wet</code> ↓, poco sonido inverso</td>
+</tr>
+<tr>
+<td>Mascota / personaje</td>
+<td>personalidad</td>
+<td>darle una <em>voz</em>: un motivo único de 2 notas (pop + campana una 5.ª más arriba) que se reutilice cada vez que aparece</td>
+</tr>
+<tr>
+<td>Contadores largos / paneles</td>
+<td>datos</td>
+<td><code>progress</code>; un sonido por cada KPI que aparece</td>
+</tr>
+</tbody>
+</table></div><h2>3. Creación de una paleta personalizada</h2>
+<p>Copia <code>palettes/soft_gear.json</code> y cambia:</p>
+<div class="table"><table><thead>
+<tr>
+<th>Campo</th>
+<th>Efecto</th>
+<th>Rango / recomendación</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>transpose</code></td>
+<td>semitonos, desplaza todo el mundo tonal</td>
+<td>−7…+7 (D es la tonalidad de referencia)</td>
+</tr>
+<tr>
+<td><code>main_gain_db</code> / <code>depth_gain_db</code></td>
+<td>equilibrio entre la capa superior y la inferior</td>
+<td>−6…+3</td>
+</tr>
+<tr>
+<td><code>depth_enabled</code></td>
+<td>elimina la capa inferior</td>
+<td>false = solo aire</td>
+</tr>
+<tr>
+<td><code>reverb.long_rt</code> / <code>long_wet</code></td>
+<td>duración y cantidad de la cola</td>
+<td>rt 0.6–3.2 s, wet 0.5–1.2 (≥1.3 se vuelve turbio)</td>
+</tr>
+<tr>
+<td><code>reverb.short_rt</code> / <code>short_wet</code></td>
+<td>espacio alrededor de los tics</td>
+<td>0.15–0.35 / 0.5–0.9</td>
+</tr>
+<tr>
+<td><code>pad_db</code>, <code>pad_lowpass</code></td>
+<td>volumen / oscuridad de la base</td>
+<td>−30…−20, 900–2200 Hz</td>
+</tr>
+<tr>
+<td><code>voice.wood</code></td>
+<td>golpe en las posiciones de retención</td>
+<td>0.2 (cristal) … 1.0 (táctil)</td>
+</tr>
+<tr>
+<td><code>voice.bright</code></td>
+<td>contenido de altas frecuencias de campanas/tics</td>
+<td>0.6 (oscuro) … 1.4 (brillante)</td>
+</tr>
+<tr>
+<td><code>voice.bell_detune</code></td>
+<td>amplitud estéreo de las campanas</td>
+<td>0.0015…0.004</td>
+</tr>
+<tr>
+<td><code>master.hp / lp</code></td>
+<td>filtrado</td>
+<td>hp 50–60, lp 9.5–16 kHz</td>
+</tr>
+<tr>
+<td><code>master.lufs</code></td>
+<td>sonoridad objetivo</td>
+<td>−18 (cine) … −14 (redes sociales)</td>
+</tr>
+</tbody>
+</table></div><p>Pásalo con <code>--palette path/to/my.json</code>. Los campos que omitas vuelven a <code>soft_gear</code>.</p>
+<h2>4. Escalas (reemplaza el conjunto de notas editando los nombres de las notas en la hoja, o simplemente usa <code>transpose</code>)</h2>
+<div class="table"><table><thead>
+<tr>
+<th>Estado de ánimo</th>
+<th>Escala (comenzando por la tónica)</th>
+<th>Acordes de pad</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>cálido, amigable, optimista (predeterminado)</td>
+<td>D E F</td>
+<td></td>
+</tr>
+</tbody>
+</table></div><h2>A B (pentatónica mayor) | Dadd9, Gadd9, Bm7 |</h2>
+<p>| etéreo, soñador | D E F</p>
+<h2>G</h2>
+<p>| tranquilo, con un toque melancólico | D E F A (pentatónica de aire menor) → pentatónica de si menor B D E F
+| tenso, elegante (cinematográfico) | A C D E G (pentatónica menor) | Am(add9), Fmaj7 |
+Nunca mezcles dos tonalidades en un mismo video. Las secciones contrastantes (la «forma antigua») cambian el <em>acorde de pad y el registro</em>, no la tonalidad.</p>
+<p><strong>A. &quot;Demo de una app fintech, confiable, sobria, al estilo Apple.&quot;</strong> Paleta <code>glass_minimal</code> (F). Eventos: acorde suave al mostrar el saldo,
+un clic de retención+destello en cada confirmación, 2 campanillas ascendentes en &quot;pago exitoso&quot;, sin tics, <code>depth_gain_db −4</code>. ~-16.5 LUFS.</p>
+<p><strong>B. &quot;Reel de tráiler de un lanzador de juegos, divertido, enérgico, para Instagram.&quot;</strong> <code>playful_pop</code> (+5), <code>master.lufs −14</code>, secuencias de sonidos agudos al voltear
+cada tarjeta, ratchet_decel hasta el bloqueo del título, <code>main_gain_db +1</code>, 9:16 → impacto de enganche a los 0.3 s.</p>
+<p><strong>C. &quot;Configurador de vehículos eléctricos de lujo, profundo y cinematográfico.&quot;</strong> <code>premium_dark</code>, 6–8 eventos en total, crescendos de 3 s en cada cambio de color,
+<code>depth_gain_db +2</code>, <code>long_rt 3.0</code>, sin destellos por encima de A5.</p>
+<p><strong>D. &quot;Lanzamiento de CLI para desarrolladores, preciso, con mucho tecleo.&quot;</strong> <code>mechanical_tech</code>, <code>text_burst</code> por cada línea de comando, <code>progress</code>
+para las instalaciones, un bloqueo+acorde final en el logotipo, casi sin reverberación.</p>
+<p>Ding de estilo notificación en cada movimiento · 3+ teclas diferentes · reverberación más alta que el sonido seco · agudos por encima de 4 kHz más fuertes
+que la proporción de −18 dB · cualquier cosa por debajo de 80 Hz · misma muestra/timbre para acciones diferentes · un impacto en cada fotograma de un desenfoque ·
+ajustar el sonido al <em>significado del texto</em> en lugar de al <em>movimiento</em> · entregar sin medir.</p>
+</div><textarea class="raw" hidden>
+# Recetas de identidad — de la marca al sonido
+
+Úsalo después de haber *visto* el video. Elige la fila más parecida, parte de su paleta y luego adáptala a los detalles
+que haya indicado el usuario (metáfora, densidad, profundidad). Cada fila es un punto de partida, no una regla.
+
+## 1. Matriz rápida
+| Identidad (lo que ves / quién es) | Paleta | Tonalidad (transposición desde D) | Densidad | Acordes de pad | Momento distintivo |
+|---|---|---|---|---|---|
+| IA/SaaS amigable, crema/azul, tipografía redondeada (la referencia de Clyro) | `soft_gear` | D (0) | fluida | Dadd9 → Bm7 → Gadd9 → Dadd9 | las palabras tecleadas ascienden; el logo = cierre de trinquete |
+| Fintech / banca / confianza | `glass_minimal` | F (+3) | tranquila | Fadd9 → Dm7 | éxito de transacción = dos campanas ascendentes |
+| Productividad / notas / calendario | `glass_minimal` | E (+2) | tranquila-fluida | Eadd9 → C#m7 | casilla marcada = un solo clic suave+destello |
+| Salud / bienestar / meditación | `glass_minimal` + `master.lp 11000` | C (−2) | tranquila | Cadd9 → Am7 | pads largos, casi sin clics |
+| Aplicación de consumo / redes sociales / infantil | `playful_pop` | G (+5) | rica | Gadd9 → Em7 | sonidos emergentes con deslizamiento ascendente, series de notas brillantes |
+| Juegos / herramientas creativas / aplicaciones de música | `playful_pop` + `wood 1.0` | A (+7) | rica | Aadd9 → F#m7 | crescendo de impacto al revelarse |
+| Comercio electrónico / marketplace | `soft_gear` (+2 sonidos de notas) | D / E | fluida | Dadd9 | «añadir al carrito» = clic+acorde; artículos = series de notas brillantes |
+| Herramientas para desarrolladores / CLI / API / infraestructura | `mechanical_tech` | D (0) | fluida, precisa | Dsus2 | escritura = text_burst, implementación = trinquete de progreso |
+| Agente de IA / automatización / futurista | `mechanical_tech` + gliss ascendentes | D (0) | fluida | Dadd9 | `gliss` crescendo brillante ascendente antes de cada revelación |
+| Lujo / automoción / SaaS cinematográfico | `premium_dark` | A (−5) | tranquila | Am(add9) → Fmaj7 | un único crescendo lento y enorme por escena |
+| Bienes raíces / viajes / estilo de vida | `glass_minimal` | F (+3) | tranquila | Fmaj7 | barrido + acorde suave por cambio de escena |
+| Pantalla de evento / conferencia | cualquiera, `lufs −18` | según la marca | tranquila | según la marca | evitar graves retumbantes &lt;90 Hz; la reverberación de la sala puede duplicarse |
+| Noticias / editorial / visualización de datos | `mechanical_tech` (seco) | D | tranquila | ninguno o pad muy bajo | contadores = `progress`, gráficos = una nota brillante por barra |
+
+## 2. Cómo leer la identidad y convertirla en parámetros
+| Evidencia visual | Significado | Parámetro |
+|---|---|---|
+| Tipografía geométrica redondeada, fondos pastel / crema | amigable, suave | `bright 0.9–1.0`, `wood 0.5–0.7`, cola algo larga |
+| Azul eléctrico / morado saturados | moderno, enérgico | mantener la escala mayor pentatónica, se permiten destellos |
+| Negro/dorado, tipografía serif, fundidos lentos | lujo | transponer −3…−6, `bright 0.5–0.7`, `long_rt 3`, menos eventos |
+| Monoespaciado, interfaz de terminal | desarrollador | `mechanical_tech`, `text_burst` para escribir |
+| Rebote con sobreimpulso, pegatinas, emojis | juguetón | `playful_pop`, secuencias de plinks, cola más corta |
+| Desenfoque intenso / profundidad de campo | etéreo | más `whoosh` (suave), subir la reverberación |
+| Cortes bruscos / glitch | contundente | golpe+detente, `long_wet` ↓, poco sonido inverso |
+| Mascota / personaje | personalidad | darle una *voz*: un motivo único de 2 notas (pop + campana una 5.ª más arriba) que se reutilice cada vez que aparece |
+| Contadores largos / paneles | datos | `progress`; un sonido por cada KPI que aparece |
+
+## 3. Creación de una paleta personalizada
+Copia `palettes/soft_gear.json` y cambia:
+| Campo | Efecto | Rango / recomendación |
+|---|---|---|
+| `transpose` | semitonos, desplaza todo el mundo tonal | −7…+7 (D es la tonalidad de referencia) |
+| `main_gain_db` / `depth_gain_db` | equilibrio entre la capa superior y la inferior | −6…+3 |
+| `depth_enabled` | elimina la capa inferior | false = solo aire |
+| `reverb.long_rt` / `long_wet` | duración y cantidad de la cola | rt 0.6–3.2 s, wet 0.5–1.2 (≥1.3 se vuelve turbio) |
+| `reverb.short_rt` / `short_wet` | espacio alrededor de los tics | 0.15–0.35 / 0.5–0.9 |
+| `pad_db`, `pad_lowpass` | volumen / oscuridad de la base | −30…−20, 900–2200 Hz |
+| `voice.wood` | golpe en las posiciones de retención | 0.2 (cristal) … 1.0 (táctil) |
+| `voice.bright` | contenido de altas frecuencias de campanas/tics | 0.6 (oscuro) … 1.4 (brillante) |
+| `voice.bell_detune` | amplitud estéreo de las campanas | 0.0015…0.004 |
+| `master.hp / lp` | filtrado | hp 50–60, lp 9.5–16 kHz |
+| `master.lufs` | sonoridad objetivo | −18 (cine) … −14 (redes sociales) |
+
+Pásalo con `--palette path/to/my.json`. Los campos que omitas vuelven a `soft_gear`.
+
+## 4. Escalas (reemplaza el conjunto de notas editando los nombres de las notas en la hoja, o simplemente usa `transpose`)
+| Estado de ánimo | Escala (comenzando por la tónica) | Acordes de pad |
+|---|---|---|
+| cálido, amigable, optimista (predeterminado) | D E F
+## A B (pentatónica mayor) | Dadd9, Gadd9, Bm7 |
+| etéreo, soñador | D E F
+## G
+| tranquilo, con un toque melancólico | D E F A (pentatónica de aire menor) → pentatónica de si menor B D E F
+| tenso, elegante (cinematográfico) | A C D E G (pentatónica menor) | Am(add9), Fmaj7 |
+Nunca mezcles dos tonalidades en un mismo video. Las secciones contrastantes (la «forma antigua») cambian el *acorde de pad y el registro*, no la tonalidad.
+
+**A. &quot;Demo de una app fintech, confiable, sobria, al estilo Apple.&quot;** Paleta `glass_minimal` (F). Eventos: acorde suave al mostrar el saldo,
+un clic de retención+destello en cada confirmación, 2 campanillas ascendentes en &quot;pago exitoso&quot;, sin tics, `depth_gain_db −4`. ~-16.5 LUFS.
+
+**B. &quot;Reel de tráiler de un lanzador de juegos, divertido, enérgico, para Instagram.&quot;** `playful_pop` (+5), `master.lufs −14`, secuencias de sonidos agudos al voltear
+cada tarjeta, ratchet_decel hasta el bloqueo del título, `main_gain_db +1`, 9:16 → impacto de enganche a los 0.3 s.
+
+**C. &quot;Configurador de vehículos eléctricos de lujo, profundo y cinematográfico.&quot;** `premium_dark`, 6–8 eventos en total, crescendos de 3 s en cada cambio de color,
+`depth_gain_db +2`, `long_rt 3.0`, sin destellos por encima de A5.
+
+**D. &quot;Lanzamiento de CLI para desarrolladores, preciso, con mucho tecleo.&quot;** `mechanical_tech`, `text_burst` por cada línea de comando, `progress`
+para las instalaciones, un bloqueo+acorde final en el logotipo, casi sin reverberación.
+
+Ding de estilo notificación en cada movimiento · 3+ teclas diferentes · reverberación más alta que el sonido seco · agudos por encima de 4 kHz más fuertes
+que la proporción de −18 dB · cualquier cosa por debajo de 80 Hz · misma muestra/timbre para acciones diferentes · un impacto en cada fotograma de un desenfoque ·
+ajustar el sonido al *significado del texto* en lugar de al *movimiento* · entregar sin medir.
+</textarea></article></div></main>
+<footer>Resolui, MIT License</footer>
+
+</body></html>

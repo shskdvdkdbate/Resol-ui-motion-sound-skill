@@ -1,0 +1,1040 @@
+<!doctype html><html lang="tr" dir="ltr" data-theme="dark"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Ses tasarımı teori rehberi (Arapça) | Resolui</title><meta name="description" content="Yumuşak, kareye senkron ses tasarlayan bir yapay zeka becerisi.">
+<link rel="canonical" href="https://www.resolui.of.to/tr/docs/guide/">
+<meta property="og:type" content="website"><meta property="og:url" content="https://www.resolui.of.to/tr/docs/guide/"><meta property="og:title" content="Resolui | Sessiz videoya ses verin"><meta property="og:description" content="Yumuşak, kareye senkron ses tasarlayan bir yapay zeka becerisi."><meta property="og:image" content="https://raw.githubusercontent.com/Aymendjmax/resolui-social-cover/main/cover.png"><meta property="og:image:width" content="1280"><meta property="og:image:height" content="640"><meta name="twitter:card" content="summary_large_image">
+<script>try{var t=localStorage.getItem('t');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+<link rel="icon" href="../../../assets/icon.svg"><link rel="preload" href="../../../assets/fonts/sora-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../../assets/app.css"><script src="../../../assets/app.js" defer></script></head>
+<body>
+<div class="bg" aria-hidden="true"><i></i><i></i><i></i></div>
+<header class="glass"><a class="brand" href="../../../tr/"><img class="logo-d" src="../../../assets/logo-dark.svg" alt="Resolui" width="112" height="32"><img class="logo-l" src="../../../assets/logo-light.svg" alt="Resolui" width="112" height="32"></a>
+<a class="tool" href="../../../tr/docs/overview/" aria-label="Belgeler"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 7v14" />
+  <path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z" />
+</svg><span class="wide">Belgeler</span></a>
+<a class="tool" href="https://github.com/Aymendjmax/Resol-ui-motion-sound-skill" target="_blank" rel="noopener" aria-label="GitHub"><svg class="i" aria-hidden="true" fill="currentColor" fill-rule="evenodd" style="flex:none;line-height:1" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><title>Github</title><path d="M12 0c6.63 0 12 5.276 12 11.79-.001 5.067-3.29 9.567-8.175 11.187-.6.118-.825-.25-.825-.56 0-.398.015-1.665.015-3.242 0-1.105-.375-1.813-.81-2.181 2.67-.295 5.475-1.297 5.475-5.822 0-1.297-.465-2.344-1.23-3.169.12-.295.54-1.503-.12-3.125 0 0-1.005-.324-3.3 1.209a11.32 11.32 0 00-3-.398c-1.02 0-2.04.133-3 .398-2.295-1.518-3.3-1.209-3.3-1.209-.66 1.622-.24 2.83-.12 3.125-.765.825-1.23 1.887-1.23 3.169 0 4.51 2.79 5.527 5.46 5.822-.345.294-.66.81-.765 1.577-.69.31-2.415.81-3.495-.973-.225-.354-.9-1.223-1.845-1.209-1.005.015-.405.56.015.781.51.28 1.095 1.327 1.23 1.666.24.663 1.02 1.93 4.035 1.385 0 .988.015 1.916.015 2.196 0 .31-.225.664-.825.56C3.303 21.374-.003 16.867 0 11.791 0 5.276 5.37 0 12 0z"></path></svg><svg class="i star" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z" />
+</svg><span id="stars"></span></a>
+<details class="langs"><summary class="tool" aria-label="Language"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m5 8 6 6" />
+  <path d="m4 14 6-6 2-3" />
+  <path d="M2 5h12" />
+  <path d="M7 2h1" />
+  <path d="m22 22-5-10-5 10" />
+  <path d="M14 18h6" />
+</svg><span>TR</span></summary><div class="menu"><a href="../../../en/docs/guide/" data-lang="en" lang="en">English</a><a href="../../../docs/guide/" data-lang="ar" lang="ar">العربية</a><a href="../../../es/docs/guide/" data-lang="es" lang="es">Español</a><a href="../../../fr/docs/guide/" data-lang="fr" lang="fr">Français</a><a href="../../../de/docs/guide/" data-lang="de" lang="de">Deutsch</a><a href="../../../pt-BR/docs/guide/" data-lang="pt-BR" lang="pt-BR">Português (BR)</a><a href="../../../ru/docs/guide/" data-lang="ru" lang="ru">Русский</a><a href="../../../zh-CN/docs/guide/" data-lang="zh-CN" lang="zh-CN">简体中文</a><a href="../../../ja/docs/guide/" data-lang="ja" lang="ja">日本語</a><a href="../../../ko/docs/guide/" data-lang="ko" lang="ko">한국어</a><a href="../../../tr/docs/guide/" data-lang="tr" lang="tr" class="on">Türkçe</a><a href="../../../hi/docs/guide/" data-lang="hi" lang="hi">हिन्दी</a><a href="../../../id/docs/guide/" data-lang="id" lang="id">Bahasa Indonesia</a></div></details>
+<button class="tool" id="theme" type="button" aria-label="Theme"><span class="sun"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <circle cx="12" cy="12" r="4" />
+  <path d="M12 2v2" />
+  <path d="M12 20v2" />
+  <path d="m4.93 4.93 1.41 1.41" />
+  <path d="m17.66 17.66 1.41 1.41" />
+  <path d="M2 12h2" />
+  <path d="M20 12h2" />
+  <path d="m6.34 17.66-1.41 1.41" />
+  <path d="m19.07 4.93-1.41 1.41" />
+</svg></span><span class="moon"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
+</svg></span></button></header>
+<main data-copied="Kopyalandı"><div class="docs"><details class="side glass" open><summary><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M3 12h.01" />
+  <path d="M3 18h.01" />
+  <path d="M3 6h.01" />
+  <path d="M8 12h13" />
+  <path d="M8 18h13" />
+  <path d="M8 6h13" />
+</svg>Ses tasarımı teori rehberi (Arapça)</summary><nav><div class="group"><h4>Buradan başlayın</h4><a href="../../../tr/docs/overview/">Genel bakış</a><a href="../../../tr/docs/start/">Başlarken</a></div><div class="group"><h4>Beceri</h4><a href="../../../tr/docs/skill/">Yapay zekâ işletim kılavuzu</a><a href="../../../tr/docs/events/">Olay kataloğu</a><a href="../../../tr/docs/identity/">Kimlik tarifleri</a><a href="../../../tr/docs/interview/">Görüşme soru bankası</a><a href="../../../tr/docs/craft/">Ustalık rehberi</a><a href="../../../tr/docs/sources/">Kaynaklar</a></div><div class="group"><h4>Rehberler</h4><a href="../../../tr/docs/guide/" aria-current="page">Ses tasarımı teori rehberi (Arapça)</a><a href="../../../tr/docs/story/">Örnek nasıl yapıldı</a><a href="../../../tr/docs/soundmap/">Clyro ses haritası</a></div><div class="group"><h4>Proje</h4><a href="../../../tr/docs/arch/">Mimari</a><a href="../../../tr/docs/brand/">Marka rehberi</a><a href="../../../tr/docs/contrib/">Katkı</a><a href="../../../tr/docs/changes/">Değişiklikler</a></div></nav></details>
+<article class="glass"><button class="copymd" type="button"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <rect width="14" height="14" x="8" y="8" rx="2" ry="2" />
+  <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" />
+</svg><span>Markdown olarak kopyala</span></button><div class="md" lang="tr" dir="ltr"><p>UI Reklamları ve Hareketli Grafikler İçin Ses Efektleri Tasarlama ve Üretme Kapsamlı Rehberi</p>
+<p>Modern Product Sound Design · UI Motion Graphics · Audio Production</p>
+<p>Sürüm: 1.0
+Dil: Arapça
+Amaç: Hazır ses efektleri indirmekle yetinmek yerine, ses efektleri tasarlamayı ve sıfırdan üretmeyi öğrenmek.</p>
+<hr>
+<p>İçindekiler</p>
+<ol>
+<li>Hangi alanı öğreniyoruz?</li>
+<li>Görüntü ve ses arasındaki ilişkiyi anlamak</li>
+<li>Anlaşılması gereken ses temelleri</li>
+<li>Ses efekti aileleri</li>
+<li>Ses üretme yöntemleri</li>
+<li>Elektronik üretimle ses tasarlama Synthesis</li>
+<li>Kayıtla ses üretme Foley &amp; Field Recording</li>
+<li>Ses katmanları oluşturma Sound Layering</li>
+<li>Ses işleme Audio Processing</li>
+<li>Ses hareketi tasarlama Whoosh &amp; Sweep</li>
+<li>Kullanıcı arayüzü sesleri tasarlama UI Sound Design</li>
+<li>Ürün ses kimliğini tasarlama</li>
+<li>Sesi hareketle senkronize etme Animation Sync</li>
+<li>Araçlar ve yazılımlar</li>
+<li>Ücretsiz ses kaynakları</li>
+<li>Lisanslar ve kullanım hakları</li>
+<li>Ses efekti kütüphanesini düzenleme</li>
+<li>Reklam üretimi için eksiksiz iş akışı</li>
+<li>Adım adım uygulamalar</li>
+<li>Miksaj ve dışa aktarma</li>
+<li>Yaygın hatalar</li>
+<li>Sıfırdan eğitim planı</li>
+<li>Uygulamalı alıştırmalar</li>
+<li>Sonucu değerlendirme ölçütleri</li>
+<li>Terimler sözlüğü</li>
+<li>Son kontrol listesi</li>
+<li>Kaynaklar</li>
+</ol>
+<hr>
+<ol>
+<li>Hangi alanı öğreniyoruz?</li>
+</ol>
+<p>Bu rehberin hedeflediği alan, çeşitli uzmanlıkların birleşimidir:</p>
+<ul>
+<li>Sound Design: Ses tasarlama ve ses kimliği oluşturma.</li>
+<li>UI Sound Design: Arayüzlerle etkileşim sesleri tasarlama.</li>
+<li>Product Sound Design: Dijital ürünün karakterini ifade eden sesi tasarlama.</li>
+<li>Motion Graphics Sound Design: Hareketlere, geçişlere ve hareketli öğelere eşlik eden sesleri tasarlama.</li>
+<li>Foley: Gerçekçi sesleri kaydedip yeni efektler üretmek için kullanma.</li>
+<li>Sound Synthesis: Elektronik sesleri sıfırdan üretme.</li>
+<li>Audio Post-production: Sesi işleme, miksajını yapma ve son video için hazırlama.</li>
+</ul>
+<p>Bu uzmanlıklar aynı şey değildir, ancak profesyonel bir dijital reklam üretiminde iç içe geçer.</p>
+<p>1.1 Ulaşmak istediğimiz sonuç nedir?</p>
+<p>Bir uygulama reklamı hayal edin:</p>
+<ul>
+<li>Uygulamanın logosu görünür.</li>
+<li>Bir kart ekranın yan tarafından hareket eder.</li>
+<li>Kullanıcı bir düğmeye basar.</li>
+<li>Yeni bir pencere açılır.</li>
+<li>İstatistik rakamları hızla değişir.</li>
+<li>Bir düğmenin durumu OFF konumundan ON konumuna geçer.</li>
+<li>Bir başarı mesajı görünür.</li>
+<li>Reklam, logonun görünmesiyle biter.</li>
+</ul>
+<p>İstenen şey, tüm bu olaylara birer ses eklemek değildir.</p>
+<p>İstenen şey, her birinin işlevi, karakteri ve uygun zamanlaması olan, birbiriyle uyumlu sesler tasarlamaktır.</p>
+<p>Örneğin:</p>
+<p>Görsel olay| Ses fikri
+Logonun görünmesi| Marka için ayırt edici kısa bir ses
+Kartın görünmesi| Hareket hissi veren yumuşak bir Pop
+Düğmeye basılması| Hassas bir Click veya Tap
+Toggle'ın etkinleştirilmesi| Tick veya Switch
+Pencerenin görünmesi| Hafif bir Whoosh ile Pop
+Hareketli sayaç| Digital Ticks veya Data Blips
+İşlemin başarılı olması| Confirmation Tone
+Sahneler arasındaki geçiş| Sweep veya Transition
+Bir öğenin kaybolması| Reverse veya Soft Tail</p>
+<p>Bunlar yalnızca örneklerdir; her düğmenin ses çıkarması gerektiğine dair bir kural yoktur.</p>
+<p>1.2 İyi bir sesi iyi yapan nedir?</p>
+<p>Bu alandaki iyi bir ses:</p>
+<ol>
+<li>Net olmalıdır: Sesi çok açmaya gerek kalmadan ayırt edilebilmelidir.</li>
+<li>Uygun olmalıdır: Gördüğümüz hareketin niteliğini yansıtmalıdır.</li>
+<li>Tutarlı olmalıdır: Aynı ses kimliğine ait olmalıdır.</li>
+<li>Gerektiğinde kısa olmalıdır: Sahnenin önüne geçmemelidir.</li>
+<li>Doğru zamanlanmalıdır: Doğru anda gerçekleşmelidir.</li>
+<li>Rahatsız edici olmamalıdır: Tekrarlandığında yorucu hâle gelmemelidir.</li>
+<li>Temiz olmalıdır: İstenmeyen parazit veya ses kırpılması içermemelidir.</li>
+</ol>
+<p>Apple'ın ses tasarımı yönergeleri, sesin ürünün estetiğine uygun, net ve rahatsız edici olmaması ve ölçülü kullanılması gerektiğini vurgular. Ayrıca sessizliğin yalnızca sesin yokluğu değil, tasarımın önemli bir parçası olduğuna dikkat çeker.</p>
+<hr>
+<ol start="2">
+<li>Görüntü ve ses arasındaki ilişkiyi anlamak</li>
+</ol>
+<p>Herhangi bir ses üretmeden önce görsel olarak ne olduğunu anlamalısınız.</p>
+<p>2.1 Ses bir süs değildir</p>
+<p>Ses farklı işlevler görür:</p>
+<p>Birinci işlev: Feedback</p>
+<p>İzleyiciye bir olayın gerçekleştiğini bildirmek.</p>
+<p>Örnek: Bir düğmeye basılmasının ardından Click sesi gelmesi.</p>
+<p>İkinci işlev: Emphasis</p>
+<p>Önemli bir görsel olayı vurgulamak.</p>
+<p>Örnek: Öne çıkan bir kartın görünmesinin ardından hafif bir Pop gelmesi.</p>
+<p>Üçüncü işlev: Movement</p>
+<p>Harekete hız veya yön hissi vermek.</p>
+<p>Örnek: Bir pencerenin soldan sağa geçişine kısa bir Sweep sesinin eşlik etmesi.</p>
+<p>Dördüncü işlev: Personality</p>
+<p>Ürüne sesli bir kişilik kazandırmak.</p>
+<p>Örnek: Bir finans uygulaması temiz ve hassas sesler kullanabilirken, yaratıcı bir uygulama daha eğlenceli sesler kullanabilir.</p>
+<p>Beşinci işlev: Hierarchy</p>
+<p>Öğelerin önemini belirlemek.</p>
+<p>Küçük bir düğmenin görünme sesiyle şirket logosunun görünme sesinin aynı olması mantıklı değildir.</p>
+<p>2.2 Hareketi analiz ederek başlayın</p>
+<p>Reklamı izlerken şunları sorun:</p>
+<ul>
+<li>Hangi öğe hareket etti?</li>
+<li>Aniden mi yoksa yavaş yavaş mı göründü?</li>
+<li>Hızlı mı yoksa yavaş mı hareket etti?</li>
+<li>Aniden mi yoksa kademeli olarak mı durdu?</li>
+<li>Bir çarpışma veya temas oldu mu?</li>
+<li>Öğe ağır mı, hafif mi?</li>
+<li>Hareket temel mi, ikincil mi?</li>
+<li>Gerçekten bir sese ihtiyaç var mı?</li>
+</ul>
+<p>Örnek:</p>
+<p>Bir kart alttan görünür ve ekranın ortasında durur.</p>
+<p>Analiz:</p>
+<ol>
+<li>Hareketin başlangıcı: Bir kalkış hissi gerekebilir.</li>
+<li>Hareket sırasında: Yumuşak bir Whoosh gerekebilir.</li>
+<li>Durma anı: Hafif bir Pop veya Tap gerekebilir.</li>
+<li>Durduktan sonra: Çok kısa bir Tail eklenebilir.</li>
+</ol>
+<p>Dört katmanın tümünü her zaman kullanmak gerekmez.</p>
+<p>2.3 Sound Map</p>
+<p>Ses haritası, görsel olayları seslerle ilişkilendiren bir tablodur.</p>
+<p>Örnek:</p>
+<p>Zamanlama| Olay| Ses| Öncelik
+00:00| Logonun görünmesi| Logo Sound| Yüksek
+00:01| Başlığın görünmesi| Soft Pop| Orta
+00:02| Ekran geçişi| Whoosh| Orta
+00:03| Düğmeye basılması| Click| Yüksek
+00:04| Kartın görünmesi| Pop + Tick| Orta
+00:06| Rakamların hareketi| Data Blips| Düşük
+00:08| Başarı mesajı| Confirmation| Yüksek
+00:10| Reklamın bitişi| Logo Sound| Yüksek</p>
+<p>Bu harita gelişigüzel seçimleri önler ve sesleri dağıtmanıza yardımcı olur.</p>
+<hr>
+<ol start="3">
+<li>Anlaşılması gereken ses temelleri</li>
+</ol>
+<p>Başlamadan önce akademik düzeyde ses mühendisliği eğitimi almanız gerekmez; ancak çalışmanızın kalitesini doğrudan etkileyecek temel kavramlar vardır.</p>
+<p>3.1 Frequency — frekans</p>
+<p>Frekans, ses dalgasının saniyedeki titreşim sayısıdır ve Hertz veya Hz birimiyle ölçülür.</p>
+<p>Basitçe:</p>
+<ul>
+<li>Düşük frekans: Derin ses.</li>
+<li>Orta frekans: Daha net ve belirgin ses.</li>
+<li>Yüksek frekans: Keskin veya parlak ses.</li>
+</ul>
+<p>Yaklaşık örnekler:</p>
+<p>Aralık| Yaygın izlenim
+20–100 Hz| Çok derin
+100–300 Hz| Gövde ve dolgunluk
+300–2000 Hz| Birçok sesin netliğinde önemli bir bölüm
+2000–6000 Hz| Ayrıntılar ve belirginlik
+6000–12000 Hz| Parlaklık ve keskin ayrıntılar
+12000 Hz ve üzeri| Hava ve yüksek ayrıntılar</p>
+<p>Bunlar yaklaşık aralıklardır; her ses için sabit sınırlar değildir.</p>
+<p>UI efektlerinde orta ve yüksek frekanslar ayrıntıları belirginleştirmek için önemli olabilir. Öte yandan, özellikle küçük telefon hoparlörlerinden dinlerken düşük frekanslar her zaman işe yaramayabilir.</p>
+<p>3.2 Amplitude — genlik</p>
+<p>Genlik, ses sinyalinin gücüyle ilişkilidir.</p>
+<p>Genlik yükseldikçe sinyal düzeyi artar; ancak bu, sesin mutlaka daha güzel olduğu anlamına gelmez.</p>
+<p>Aşırı yüksek ses rahatsız edici olabilir veya Clipping'e yol açabilir.</p>
+<p>3.3 Decibel — desibel</p>
+<p>Ses düzeylerini veya bunlardaki değişimleri ifade etmek için dB birimi kullanılır.</p>
+<p>Dijital programlarda genellikle dijital üst sınıra göre sinyal düzeyini ölçen dBFS değerini görürsünüz.</p>
+<ul>
+<li>0 dBFS üst sınırdır.</li>
+<li>Negatif değerler daha düşük düzey anlamına gelir.</li>
+<li>Dijital sınırın aşılması Clipping'e yol açar.</li>
+</ul>
+<p>3.4 Waveform — dalga biçimi</p>
+<p>Dalga biçimi, ses sinyalinin zaman içindeki değişiminin görsel gösterimidir.</p>
+<p>Temel biçimler şunlardır:</p>
+<ul>
+<li>Sine Wave: Yumuşak ve basit bir dalga.</li>
+<li>Square Wave: Harmonikler açısından zengin, dijital veya keskin bir karakter veren dalga.</li>
+<li>Sawtooth Wave: Harmonikler açısından zengin bir dalga.</li>
+<li>Triangle Wave: Sinüs dalgasına benzer, ancak harmonik içeriği farklıdır.</li>
+<li>Noise: Geniş bir frekans aralığında bileşenler içeren, periyodik olmayan sinyal.</li>
+</ul>
+<p>Bu biçimler elektronik ses üretirken önemlidir.</p>
+<p>3.5 Envelope — ses zarfı</p>
+<p>Zarf, ses düzeyinin zaman içinde nasıl değiştiğini açıklar.</p>
+<p>En bilinen modellerinden biri ADSR'dir:</p>
+<ul>
+<li>Attack: Sesin tepe düzeyine ulaşmasının ne kadar sürdüğü.</li>
+<li>Decay: Tepe düzeyinden devam düzeyine düşüş.</li>
+<li>Sustain: Olay devam ederken sesin düzeyi.</li>
+<li>Release: Olay sona erdikten sonra sesin kaybolmasının ne kadar sürdüğü.</li>
+</ul>
+<p>Örnek:</p>
+<p>Kısa bir Click çok hızlı bir Attack'a ve kısa bir Release'e sahip olabilir.</p>
+<p>Elektronik bir pencere sesi ise hızlı bir Attack'a ve biraz daha uzun bir Release'e sahip olabilir.</p>
+<p>3.6 Transient — keskin başlangıç</p>
+<p>Transient, sesin ilk ve hızlı bölümüdür; genellikle olayın ne zaman gerçekleştiğini belirlemeye yardımcı olur.</p>
+<p>Örneğin:</p>
+<ul>
+<li>Tıklamanın başlangıcı.</li>
+<li>Hafif bir vuruş.</li>
+<li>Küçük bir çarpma.</li>
+<li>Bir tuş sesinin başlangıcı.</li>
+</ul>
+<p>Ses çok yumuşaksa ve belirgin bir Transient içermiyorsa, ne zaman gerçekleştiği belirsiz gelebilir.</p>
+<p>Çok keskinse rahatsız edici hâle gelebilir.</p>
+<p>3.7 Timbre — ses karakteri</p>
+<p>İki sesin frekansları ve düzeyleri yaklaşık olarak aynı olsa bile birbirinden farklı duyulmasını sağlar.</p>
+<p>Ses şu karakterlerden birine sahip olabilir:</p>
+<ul>
+<li>Metalik.</li>
+<li>Cam gibi.</li>
+<li>Plastik.</li>
+<li>Yumuşak.</li>
+<li>Dijital.</li>
+<li>Havadar.</li>
+<li>Ahşap.</li>
+<li>Mekanik.</li>
+</ul>
+<p>Ses karakterini seçmek, ürün kimliği oluşturmanın en önemli unsurlarından biridir.</p>
+<p>3.8 Pitch — ses perdesi</p>
+<p>Pitch, sesin yüksek veya alçak duyulmasıdır.</p>
+<p>Pitch'i yükseltmek sesi daha küçük, daha hafif veya daha keskin; düşürmek ise daha derin veya daha ağır hissettirebilir.</p>
+<p>Ancak etki, orijinal malzemeye ve işleme yöntemine bağlıdır.</p>
+<p>3.9 Duration — süre</p>
+<p>Süre, ses efektinin kimliğinde temel bir unsurdur.</p>
+<p>Aynı ses:</p>
+<ul>
+<li>Kısa olduğunda hızlı ve doğrudan duyulabilir.</li>
+<li>Biraz uzadığında yumuşak hissedilebilir.</li>
+<li>Daha uzun bir kuyruğa sahip olduğunda ağır hissedilebilir.</li>
+<li>Yavaşça yükselip aniden kesildiğinde gerginlik yaratabilir.</li>
+</ul>
+<p>Tüm efektler için ortak bir süre yoktur.</p>
+<hr>
+<ol start="4">
+<li>Ses efekti aileleri</li>
+</ol>
+<p>Bunlar, yazılım ve uygulama reklamlarında ve hareketli grafiklerde ihtiyaç duyacağınız en önemli ses aileleridir.</p>
+<p>4.1 Click / Tap / Tick</p>
+<p>Etkileşimi veya teması belirten çok kısa sesler.</p>
+<p>Kullanım alanları:</p>
+<ul>
+<li>Düğmeye basma.</li>
+<li>Bir öğeye tıklama.</li>
+<li>Bir seçeneği etkinleştirme.</li>
+<li>Bir öğeyi seçme.</li>
+<li>Küçük bir seçimi onaylama.</li>
+</ul>
+<p>Olası özellikleri:</p>
+<ul>
+<li>Kısa süre.</li>
+<li>Net bir başlangıç.</li>
+<li>Küçük bir ses gövdesi.</li>
+<li>Kısa veya hiç olmayan bir kuyruk.</li>
+</ul>
+<p>Yaklaşık farkları:</p>
+<ul>
+<li>Click: Tıklama.</li>
+<li>Tap: Daha yumuşak bir dokunuş.</li>
+<li>Tick: Küçük bir mekanizmanın hareketini andıran hassas bir ses.</li>
+</ul>
+<p>4.2 Pop</p>
+<p>Bir şeyin görünmesi veya genişlemesi hissi veren kısa bir ses.</p>
+<p>Kullanım alanları:</p>
+<ul>
+<li>Kartın görünmesi.</li>
+<li>Pencerenin görünmesi.</li>
+<li>Bir öğenin düğmeden çıkması.</li>
+<li>Bildirimin görünmesi.</li>
+<li>Bir öğenin yerine oturması.</li>
+</ul>
+<p>Pop şu karakterlerden birine sahip olabilir:</p>
+<ul>
+<li>Yumuşak.</li>
+<li>Plastik.</li>
+<li>Dijital.</li>
+<li>Havadar.</li>
+<li>Biraz derin.</li>
+</ul>
+<p>4.3 Confirmation Sounds</p>
+<p>Bir olayın başarılı veya tamamlanmış olduğunu onaylayan sesler.</p>
+<p>Kullanım alanları:</p>
+<ul>
+<li>İşlemin başarılı olması.</li>
+<li>Dosyanın kaydedilmesi.</li>
+<li>Yüklemenin tamamlanması.</li>
+<li>Bir ayarın etkinleştirilmesi.</li>
+<li>Oturum açmanın başarılı olması.</li>
+</ul>
+<p>Ses tek bir notadan veya iki kısa notadan oluşabilir.</p>
+<p>Önemli olan, net olması ve sıradan gezinme seslerinden farklılaşmasıdır.</p>
+<p>4.4 Whoosh / Sweep</p>
+<p>Hareket ve geçiş sesleri.</p>
+<p>Kullanım alanları:</p>
+<ul>
+<li>Sahne geçişi.</li>
+<li>Kart hareketi.</li>
+<li>Bir öğenin ekranın yanından girmesi.</li>
+<li>Bir öğenin çıkması.</li>
+<li>Kamera hareketi.</li>
+<li>Başlığın hızlı hareketi.</li>
+</ul>
+<p>Ses şu karakterlerden birine sahip olabilir:</p>
+<ul>
+<li>Air Whoosh.</li>
+<li>Digital Sweep.</li>
+<li>Soft Sweep.</li>
+<li>Reverse Sweep.</li>
+<li>Short Transition.</li>
+</ul>
+<p>4.5 Mechanical / Detent / Latch</p>
+<p>Mekanik bir düzenek hissi veren sesler.</p>
+<p>Kullanım alanları:</p>
+<ul>
+<li>Toggle.</li>
+<li>Slider.</li>
+<li>Switch.</li>
+<li>Bir kartın yerine oturması.</li>
+<li>Bir öğenin kilitlenmesi veya açılması.</li>
+<li>Teknik karakterli arayüz hareketleri.</li>
+</ul>
+<p>Kayıtlı seslerden veya sentetik katmanlardan oluşturulabilir.</p>
+<p>4.6 Digital Blips</p>
+<p>Kısa elektronik sesler.</p>
+<p>Kullanım alanları:</p>
+<ul>
+<li>Rakamların değişmesi.</li>
+<li>Veriler.</li>
+<li>İstatistikler.</li>
+<li>Bilgilerin görünmesi.</li>
+<li>Yapay zekâ arayüzleri.</li>
+<li>Yükleme.</li>
+<li>Göstergelerin hareketi.</li>
+</ul>
+<p>Kısa bir notadan veya art arda gelen bir dizi notadan oluşabilir.</p>
+<p>4.7 Data / Count-up</p>
+<p>Değişen rakamlara eşlik eden sesler.</p>
+<p>Örnek:</p>
+<p>0'dan 1000'e çıkan sayaç.</p>
+<p>Hareket sırasında hızı veya perdesi değişen Ticks ya da Blips sesleri kullanılabilir.</p>
+<p>Her rakama mutlaka bir ses vermeyin; bu gürültüye dönüşebilir.</p>
+<p>4.8 Air / Texture</p>
+<p>Hareket veya alan hissi katan hafif ses katmanları.</p>
+<p>Örneğin:</p>
+<ul>
+<li>Air.</li>
+<li>Soft Hiss.</li>
+<li>Subtle Noise.</li>
+<li>Texture.</li>
+<li>Light Rumble.</li>
+</ul>
+<p>Bunlar çok dikkatli kullanılmalı ve genellikle düşük düzeyde tutulmalıdır.</p>
+<p>4.9 Reverse Sounds</p>
+<p>Hareketi belirli bir ana doğru çekiyormuş gibi duyulan sesler.</p>
+<p>Bazen şunlardan önce kullanılır:</p>
+<ul>
+<li>Logonun görünmesi.</li>
+<li>Önemli bir geçiş.</li>
+<li>Bir öğenin ortaya çıkması.</li>
+<li>Görsel bir çarpışma.</li>
+<li>Bir sahnenin başlangıcı.</li>
+</ul>
+<p>Başka bir ses ters çevrilerek veya Noise ve Volume Envelope kullanılarak üretilebilir.</p>
+<p>4.10 Logo Stings</p>
+<p>Markayı temsil eden kısa bir ses.</p>
+<p>Yalnızca güçlü bir vuruş sesi değildir; ayırt edilebilen bir ses imzasıdır.</p>
+<p>Şunlardan oluşabilir:</p>
+<ul>
+<li>Nota.</li>
+<li>Pop.</li>
+<li>Digital Blip.</li>
+<li>Havadar katman.</li>
+<li>Kısa frekans hareketi.</li>
+</ul>
+<hr>
+<ol start="5">
+<li>Ses üretme yöntemleri</li>
+</ol>
+<p>Öğrenmeniz gereken dört temel yöntem vardır.</p>
+<p>5.1 Synthesis — sentezleme</p>
+<p>Ses üreteçleri kullanarak elektronik bir sesi sıfırdan oluşturmak.</p>
+<p>Şunlar için uygundur:</p>
+<ul>
+<li>Clicks.</li>
+<li>Blips.</li>
+<li>Tones.</li>
+<li>Digital Pops.</li>
+<li>Sweeps.</li>
+<li>R
+<a href="https://www.audacityteam.org/manual/generators/">https://www.audacityteam.org/manual/generators/</a> <a href="https://www.audacityteam.org/">https://www.audacityteam.org/</a> <a href="https://www.reaper.fm/">https://www.reaper.fm/</a> <a href="https://www.blackmagicdesign.com/products/davinciresolve">https://www.blackmagicdesign.com/products/davinciresolve</a> <a href="https://github.com/Robj1925/free-sfx-library">https://github.com/Robj1925/free-sfx-library</a> <a href="https://kenney.nl/assets/interface-sounds">https://kenney.nl/assets/interface-sounds</a> <a href="https://kenney.nl/">https://kenney.nl/</a> <a href="https://freesound.org/">https://freesound.org/</a> <a href="https://pixabay.com/sound-effects/">https://pixabay.com/sound-effects/</a> <a href="https://developer.apple.com/videos/play/wwdc2017/803/">https://developer.apple.com/videos/play/wwdc2017/803/</a> <a href="https://www.acoustics.asn.au/conference_proceedings/AAS2025/papers/p125.pdf">https://www.acoustics.asn.au/conference_proceedings/AAS2025/papers/p125.pdf</a> <a href="https://onlinelibrary.wiley.com/doi/10.1155/hbe2/5925146">https://onlinelibrary.wiley.com/doi/10.1155/hbe2/5925146</a> <a href="https://pub.dega-akustik.de/ICA2019/data/articles/000354.pdf">https://pub.dega-akustik.de/ICA2019/data/articles/000354.pdf</a> <a href="https://m2.material.io/design/sound/about-sound.html">https://m2.material.io/design/sound/about-sound.html</a> <a href="https://design.samsung.com/global/contents/one-ui/download/oneui_design_guide_eng.pdf">https://design.samsung.com/global/contents/one-ui/download/oneui_design_guide_eng.pdf</a> <a href="https://www.audacityteam.org/manual/generators/">https://www.audacityteam.org/manual/generators/</a> <a href="https://www.audacityteam.org/manual/menu-bar/generate/">https://www.audacityteam.org/manual/menu-bar/generate/</a> <a href="https://www.audacityteam.org/manual/effects/noise-removal-and-repair/noise-reduction/">https://www.audacityteam.org/manual/effects/noise-removal-and-repair/noise-reduction/</a> <a href="https://support.audacityteam.org/audio-editing/reducing-dynamic-range-compressor-limiter">https://support.audacityteam.org/audio-editing/reducing-dynamic-range-compressor-limiter</a> <a href="https://github.com/Robj1925/free-sfx-library">https://github.com/Robj1925/free-sfx-library</a> <a href="https://kenney.nl/assets/interface-sounds">https://kenney.nl/assets/interface-sounds</a> <a href="https://freesound.org/">https://freesound.org/</a> <a href="https://freesound.org/help/faq/">https://freesound.org/help/faq/</a> <a href="https://pixabay.com/sound-effects/">https://pixabay.com/sound-effects/</a></li>
+</ul>
+</div><textarea class="raw" hidden>UI Reklamları ve Hareketli Grafikler İçin Ses Efektleri Tasarlama ve Üretme Kapsamlı Rehberi
+
+Modern Product Sound Design · UI Motion Graphics · Audio Production
+
+Sürüm: 1.0
+Dil: Arapça
+Amaç: Hazır ses efektleri indirmekle yetinmek yerine, ses efektleri tasarlamayı ve sıfırdan üretmeyi öğrenmek.
+
+---
+
+İçindekiler
+
+1. Hangi alanı öğreniyoruz?
+2. Görüntü ve ses arasındaki ilişkiyi anlamak
+3. Anlaşılması gereken ses temelleri
+4. Ses efekti aileleri
+5. Ses üretme yöntemleri
+6. Elektronik üretimle ses tasarlama Synthesis
+7. Kayıtla ses üretme Foley &amp; Field Recording
+8. Ses katmanları oluşturma Sound Layering
+9. Ses işleme Audio Processing
+10. Ses hareketi tasarlama Whoosh &amp; Sweep
+11. Kullanıcı arayüzü sesleri tasarlama UI Sound Design
+12. Ürün ses kimliğini tasarlama
+13. Sesi hareketle senkronize etme Animation Sync
+14. Araçlar ve yazılımlar
+15. Ücretsiz ses kaynakları
+16. Lisanslar ve kullanım hakları
+17. Ses efekti kütüphanesini düzenleme
+18. Reklam üretimi için eksiksiz iş akışı
+19. Adım adım uygulamalar
+20. Miksaj ve dışa aktarma
+21. Yaygın hatalar
+22. Sıfırdan eğitim planı
+23. Uygulamalı alıştırmalar
+24. Sonucu değerlendirme ölçütleri
+25. Terimler sözlüğü
+26. Son kontrol listesi
+27. Kaynaklar
+
+---
+
+1. Hangi alanı öğreniyoruz?
+
+Bu rehberin hedeflediği alan, çeşitli uzmanlıkların birleşimidir:
+
+- Sound Design: Ses tasarlama ve ses kimliği oluşturma.
+- UI Sound Design: Arayüzlerle etkileşim sesleri tasarlama.
+- Product Sound Design: Dijital ürünün karakterini ifade eden sesi tasarlama.
+- Motion Graphics Sound Design: Hareketlere, geçişlere ve hareketli öğelere eşlik eden sesleri tasarlama.
+- Foley: Gerçekçi sesleri kaydedip yeni efektler üretmek için kullanma.
+- Sound Synthesis: Elektronik sesleri sıfırdan üretme.
+- Audio Post-production: Sesi işleme, miksajını yapma ve son video için hazırlama.
+
+Bu uzmanlıklar aynı şey değildir, ancak profesyonel bir dijital reklam üretiminde iç içe geçer.
+
+1.1 Ulaşmak istediğimiz sonuç nedir?
+
+Bir uygulama reklamı hayal edin:
+
+- Uygulamanın logosu görünür.
+- Bir kart ekranın yan tarafından hareket eder.
+- Kullanıcı bir düğmeye basar.
+- Yeni bir pencere açılır.
+- İstatistik rakamları hızla değişir.
+- Bir düğmenin durumu OFF konumundan ON konumuna geçer.
+- Bir başarı mesajı görünür.
+- Reklam, logonun görünmesiyle biter.
+
+İstenen şey, tüm bu olaylara birer ses eklemek değildir.
+
+İstenen şey, her birinin işlevi, karakteri ve uygun zamanlaması olan, birbiriyle uyumlu sesler tasarlamaktır.
+
+Örneğin:
+
+Görsel olay| Ses fikri
+Logonun görünmesi| Marka için ayırt edici kısa bir ses
+Kartın görünmesi| Hareket hissi veren yumuşak bir Pop
+Düğmeye basılması| Hassas bir Click veya Tap
+Toggle'ın etkinleştirilmesi| Tick veya Switch
+Pencerenin görünmesi| Hafif bir Whoosh ile Pop
+Hareketli sayaç| Digital Ticks veya Data Blips
+İşlemin başarılı olması| Confirmation Tone
+Sahneler arasındaki geçiş| Sweep veya Transition
+Bir öğenin kaybolması| Reverse veya Soft Tail
+
+Bunlar yalnızca örneklerdir; her düğmenin ses çıkarması gerektiğine dair bir kural yoktur.
+
+1.2 İyi bir sesi iyi yapan nedir?
+
+Bu alandaki iyi bir ses:
+
+1. Net olmalıdır: Sesi çok açmaya gerek kalmadan ayırt edilebilmelidir.
+2. Uygun olmalıdır: Gördüğümüz hareketin niteliğini yansıtmalıdır.
+3. Tutarlı olmalıdır: Aynı ses kimliğine ait olmalıdır.
+4. Gerektiğinde kısa olmalıdır: Sahnenin önüne geçmemelidir.
+5. Doğru zamanlanmalıdır: Doğru anda gerçekleşmelidir.
+6. Rahatsız edici olmamalıdır: Tekrarlandığında yorucu hâle gelmemelidir.
+7. Temiz olmalıdır: İstenmeyen parazit veya ses kırpılması içermemelidir.
+
+Apple'ın ses tasarımı yönergeleri, sesin ürünün estetiğine uygun, net ve rahatsız edici olmaması ve ölçülü kullanılması gerektiğini vurgular. Ayrıca sessizliğin yalnızca sesin yokluğu değil, tasarımın önemli bir parçası olduğuna dikkat çeker.
+
+---
+
+2. Görüntü ve ses arasındaki ilişkiyi anlamak
+
+Herhangi bir ses üretmeden önce görsel olarak ne olduğunu anlamalısınız.
+
+2.1 Ses bir süs değildir
+
+Ses farklı işlevler görür:
+
+Birinci işlev: Feedback
+
+İzleyiciye bir olayın gerçekleştiğini bildirmek.
+
+Örnek: Bir düğmeye basılmasının ardından Click sesi gelmesi.
+
+İkinci işlev: Emphasis
+
+Önemli bir görsel olayı vurgulamak.
+
+Örnek: Öne çıkan bir kartın görünmesinin ardından hafif bir Pop gelmesi.
+
+Üçüncü işlev: Movement
+
+Harekete hız veya yön hissi vermek.
+
+Örnek: Bir pencerenin soldan sağa geçişine kısa bir Sweep sesinin eşlik etmesi.
+
+Dördüncü işlev: Personality
+
+Ürüne sesli bir kişilik kazandırmak.
+
+Örnek: Bir finans uygulaması temiz ve hassas sesler kullanabilirken, yaratıcı bir uygulama daha eğlenceli sesler kullanabilir.
+
+Beşinci işlev: Hierarchy
+
+Öğelerin önemini belirlemek.
+
+Küçük bir düğmenin görünme sesiyle şirket logosunun görünme sesinin aynı olması mantıklı değildir.
+
+2.2 Hareketi analiz ederek başlayın
+
+Reklamı izlerken şunları sorun:
+
+- Hangi öğe hareket etti?
+- Aniden mi yoksa yavaş yavaş mı göründü?
+- Hızlı mı yoksa yavaş mı hareket etti?
+- Aniden mi yoksa kademeli olarak mı durdu?
+- Bir çarpışma veya temas oldu mu?
+- Öğe ağır mı, hafif mi?
+- Hareket temel mi, ikincil mi?
+- Gerçekten bir sese ihtiyaç var mı?
+
+Örnek:
+
+Bir kart alttan görünür ve ekranın ortasında durur.
+
+Analiz:
+
+1. Hareketin başlangıcı: Bir kalkış hissi gerekebilir.
+2. Hareket sırasında: Yumuşak bir Whoosh gerekebilir.
+3. Durma anı: Hafif bir Pop veya Tap gerekebilir.
+4. Durduktan sonra: Çok kısa bir Tail eklenebilir.
+
+Dört katmanın tümünü her zaman kullanmak gerekmez.
+
+2.3 Sound Map
+
+Ses haritası, görsel olayları seslerle ilişkilendiren bir tablodur.
+
+Örnek:
+
+Zamanlama| Olay| Ses| Öncelik
+00:00| Logonun görünmesi| Logo Sound| Yüksek
+00:01| Başlığın görünmesi| Soft Pop| Orta
+00:02| Ekran geçişi| Whoosh| Orta
+00:03| Düğmeye basılması| Click| Yüksek
+00:04| Kartın görünmesi| Pop + Tick| Orta
+00:06| Rakamların hareketi| Data Blips| Düşük
+00:08| Başarı mesajı| Confirmation| Yüksek
+00:10| Reklamın bitişi| Logo Sound| Yüksek
+
+Bu harita gelişigüzel seçimleri önler ve sesleri dağıtmanıza yardımcı olur.
+
+---
+
+3. Anlaşılması gereken ses temelleri
+
+Başlamadan önce akademik düzeyde ses mühendisliği eğitimi almanız gerekmez; ancak çalışmanızın kalitesini doğrudan etkileyecek temel kavramlar vardır.
+
+3.1 Frequency — frekans
+
+Frekans, ses dalgasının saniyedeki titreşim sayısıdır ve Hertz veya Hz birimiyle ölçülür.
+
+Basitçe:
+
+- Düşük frekans: Derin ses.
+- Orta frekans: Daha net ve belirgin ses.
+- Yüksek frekans: Keskin veya parlak ses.
+
+Yaklaşık örnekler:
+
+Aralık| Yaygın izlenim
+20–100 Hz| Çok derin
+100–300 Hz| Gövde ve dolgunluk
+300–2000 Hz| Birçok sesin netliğinde önemli bir bölüm
+2000–6000 Hz| Ayrıntılar ve belirginlik
+6000–12000 Hz| Parlaklık ve keskin ayrıntılar
+12000 Hz ve üzeri| Hava ve yüksek ayrıntılar
+
+Bunlar yaklaşık aralıklardır; her ses için sabit sınırlar değildir.
+
+UI efektlerinde orta ve yüksek frekanslar ayrıntıları belirginleştirmek için önemli olabilir. Öte yandan, özellikle küçük telefon hoparlörlerinden dinlerken düşük frekanslar her zaman işe yaramayabilir.
+
+3.2 Amplitude — genlik
+
+Genlik, ses sinyalinin gücüyle ilişkilidir.
+
+Genlik yükseldikçe sinyal düzeyi artar; ancak bu, sesin mutlaka daha güzel olduğu anlamına gelmez.
+
+Aşırı yüksek ses rahatsız edici olabilir veya Clipping'e yol açabilir.
+
+3.3 Decibel — desibel
+
+Ses düzeylerini veya bunlardaki değişimleri ifade etmek için dB birimi kullanılır.
+
+Dijital programlarda genellikle dijital üst sınıra göre sinyal düzeyini ölçen dBFS değerini görürsünüz.
+
+- 0 dBFS üst sınırdır.
+- Negatif değerler daha düşük düzey anlamına gelir.
+- Dijital sınırın aşılması Clipping'e yol açar.
+
+3.4 Waveform — dalga biçimi
+
+Dalga biçimi, ses sinyalinin zaman içindeki değişiminin görsel gösterimidir.
+
+Temel biçimler şunlardır:
+
+- Sine Wave: Yumuşak ve basit bir dalga.
+- Square Wave: Harmonikler açısından zengin, dijital veya keskin bir karakter veren dalga.
+- Sawtooth Wave: Harmonikler açısından zengin bir dalga.
+- Triangle Wave: Sinüs dalgasına benzer, ancak harmonik içeriği farklıdır.
+- Noise: Geniş bir frekans aralığında bileşenler içeren, periyodik olmayan sinyal.
+
+Bu biçimler elektronik ses üretirken önemlidir.
+
+3.5 Envelope — ses zarfı
+
+Zarf, ses düzeyinin zaman içinde nasıl değiştiğini açıklar.
+
+En bilinen modellerinden biri ADSR'dir:
+
+- Attack: Sesin tepe düzeyine ulaşmasının ne kadar sürdüğü.
+- Decay: Tepe düzeyinden devam düzeyine düşüş.
+- Sustain: Olay devam ederken sesin düzeyi.
+- Release: Olay sona erdikten sonra sesin kaybolmasının ne kadar sürdüğü.
+
+Örnek:
+
+Kısa bir Click çok hızlı bir Attack'a ve kısa bir Release'e sahip olabilir.
+
+Elektronik bir pencere sesi ise hızlı bir Attack'a ve biraz daha uzun bir Release'e sahip olabilir.
+
+3.6 Transient — keskin başlangıç
+
+Transient, sesin ilk ve hızlı bölümüdür; genellikle olayın ne zaman gerçekleştiğini belirlemeye yardımcı olur.
+
+Örneğin:
+
+- Tıklamanın başlangıcı.
+- Hafif bir vuruş.
+- Küçük bir çarpma.
+- Bir tuş sesinin başlangıcı.
+
+Ses çok yumuşaksa ve belirgin bir Transient içermiyorsa, ne zaman gerçekleştiği belirsiz gelebilir.
+
+Çok keskinse rahatsız edici hâle gelebilir.
+
+3.7 Timbre — ses karakteri
+
+İki sesin frekansları ve düzeyleri yaklaşık olarak aynı olsa bile birbirinden farklı duyulmasını sağlar.
+
+Ses şu karakterlerden birine sahip olabilir:
+
+- Metalik.
+- Cam gibi.
+- Plastik.
+- Yumuşak.
+- Dijital.
+- Havadar.
+- Ahşap.
+- Mekanik.
+
+Ses karakterini seçmek, ürün kimliği oluşturmanın en önemli unsurlarından biridir.
+
+3.8 Pitch — ses perdesi
+
+Pitch, sesin yüksek veya alçak duyulmasıdır.
+
+Pitch'i yükseltmek sesi daha küçük, daha hafif veya daha keskin; düşürmek ise daha derin veya daha ağır hissettirebilir.
+
+Ancak etki, orijinal malzemeye ve işleme yöntemine bağlıdır.
+
+3.9 Duration — süre
+
+Süre, ses efektinin kimliğinde temel bir unsurdur.
+
+Aynı ses:
+
+- Kısa olduğunda hızlı ve doğrudan duyulabilir.
+- Biraz uzadığında yumuşak hissedilebilir.
+- Daha uzun bir kuyruğa sahip olduğunda ağır hissedilebilir.
+- Yavaşça yükselip aniden kesildiğinde gerginlik yaratabilir.
+
+Tüm efektler için ortak bir süre yoktur.
+
+---
+
+4. Ses efekti aileleri
+
+Bunlar, yazılım ve uygulama reklamlarında ve hareketli grafiklerde ihtiyaç duyacağınız en önemli ses aileleridir.
+
+4.1 Click / Tap / Tick
+
+Etkileşimi veya teması belirten çok kısa sesler.
+
+Kullanım alanları:
+
+- Düğmeye basma.
+- Bir öğeye tıklama.
+- Bir seçeneği etkinleştirme.
+- Bir öğeyi seçme.
+- Küçük bir seçimi onaylama.
+
+Olası özellikleri:
+
+- Kısa süre.
+- Net bir başlangıç.
+- Küçük bir ses gövdesi.
+- Kısa veya hiç olmayan bir kuyruk.
+
+Yaklaşık farkları:
+
+- Click: Tıklama.
+- Tap: Daha yumuşak bir dokunuş.
+- Tick: Küçük bir mekanizmanın hareketini andıran hassas bir ses.
+
+4.2 Pop
+
+Bir şeyin görünmesi veya genişlemesi hissi veren kısa bir ses.
+
+Kullanım alanları:
+
+- Kartın görünmesi.
+- Pencerenin görünmesi.
+- Bir öğenin düğmeden çıkması.
+- Bildirimin görünmesi.
+- Bir öğenin yerine oturması.
+
+Pop şu karakterlerden birine sahip olabilir:
+
+- Yumuşak.
+- Plastik.
+- Dijital.
+- Havadar.
+- Biraz derin.
+
+4.3 Confirmation Sounds
+
+Bir olayın başarılı veya tamamlanmış olduğunu onaylayan sesler.
+
+Kullanım alanları:
+
+- İşlemin başarılı olması.
+- Dosyanın kaydedilmesi.
+- Yüklemenin tamamlanması.
+- Bir ayarın etkinleştirilmesi.
+- Oturum açmanın başarılı olması.
+
+Ses tek bir notadan veya iki kısa notadan oluşabilir.
+
+Önemli olan, net olması ve sıradan gezinme seslerinden farklılaşmasıdır.
+
+4.4 Whoosh / Sweep
+
+Hareket ve geçiş sesleri.
+
+Kullanım alanları:
+
+- Sahne geçişi.
+- Kart hareketi.
+- Bir öğenin ekranın yanından girmesi.
+- Bir öğenin çıkması.
+- Kamera hareketi.
+- Başlığın hızlı hareketi.
+
+Ses şu karakterlerden birine sahip olabilir:
+
+- Air Whoosh.
+- Digital Sweep.
+- Soft Sweep.
+- Reverse Sweep.
+- Short Transition.
+
+4.5 Mechanical / Detent / Latch
+
+Mekanik bir düzenek hissi veren sesler.
+
+Kullanım alanları:
+
+- Toggle.
+- Slider.
+- Switch.
+- Bir kartın yerine oturması.
+- Bir öğenin kilitlenmesi veya açılması.
+- Teknik karakterli arayüz hareketleri.
+
+Kayıtlı seslerden veya sentetik katmanlardan oluşturulabilir.
+
+4.6 Digital Blips
+
+Kısa elektronik sesler.
+
+Kullanım alanları:
+
+- Rakamların değişmesi.
+- Veriler.
+- İstatistikler.
+- Bilgilerin görünmesi.
+- Yapay zekâ arayüzleri.
+- Yükleme.
+- Göstergelerin hareketi.
+
+Kısa bir notadan veya art arda gelen bir dizi notadan oluşabilir.
+
+4.7 Data / Count-up
+
+Değişen rakamlara eşlik eden sesler.
+
+Örnek:
+
+0'dan 1000'e çıkan sayaç.
+
+Hareket sırasında hızı veya perdesi değişen Ticks ya da Blips sesleri kullanılabilir.
+
+Her rakama mutlaka bir ses vermeyin; bu gürültüye dönüşebilir.
+
+4.8 Air / Texture
+
+Hareket veya alan hissi katan hafif ses katmanları.
+
+Örneğin:
+
+- Air.
+- Soft Hiss.
+- Subtle Noise.
+- Texture.
+- Light Rumble.
+
+Bunlar çok dikkatli kullanılmalı ve genellikle düşük düzeyde tutulmalıdır.
+
+4.9 Reverse Sounds
+
+Hareketi belirli bir ana doğru çekiyormuş gibi duyulan sesler.
+
+Bazen şunlardan önce kullanılır:
+
+- Logonun görünmesi.
+- Önemli bir geçiş.
+- Bir öğenin ortaya çıkması.
+- Görsel bir çarpışma.
+- Bir sahnenin başlangıcı.
+
+Başka bir ses ters çevrilerek veya Noise ve Volume Envelope kullanılarak üretilebilir.
+
+4.10 Logo Stings
+
+Markayı temsil eden kısa bir ses.
+
+Yalnızca güçlü bir vuruş sesi değildir; ayırt edilebilen bir ses imzasıdır.
+
+Şunlardan oluşabilir:
+
+- Nota.
+- Pop.
+- Digital Blip.
+- Havadar katman.
+- Kısa frekans hareketi.
+
+---
+
+5. Ses üretme yöntemleri
+
+Öğrenmeniz gereken dört temel yöntem vardır.
+
+5.1 Synthesis — sentezleme
+
+Ses üreteçleri kullanarak elektronik bir sesi sıfırdan oluşturmak.
+
+Şunlar için uygundur:
+
+- Clicks.
+- Blips.
+- Tones.
+- Digital Pops.
+- Sweeps.
+- R
+https://www.audacityteam.org/manual/generators/ https://www.audacityteam.org/ https://www.reaper.fm/ https://www.blackmagicdesign.com/products/davinciresolve https://github.com/Robj1925/free-sfx-library https://kenney.nl/assets/interface-sounds https://kenney.nl/ https://freesound.org/ https://pixabay.com/sound-effects/ https://developer.apple.com/videos/play/wwdc2017/803/ https://www.acoustics.asn.au/conference_proceedings/AAS2025/papers/p125.pdf https://onlinelibrary.wiley.com/doi/10.1155/hbe2/5925146 https://pub.dega-akustik.de/ICA2019/data/articles/000354.pdf https://m2.material.io/design/sound/about-sound.html https://design.samsung.com/global/contents/one-ui/download/oneui_design_guide_eng.pdf https://www.audacityteam.org/manual/generators/ https://www.audacityteam.org/manual/menu-bar/generate/ https://www.audacityteam.org/manual/effects/noise-removal-and-repair/noise-reduction/ https://support.audacityteam.org/audio-editing/reducing-dynamic-range-compressor-limiter https://github.com/Robj1925/free-sfx-library https://kenney.nl/assets/interface-sounds https://freesound.org/ https://freesound.org/help/faq/ https://pixabay.com/sound-effects/</textarea></article></div></main>
+<footer>Resolui, MIT License</footer>
+
+</body></html>

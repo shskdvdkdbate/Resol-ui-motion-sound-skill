@@ -1,0 +1,298 @@
+<!doctype html><html lang="ja" dir="ltr" data-theme="dark"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Clyro サウンドマップ | Resolui</title><meta name="description" content="フレーム単位で同期する柔らかな音を合成する AI スキル。">
+<link rel="canonical" href="https://www.resolui.of.to/ja/docs/soundmap/">
+<meta property="og:type" content="website"><meta property="og:url" content="https://www.resolui.of.to/ja/docs/soundmap/"><meta property="og:title" content="Resolui | 無音の動画に音を"><meta property="og:description" content="フレーム単位で同期する柔らかな音を合成する AI スキル。"><meta property="og:image" content="https://raw.githubusercontent.com/Aymendjmax/resolui-social-cover/main/cover.png"><meta property="og:image:width" content="1280"><meta property="og:image:height" content="640"><meta name="twitter:card" content="summary_large_image">
+<script>try{var t=localStorage.getItem('t');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+<link rel="icon" href="../../../assets/icon.svg"><link rel="preload" href="../../../assets/fonts/sora-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../../assets/app.css"><script src="../../../assets/app.js" defer></script></head>
+<body>
+<div class="bg" aria-hidden="true"><i></i><i></i><i></i></div>
+<header class="glass"><a class="brand" href="../../../ja/"><img class="logo-d" src="../../../assets/logo-dark.svg" alt="Resolui" width="112" height="32"><img class="logo-l" src="../../../assets/logo-light.svg" alt="Resolui" width="112" height="32"></a>
+<a class="tool" href="../../../ja/docs/overview/" aria-label="ドキュメント"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 7v14" />
+  <path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z" />
+</svg><span class="wide">ドキュメント</span></a>
+<a class="tool" href="https://github.com/Aymendjmax/Resol-ui-motion-sound-skill" target="_blank" rel="noopener" aria-label="GitHub"><svg class="i" aria-hidden="true" fill="currentColor" fill-rule="evenodd" style="flex:none;line-height:1" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><title>Github</title><path d="M12 0c6.63 0 12 5.276 12 11.79-.001 5.067-3.29 9.567-8.175 11.187-.6.118-.825-.25-.825-.56 0-.398.015-1.665.015-3.242 0-1.105-.375-1.813-.81-2.181 2.67-.295 5.475-1.297 5.475-5.822 0-1.297-.465-2.344-1.23-3.169.12-.295.54-1.503-.12-3.125 0 0-1.005-.324-3.3 1.209a11.32 11.32 0 00-3-.398c-1.02 0-2.04.133-3 .398-2.295-1.518-3.3-1.209-3.3-1.209-.66 1.622-.24 2.83-.12 3.125-.765.825-1.23 1.887-1.23 3.169 0 4.51 2.79 5.527 5.46 5.822-.345.294-.66.81-.765 1.577-.69.31-2.415.81-3.495-.973-.225-.354-.9-1.223-1.845-1.209-1.005.015-.405.56.015.781.51.28 1.095 1.327 1.23 1.666.24.663 1.02 1.93 4.035 1.385 0 .988.015 1.916.015 2.196 0 .31-.225.664-.825.56C3.303 21.374-.003 16.867 0 11.791 0 5.276 5.37 0 12 0z"></path></svg><svg class="i star" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z" />
+</svg><span id="stars"></span></a>
+<details class="langs"><summary class="tool" aria-label="Language"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m5 8 6 6" />
+  <path d="m4 14 6-6 2-3" />
+  <path d="M2 5h12" />
+  <path d="M7 2h1" />
+  <path d="m22 22-5-10-5 10" />
+  <path d="M14 18h6" />
+</svg><span>JA</span></summary><div class="menu"><a href="../../../en/docs/soundmap/" data-lang="en" lang="en">English</a><a href="../../../docs/soundmap/" data-lang="ar" lang="ar">العربية</a><a href="../../../es/docs/soundmap/" data-lang="es" lang="es">Español</a><a href="../../../fr/docs/soundmap/" data-lang="fr" lang="fr">Français</a><a href="../../../de/docs/soundmap/" data-lang="de" lang="de">Deutsch</a><a href="../../../pt-BR/docs/soundmap/" data-lang="pt-BR" lang="pt-BR">Português (BR)</a><a href="../../../ru/docs/soundmap/" data-lang="ru" lang="ru">Русский</a><a href="../../../zh-CN/docs/soundmap/" data-lang="zh-CN" lang="zh-CN">简体中文</a><a href="../../../ja/docs/soundmap/" data-lang="ja" lang="ja" class="on">日本語</a><a href="../../../ko/docs/soundmap/" data-lang="ko" lang="ko">한국어</a><a href="../../../tr/docs/soundmap/" data-lang="tr" lang="tr">Türkçe</a><a href="../../../hi/docs/soundmap/" data-lang="hi" lang="hi">हिन्दी</a><a href="../../../id/docs/soundmap/" data-lang="id" lang="id">Bahasa Indonesia</a></div></details>
+<button class="tool" id="theme" type="button" aria-label="Theme"><span class="sun"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <circle cx="12" cy="12" r="4" />
+  <path d="M12 2v2" />
+  <path d="M12 20v2" />
+  <path d="m4.93 4.93 1.41 1.41" />
+  <path d="m17.66 17.66 1.41 1.41" />
+  <path d="M2 12h2" />
+  <path d="M20 12h2" />
+  <path d="m6.34 17.66-1.41 1.41" />
+  <path d="m19.07 4.93-1.41 1.41" />
+</svg></span><span class="moon"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
+</svg></span></button></header>
+<main data-copied="コピー済み"><div class="docs"><details class="side glass" open><summary><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M3 12h.01" />
+  <path d="M3 18h.01" />
+  <path d="M3 6h.01" />
+  <path d="M8 12h13" />
+  <path d="M8 18h13" />
+  <path d="M8 6h13" />
+</svg>Clyro サウンドマップ</summary><nav><div class="group"><h4>はじめに</h4><a href="../../../ja/docs/overview/">概要</a><a href="../../../ja/docs/start/">はじめに</a></div><div class="group"><h4>スキル</h4><a href="../../../ja/docs/skill/">AI運用マニュアル</a><a href="../../../ja/docs/events/">イベントカタログ</a><a href="../../../ja/docs/identity/">アイデンティティ・レシピ</a><a href="../../../ja/docs/interview/">ヒアリング質問集</a><a href="../../../ja/docs/craft/">制作の勘所</a><a href="../../../ja/docs/sources/">出典</a></div><div class="group"><h4>ガイド</h4><a href="../../../ja/docs/guide/">サウンドデザイン理論ガイド（アラビア語）</a><a href="../../../ja/docs/story/">サンプルの作り方</a><a href="../../../ja/docs/soundmap/" aria-current="page">Clyro サウンドマップ</a></div><div class="group"><h4>プロジェクト</h4><a href="../../../ja/docs/arch/">アーキテクチャ</a><a href="../../../ja/docs/brand/">ブランドガイドライン</a><a href="../../../ja/docs/contrib/">貢献</a><a href="../../../ja/docs/changes/">変更履歴</a></div></nav></details>
+<article class="glass"><button class="copymd" type="button"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <rect width="14" height="14" x="8" y="8" rx="2" ry="2" />
+  <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" />
+</svg><span>Markdown でコピー</span></button><div class="md" lang="ja" dir="ltr"><h1>Clyro 17.5 s広告 — リファレンスを生み出したサウンドマップ</h1>
+<p>動画から読み取ったアイデンティティ：<strong>Clyro</strong> — 「自ら構築するストア」：クリーム色 (#FFFBEF) + エレクトリックブルー、丸みを帯びたグロテスク体
+書体、目が2つある手描きの雲のマスコット、柔らかなガラス風UIカード（Shopify/Woo/eBay/Amazon/Wixのタイル）、プロンプト用ピル、
+転送プログレスバー、クレジットタグ @eth.motion。ユーザーからのブリーフ：<em>&quot;柔らかく、心地よく、2026年らしいスタイル。新しく完璧に設計されたギアを回すような、軽く滑らかな感じ。完璧に重なり合うこと&quot;</em>、後から <em>&quot;小さく柔らかな音を加え、現在の少し高めの音より低くして、奥行きを変える&quot;</em>。→ パレット <code>soft_gear</code>、Dメジャー・ペンタトニック、メインレイヤー + 奥行きレイヤー、−16.5 LUFS。</p>
+<div class="table"><table><thead>
+<tr>
+<th>時間 (s)</th>
+<th>映像</th>
+<th>サウンド（メインレイヤー）</th>
+<th>奥行きレイヤー (v2)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0.00–0.17</td>
+<td>&quot;the store&quot; がフェードイン</td>
+<td>エアブレス、低いベル D4、最初の柔らかなティック A4</td>
+<td>—</td>
+</tr>
+<tr>
+<td>0.72 / 0.90</td>
+<td>&quot;that&quot;、続いて青い &quot;builds&quot; のピルがポップ表示</td>
+<td>ティック B4 / ポップ+デテント E5 + スパークル E6</td>
+<td>トック D3</td>
+</tr>
+<tr>
+<td>1.45 / 1.77</td>
+<td>マスコットのアイコンがピル内にポップ表示 / &quot;itself.&quot; が着地</td>
+<td>ポップ+ベル A5、スパークル D6 / デテント D5 + スライド</td>
+<td>トック A3 / G3</td>
+</tr>
+<tr>
+<td>2.08–2.55</td>
+<td>ピルが広がって全面の青い画面になる</td>
+<td>上昇するウーシュ、カット直前に逆再生シマー、2.52でサム+デテント、コードが広がる</td>
+<td>サム（メイン）</td>
+</tr>
+<tr>
+<td>2.60–2.90</td>
+<td>&quot;sells&quot; をタイプ入力</td>
+<td>柔らかなティック5回 → ロック A5（+ ベル A6）</td>
+<td>トック D3</td>
+</tr>
+<tr>
+<td>3.44–3.78</td>
+<td>リストがスクロールし、&quot;automates&quot; をタイプ入力</td>
+<td>3.34でウーシュ、ティック9回 → ロック B5</td>
+<td>トック A3</td>
+</tr>
+<tr>
+<td>4.50–4.76</td>
+<td>&quot;grows&quot; をタイプ入力</td>
+<td>4.34でウーシュ、ティック5回 → ロック D6</td>
+<td>トック D4</td>
+</tr>
+<tr>
+<td>4.80–5.45</td>
+<td>雲のマスコットが上昇して画面を覆い、後退する</td>
+<td>4.80でライザー、逆再生コード、5.32でピローサム、コードが広がる、下降スウィープ</td>
+<td>4.90から温かなD3の広がり</td>
+</tr>
+<tr>
+<td>5.56–6.23</td>
+<td>&quot;hire a developer&quot; をタイプ入力（昔の方法）</td>
+<td>より静かで低いティック；A4でロック</td>
+<td>—</td>
+</tr>
+<tr>
+<td>6.44–6.74</td>
+<td>請求書が表示される</td>
+<td>紙の擦れる音 + ポップ F#4 + 収まるティック</td>
+<td>低いトック F#3（低いほど古い）</td>
+</tr>
+<tr>
+<td>7.00–7.45</td>
+<td>→ &quot;seven apps every month.&quot;</td>
+<td>ディゾルブ・ウーシュ；上昇する7つのプリンク F#5…A6（タイルごとに1音、位置に応じてパン）；コード</td>
+<td>低いバブル3つ + 広がり</td>
+</tr>
+<tr>
+<td>7.98–8.45</td>
+<td>アプリのグリッド + プロンプト用ピル</td>
+<td>ウーシュ；グリッドのティック5回；ポップ C5 + ベル E5；グライド</td>
+<td>トック G3</td>
+</tr>
+<tr>
+<td>9.05–9.66</td>
+<td>カーソルが到着し、Shopifyを選択してつかむ</td>
+<td>右からのエアグライド；クリック A5 (9.30)；つかむ音 A4 (9.62)</td>
+<td>クリック/つかむ音のボディ</td>
+</tr>
+<tr>
+<td>9.66–10.30</td>
+<td>アイコンをピルにドラッグする</td>
+<td>マグネティック・グリッサンド + ウーシュ；10.27でスナップ D5 + コード + プリンク</td>
+<td>スナップ音のボディ + 広がり</td>
+</tr>
+<tr>
+<td>11.25–11.95</td>
+<td>&quot;bring my stuff from shopify&quot; をタイプ入力</td>
+<td>柔らかなティック27回（スペースは低め）</td>
+<td>3文字ごとに低いパルス</td>
+</tr>
+<tr>
+<td>12.42–12.86</td>
+<td>プロンプトが消え、ローダーが表示される</td>
+<td>ウーシュ、上昇するベル2音 (D5→A5)、デテント、ポップ</td>
+<td>送信音のボディ</td>
+</tr>
+<tr>
+<td>12.90–13.70</td>
+<td>&quot;Transferring… 0→100 %&quot;</td>
+<td>実際の%曲線に沿うティック40回、上昇する D5→A6（ゆっくり → ぼやけるほど速く）</td>
+<td>速度を上げる低い鼓動</td>
+</tr>
+<tr>
+<td>13.62–13.86</td>
+<td>100 % 完了、バーがスライドして消える</td>
+<td>下降ウーシュ；ベル A5、D6、スパークル F#6</td>
+<td>A3の広がり</td>
+</tr>
+<tr>
+<td>14.41–15.02</td>
+<td>Clyroロゴ</td>
+<td>減速するラチェット → 14.86でロック D5、逆再生コード、温かなD add9コード、スパークル</td>
+<td>コードの下でD3が広がる</td>
+</tr>
+<tr>
+<td>15.71–15.74</td>
+<td>@eth.motion タグ</td>
+<td>ポップ + デテント + 小さなベル</td>
+<td>トック A3</td>
+</tr>
+</tbody>
+</table></div><p>パッドベッド：Dadd9 (0–5.2) → Bm7 (5.9–7.0、「昔の方法」) → Gadd9 (7.7–12.6) → Dadd9 (13.4–end)、2.5、5.3、14.9で盛り上がる。
+最終値：−16.5 LUFS integrated、LRA ≈ 6 LU、true-peak −1.7 dBFS；80–300 Hz −4.5 dB、4–12 kHz −21 dB（全体比）。</p>
+</div><textarea class="raw" hidden>
+# Clyro 17.5 s広告 — リファレンスを生み出したサウンドマップ
+
+動画から読み取ったアイデンティティ：**Clyro** — 「自ら構築するストア」：クリーム色 (#FFFBEF) + エレクトリックブルー、丸みを帯びたグロテスク体
+書体、目が2つある手描きの雲のマスコット、柔らかなガラス風UIカード（Shopify/Woo/eBay/Amazon/Wixのタイル）、プロンプト用ピル、
+転送プログレスバー、クレジットタグ @eth.motion。ユーザーからのブリーフ：*&quot;柔らかく、心地よく、2026年らしいスタイル。新しく完璧に設計されたギアを回すような、軽く滑らかな感じ。完璧に重なり合うこと&quot;*、後から *&quot;小さく柔らかな音を加え、現在の少し高めの音より低くして、奥行きを変える&quot;*。→ パレット `soft_gear`、Dメジャー・ペンタトニック、メインレイヤー + 奥行きレイヤー、−16.5 LUFS。
+
+| 時間 (s) | 映像 | サウンド（メインレイヤー） | 奥行きレイヤー (v2) |
+|---|---|---|---|
+| 0.00–0.17 | &quot;the store&quot; がフェードイン | エアブレス、低いベル D4、最初の柔らかなティック A4 | — |
+| 0.72 / 0.90 | &quot;that&quot;、続いて青い &quot;builds&quot; のピルがポップ表示 | ティック B4 / ポップ+デテント E5 + スパークル E6 | トック D3 |
+| 1.45 / 1.77 | マスコットのアイコンがピル内にポップ表示 / &quot;itself.&quot; が着地 | ポップ+ベル A5、スパークル D6 / デテント D5 + スライド | トック A3 / G3 |
+| 2.08–2.55 | ピルが広がって全面の青い画面になる | 上昇するウーシュ、カット直前に逆再生シマー、2.52でサム+デテント、コードが広がる | サム（メイン） |
+| 2.60–2.90 | &quot;sells&quot; をタイプ入力 | 柔らかなティック5回 → ロック A5（+ ベル A6） | トック D3 |
+| 3.44–3.78 | リストがスクロールし、&quot;automates&quot; をタイプ入力 | 3.34でウーシュ、ティック9回 → ロック B5 | トック A3 |
+| 4.50–4.76 | &quot;grows&quot; をタイプ入力 | 4.34でウーシュ、ティック5回 → ロック D6 | トック D4 |
+| 4.80–5.45 | 雲のマスコットが上昇して画面を覆い、後退する | 4.80でライザー、逆再生コード、5.32でピローサム、コードが広がる、下降スウィープ | 4.90から温かなD3の広がり |
+| 5.56–6.23 | &quot;hire a developer&quot; をタイプ入力（昔の方法） | より静かで低いティック；A4でロック | — |
+| 6.44–6.74 | 請求書が表示される | 紙の擦れる音 + ポップ F#4 + 収まるティック | 低いトック F#3（低いほど古い） |
+| 7.00–7.45 | → &quot;seven apps every month.&quot; | ディゾルブ・ウーシュ；上昇する7つのプリンク F#5…A6（タイルごとに1音、位置に応じてパン）；コード | 低いバブル3つ + 広がり |
+| 7.98–8.45 | アプリのグリッド + プロンプト用ピル | ウーシュ；グリッドのティック5回；ポップ C5 + ベル E5；グライド | トック G3 |
+| 9.05–9.66 | カーソルが到着し、Shopifyを選択してつかむ | 右からのエアグライド；クリック A5 (9.30)；つかむ音 A4 (9.62) | クリック/つかむ音のボディ |
+| 9.66–10.30 | アイコンをピルにドラッグする | マグネティック・グリッサンド + ウーシュ；10.27でスナップ D5 + コード + プリンク | スナップ音のボディ + 広がり |
+| 11.25–11.95 | &quot;bring my stuff from shopify&quot; をタイプ入力 | 柔らかなティック27回（スペースは低め） | 3文字ごとに低いパルス |
+| 12.42–12.86 | プロンプトが消え、ローダーが表示される | ウーシュ、上昇するベル2音 (D5→A5)、デテント、ポップ | 送信音のボディ |
+| 12.90–13.70 | &quot;Transferring… 0→100 %&quot; | 実際の%曲線に沿うティック40回、上昇する D5→A6（ゆっくり → ぼやけるほど速く） | 速度を上げる低い鼓動 |
+| 13.62–13.86 | 100 % 完了、バーがスライドして消える | 下降ウーシュ；ベル A5、D6、スパークル F#6 | A3の広がり |
+| 14.41–15.02 | Clyroロゴ | 減速するラチェット → 14.86でロック D5、逆再生コード、温かなD add9コード、スパークル | コードの下でD3が広がる |
+| 15.71–15.74 | @eth.motion タグ | ポップ + デテント + 小さなベル | トック A3 |
+
+パッドベッド：Dadd9 (0–5.2) → Bm7 (5.9–7.0、「昔の方法」) → Gadd9 (7.7–12.6) → Dadd9 (13.4–end)、2.5、5.3、14.9で盛り上がる。
+最終値：−16.5 LUFS integrated、LRA ≈ 6 LU、true-peak −1.7 dBFS；80–300 Hz −4.5 dB、4–12 kHz −21 dB（全体比）。
+</textarea></article></div></main>
+<footer>Resolui, MIT License</footer>
+
+</body></html>

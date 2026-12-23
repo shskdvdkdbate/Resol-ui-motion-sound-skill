@@ -1,0 +1,722 @@
+<!doctype html><html lang="id" dir="ltr" data-theme="dark"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Panduan operasi untuk AI | Resolui</title><meta name="description" content="Skill AI untuk suara lembut yang sinkron per frame, sepenuhnya disintesis.">
+<link rel="canonical" href="https://www.resolui.of.to/id/docs/skill/">
+<meta property="og:type" content="website"><meta property="og:url" content="https://www.resolui.of.to/id/docs/skill/"><meta property="og:title" content="Resolui | Beri suara pada video bisu"><meta property="og:description" content="Skill AI untuk suara lembut yang sinkron per frame, sepenuhnya disintesis."><meta property="og:image" content="https://raw.githubusercontent.com/Aymendjmax/resolui-social-cover/main/cover.png"><meta property="og:image:width" content="1280"><meta property="og:image:height" content="640"><meta name="twitter:card" content="summary_large_image">
+<script>try{var t=localStorage.getItem('t');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+<link rel="icon" href="../../../assets/icon.svg"><link rel="preload" href="../../../assets/fonts/sora-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../../assets/app.css"><script src="../../../assets/app.js" defer></script></head>
+<body>
+<div class="bg" aria-hidden="true"><i></i><i></i><i></i></div>
+<header class="glass"><a class="brand" href="../../../id/"><img class="logo-d" src="../../../assets/logo-dark.svg" alt="Resolui" width="112" height="32"><img class="logo-l" src="../../../assets/logo-light.svg" alt="Resolui" width="112" height="32"></a>
+<a class="tool" href="../../../id/docs/overview/" aria-label="Dokumen"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 7v14" />
+  <path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z" />
+</svg><span class="wide">Dokumen</span></a>
+<a class="tool" href="https://github.com/Aymendjmax/Resol-ui-motion-sound-skill" target="_blank" rel="noopener" aria-label="GitHub"><svg class="i" aria-hidden="true" fill="currentColor" fill-rule="evenodd" style="flex:none;line-height:1" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><title>Github</title><path d="M12 0c6.63 0 12 5.276 12 11.79-.001 5.067-3.29 9.567-8.175 11.187-.6.118-.825-.25-.825-.56 0-.398.015-1.665.015-3.242 0-1.105-.375-1.813-.81-2.181 2.67-.295 5.475-1.297 5.475-5.822 0-1.297-.465-2.344-1.23-3.169.12-.295.54-1.503-.12-3.125 0 0-1.005-.324-3.3 1.209a11.32 11.32 0 00-3-.398c-1.02 0-2.04.133-3 .398-2.295-1.518-3.3-1.209-3.3-1.209-.66 1.622-.24 2.83-.12 3.125-.765.825-1.23 1.887-1.23 3.169 0 4.51 2.79 5.527 5.46 5.822-.345.294-.66.81-.765 1.577-.69.31-2.415.81-3.495-.973-.225-.354-.9-1.223-1.845-1.209-1.005.015-.405.56.015.781.51.28 1.095 1.327 1.23 1.666.24.663 1.02 1.93 4.035 1.385 0 .988.015 1.916.015 2.196 0 .31-.225.664-.825.56C3.303 21.374-.003 16.867 0 11.791 0 5.276 5.37 0 12 0z"></path></svg><svg class="i star" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z" />
+</svg><span id="stars"></span></a>
+<details class="langs"><summary class="tool" aria-label="Language"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m5 8 6 6" />
+  <path d="m4 14 6-6 2-3" />
+  <path d="M2 5h12" />
+  <path d="M7 2h1" />
+  <path d="m22 22-5-10-5 10" />
+  <path d="M14 18h6" />
+</svg><span>ID</span></summary><div class="menu"><a href="../../../en/docs/skill/" data-lang="en" lang="en">English</a><a href="../../../docs/skill/" data-lang="ar" lang="ar">العربية</a><a href="../../../es/docs/skill/" data-lang="es" lang="es">Español</a><a href="../../../fr/docs/skill/" data-lang="fr" lang="fr">Français</a><a href="../../../de/docs/skill/" data-lang="de" lang="de">Deutsch</a><a href="../../../pt-BR/docs/skill/" data-lang="pt-BR" lang="pt-BR">Português (BR)</a><a href="../../../ru/docs/skill/" data-lang="ru" lang="ru">Русский</a><a href="../../../zh-CN/docs/skill/" data-lang="zh-CN" lang="zh-CN">简体中文</a><a href="../../../ja/docs/skill/" data-lang="ja" lang="ja">日本語</a><a href="../../../ko/docs/skill/" data-lang="ko" lang="ko">한국어</a><a href="../../../tr/docs/skill/" data-lang="tr" lang="tr">Türkçe</a><a href="../../../hi/docs/skill/" data-lang="hi" lang="hi">हिन्दी</a><a href="../../../id/docs/skill/" data-lang="id" lang="id" class="on">Bahasa Indonesia</a></div></details>
+<button class="tool" id="theme" type="button" aria-label="Theme"><span class="sun"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <circle cx="12" cy="12" r="4" />
+  <path d="M12 2v2" />
+  <path d="M12 20v2" />
+  <path d="m4.93 4.93 1.41 1.41" />
+  <path d="m17.66 17.66 1.41 1.41" />
+  <path d="M2 12h2" />
+  <path d="M20 12h2" />
+  <path d="m6.34 17.66-1.41 1.41" />
+  <path d="m19.07 4.93-1.41 1.41" />
+</svg></span><span class="moon"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
+</svg></span></button></header>
+<main data-copied="Tersalin"><div class="docs"><details class="side glass" open><summary><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M3 12h.01" />
+  <path d="M3 18h.01" />
+  <path d="M3 6h.01" />
+  <path d="M8 12h13" />
+  <path d="M8 18h13" />
+  <path d="M8 6h13" />
+</svg>Panduan operasi untuk AI</summary><nav><div class="group"><h4>Mulai di sini</h4><a href="../../../id/docs/overview/">Ringkasan</a><a href="../../../id/docs/start/">Memulai</a></div><div class="group"><h4>Skill</h4><a href="../../../id/docs/skill/" aria-current="page">Panduan operasi untuk AI</a><a href="../../../id/docs/events/">Katalog peristiwa</a><a href="../../../id/docs/identity/">Resep identitas</a><a href="../../../id/docs/interview/">Bank pertanyaan wawancara</a><a href="../../../id/docs/craft/">Panduan kriya</a><a href="../../../id/docs/sources/">Sumber</a></div><div class="group"><h4>Panduan</h4><a href="../../../id/docs/guide/">Panduan teori desain suara (Arab)</a><a href="../../../id/docs/story/">Bagaimana contoh ini dibuat</a><a href="../../../id/docs/soundmap/">Peta suara Clyro</a></div><div class="group"><h4>Proyek</h4><a href="../../../id/docs/arch/">Arsitektur</a><a href="../../../id/docs/brand/">Pedoman merek</a><a href="../../../id/docs/contrib/">Kontribusi</a><a href="../../../id/docs/changes/">Catatan perubahan</a></div></nav></details>
+<article class="glass"><button class="copymd" type="button"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <rect width="14" height="14" x="8" y="8" rx="2" ry="2" />
+  <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" />
+</svg><span>Salin sebagai Markdown</span></button><div class="md" lang="id" dir="ltr"><h1>Resolui · motion-sound — manual pengoperasian AI</h1>
+<p>Anda adalah desainer suara, bukan pemilih sampel. Semuanya disintesis oleh <code>scripts/soundkit</code>, dipandu oleh
+<strong>lembar peristiwa</strong> (<code>events.json</code>): daftar baris &quot;pada detik T, putar suara X pada level Y&quot; yang Anda tulis setelah
+<em>melihat videonya</em>. Hasil referensi ada di <a href="https://github.com/Aymendjmax/Resol-ui-motion-sound-skill/raw/main/examples/clyro/result_v2_with_sound.mp4">https://github.com/Aymendjmax/Resol-ui-motion-sound-skill/raw/main/examples/clyro/result_v2_with_sound.mp4</a> (input: <a href="https://github.com/Aymendjmax/Resol-ui-motion-sound-skill/raw/main/examples/clyro/source_silent.mp4">https://github.com/Aymendjmax/Resol-ui-motion-sound-skill/raw/main/examples/clyro/source_silent.mp4</a>)
+(iklan produk berdurasi 17 s; peta suara di <code>examples/clyro/sound_map.md</code>, lembar lengkap di <code>examples/clyro/events.json</code>).</p>
+<blockquote>
+<p>Kualitas bukan berasal dari synthesizer. Kualitas berasal dari (1) memahami merek dan metafora yang
+dibayangkan pengguna, (2) ketepatan waktu hingga tingkat frame, (3) pengendalian diri: serangan lembut, level rendah, satu nada tonal, ekor suara yang saling tumpang tindih.</p>
+</blockquote>
+<p>Baca <code>references/craft.md</code> sebelum wawancara dan sekali lagi sebelum penyerahan (memahami klien, menyelesaikan suara).
+Referensi lebih mendalam: <code>references/sources.md</code>, <code>references/interview-question-bank.md</code>, <code>references/identity-recipes.md</code>, <code>references/event-catalog.md</code>.</p>
+<hr>
+<h2>0. Penyiapan (sekali per lingkungan)</h2>
+<div class="code" dir="ltr"><div class="bar"><span>bash</span><button class="cp" type="button"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <rect width="14" height="14" x="8" y="8" rx="2" ry="2" />
+  <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" />
+</svg><span>Salin</span></button></div><pre><code class="hljs">pip install -r requirements.txt          <span class="hljs-comment"># numpy scipy matplotlib</span>
+ffmpeg -version &amp;&amp; ffprobe -version      <span class="hljs-comment"># both required</span></code></pre></div><p>Bekerjalah di folder sementara (<code>work/</code>), jangan pernah di dalam <code>scripts/</code>. Hasil akhir harus disimpan di folder keluaran pengguna.</p>
+<h1>1. Gambaran sekilas tentang pipeline</h1>
+<p>|
+|---|------|------|--------|
+| 0 | Wawancara (hanya hal yang belum diketahui) | tanyakan kepada pengguna | ringkas |
+| 1 | Periksa video | <code>scripts/analyze_video.py</code> | analysis.json + contact sheets |
+| 2 | LIHAT setiap lembar, lalu perbesar | lihat gambar, <code>--at t1,t2,...</code> | daftar adegan dengan waktu yang tepat |
+| 3 | Tentukan identitas + metafora + palet | <code>palettes/*.json</code> | pilihan |
+| 4 | Tulis peta suara (tabel) | Anda | tabel linimasa |
+| 5 | Tulis <code>events.json</code> | Anda (opsional <code>draft_events.py</code>) | lembar peristiwa |
+| 6 | Render | <code>scripts/render.py</code> | raw.wav |
+| 7 | QA + perbaiki | <code>scripts/verify.py</code> | penanda, spektrogram |
+| 8 | Master + mux | <code>scripts/master_mux.py</code> | final.wav + video.mp4 |
+| 9 | Iterasi (kedalaman, lebih lembut, lebih cerah...) | edit lembar / palet | v2, v3 |</p>
+<p>Jangan pernah melewatkan langkah 2 dan 7. Jangan pernah menyerahkan hasil render yang belum Anda ukur.</p>
+<hr>
+<h2>2. Langkah 0 — Wawancarai pengguna (langkah &quot;seperti apa rasanya?&quot;)</h2>
+<p>Orang tidak dapat mendeskripsikan suara dengan kosakata audio; mereka mendeskripsikannya dengan <strong>metafora</strong> (&quot;seperti memutar roda gigi baru yang sempurna, lembut dan ringan&quot;). Satu kalimat itu sudah cukup untuk mendefinisikan keseluruhan karakter suara Clyro. Tugas Anda adalah mendapatkan kalimat itu jika pengguna belum memberikannya.</p>
+<p><strong>Aturan</strong></p>
+<ol>
+<li>Jika pengguna sudah memberikan metafora / kata sifat / referensi → JANGAN mewawancarai. Nyatakan kembali dalam satu baris, lalu lanjutkan.</li>
+<li>Jika tidak, ajukan <strong>maksimal 3 pertanyaan, dalam satu pesan</strong>, dengan 2–4 opsi yang bisa diketuk untuk masing-masing pertanyaan (gunakan alat pilihan ganda dari host jika tersedia — misalnya <code>ask_user_input_v0</code> — jika tidak, gunakan daftar bernomor singkat). Tanyakan dalam bahasa pengguna.</li>
+<li>Selalu sertakan opsi jawaban bebas (&quot;atau deskripsikan dengan kata-kata Anda sendiri / suara yang Anda sukai&quot;).</li>
+<li>Jangan pernah mengajukan pertanyaan teknis (LUFS, Hz, nada dasar). Anda yang memutuskan hal-hal itu.</li>
+<li>Jangan pernah menanyakan hal yang bisa Anda lihat di video (warna, UI, tempo). Lihat dulu.</li>
+</ol>
+<p>Sebelum bertanya, cari tahu apa saja yang tercantum di bagian 1 <code>references/craft.md</code> (esensi, emosi, estetika, peran, tujuan).</p>
+<p><strong>3 pertanyaan inti</strong> (bank lengkap + rumusan bahasa Arab: <code>references/interview-question-bank.md</code>)</p>
+<ol>
+<li><em>Perasaan</em> — &quot;Jika suara itu adalah benda fisik, benda apakah itu?&quot; → kaca / roda gigi kayu / air / kertas / logam-teknologi / permen-pop.</li>
+<li><em>Energi &amp; kepadatan</em> — tenang &amp; jarang / halus &amp; mengalir / hidup &amp; kaya.</li>
+<li><em>Kedalaman</em> — hanya ringan &amp; lapang / tambahkan kehangatan &amp; kekuatan frekuensi rendah / dalam &amp; sinematik.</li>
+</ol>
+<p>Opsi ke-4 (hanya jika relevan): platform &amp; tempat suara diputar (speaker ponsel, reels, hero situs web, layar acara) dan
+apakah ada sulih suara/musik yang harus berdampingan.</p>
+<p><strong>Terjemahkan jawaban</strong> dengan tabel ini, lalu tulis brief dalam satu paragraf kepada pengguna
+(&quot;Deten roda gigi kayu yang lembut, lonceng kaca, D mayor, lapisan rendah yang hangat, ~-16.5 LUFS — lanjut?&quot;) hanya jika pilihannya ambigu.</p>
+<div class="table"><table><thead>
+<tr>
+<th>Jawaban</th>
+<th>Palet</th>
+<th>Penyesuaian</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>roda gigi lembut / kayu / mekanis-namun-lembut</td>
+<td><code>soft_gear</code></td>
+<td>bawaan</td>
+</tr>
+<tr>
+<td>kaca / air / lapang / mirip Apple</td>
+<td><code>glass_minimal</code></td>
+<td>lebih banyak lonceng, gema panjang</td>
+</tr>
+<tr>
+<td>permen / memantul / menyenangkan / anak-anak</td>
+<td><code>playful_pop</code></td>
+<td>naikkan nada, gema pendek</td>
+</tr>
+<tr>
+<td>mewah / sinematik / serius / gelap</td>
+<td><code>premium_dark</code></td>
+<td>rendah, gema panjang, kedalaman kuat</td>
+</tr>
+<tr>
+<td>presisi / perangkat keras / alat pengembang / digital</td>
+<td><code>mechanical_tech</code></td>
+<td>ketukan taktil, ruang kering</td>
+</tr>
+<tr>
+<td>&quot;lebih lembut&quot;</td>
+<td><code>main_gain_db -3</code>, <code>master.lp</code> ↓</td>
+<td>lebih sedikit kejadian</td>
+</tr>
+<tr>
+<td>&quot;lebih dalam / lebih hangat&quot;</td>
+<td><code>depth_gain_db +2</code>, tambahkan kejadian kedalaman</td>
+<td>jangan pernah di bawah ~90 Hz</td>
+</tr>
+<tr>
+<td>&quot;lebih premium&quot;</td>
+<td>lebih sedikit kejadian, gema lebih panjang, naikkan nada -2..-5</td>
+<td></td>
+</tr>
+</tbody>
+</table></div><hr>
+<h2>3. Langkah 1–2 — Periksa dan pahami video</h2>
+<div class="code" dir="ltr"><div class="bar"><span>bash</span><button class="cp" type="button"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <rect width="14" height="14" x="8" y="8" rx="2" ry="2" />
+  <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" />
+</svg><span>Salin</span></button></div><pre><code class="hljs">python scripts/analyze_video.py input.mp4 --out work/analysis</code></pre></div><p>Output: durasi, fps, ukuran, apakah file memiliki audio (audio akan <strong>diganti</strong> — nyatakan demikian), daftar <strong>puncak gerakan</strong>
+(<code>{t, energy}</code>; akurat per frame, grid 30 fps) dan lembar kontak <code>sheet_N.png</code> (masing-masing 12 frame, diberi cap waktu, default 2 fps).</p>
+<p><strong>Anda harus melihat setiap lembar</strong> dan mencatat, secara berurutan: apa yang muncul, bergerak, berubah, menghilang — dan <em>kapan</em>.
+Lalu perbesar bagian yang memerlukan ketepatan waktu (mengetik, klik, potongan) dengan 10 frame di sekitar momen tersebut:</p>
+<div class="code" dir="ltr"><div class="bar"><span>bash</span><button class="cp" type="button"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <rect width="14" height="14" x="8" y="8" rx="2" ry="2" />
+  <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" />
+</svg><span>Salin</span></button></div><pre><code class="hljs">python scripts/analyze_video.py input.mp4 --out work/analysis --at 2.4,2.5,2.6,2.7,2.8,2.9   <span class="hljs-comment"># -&gt; work/analysis/zoom.png</span></code></pre></div><p><strong>Membaca energi gerak</strong> (nilai dari iklan Clyro, 1276×718):</p>
+<ul>
+<li><code>&gt; 25</code> potongan tegas / transisi layar penuh (mis. 37, 106) → whoosh <em>ke dalamnya</em> + impact lembut saat tiba.</li>
+<li><code>5–25</code> sebuah elemen mendarat / status UI berubah (klik, snap, objek adegan muncul) → pop/detent + chord.</li>
+<li><code>1.5–5</code> penyesuaian kecil, pergantian teks, slide → tick ringan atau tanpa suara.</li>
+<li><code>~1–4</code> berkelanjutan selama beberapa saat → mengetik, penghitung, atau menggulir → tick / ratchet (lihat tata bahasa di bawah).
+Puncak menandai <em>puncak gerakan</em>; bunyi hit biasanya terdengar saat <strong>tiba</strong>, yaitu pada puncak atau 1–3 frame setelahnya.
+Cross-dissolve yang buram menyamarkan waktu sebenarnya — verifikasi dengan montage pembesaran.</li>
+</ul>
+<p><strong>Ekstraksi identitas (catat ini sebelum memilih suara):</strong></p>
+<ul>
+<li>Merek: nama, produk, janji (baca teks di layar), maskot/karakter logo.</li>
+<li>Palet: warna dominan (krem + biru elektrik → bersih/ramah/modern), kontras, gradien.</li>
+<li>Tipografi: geometris membulat = lembut; rapat/tajam = teknologi/editorial; serif = mewah/editorial.</li>
+<li>Bahasa gerak: easing (ease halus → whoosh lembut), bounce/overshoot (→ pop/plink), blur (→ ringan), potongan tegas (→ impact).</li>
+<li>Tempo: jumlah potongan per detik → kepadatan peristiwa. Cepat = lebih sedikit lapisan per peristiwa; lambat = biarkan ekor suara berkembang.</li>
+<li>Audiens &amp; kanal: SaaS B2B, konsumen, anak-anak, mewah, alat developer; speaker ponsel vs. bioskop.</li>
+</ul>
+<h1>4. Langkah 3–4 — Tata bahasa desain suara (gambar → suara)</h1>
+<p>Pilih SATU kunci nada untuk setiap video (bawaan: pentatonik D mayor: D E F
+Transposisi dilakukan melalui palet (<code>transpose</code> dalam semiton).</p>
+<div class="table"><table><thead>
+<tr>
+<th>Yang terjadi pada gambar</th>
+<th>Suara</th>
+<th>Catatan</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Video dimulai, teks memudar masuk</td>
+<td>embusan lembut <code>whoosh</code> + satu <code>bell</code> rendah (tonik)</td>
+<td>-34 / -23 dB</td>
+</tr>
+<tr>
+<td>Sebuah kata/pil/elemen muncul</td>
+<td><code>pop</code> + <code>detent</code> (nada yang sama), kilau <code>bell</code> kecil bernada tinggi</td>
+<td>nada menaiki tangga nada sepanjang video</td>
+</tr>
+<tr>
+<td>Maskot / ikon logo muncul</td>
+<td><code>pop</code> + <code>bell</code> + kilau dengan nada 4/5 lebih tinggi</td>
+<td></td>
+</tr>
+<tr>
+<td>Perbesaran menembus / sapuan layar penuh</td>
+<td><code>whoosh</code> (menanjak, puncak ≈ 80 %) berakhir tepat pada potongan, akor <code>reverse:true</code> <em>berakhir</em> tepat pada potongan, <code>thump</code> + <code>detent</code> TEPAT pada potongan, mekarnya <code>chord</code> segera sesudahnya</td>
+<td>transisi 3 bagian</td>
+</tr>
+<tr>
+<td>Mengetik</td>
+<td><code>typed</code> (kata) atau <code>text_burst</code> (kalimat): ketukan tombol lembut + detent &quot;pengunci&quot; yang menanjak dan lonceng pada huruf terakhir</td>
+<td>naik satu langkah nada per kata → &quot;pengindeksan roda gigi ke atas&quot;</td>
+</tr>
+<tr>
+<td>Guliran daftar/kata</td>
+<td><code>whoosh</code> singkat (≈0.3 d, 1.5→3.5 kHz) 100 ms sebelum pergantian</td>
+<td>-35 dB</td>
+</tr>
+<tr>
+<td>Banyak item kecil bermunculan (ikon, ubin)</td>
+<td>rangkaian <code>plink</code> yang menaiki tangga nada, disebar ke kiri/kanan sesuai posisi di layar</td>
+<td>N item = N bunyi plink (&quot;tujuh aplikasi&quot; → 7)</td>
+</tr>
+<tr>
+<td>Kursor bergerak</td>
+<td><code>whoosh</code>/<code>gliss</code> pelan yang diarahkan mengikuti jalur; <code>detent</code> saat mengeklik; <code>detent</code> lebih rendah saat meraih; <code>detent</code>+<code>chord</code> saat melepas</td>
+<td></td>
+</tr>
+<tr>
+<td>Progres / penghitung 0→100 %</td>
+<td><code>progress</code> (ratchet yang makin cepat mengikuti kurva persentase sebenarnya), diakhiri 2 lonceng menanjak</td>
+<td>gunakan titik <code>[t, pct]</code> yang sebenarnya</td>
+</tr>
+<tr>
+<td>Logo terungkap</td>
+<td><code>ratchet_decel</code> (klik yang melambat) → detent <code>LOCK</code> tepat saat logo terungkap + <code>chord</code> hangat (add9) + kilau</td>
+<td>senggakan merek</td>
+</tr>
+<tr>
+<td>Cara lama / negatif / &quot;sebelum&quot;</td>
+<td>register lebih rendah, lebih kering, <code>paper</code>, <code>tock</code> sebagai pengganti lonceng</td>
+<td>kontras membuat solusi terasa lebih cerah</td>
+</tr>
+<tr>
+<td>Kartu penutup / kredit</td>
+<td>satu <code>pop</code> + <code>bell</code> kecil, tanpa suara lain</td>
+<td></td>
+</tr>
+</tbody>
+</table></div><p><strong>Aturan kepadatan:</strong> 1 peristiwa utama untuk setiap perubahan yang <em>bermakna</em>, bukan untuk setiap piksel. Jika dua hal terjadi dalam 80 ms, berikan suara pada yang lebih keras dan jadikan yang lain bunyi ketukan pelan. Keheningan adalah elemen desain — sisakan 0.3–0.8 s hanya dengan ekor suara setelah bunyi keras.</p>
+<p><strong>Lapisan kedalaman</strong> (<code>&quot;layer&quot;:&quot;depth&quot;</code>): <code>tock</code>/<code>bloom</code>/<code>pulses</code> rendah yang hangat (≥ 90 Hz) di bawah bunyi-bunyi penting. Lapisan inilah
+yang membuat suara yang sama terasa &quot;dalam&quot;, bukan &quot;seperti mainan&quot;. Tambahkan pada v2 atau kapan pun pengguna meminta kedalaman/isi.</p>
+<h2>5. Langkah 5 — Menulis <code>events.json</code></h2>
+<p>Skeleton: <code>{&quot;meta&quot;:{&quot;duration&quot;:..., &quot;palette&quot;:&quot;soft_gear&quot;,&quot;seed&quot;:2026}, &quot;pad&quot;:{...}, &quot;events&quot;:[...]}</code>.
+Salin <code>examples/clyro/events.json</code> dan edit — ini menampilkan setiap jenis event yang digunakan. Draf minimal berdasarkan puncak gerakan:
+<code>python scripts/draft_events.py work/analysis/analysis.json --out work/events.json</code> (hanya pengaturan waktu; <strong>Anda</strong> kemudian harus
+menulis ulang setiap event agar sesuai dengan yang Anda lihat — draf tidak dapat mengetahui perbedaan klik dan potongan).</p>
+<p>Kolom umum: <code>t</code> (detik), <code>fx</code>, <code>db</code>, <code>pan</code> (-1..1 atau sapuan <code>[from,to]</code>), <code>rv</code>/<code>rs</code> (send reverb panjang/pendek 0..1),
+<code>layer</code> (<code>main</code>/<code>depth</code>), <code>reverse</code> (lalu <code>t</code> = waktu AKHIR), <code>skip</code>, <code>_c</code> (komentar).
+Daftar lengkap dengan parameter dan rentang level → <code>references/event-catalog.md</code>.</p>
+<p><strong>Peta level (db sebelum mastering; kemudian dinaikkan ke LUFS target):</strong>
+gemerlap -36..-30 · ketukan kunci -29..-24 · detent -29..-18 · letupan -27..-19 · lonceng -34..-22 · akor -29..-22 ·
+desiran -36..-17 (transisi besar -18) · dentuman -25..-17 · tock kedalaman -37..-25 · lapisan pad <code>pad_db</code> -23.
+Momen terbesar (transisi, awan tertelan, logo terkunci) sekitar <strong>6–10 dB lebih keras daripada</strong> ketukan, bukan 20.</p>
+<p><strong>Lapisan pad</strong> (<code>pad.chords</code> + <code>pad.level</code>): 3–4 nada berkelanjutan yang berubah warna di setiap bagian (mis. Dadd9 → Bm7 untuk
+&quot;cara lama&quot; → Gadd9 → kembali ke Dadd9 untuk logo). Titik <code>gate</code> melakukan crossfade akor; <code>level</code> mengembang mengikuti cerita
+(puncaknya pada transisi dan logo, rendah selama jeda). Inilah perekat yang membuat semuanya terasa &quot;bertumpuk&quot;.</p>
+<h2>6. Langkah 6–8 — Render, QA, master</h2>
+<div class="code" dir="ltr"><div class="bar"><span>bash</span><button class="cp" type="button"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <rect width="14" height="14" x="8" y="8" rx="2" ry="2" />
+  <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" />
+</svg><span>Salin</span></button></div><pre><code class="hljs">python scripts/render.py --project work/events.json --palette soft_gear --out work/raw.wav
+python scripts/master_mux.py --raw work/raw.wav --out-wav work/final.wav --palette soft_gear   <span class="hljs-comment"># measure first, no video</span>
+python scripts/verify.py work/final.wav --analysis work/analysis/analysis.json --png work/qa.png
+<span class="hljs-comment"># when happy:</span>
+python scripts/master_mux.py --raw work/raw.wav --video input.mp4 --out-wav out/final.wav --out-video out/video_with_sound.mp4</code></pre></div><p><code>master_mux.py</code> mengukur LUFS terintegrasi, menerapkan gain ke <code>master.lufs</code> pada palet (teruskan <code>--palette &lt;name&gt;</code>;
+tanpanya targetnya <strong>-16.5 LUFS</strong>), limiter yang aman terhadap true peak pada <code>master.limit</code> di palet (-1.5 dBFS), menulis WAV 24-bit/48 kHz, dan memultipleks AAC 256k sambil <strong>menyalin aliran video</strong>. <code>--lufs</code> mengganti target.
+Gunakan <code>--lufs -14</code> hanya jika pengguna ingin suaranya lebih keras untuk platform sosial (konvensi, bukan aturan).</p>
+<p><strong>Daftar periksa QA (<a href="http://verify.py">verify.py</a> mencetak tanda; juga LIHAT <code>qa.png</code>):</strong></p>
+<ul>
+<li>loudness dalam rentang ±1 LU dari target; true-peak ≤ -1.5 dBFS; LRA ≤ ~8 LU.</li>
+<li>keseimbangan pita: 80–300 Hz sekitar -5 dB, 300–1k -4, 1–4k -7, 4–12k ≤ -18 (lembut!). Jika 4–12k &gt; -12, suaranya akan terasa tajam.</li>
+<li>hampir tidak ada apa pun di bawah 80 Hz (ponsel tidak dapat memutarnya; itu hanya menghabiskan headroom).</li>
+<li>hentakan keras ≤ ~10 dB di atas level tick rata-rata (tidak ada satu momen pun yang &quot;menonjol&quot;).</li>
+<li>offset audio-vs-gerakan sebagian besar dalam rentang ±50 ms. Pengecualian yang disengaja: bunyi &quot;lock&quot; yang ditempatkan setelah mengetik.</li>
+<li>0.9 s terakhir memudar hingga hening dengan mulus (dilakukan secara otomatis).
+Lalu jalankan tinjauan mandiri di bagian 3 <code>references/craft.md</code>.</li>
+</ul>
+<p>Perbaiki dengan mengedit lembar (level, timing) atau palet, render ulang, verifikasi ulang. Render penuh memerlukan ~3 s, jadi lakukan iterasi sesuka hati.</p>
+<p><strong>Pelajaran yang dipetik (jangan ulangi kesalahan ini):</strong></p>
+<ol>
+<li>Reverb dapat diam-diam menjadi lebih keras daripada suara kering (render Clyro pertama: wet −20 dB RMS vs dry −33 dB → keruh, keras).
+Pertahankan <code>long_wet ≈ 1.0</code>, <code>short_wet ≈ 0.75</code> dan periksa spektrogram; ekornya seharusnya terasa, bukan terdengar seperti guyuran suara.</li>
+<li>Tumpukan 7 bunyi plink bernada tinggi + akor + reverb menghasilkan satu lonjakan keras (+9 dB). Saat banyak peristiwa berkelompok, turunkan masing-masing sebesar 3 dB.</li>
+<li>Pad terlalu pelan = tidak berguna (−47 dBFS); pada <code>pad_db -23</code>, pad menyatukan suara tanpa terdengar sebagai musik.</li>
+<li>Limiter adalah jaring pengaman: jika <code>verify</code> menunjukkan limiter bekerja &gt; 2 dB, turunkan peristiwa yang paling keras.</li>
+<li>Bunyi plink pada register tinggi terasa lebih keras daripada hasil pengukurannya — pertahankan ≤ -26 dB.</li>
+</ol>
+<h1>7. Langkah 9 — Kosakata iterasi (apa yang dikatakan pengguna → apa yang Anda ubah)</h1>
+<div class="table"><table><thead>
+<tr>
+<th>Pengguna mengatakan</th>
+<th>Lakukan</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>&quot;lebih lembut / lebih tenang&quot;</td>
+<td><code>main_gain_db -2..-3</code>, hapus 20 % bunyi tik, <code>master.lp</code> 12–13 kHz</td>
+</tr>
+<tr>
+<td>&quot;kurangi nada tinggi / kurangi kilau / kurangi kesan kekanak-kanakan&quot;</td>
+<td>transposisi −2..−5, <code>bright</code> 0.7, hapus bunyi gemerlap</td>
+</tr>
+<tr>
+<td>&quot;lebih dalam / lebih berisi / lebih hangat&quot;</td>
+<td>tambahkan peristiwa lapisan kedalaman (lihat Clyro <code>layer:&quot;depth&quot;</code>), <code>depth_gain_db +2</code></td>
+</tr>
+<tr>
+<td>&quot;lebih premium / sinematik&quot;</td>
+<td><code>long_rt</code> lebih panjang, lebih sedikit peristiwa, bloom lebih besar pada momen penting, <code>premium_dark</code></td>
+</tr>
+<tr>
+<td>&quot;lebih detail / lebih kaya&quot;</td>
+<td>tambahkan bunyi tik utama pada setiap kemunculan teks, bunyi plink pada setiap item, lapisan bunyi gemerlap kedua</td>
+</tr>
+<tr>
+<td>&quot;lebih mekanis / taktil&quot;</td>
+<td><code>mechanical_tech</code>, <code>wood</code> ↑</td>
+</tr>
+<tr>
+<td>&quot;terlalu keras / terlalu pelan&quot;</td>
+<td><code>--lufs</code>; jangan pernah memperbaikinya dengan menaikkan volume masing-masing peristiwa melebihi aturan QA</td>
+</tr>
+<tr>
+<td>&quot;momen ini terasa tidak pas&quot;</td>
+<td>perbesar montase pada waktu tersebut, pindahkan peristiwa itu, render ulang</td>
+</tr>
+<tr>
+<td>Simpan setiap versi sebagai <code>vN</code> (simpan file lama) dan beri tahu pengguna dengan tepat apa yang berubah serta tingkat kekerasan suara yang diukur.</td>
+<td></td>
+</tr>
+</tbody>
+</table></div><h2>8. Kasus tepi</h2>
+<ul>
+<li><strong>Video sudah memiliki audio:</strong> ganti audio tersebut (langkah mux melakukannya), beri tahu pengguna. Jika video berisi <strong>sulih suara</strong>, minta trek VO yang bersih; campurkan VO di atasnya dan turunkan SFX −4 dB, sebisa mungkin hindari SFX di rentang 1–4 kHz (atau lakukan ducking). Jika ada musik yang ingin dipertahankan, minta stem-nya; jangan menebak.</li>
+<li><strong>Video panjang (&gt; 60 s):</strong> analisis dengan <code>--sheet-fps</code> yang lebih rendah (0.5–1), kerjakan bagian demi bagian, pertahankan SATU kunci, variasikan pad untuk setiap bagian, dan gunakan kembali suara yang sama untuk aksi berulang yang sama (setiap klik harus terdengar seperti klik). Durasi tidak memakan memori (proses gerakan mengalirkan frame, hanya beberapa puluh MB berapa pun durasinya); <code>--sheet-fps</code> yang menentukan berapa banyak contact sheet yang harus Anda lihat.</li>
+<li><strong>Vertikal / media sosial (9:16):</strong> potongan lebih rapat → lebih sedikit lapisan per kejadian; target -14..-16 LUFS; pastikan 0.5 s pertama penuh kejadian (hook).</li>
+<li><strong>Tanpa UI, cuplikan sinematik/produk:</strong> gunakan <code>whoosh</code>+<code>thump</code>+<code>chord</code> dan <code>premium_dark</code>; hindari key-tick.</li>
+<li><strong>Potongan sangat cepat (&gt; 3/s):</strong> hanya potongan terkuat yang mendapat suara transisi; sisanya mendapat bunyi klik pelan atau hening.</li>
+<li><strong>Video berulang:</strong> atur <code>&quot;end_fade&quot;: false</code> di <code>meta</code> (tanpa fade-out), akhiri pad pada akor yang sama dengan awalnya, dan pastikan 0.3 s terakhir bebas dari hit.</li>
+<li><strong>Pengguna menginginkan kunci/suasana hati yang berbeda:</strong> ubah <code>transpose</code> di palet, jangan mengedit setiap not secara manual.</li>
+<li><strong>Palet kustom:</strong> salin file di <code>palettes/</code>, ubah bidang-bidangnya (dijelaskan di <code>references/identity-recipes.md</code>), teruskan jalurnya ke <code>--palette</code>.</li>
+</ul>
+<h2>9. Apa yang harus disampaikan kepada pengguna di akhir (singkat saja, dalam bahasa mereka)</h2>
+<ol>
+<li>Identitas yang Anda pahami (1 baris) dan metafora suara yang Anda bangun (1 baris).</li>
+<li>3–5 momen utama dan seperti apa bunyinya.</li>
+<li>Fakta yang diukur: kelantangan, puncak, hal yang sengaja Anda hindari (&lt;90 Hz).</li>
+<li>File yang diserahkan (video dengan suara + WAV) dan tawaran untuk melakukan satu penyesuaian spesifik berikutnya.
+Jangan mengklaim bahwa Anda &quot;mendengarkan&quot;. Anda memverifikasi melalui pengukuran dan analisis timing — katakan demikian jika ditanya.</li>
+</ol>
+<h2>10. Keselamatan &amp; lisensi</h2>
+<p>Semua suara dihasilkan dari matematika (tanpa sampel) — tidak ada lisensi pihak ketiga yang perlu dilacak. Jangan sematkan klaim merek pengguna
+dalam nama suara. Jangan pernah menulis token/kredensial ke dalam event, palet, atau dokumen.</p>
+</div><textarea class="raw" hidden>---
+name: resolui-motion-sound
+description: Turn ANY silent (or badly-scored) UI / product / motion-graphics video into a soft, premium, perfectly-synced sound design - procedurally synthesized (no samples, no licensing). Use when the user has a video and wants sound effects / SFX / sound design / &quot;make it feel soft, smooth, premium&quot; / &quot;add sounds to my ad / promo / UI animation / app demo / reel&quot;, in any language (Arabic triggers - &quot;صوتيات&quot;, &quot;مؤثرات صوتية&quot;, &quot;ساوند ديزاين&quot;, &quot;اعمل صوت للفيديو&quot;). Includes an interview protocol to discover the sound the user imagines, a motion analyzer, an event-sheet renderer with 5 identity palettes, mastering and QA tools. Do NOT use for music composition, voice-over/TTS, or restoring noisy speech.
+---
+
+# Resolui · motion-sound — manual pengoperasian AI
+
+Anda adalah desainer suara, bukan pemilih sampel. Semuanya disintesis oleh `scripts/soundkit`, dipandu oleh
+**lembar peristiwa** (`events.json`): daftar baris &quot;pada detik T, putar suara X pada level Y&quot; yang Anda tulis setelah
+*melihat videonya*. Hasil referensi ada di https://github.com/Aymendjmax/Resol-ui-motion-sound-skill/raw/main/examples/clyro/result_v2_with_sound.mp4 (input: https://github.com/Aymendjmax/Resol-ui-motion-sound-skill/raw/main/examples/clyro/source_silent.mp4)
+(iklan produk berdurasi 17 s; peta suara di `examples/clyro/sound_map.md`, lembar lengkap di `examples/clyro/events.json`).
+
+&gt; Kualitas bukan berasal dari synthesizer. Kualitas berasal dari (1) memahami merek dan metafora yang
+&gt; dibayangkan pengguna, (2) ketepatan waktu hingga tingkat frame, (3) pengendalian diri: serangan lembut, level rendah, satu nada tonal, ekor suara yang saling tumpang tindih.
+
+Baca `references/craft.md` sebelum wawancara dan sekali lagi sebelum penyerahan (memahami klien, menyelesaikan suara).
+Referensi lebih mendalam: `references/sources.md`, `references/interview-question-bank.md`, `references/identity-recipes.md`, `references/event-catalog.md`.
+
+---------------------------------------------------------------------------------------------------
+
+## 0. Penyiapan (sekali per lingkungan)
+
+```bash
+pip install -r requirements.txt          # numpy scipy matplotlib
+ffmpeg -version &amp;&amp; ffprobe -version      # both required
+```
+Bekerjalah di folder sementara (`work/`), jangan pernah di dalam `scripts/`. Hasil akhir harus disimpan di folder keluaran pengguna.
+
+# 1. Gambaran sekilas tentang pipeline
+
+| 
+|---|------|------|--------|
+| 0 | Wawancara (hanya hal yang belum diketahui) | tanyakan kepada pengguna | ringkas |
+| 1 | Periksa video | `scripts/analyze_video.py` | analysis.json + contact sheets |
+| 2 | LIHAT setiap lembar, lalu perbesar | lihat gambar, `--at t1,t2,...` | daftar adegan dengan waktu yang tepat |
+| 3 | Tentukan identitas + metafora + palet | `palettes/*.json` | pilihan |
+| 4 | Tulis peta suara (tabel) | Anda | tabel linimasa |
+| 5 | Tulis `events.json` | Anda (opsional `draft_events.py`) | lembar peristiwa |
+| 6 | Render | `scripts/render.py` | raw.wav |
+| 7 | QA + perbaiki | `scripts/verify.py` | penanda, spektrogram |
+| 8 | Master + mux | `scripts/master_mux.py` | final.wav + video.mp4 |
+| 9 | Iterasi (kedalaman, lebih lembut, lebih cerah...) | edit lembar / palet | v2, v3 |
+
+Jangan pernah melewatkan langkah 2 dan 7. Jangan pernah menyerahkan hasil render yang belum Anda ukur.
+
+---------------------------------------------------------------------------------------------------
+
+## 2. Langkah 0 — Wawancarai pengguna (langkah &quot;seperti apa rasanya?&quot;)
+
+Orang tidak dapat mendeskripsikan suara dengan kosakata audio; mereka mendeskripsikannya dengan **metafora** (&quot;seperti memutar roda gigi baru yang sempurna, lembut dan ringan&quot;). Satu kalimat itu sudah cukup untuk mendefinisikan keseluruhan karakter suara Clyro. Tugas Anda adalah mendapatkan kalimat itu jika pengguna belum memberikannya.
+
+**Aturan**
+1. Jika pengguna sudah memberikan metafora / kata sifat / referensi → JANGAN mewawancarai. Nyatakan kembali dalam satu baris, lalu lanjutkan.
+2. Jika tidak, ajukan **maksimal 3 pertanyaan, dalam satu pesan**, dengan 2–4 opsi yang bisa diketuk untuk masing-masing pertanyaan (gunakan alat pilihan ganda dari host jika tersedia — misalnya `ask_user_input_v0` — jika tidak, gunakan daftar bernomor singkat). Tanyakan dalam bahasa pengguna.
+3. Selalu sertakan opsi jawaban bebas (&quot;atau deskripsikan dengan kata-kata Anda sendiri / suara yang Anda sukai&quot;).
+4. Jangan pernah mengajukan pertanyaan teknis (LUFS, Hz, nada dasar). Anda yang memutuskan hal-hal itu.
+5. Jangan pernah menanyakan hal yang bisa Anda lihat di video (warna, UI, tempo). Lihat dulu.
+
+Sebelum bertanya, cari tahu apa saja yang tercantum di bagian 1 `references/craft.md` (esensi, emosi, estetika, peran, tujuan).
+
+**3 pertanyaan inti** (bank lengkap + rumusan bahasa Arab: `references/interview-question-bank.md`)
+1. *Perasaan* — &quot;Jika suara itu adalah benda fisik, benda apakah itu?&quot; → kaca / roda gigi kayu / air / kertas / logam-teknologi / permen-pop.
+2. *Energi &amp; kepadatan* — tenang &amp; jarang / halus &amp; mengalir / hidup &amp; kaya.
+3. *Kedalaman* — hanya ringan &amp; lapang / tambahkan kehangatan &amp; kekuatan frekuensi rendah / dalam &amp; sinematik.
+
+Opsi ke-4 (hanya jika relevan): platform &amp; tempat suara diputar (speaker ponsel, reels, hero situs web, layar acara) dan
+apakah ada sulih suara/musik yang harus berdampingan.
+
+**Terjemahkan jawaban** dengan tabel ini, lalu tulis brief dalam satu paragraf kepada pengguna
+(&quot;Deten roda gigi kayu yang lembut, lonceng kaca, D mayor, lapisan rendah yang hangat, ~-16.5 LUFS — lanjut?&quot;) hanya jika pilihannya ambigu.
+
+| Jawaban | Palet | Penyesuaian |
+|--------|---------|--------|
+| roda gigi lembut / kayu / mekanis-namun-lembut | `soft_gear` | bawaan |
+| kaca / air / lapang / mirip Apple | `glass_minimal` | lebih banyak lonceng, gema panjang |
+| permen / memantul / menyenangkan / anak-anak | `playful_pop` | naikkan nada, gema pendek |
+| mewah / sinematik / serius / gelap | `premium_dark` | rendah, gema panjang, kedalaman kuat |
+| presisi / perangkat keras / alat pengembang / digital | `mechanical_tech` | ketukan taktil, ruang kering |
+| &quot;lebih lembut&quot; | `main_gain_db -3`, `master.lp` ↓ | lebih sedikit kejadian |
+| &quot;lebih dalam / lebih hangat&quot; | `depth_gain_db +2`, tambahkan kejadian kedalaman | jangan pernah di bawah ~90 Hz |
+| &quot;lebih premium&quot; | lebih sedikit kejadian, gema lebih panjang, naikkan nada -2..-5 | |
+
+---------------------------------------------------------------------------------------------------
+
+## 3. Langkah 1–2 — Periksa dan pahami video
+
+```bash
+python scripts/analyze_video.py input.mp4 --out work/analysis
+```
+Output: durasi, fps, ukuran, apakah file memiliki audio (audio akan **diganti** — nyatakan demikian), daftar **puncak gerakan**
+(`{t, energy}`; akurat per frame, grid 30 fps) dan lembar kontak `sheet_N.png` (masing-masing 12 frame, diberi cap waktu, default 2 fps).
+
+**Anda harus melihat setiap lembar** dan mencatat, secara berurutan: apa yang muncul, bergerak, berubah, menghilang — dan *kapan*.
+Lalu perbesar bagian yang memerlukan ketepatan waktu (mengetik, klik, potongan) dengan 10 frame di sekitar momen tersebut:
+
+```bash
+python scripts/analyze_video.py input.mp4 --out work/analysis --at 2.4,2.5,2.6,2.7,2.8,2.9   # -&gt; work/analysis/zoom.png
+```
+
+**Membaca energi gerak** (nilai dari iklan Clyro, 1276×718):
+- `&gt; 25` potongan tegas / transisi layar penuh (mis. 37, 106) → whoosh *ke dalamnya* + impact lembut saat tiba.
+- `5–25` sebuah elemen mendarat / status UI berubah (klik, snap, objek adegan muncul) → pop/detent + chord.
+- `1.5–5` penyesuaian kecil, pergantian teks, slide → tick ringan atau tanpa suara.
+- `~1–4` berkelanjutan selama beberapa saat → mengetik, penghitung, atau menggulir → tick / ratchet (lihat tata bahasa di bawah).
+Puncak menandai *puncak gerakan*; bunyi hit biasanya terdengar saat **tiba**, yaitu pada puncak atau 1–3 frame setelahnya.
+Cross-dissolve yang buram menyamarkan waktu sebenarnya — verifikasi dengan montage pembesaran.
+
+**Ekstraksi identitas (catat ini sebelum memilih suara):**
+- Merek: nama, produk, janji (baca teks di layar), maskot/karakter logo.
+- Palet: warna dominan (krem + biru elektrik → bersih/ramah/modern), kontras, gradien.
+- Tipografi: geometris membulat = lembut; rapat/tajam = teknologi/editorial; serif = mewah/editorial.
+- Bahasa gerak: easing (ease halus → whoosh lembut), bounce/overshoot (→ pop/plink), blur (→ ringan), potongan tegas (→ impact).
+- Tempo: jumlah potongan per detik → kepadatan peristiwa. Cepat = lebih sedikit lapisan per peristiwa; lambat = biarkan ekor suara berkembang.
+- Audiens &amp; kanal: SaaS B2B, konsumen, anak-anak, mewah, alat developer; speaker ponsel vs. bioskop.
+
+# 4. Langkah 3–4 — Tata bahasa desain suara (gambar → suara)
+
+Pilih SATU kunci nada untuk setiap video (bawaan: pentatonik D mayor: D E F
+Transposisi dilakukan melalui palet (`transpose` dalam semiton).
+
+| Yang terjadi pada gambar | Suara | Catatan |
+|----------------------|-------|-------|
+| Video dimulai, teks memudar masuk | embusan lembut `whoosh` + satu `bell` rendah (tonik) | -34 / -23 dB |
+| Sebuah kata/pil/elemen muncul | `pop` + `detent` (nada yang sama), kilau `bell` kecil bernada tinggi | nada menaiki tangga nada sepanjang video |
+| Maskot / ikon logo muncul | `pop` + `bell` + kilau dengan nada 4/5 lebih tinggi | |
+| Perbesaran menembus / sapuan layar penuh | `whoosh` (menanjak, puncak ≈ 80 %) berakhir tepat pada potongan, akor `reverse:true` *berakhir* tepat pada potongan, `thump` + `detent` TEPAT pada potongan, mekarnya `chord` segera sesudahnya | transisi 3 bagian |
+| Mengetik | `typed` (kata) atau `text_burst` (kalimat): ketukan tombol lembut + detent &quot;pengunci&quot; yang menanjak dan lonceng pada huruf terakhir | naik satu langkah nada per kata → &quot;pengindeksan roda gigi ke atas&quot; |
+| Guliran daftar/kata | `whoosh` singkat (≈0.3 d, 1.5→3.5 kHz) 100 ms sebelum pergantian | -35 dB |
+| Banyak item kecil bermunculan (ikon, ubin) | rangkaian `plink` yang menaiki tangga nada, disebar ke kiri/kanan sesuai posisi di layar | N item = N bunyi plink (&quot;tujuh aplikasi&quot; → 7) |
+| Kursor bergerak | `whoosh`/`gliss` pelan yang diarahkan mengikuti jalur; `detent` saat mengeklik; `detent` lebih rendah saat meraih; `detent`+`chord` saat melepas | |
+| Progres / penghitung 0→100 % | `progress` (ratchet yang makin cepat mengikuti kurva persentase sebenarnya), diakhiri 2 lonceng menanjak | gunakan titik `[t, pct]` yang sebenarnya |
+| Logo terungkap | `ratchet_decel` (klik yang melambat) → detent `LOCK` tepat saat logo terungkap + `chord` hangat (add9) + kilau | senggakan merek |
+| Cara lama / negatif / &quot;sebelum&quot; | register lebih rendah, lebih kering, `paper`, `tock` sebagai pengganti lonceng | kontras membuat solusi terasa lebih cerah |
+| Kartu penutup / kredit | satu `pop` + `bell` kecil, tanpa suara lain | |
+
+**Aturan kepadatan:** 1 peristiwa utama untuk setiap perubahan yang *bermakna*, bukan untuk setiap piksel. Jika dua hal terjadi dalam 80 ms, berikan suara pada yang lebih keras dan jadikan yang lain bunyi ketukan pelan. Keheningan adalah elemen desain — sisakan 0.3–0.8 s hanya dengan ekor suara setelah bunyi keras.
+
+**Lapisan kedalaman** (`&quot;layer&quot;:&quot;depth&quot;`): `tock`/`bloom`/`pulses` rendah yang hangat (≥ 90 Hz) di bawah bunyi-bunyi penting. Lapisan inilah
+yang membuat suara yang sama terasa &quot;dalam&quot;, bukan &quot;seperti mainan&quot;. Tambahkan pada v2 atau kapan pun pengguna meminta kedalaman/isi.
+
+## 5. Langkah 5 — Menulis `events.json`
+
+Skeleton: `{&quot;meta&quot;:{&quot;duration&quot;:..., &quot;palette&quot;:&quot;soft_gear&quot;,&quot;seed&quot;:2026}, &quot;pad&quot;:{...}, &quot;events&quot;:[...]}`.
+Salin `examples/clyro/events.json` dan edit — ini menampilkan setiap jenis event yang digunakan. Draf minimal berdasarkan puncak gerakan:
+`python scripts/draft_events.py work/analysis/analysis.json --out work/events.json` (hanya pengaturan waktu; **Anda** kemudian harus
+menulis ulang setiap event agar sesuai dengan yang Anda lihat — draf tidak dapat mengetahui perbedaan klik dan potongan).
+
+Kolom umum: `t` (detik), `fx`, `db`, `pan` (-1..1 atau sapuan `[from,to]`), `rv`/`rs` (send reverb panjang/pendek 0..1),
+`layer` (`main`/`depth`), `reverse` (lalu `t` = waktu AKHIR), `skip`, `_c` (komentar).
+Daftar lengkap dengan parameter dan rentang level → `references/event-catalog.md`.
+
+**Peta level (db sebelum mastering; kemudian dinaikkan ke LUFS target):**
+gemerlap -36..-30 · ketukan kunci -29..-24 · detent -29..-18 · letupan -27..-19 · lonceng -34..-22 · akor -29..-22 ·
+desiran -36..-17 (transisi besar -18) · dentuman -25..-17 · tock kedalaman -37..-25 · lapisan pad `pad_db` -23.
+Momen terbesar (transisi, awan tertelan, logo terkunci) sekitar **6–10 dB lebih keras daripada** ketukan, bukan 20.
+
+**Lapisan pad** (`pad.chords` + `pad.level`): 3–4 nada berkelanjutan yang berubah warna di setiap bagian (mis. Dadd9 → Bm7 untuk
+&quot;cara lama&quot; → Gadd9 → kembali ke Dadd9 untuk logo). Titik `gate` melakukan crossfade akor; `level` mengembang mengikuti cerita
+(puncaknya pada transisi dan logo, rendah selama jeda). Inilah perekat yang membuat semuanya terasa &quot;bertumpuk&quot;.
+
+## 6. Langkah 6–8 — Render, QA, master
+
+```bash
+python scripts/render.py --project work/events.json --palette soft_gear --out work/raw.wav
+python scripts/master_mux.py --raw work/raw.wav --out-wav work/final.wav --palette soft_gear   # measure first, no video
+python scripts/verify.py work/final.wav --analysis work/analysis/analysis.json --png work/qa.png
+# when happy:
+python scripts/master_mux.py --raw work/raw.wav --video input.mp4 --out-wav out/final.wav --out-video out/video_with_sound.mp4
+```
+`master_mux.py` mengukur LUFS terintegrasi, menerapkan gain ke `master.lufs` pada palet (teruskan `--palette &lt;name&gt;`;
+tanpanya targetnya **-16.5 LUFS**), limiter yang aman terhadap true peak pada `master.limit` di palet (-1.5 dBFS), menulis WAV 24-bit/48 kHz, dan memultipleks AAC 256k sambil **menyalin aliran video**. `--lufs` mengganti target.
+Gunakan `--lufs -14` hanya jika pengguna ingin suaranya lebih keras untuk platform sosial (konvensi, bukan aturan).
+
+**Daftar periksa QA (verify.py mencetak tanda; juga LIHAT `qa.png`):**
+- loudness dalam rentang ±1 LU dari target; true-peak ≤ -1.5 dBFS; LRA ≤ ~8 LU.
+- keseimbangan pita: 80–300 Hz sekitar -5 dB, 300–1k -4, 1–4k -7, 4–12k ≤ -18 (lembut!). Jika 4–12k &gt; -12, suaranya akan terasa tajam.
+- hampir tidak ada apa pun di bawah 80 Hz (ponsel tidak dapat memutarnya; itu hanya menghabiskan headroom).
+- hentakan keras ≤ ~10 dB di atas level tick rata-rata (tidak ada satu momen pun yang &quot;menonjol&quot;).
+- offset audio-vs-gerakan sebagian besar dalam rentang ±50 ms. Pengecualian yang disengaja: bunyi &quot;lock&quot; yang ditempatkan setelah mengetik.
+- 0.9 s terakhir memudar hingga hening dengan mulus (dilakukan secara otomatis).
+Lalu jalankan tinjauan mandiri di bagian 3 `references/craft.md`.
+
+Perbaiki dengan mengedit lembar (level, timing) atau palet, render ulang, verifikasi ulang. Render penuh memerlukan ~3 s, jadi lakukan iterasi sesuka hati.
+
+**Pelajaran yang dipetik (jangan ulangi kesalahan ini):**
+1. Reverb dapat diam-diam menjadi lebih keras daripada suara kering (render Clyro pertama: wet −20 dB RMS vs dry −33 dB → keruh, keras).
+   Pertahankan `long_wet ≈ 1.0`, `short_wet ≈ 0.75` dan periksa spektrogram; ekornya seharusnya terasa, bukan terdengar seperti guyuran suara.
+2. Tumpukan 7 bunyi plink bernada tinggi + akor + reverb menghasilkan satu lonjakan keras (+9 dB). Saat banyak peristiwa berkelompok, turunkan masing-masing sebesar 3 dB.
+3. Pad terlalu pelan = tidak berguna (−47 dBFS); pada `pad_db -23`, pad menyatukan suara tanpa terdengar sebagai musik.
+4. Limiter adalah jaring pengaman: jika `verify` menunjukkan limiter bekerja &gt; 2 dB, turunkan peristiwa yang paling keras.
+5. Bunyi plink pada register tinggi terasa lebih keras daripada hasil pengukurannya — pertahankan ≤ -26 dB.
+
+# 7. Langkah 9 — Kosakata iterasi (apa yang dikatakan pengguna → apa yang Anda ubah)
+
+| Pengguna mengatakan | Lakukan |
+|-----------|----|
+| &quot;lebih lembut / lebih tenang&quot; | `main_gain_db -2..-3`, hapus 20 % bunyi tik, `master.lp` 12–13 kHz |
+| &quot;kurangi nada tinggi / kurangi kilau / kurangi kesan kekanak-kanakan&quot; | transposisi −2..−5, `bright` 0.7, hapus bunyi gemerlap |
+| &quot;lebih dalam / lebih berisi / lebih hangat&quot; | tambahkan peristiwa lapisan kedalaman (lihat Clyro `layer:&quot;depth&quot;`), `depth_gain_db +2` |
+| &quot;lebih premium / sinematik&quot; | `long_rt` lebih panjang, lebih sedikit peristiwa, bloom lebih besar pada momen penting, `premium_dark` |
+| &quot;lebih detail / lebih kaya&quot; | tambahkan bunyi tik utama pada setiap kemunculan teks, bunyi plink pada setiap item, lapisan bunyi gemerlap kedua |
+| &quot;lebih mekanis / taktil&quot; | `mechanical_tech`, `wood` ↑ |
+| &quot;terlalu keras / terlalu pelan&quot; | `--lufs`; jangan pernah memperbaikinya dengan menaikkan volume masing-masing peristiwa melebihi aturan QA |
+| &quot;momen ini terasa tidak pas&quot; | perbesar montase pada waktu tersebut, pindahkan peristiwa itu, render ulang |
+Simpan setiap versi sebagai `vN` (simpan file lama) dan beri tahu pengguna dengan tepat apa yang berubah serta tingkat kekerasan suara yang diukur.
+
+## 8. Kasus tepi
+
+- **Video sudah memiliki audio:** ganti audio tersebut (langkah mux melakukannya), beri tahu pengguna. Jika video berisi **sulih suara**, minta trek VO yang bersih; campurkan VO di atasnya dan turunkan SFX −4 dB, sebisa mungkin hindari SFX di rentang 1–4 kHz (atau lakukan ducking). Jika ada musik yang ingin dipertahankan, minta stem-nya; jangan menebak.
+- **Video panjang (&gt; 60 s):** analisis dengan `--sheet-fps` yang lebih rendah (0.5–1), kerjakan bagian demi bagian, pertahankan SATU kunci, variasikan pad untuk setiap bagian, dan gunakan kembali suara yang sama untuk aksi berulang yang sama (setiap klik harus terdengar seperti klik). Durasi tidak memakan memori (proses gerakan mengalirkan frame, hanya beberapa puluh MB berapa pun durasinya); `--sheet-fps` yang menentukan berapa banyak contact sheet yang harus Anda lihat.
+- **Vertikal / media sosial (9:16):** potongan lebih rapat → lebih sedikit lapisan per kejadian; target -14..-16 LUFS; pastikan 0.5 s pertama penuh kejadian (hook).
+- **Tanpa UI, cuplikan sinematik/produk:** gunakan `whoosh`+`thump`+`chord` dan `premium_dark`; hindari key-tick.
+- **Potongan sangat cepat (&gt; 3/s):** hanya potongan terkuat yang mendapat suara transisi; sisanya mendapat bunyi klik pelan atau hening.
+- **Video berulang:** atur `&quot;end_fade&quot;: false` di `meta` (tanpa fade-out), akhiri pad pada akor yang sama dengan awalnya, dan pastikan 0.3 s terakhir bebas dari hit.
+- **Pengguna menginginkan kunci/suasana hati yang berbeda:** ubah `transpose` di palet, jangan mengedit setiap not secara manual.
+- **Palet kustom:** salin file di `palettes/`, ubah bidang-bidangnya (dijelaskan di `references/identity-recipes.md`), teruskan jalurnya ke `--palette`.
+
+## 9. Apa yang harus disampaikan kepada pengguna di akhir (singkat saja, dalam bahasa mereka)
+1. Identitas yang Anda pahami (1 baris) dan metafora suara yang Anda bangun (1 baris).
+2. 3–5 momen utama dan seperti apa bunyinya.
+3. Fakta yang diukur: kelantangan, puncak, hal yang sengaja Anda hindari (&lt;90 Hz).
+4. File yang diserahkan (video dengan suara + WAV) dan tawaran untuk melakukan satu penyesuaian spesifik berikutnya.
+Jangan mengklaim bahwa Anda &quot;mendengarkan&quot;. Anda memverifikasi melalui pengukuran dan analisis timing — katakan demikian jika ditanya.
+
+## 10. Keselamatan &amp; lisensi
+Semua suara dihasilkan dari matematika (tanpa sampel) — tidak ada lisensi pihak ketiga yang perlu dilacak. Jangan sematkan klaim merek pengguna
+dalam nama suara. Jangan pernah menulis token/kredensial ke dalam event, palet, atau dokumen.
+</textarea></article></div></main>
+<footer>Resolui, MIT License</footer>
+
+</body></html>

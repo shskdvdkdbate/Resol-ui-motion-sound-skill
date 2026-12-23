@@ -1,0 +1,294 @@
+<!doctype html><html lang="zh-CN" dir="ltr" data-theme="dark"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Clyro 声音图 | Resolui</title><meta name="description" content="AI 技能：生成柔和、逐帧同步的音效，全部合成。">
+<link rel="canonical" href="https://www.resolui.of.to/zh-CN/docs/soundmap/">
+<meta property="og:type" content="website"><meta property="og:url" content="https://www.resolui.of.to/zh-CN/docs/soundmap/"><meta property="og:title" content="Resolui | 让无声视频发声"><meta property="og:description" content="AI 技能：生成柔和、逐帧同步的音效，全部合成。"><meta property="og:image" content="https://raw.githubusercontent.com/Aymendjmax/resolui-social-cover/main/cover.png"><meta property="og:image:width" content="1280"><meta property="og:image:height" content="640"><meta name="twitter:card" content="summary_large_image">
+<script>try{var t=localStorage.getItem('t');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+<link rel="icon" href="../../../assets/icon.svg"><link rel="preload" href="../../../assets/fonts/sora-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../../assets/app.css"><script src="../../../assets/app.js" defer></script></head>
+<body>
+<div class="bg" aria-hidden="true"><i></i><i></i><i></i></div>
+<header class="glass"><a class="brand" href="../../../zh-CN/"><img class="logo-d" src="../../../assets/logo-dark.svg" alt="Resolui" width="112" height="32"><img class="logo-l" src="../../../assets/logo-light.svg" alt="Resolui" width="112" height="32"></a>
+<a class="tool" href="../../../zh-CN/docs/overview/" aria-label="文档"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 7v14" />
+  <path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z" />
+</svg><span class="wide">文档</span></a>
+<a class="tool" href="https://github.com/Aymendjmax/Resol-ui-motion-sound-skill" target="_blank" rel="noopener" aria-label="GitHub"><svg class="i" aria-hidden="true" fill="currentColor" fill-rule="evenodd" style="flex:none;line-height:1" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><title>Github</title><path d="M12 0c6.63 0 12 5.276 12 11.79-.001 5.067-3.29 9.567-8.175 11.187-.6.118-.825-.25-.825-.56 0-.398.015-1.665.015-3.242 0-1.105-.375-1.813-.81-2.181 2.67-.295 5.475-1.297 5.475-5.822 0-1.297-.465-2.344-1.23-3.169.12-.295.54-1.503-.12-3.125 0 0-1.005-.324-3.3 1.209a11.32 11.32 0 00-3-.398c-1.02 0-2.04.133-3 .398-2.295-1.518-3.3-1.209-3.3-1.209-.66 1.622-.24 2.83-.12 3.125-.765.825-1.23 1.887-1.23 3.169 0 4.51 2.79 5.527 5.46 5.822-.345.294-.66.81-.765 1.577-.69.31-2.415.81-3.495-.973-.225-.354-.9-1.223-1.845-1.209-1.005.015-.405.56.015.781.51.28 1.095 1.327 1.23 1.666.24.663 1.02 1.93 4.035 1.385 0 .988.015 1.916.015 2.196 0 .31-.225.664-.825.56C3.303 21.374-.003 16.867 0 11.791 0 5.276 5.37 0 12 0z"></path></svg><svg class="i star" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z" />
+</svg><span id="stars"></span></a>
+<details class="langs"><summary class="tool" aria-label="Language"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m5 8 6 6" />
+  <path d="m4 14 6-6 2-3" />
+  <path d="M2 5h12" />
+  <path d="M7 2h1" />
+  <path d="m22 22-5-10-5 10" />
+  <path d="M14 18h6" />
+</svg><span>ZH</span></summary><div class="menu"><a href="../../../en/docs/soundmap/" data-lang="en" lang="en">English</a><a href="../../../docs/soundmap/" data-lang="ar" lang="ar">العربية</a><a href="../../../es/docs/soundmap/" data-lang="es" lang="es">Español</a><a href="../../../fr/docs/soundmap/" data-lang="fr" lang="fr">Français</a><a href="../../../de/docs/soundmap/" data-lang="de" lang="de">Deutsch</a><a href="../../../pt-BR/docs/soundmap/" data-lang="pt-BR" lang="pt-BR">Português (BR)</a><a href="../../../ru/docs/soundmap/" data-lang="ru" lang="ru">Русский</a><a href="../../../zh-CN/docs/soundmap/" data-lang="zh-CN" lang="zh-CN" class="on">简体中文</a><a href="../../../ja/docs/soundmap/" data-lang="ja" lang="ja">日本語</a><a href="../../../ko/docs/soundmap/" data-lang="ko" lang="ko">한국어</a><a href="../../../tr/docs/soundmap/" data-lang="tr" lang="tr">Türkçe</a><a href="../../../hi/docs/soundmap/" data-lang="hi" lang="hi">हिन्दी</a><a href="../../../id/docs/soundmap/" data-lang="id" lang="id">Bahasa Indonesia</a></div></details>
+<button class="tool" id="theme" type="button" aria-label="Theme"><span class="sun"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <circle cx="12" cy="12" r="4" />
+  <path d="M12 2v2" />
+  <path d="M12 20v2" />
+  <path d="m4.93 4.93 1.41 1.41" />
+  <path d="m17.66 17.66 1.41 1.41" />
+  <path d="M2 12h2" />
+  <path d="M20 12h2" />
+  <path d="m6.34 17.66-1.41 1.41" />
+  <path d="m19.07 4.93-1.41 1.41" />
+</svg></span><span class="moon"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
+</svg></span></button></header>
+<main data-copied="已复制"><div class="docs"><details class="side glass" open><summary><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M3 12h.01" />
+  <path d="M3 18h.01" />
+  <path d="M3 6h.01" />
+  <path d="M8 12h13" />
+  <path d="M8 18h13" />
+  <path d="M8 6h13" />
+</svg>Clyro 声音图</summary><nav><div class="group"><h4>从这里开始</h4><a href="../../../zh-CN/docs/overview/">概览</a><a href="../../../zh-CN/docs/start/">快速上手</a></div><div class="group"><h4>技能</h4><a href="../../../zh-CN/docs/skill/">AI 操作手册</a><a href="../../../zh-CN/docs/events/">事件目录</a><a href="../../../zh-CN/docs/identity/">品牌声音配方</a><a href="../../../zh-CN/docs/interview/">访谈问题库</a><a href="../../../zh-CN/docs/craft/">技艺指南</a><a href="../../../zh-CN/docs/sources/">资料来源</a></div><div class="group"><h4>指南</h4><a href="../../../zh-CN/docs/guide/">声音设计理论指南（阿拉伯语）</a><a href="../../../zh-CN/docs/story/">示例是如何做成的</a><a href="../../../zh-CN/docs/soundmap/" aria-current="page">Clyro 声音图</a></div><div class="group"><h4>项目</h4><a href="../../../zh-CN/docs/arch/">架构</a><a href="../../../zh-CN/docs/brand/">品牌指南</a><a href="../../../zh-CN/docs/contrib/">参与贡献</a><a href="../../../zh-CN/docs/changes/">更新日志</a></div></nav></details>
+<article class="glass"><button class="copymd" type="button"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <rect width="14" height="14" x="8" y="8" rx="2" ry="2" />
+  <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" />
+</svg><span>复制为 Markdown</span></button><div class="md" lang="zh-CN" dir="ltr"><h1>Clyro 17.5 s 广告——生成参考音频的声音地图</h1>
+<p>从视频中读取的品牌形象：<strong>Clyro</strong> — “会自己搭建的商店”：奶油色 (#FFFBEF) + 电光蓝、圆润的 grotesk 字体、一个有着两只眼睛的手绘云朵吉祥物、柔和玻璃质感的 UI 卡片（Shopify/Woo/eBay/Amazon/Wix 磁贴）、一个提示词胶囊框、一条传输进度条、署名标签 @eth.motion。用户简报：<em>&quot;柔和、舒适、2026 风格；像是将一个全新、完美、精密打造的齿轮转动起来，轻盈顺滑；彼此完美重叠&quot;</em>，之后又提出 <em>&quot;加一些轻柔的细小声音，音调要比当前略高的音调低一些，以改变层次深度&quot;</em>。→ 调式 <code>soft_gear</code>、D 大调五声音阶、主层 + 深度层、−16.5 LUFS。</p>
+<div class="table"><table><thead>
+<tr>
+<th>时间 (s)</th>
+<th>画面</th>
+<th>声音（主层）</th>
+<th>深度层 (v2)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0.00–0.17</td>
+<td>“the store”淡入</td>
+<td>轻柔气息声、低音 D4 铃声、第一声轻柔的 A4 滴答声</td>
+<td>—</td>
+</tr>
+<tr>
+<td>0.72 / 0.90</td>
+<td>“that”出现，接着蓝色“builds”胶囊框弹出</td>
+<td>B4 滴答声 / E5 弹出声+定位声 + E6 闪光声</td>
+<td>D3 滴答声</td>
+</tr>
+<tr>
+<td>1.45 / 1.77</td>
+<td>吉祥物图标在胶囊框中弹出 / “itself.”落下</td>
+<td>A5 弹出声+铃声、D6 闪光声 / D5 定位声 + 滑动声</td>
+<td>A3 / G3 滴答声</td>
+</tr>
+<tr>
+<td>2.08–2.55</td>
+<td>胶囊框扩展为完整的蓝色画面</td>
+<td>渐强呼啸声、反向闪烁声融入转场、2.52 处的重击声+定位声、和弦绽放</td>
+<td>重击声（主层）</td>
+</tr>
+<tr>
+<td>2.60–2.90</td>
+<td>打出“sells”</td>
+<td>5 声轻柔滴答声 → A5 锁定声（+ A6 铃声）</td>
+<td>D3 滴答声</td>
+</tr>
+<tr>
+<td>3.44–3.78</td>
+<td>列表滚动，打出“automates”</td>
+<td>3.34 处的呼啸声，9 声滴答声 → B5 锁定声</td>
+<td>A3 滴答声</td>
+</tr>
+<tr>
+<td>4.50–4.76</td>
+<td>打出“grows”</td>
+<td>4.34 处的呼啸声，5 声滴答声 → D6 锁定声</td>
+<td>D4 滴答声</td>
+</tr>
+<tr>
+<td>4.80–5.45</td>
+<td>云朵吉祥物升起、吞没画面，再退去</td>
+<td>4.80 处的渐强音、反向和弦、5.32 处的柔和重击声、和弦绽放、下行扫音</td>
+<td>从 4.90 开始的温暖 D3 绽放声</td>
+</tr>
+<tr>
+<td>5.56–6.23</td>
+<td>打出“hire a developer”（旧方式）</td>
+<td>更轻、更低的滴答声；在 A4 处锁定</td>
+<td>—</td>
+</tr>
+<tr>
+<td>6.44–6.74</td>
+<td>发票出现</td>
+<td>纸张摩擦声 + F#4 弹出声 + 收尾滴答声</td>
+<td>低音 F#3 滴答声（越低 = 越旧）</td>
+</tr>
+<tr>
+<td>7.00–7.45</td>
+<td>→ “seven apps every month.”</td>
+<td>渐隐呼啸声；7 声从 F#5…A6 逐渐升高的叮声（每个磁贴一声，按位置声像定位）；和弦</td>
+<td>3 声低沉气泡音 + 绽放声</td>
+</tr>
+<tr>
+<td>7.98–8.45</td>
+<td>应用网格 + 提示词胶囊框</td>
+<td>呼啸声；5 声网格滴答声；C5 弹出声 + E5 铃声；滑音</td>
+<td>G3 滴答声</td>
+</tr>
+<tr>
+<td>9.05–9.66</td>
+<td>光标出现，选择 Shopify 并抓取</td>
+<td>从右侧传来的轻柔滑行声；A5 点击声（9.30）；A4 抓取声（9.62）</td>
+<td>点击/抓取主体声</td>
+</tr>
+<tr>
+<td>9.66–10.30</td>
+<td>将图标拖入胶囊框</td>
+<td>磁吸滑音 + 呼啸声；10.27 处的 D5 吸附声 + 和弦 + 叮声</td>
+<td>吸附主体声 + 绽放声</td>
+</tr>
+<tr>
+<td>11.25–11.95</td>
+<td>打出“bring my stuff from shopify”</td>
+<td>27 声轻柔滴答声（空格处音调更低）</td>
+<td>每 3 个字符下方响起一次低音脉冲</td>
+</tr>
+<tr>
+<td>12.42–12.86</td>
+<td>提示词框渐隐，加载器出现</td>
+<td>呼啸声、2 声渐升的铃声 (D5→A5)、定位声、弹出声</td>
+<td>发送主体声</td>
+</tr>
+<tr>
+<td>12.90–13.70</td>
+<td>“Transferring… 0→100 %”</td>
+<td>40 声跟随真实 % 曲线的滴答声，音高从 D5 渐升至 A6（由慢渐快至模糊）</td>
+<td>逐渐加速的低音心跳声</td>
+</tr>
+<tr>
+<td>13.62–13.86</td>
+<td>100 % 完成，进度条滑出</td>
+<td>下行呼啸声；A5、D6 铃声，F#6 闪光声</td>
+<td>A3 绽放声</td>
+</tr>
+<tr>
+<td>14.41–15.02</td>
+<td>Clyro 标志</td>
+<td>逐渐减速的棘轮声 → 14.86 处 D5 锁定声、反向和弦、温暖的 D add9 和弦、闪光声</td>
+<td>和弦下方的 D3 绽放声</td>
+</tr>
+<tr>
+<td>15.71–15.74</td>
+<td>@eth.motion 标签</td>
+<td>弹出声 + 定位声 + 细微铃声</td>
+<td>A3 滴答声</td>
+</tr>
+</tbody>
+</table></div><p>铺底衬垫：Dadd9 (0–5.2) → Bm7 (5.9–7.0，“旧方式”) → Gadd9 (7.7–12.6) → Dadd9 (13.4–结束)，并在 2.5、5.3、14.9 处渐强。
+最终：综合响度 −16.5 LUFS，LRA ≈ 6 LU，真峰值 −1.7 dBFS；80–300 Hz −4.5 dB，4–12 kHz −21 dB（相对于总电平）。</p>
+</div><textarea class="raw" hidden>
+# Clyro 17.5 s 广告——生成参考音频的声音地图
+
+从视频中读取的品牌形象：**Clyro** — “会自己搭建的商店”：奶油色 (#FFFBEF) + 电光蓝、圆润的 grotesk 字体、一个有着两只眼睛的手绘云朵吉祥物、柔和玻璃质感的 UI 卡片（Shopify/Woo/eBay/Amazon/Wix 磁贴）、一个提示词胶囊框、一条传输进度条、署名标签 @eth.motion。用户简报：*&quot;柔和、舒适、2026 风格；像是将一个全新、完美、精密打造的齿轮转动起来，轻盈顺滑；彼此完美重叠&quot;*，之后又提出 *&quot;加一些轻柔的细小声音，音调要比当前略高的音调低一些，以改变层次深度&quot;*。→ 调式 `soft_gear`、D 大调五声音阶、主层 + 深度层、−16.5 LUFS。
+
+| 时间 (s) | 画面 | 声音（主层） | 深度层 (v2) |
+|---|---|---|---|
+| 0.00–0.17 | “the store”淡入 | 轻柔气息声、低音 D4 铃声、第一声轻柔的 A4 滴答声 | — |
+| 0.72 / 0.90 | “that”出现，接着蓝色“builds”胶囊框弹出 | B4 滴答声 / E5 弹出声+定位声 + E6 闪光声 | D3 滴答声 |
+| 1.45 / 1.77 | 吉祥物图标在胶囊框中弹出 / “itself.”落下 | A5 弹出声+铃声、D6 闪光声 / D5 定位声 + 滑动声 | A3 / G3 滴答声 |
+| 2.08–2.55 | 胶囊框扩展为完整的蓝色画面 | 渐强呼啸声、反向闪烁声融入转场、2.52 处的重击声+定位声、和弦绽放 | 重击声（主层） |
+| 2.60–2.90 | 打出“sells” | 5 声轻柔滴答声 → A5 锁定声（+ A6 铃声） | D3 滴答声 |
+| 3.44–3.78 | 列表滚动，打出“automates” | 3.34 处的呼啸声，9 声滴答声 → B5 锁定声 | A3 滴答声 |
+| 4.50–4.76 | 打出“grows” | 4.34 处的呼啸声，5 声滴答声 → D6 锁定声 | D4 滴答声 |
+| 4.80–5.45 | 云朵吉祥物升起、吞没画面，再退去 | 4.80 处的渐强音、反向和弦、5.32 处的柔和重击声、和弦绽放、下行扫音 | 从 4.90 开始的温暖 D3 绽放声 |
+| 5.56–6.23 | 打出“hire a developer”（旧方式） | 更轻、更低的滴答声；在 A4 处锁定 | — |
+| 6.44–6.74 | 发票出现 | 纸张摩擦声 + F#4 弹出声 + 收尾滴答声 | 低音 F#3 滴答声（越低 = 越旧） |
+| 7.00–7.45 | → “seven apps every month.” | 渐隐呼啸声；7 声从 F#5…A6 逐渐升高的叮声（每个磁贴一声，按位置声像定位）；和弦 | 3 声低沉气泡音 + 绽放声 |
+| 7.98–8.45 | 应用网格 + 提示词胶囊框 | 呼啸声；5 声网格滴答声；C5 弹出声 + E5 铃声；滑音 | G3 滴答声 |
+| 9.05–9.66 | 光标出现，选择 Shopify 并抓取 | 从右侧传来的轻柔滑行声；A5 点击声（9.30）；A4 抓取声（9.62） | 点击/抓取主体声 |
+| 9.66–10.30 | 将图标拖入胶囊框 | 磁吸滑音 + 呼啸声；10.27 处的 D5 吸附声 + 和弦 + 叮声 | 吸附主体声 + 绽放声 |
+| 11.25–11.95 | 打出“bring my stuff from shopify” | 27 声轻柔滴答声（空格处音调更低） | 每 3 个字符下方响起一次低音脉冲 |
+| 12.42–12.86 | 提示词框渐隐，加载器出现 | 呼啸声、2 声渐升的铃声 (D5→A5)、定位声、弹出声 | 发送主体声 |
+| 12.90–13.70 | “Transferring… 0→100 %” | 40 声跟随真实 % 曲线的滴答声，音高从 D5 渐升至 A6（由慢渐快至模糊） | 逐渐加速的低音心跳声 |
+| 13.62–13.86 | 100 % 完成，进度条滑出 | 下行呼啸声；A5、D6 铃声，F#6 闪光声 | A3 绽放声 |
+| 14.41–15.02 | Clyro 标志 | 逐渐减速的棘轮声 → 14.86 处 D5 锁定声、反向和弦、温暖的 D add9 和弦、闪光声 | 和弦下方的 D3 绽放声 |
+| 15.71–15.74 | @eth.motion 标签 | 弹出声 + 定位声 + 细微铃声 | A3 滴答声 |
+
+铺底衬垫：Dadd9 (0–5.2) → Bm7 (5.9–7.0，“旧方式”) → Gadd9 (7.7–12.6) → Dadd9 (13.4–结束)，并在 2.5、5.3、14.9 处渐强。
+最终：综合响度 −16.5 LUFS，LRA ≈ 6 LU，真峰值 −1.7 dBFS；80–300 Hz −4.5 dB，4–12 kHz −21 dB（相对于总电平）。
+</textarea></article></div></main>
+<footer>Resolui, MIT License</footer>
+
+</body></html>

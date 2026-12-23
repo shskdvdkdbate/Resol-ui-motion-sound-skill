@@ -1,0 +1,1042 @@
+<!doctype html><html lang="ko" dir="ltr" data-theme="dark"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>사운드 디자인 이론 가이드(아랍어) | Resolui</title><meta name="description" content="프레임에 맞춘 부드러운 사운드를 합성하는 AI 스킬.">
+<link rel="canonical" href="https://www.resolui.of.to/ko/docs/guide/">
+<meta property="og:type" content="website"><meta property="og:url" content="https://www.resolui.of.to/ko/docs/guide/"><meta property="og:title" content="Resolui | 무음 영상에 소리를"><meta property="og:description" content="프레임에 맞춘 부드러운 사운드를 합성하는 AI 스킬."><meta property="og:image" content="https://raw.githubusercontent.com/Aymendjmax/resolui-social-cover/main/cover.png"><meta property="og:image:width" content="1280"><meta property="og:image:height" content="640"><meta name="twitter:card" content="summary_large_image">
+<script>try{var t=localStorage.getItem('t');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+<link rel="icon" href="../../../assets/icon.svg"><link rel="preload" href="../../../assets/fonts/sora-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../../assets/app.css"><script src="../../../assets/app.js" defer></script></head>
+<body>
+<div class="bg" aria-hidden="true"><i></i><i></i><i></i></div>
+<header class="glass"><a class="brand" href="../../../ko/"><img class="logo-d" src="../../../assets/logo-dark.svg" alt="Resolui" width="112" height="32"><img class="logo-l" src="../../../assets/logo-light.svg" alt="Resolui" width="112" height="32"></a>
+<a class="tool" href="../../../ko/docs/overview/" aria-label="문서"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 7v14" />
+  <path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z" />
+</svg><span class="wide">문서</span></a>
+<a class="tool" href="https://github.com/Aymendjmax/Resol-ui-motion-sound-skill" target="_blank" rel="noopener" aria-label="GitHub"><svg class="i" aria-hidden="true" fill="currentColor" fill-rule="evenodd" style="flex:none;line-height:1" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><title>Github</title><path d="M12 0c6.63 0 12 5.276 12 11.79-.001 5.067-3.29 9.567-8.175 11.187-.6.118-.825-.25-.825-.56 0-.398.015-1.665.015-3.242 0-1.105-.375-1.813-.81-2.181 2.67-.295 5.475-1.297 5.475-5.822 0-1.297-.465-2.344-1.23-3.169.12-.295.54-1.503-.12-3.125 0 0-1.005-.324-3.3 1.209a11.32 11.32 0 00-3-.398c-1.02 0-2.04.133-3 .398-2.295-1.518-3.3-1.209-3.3-1.209-.66 1.622-.24 2.83-.12 3.125-.765.825-1.23 1.887-1.23 3.169 0 4.51 2.79 5.527 5.46 5.822-.345.294-.66.81-.765 1.577-.69.31-2.415.81-3.495-.973-.225-.354-.9-1.223-1.845-1.209-1.005.015-.405.56.015.781.51.28 1.095 1.327 1.23 1.666.24.663 1.02 1.93 4.035 1.385 0 .988.015 1.916.015 2.196 0 .31-.225.664-.825.56C3.303 21.374-.003 16.867 0 11.791 0 5.276 5.37 0 12 0z"></path></svg><svg class="i star" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z" />
+</svg><span id="stars"></span></a>
+<details class="langs"><summary class="tool" aria-label="Language"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m5 8 6 6" />
+  <path d="m4 14 6-6 2-3" />
+  <path d="M2 5h12" />
+  <path d="M7 2h1" />
+  <path d="m22 22-5-10-5 10" />
+  <path d="M14 18h6" />
+</svg><span>KO</span></summary><div class="menu"><a href="../../../en/docs/guide/" data-lang="en" lang="en">English</a><a href="../../../docs/guide/" data-lang="ar" lang="ar">العربية</a><a href="../../../es/docs/guide/" data-lang="es" lang="es">Español</a><a href="../../../fr/docs/guide/" data-lang="fr" lang="fr">Français</a><a href="../../../de/docs/guide/" data-lang="de" lang="de">Deutsch</a><a href="../../../pt-BR/docs/guide/" data-lang="pt-BR" lang="pt-BR">Português (BR)</a><a href="../../../ru/docs/guide/" data-lang="ru" lang="ru">Русский</a><a href="../../../zh-CN/docs/guide/" data-lang="zh-CN" lang="zh-CN">简体中文</a><a href="../../../ja/docs/guide/" data-lang="ja" lang="ja">日本語</a><a href="../../../ko/docs/guide/" data-lang="ko" lang="ko" class="on">한국어</a><a href="../../../tr/docs/guide/" data-lang="tr" lang="tr">Türkçe</a><a href="../../../hi/docs/guide/" data-lang="hi" lang="hi">हिन्दी</a><a href="../../../id/docs/guide/" data-lang="id" lang="id">Bahasa Indonesia</a></div></details>
+<button class="tool" id="theme" type="button" aria-label="Theme"><span class="sun"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <circle cx="12" cy="12" r="4" />
+  <path d="M12 2v2" />
+  <path d="M12 20v2" />
+  <path d="m4.93 4.93 1.41 1.41" />
+  <path d="m17.66 17.66 1.41 1.41" />
+  <path d="M2 12h2" />
+  <path d="M20 12h2" />
+  <path d="m6.34 17.66-1.41 1.41" />
+  <path d="m19.07 4.93-1.41 1.41" />
+</svg></span><span class="moon"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
+</svg></span></button></header>
+<main data-copied="복사됨"><div class="docs"><details class="side glass" open><summary><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M3 12h.01" />
+  <path d="M3 18h.01" />
+  <path d="M3 6h.01" />
+  <path d="M8 12h13" />
+  <path d="M8 18h13" />
+  <path d="M8 6h13" />
+</svg>사운드 디자인 이론 가이드(아랍어)</summary><nav><div class="group"><h4>시작하기</h4><a href="../../../ko/docs/overview/">개요</a><a href="../../../ko/docs/start/">시작하기</a></div><div class="group"><h4>스킬</h4><a href="../../../ko/docs/skill/">AI 운영 매뉴얼</a><a href="../../../ko/docs/events/">이벤트 카탈로그</a><a href="../../../ko/docs/identity/">아이덴티티 레시피</a><a href="../../../ko/docs/interview/">인터뷰 질문 은행</a><a href="../../../ko/docs/craft/">제작 가이드</a><a href="../../../ko/docs/sources/">출처</a></div><div class="group"><h4>가이드</h4><a href="../../../ko/docs/guide/" aria-current="page">사운드 디자인 이론 가이드(아랍어)</a><a href="../../../ko/docs/story/">예제는 이렇게 만들어졌습니다</a><a href="../../../ko/docs/soundmap/">Clyro 사운드 맵</a></div><div class="group"><h4>프로젝트</h4><a href="../../../ko/docs/arch/">아키텍처</a><a href="../../../ko/docs/brand/">브랜드 가이드라인</a><a href="../../../ko/docs/contrib/">기여하기</a><a href="../../../ko/docs/changes/">변경 기록</a></div></nav></details>
+<article class="glass"><button class="copymd" type="button"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <rect width="14" height="14" x="8" y="8" rx="2" ry="2" />
+  <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" />
+</svg><span>Markdown으로 복사</span></button><div class="md" lang="ko" dir="ltr"><p>UI 광고 및 모션 그래픽을 위한 사운드 이펙트 디자인 및 제작 종합 가이드</p>
+<p>Modern Product Sound Design · UI Motion Graphics · Audio Production</p>
+<p>버전: 1.0
+언어: 아랍어
+목표: 완성된 사운드 이펙트를 다운로드하는 데 그치지 않고, 사운드 이펙트를 처음부터 디자인하고 제작하는 방법을 배웁니다.</p>
+<hr>
+<p>목차</p>
+<ol>
+<li>어떤 분야를 배우는가?</li>
+<li>영상과 사운드의 관계 이해하기</li>
+<li>알아야 할 사운드 기초</li>
+<li>사운드 이펙트의 유형</li>
+<li>사운드 제작 방법</li>
+<li>전자적 생성 Synthesis를 통한 사운드 제작</li>
+<li>녹음 Foley &amp; Field Recording을 통한 사운드 제작</li>
+<li>레이어 Sound Layering로 사운드 구성하기</li>
+<li>사운드 처리 Audio Processing</li>
+<li>사운드 움직임 Whoosh &amp; Sweep 디자인</li>
+<li>사용자 인터페이스 사운드 UI Sound Design 디자인</li>
+<li>제품의 사운드 아이덴티티 디자인</li>
+<li>움직임과 사운드 동기화 Animation Sync</li>
+<li>도구와 프로그램</li>
+<li>무료 사운드 소스</li>
+<li>라이선스 및 사용 권리</li>
+<li>사운드 이펙트 라이브러리 정리</li>
+<li>광고 제작 전체 작업 흐름</li>
+<li>단계별 실습</li>
+<li>믹싱과 내보내기</li>
+<li>흔히 하는 실수</li>
+<li>처음부터 시작하는 연습 계획</li>
+<li>실습 과제</li>
+<li>결과 평가 기준</li>
+<li>용어집</li>
+<li>최종 점검 목록</li>
+<li>참고 자료</li>
+</ol>
+<hr>
+<ol>
+<li>어떤 분야를 배우는가?</li>
+</ol>
+<p>이 가이드가 다루는 분야는 여러 전문 분야가 결합된 것입니다.</p>
+<ul>
+<li>Sound Design: 사운드를 디자인하고 고유한 아이덴티티를 만드는 작업.</li>
+<li>UI Sound Design: 인터페이스 상호작용 사운드를 디자인하는 작업.</li>
+<li>Product Sound Design: 디지털 제품의 개성을 표현하는 사운드를 디자인하는 작업.</li>
+<li>Motion Graphics Sound Design: 움직임, 전환, 애니메이션 요소에 어울리는 사운드를 디자인하는 작업.</li>
+<li>Foley: 현실의 사운드를 녹음해 새로운 이펙트를 만드는 작업.</li>
+<li>Sound Synthesis: 전자 사운드를 처음부터 생성하는 작업.</li>
+<li>Audio Post-production: 최종 영상에 맞춰 사운드를 처리하고 믹싱하며 준비하는 작업.</li>
+</ul>
+<p>이 분야들은 서로 같지는 않지만, 전문적인 디지털 광고를 제작할 때 서로 겹치는 부분이 있습니다.</p>
+<p>1.1 어떤 결과를 목표로 하는가?</p>
+<p>앱 광고를 상상해 보세요.</p>
+<ul>
+<li>앱 로고가 나타납니다.</li>
+<li>카드가 화면 한쪽에서 움직입니다.</li>
+<li>사용자가 버튼을 누릅니다.</li>
+<li>새 창이 나타납니다.</li>
+<li>통계 숫자가 빠르게 바뀝니다.</li>
+<li>버튼 상태가 OFF에서 ON으로 바뀝니다.</li>
+<li>성공 메시지가 나타납니다.</li>
+<li>광고가 끝나면서 로고가 나타납니다.</li>
+</ul>
+<p>이 모든 이벤트에 사운드 하나씩을 추가하는 것이 목표가 아닙니다.</p>
+<p>각 사운드에 기능과 개성, 적절한 타이밍이 있는 일관된 사운드 세트를 디자인하는 것이 목표입니다.</p>
+<p>예를 들면 다음과 같습니다.</p>
+<p>시각적 이벤트| 사운드 아이디어
+로고 등장| 브랜드를 나타내는 짧고 독특한 사운드
+카드 등장| 움직임이 느껴지는 부드러운 Pop
+버튼 누르기| 정교한 Click 또는 Tap
+Toggle 활성화| Tick 또는 Switch
+창 등장| 가벼운 Whoosh와 Pop
+카운터 움직임| Digital Ticks 또는 Data Blips
+작업 성공| Confirmation Tone
+장면 전환| Sweep 또는 Transition
+요소 사라짐| Reverse 또는 Soft Tail</p>
+<p>이는 예시일 뿐입니다. 모든 버튼에서 소리가 나야 한다는 규칙은 없습니다.</p>
+<p>1.2 좋은 사운드란 무엇인가?</p>
+<p>이 분야에서 좋은 사운드는 다음과 같아야 합니다.</p>
+<ol>
+<li>명확함: 볼륨을 크게 높이지 않아도 구별할 수 있습니다.</li>
+<li>적절함: 눈에 보이는 움직임의 성격을 반영합니다.</li>
+<li>일관성: 하나의 사운드 아이덴티티에 속합니다.</li>
+<li>필요할 때 짧음: 장면을 압도하지 않습니다.</li>
+<li>타이밍이 정확함: 올바른 순간에 발생합니다.</li>
+<li>거슬리지 않음: 반복해도 피로감을 주지 않습니다.</li>
+<li>깨끗함: 노이즈나 의도치 않은 클리핑이 없습니다.</li>
+</ol>
+<p>Apple의 사운드 디자인 지침은 사운드가 제품의 미학에 어울리고, 명확하며, 거슬리지 않도록 하고 절제해서 사용하는 것이 중요하다고 강조합니다. 또한 침묵은 단순히 사운드가 없는 상태가 아니라 디자인의 중요한 일부라고 설명합니다.</p>
+<hr>
+<ol start="2">
+<li>영상과 사운드의 관계 이해하기</li>
+</ol>
+<p>사운드를 만들기 전에 먼저 영상에서 무슨 일이 일어나는지 이해해야 합니다.</p>
+<p>2.1 사운드는 장식이 아니다</p>
+<p>사운드는 다양한 기능을 합니다.</p>
+<p>첫 번째 기능: Feedback</p>
+<p>이벤트가 발생했음을 시청자에게 알립니다.</p>
+<p>예: 버튼을 누른 뒤 Click이 재생됩니다.</p>
+<p>두 번째 기능: Emphasis</p>
+<p>중요한 시각적 이벤트를 강조합니다.</p>
+<p>예: 주요 카드가 나타난 뒤 가벼운 Pop이 재생됩니다.</p>
+<p>세 번째 기능: Movement</p>
+<p>움직임에 속도나 방향감을 부여합니다.</p>
+<p>예: 창이 왼쪽에서 오른쪽으로 이동할 때 짧은 Sweep이 재생됩니다.</p>
+<p>네 번째 기능: Personality</p>
+<p>제품에 사운드상의 개성을 부여합니다.</p>
+<p>예: 금융 앱은 깨끗하고 정교한 사운드를 사용할 수 있고, 창작 앱은 더 경쾌한 사운드를 사용할 수 있습니다.</p>
+<p>다섯 번째 기능: Hierarchy</p>
+<p>요소의 중요도를 구분합니다.</p>
+<p>작은 버튼이 나타나는 사운드와 회사 로고가 나타나는 사운드의 중요도가 같을 수는 없습니다.</p>
+<p>2.2 움직임 분석부터 시작하기</p>
+<p>광고를 보면서 다음과 같이 질문하세요.</p>
+<ul>
+<li>어떤 요소가 움직였는가?</li>
+<li>갑자기 나타났는가, 점진적으로 나타났는가?</li>
+<li>빠르게 움직였는가, 느리게 움직였는가?</li>
+<li>갑자기 멈췄는가, 점진적으로 멈췄는가?</li>
+<li>충돌하거나 접촉했는가?</li>
+<li>요소는 무거운가, 가벼운가?</li>
+<li>움직임은 중요한가, 부차적인가?</li>
+<li>정말 사운드가 필요한가?</li>
+</ul>
+<p>예:</p>
+<p>카드가 화면 아래에서 나타나 화면 중앙에서 멈춥니다.</p>
+<p>분석:</p>
+<ol>
+<li>움직임의 시작: 출발하는 느낌이 필요합니다.</li>
+<li>움직이는 동안: 부드러운 Whoosh가 필요할 수 있습니다.</li>
+<li>멈추는 순간: Pop이나 가벼운 Tap이 필요할 수 있습니다.</li>
+<li>멈춘 뒤: 매우 짧은 Tail을 추가할 수 있습니다.</li>
+</ol>
+<p>항상 네 가지 레이어를 모두 사용할 필요는 없습니다.</p>
+<p>2.3 Sound Map</p>
+<p>사운드 맵은 시각적 이벤트와 사운드를 연결하는 표입니다.</p>
+<p>예:</p>
+<p>타이밍| 이벤트| 사운드| 우선순위
+00:00| 로고 등장| Logo Sound| 높음
+00:01| 제목 등장| Soft Pop| 보통
+00:02| 화면 전환| Whoosh| 보통
+00:03| 버튼 누르기| Click| 높음
+00:04| 카드 등장| Pop + Tick| 보통
+00:06| 숫자 움직임| Data Blips| 낮음
+00:08| 성공 메시지| Confirmation| 높음
+00:10| 광고 종료| Logo Sound| 높음</p>
+<p>이 맵은 무작위로 사운드를 넣는 일을 방지하고 사운드를 배치하는 데 도움을 줍니다.</p>
+<hr>
+<ol start="3">
+<li>알아야 할 사운드 기초</li>
+</ol>
+<p>시작하기 전에 음향 공학을 학술적으로 공부할 필요는 없지만, 작업의 품질에 직접적인 영향을 주는 기본 개념은 알아야 합니다.</p>
+<p>3.1 Frequency — 주파수</p>
+<p>주파수는 1초 동안 음파가 진동하는 횟수이며, Hertz 또는 Hz 단위로 측정합니다.</p>
+<p>간단히 설명하면 다음과 같습니다.</p>
+<ul>
+<li>낮은 주파수: 깊은 사운드.</li>
+<li>중간 주파수: 더 선명하고 두드러지는 사운드.</li>
+<li>높은 주파수: 날카롭거나 밝은 사운드.</li>
+</ul>
+<p>대략적인 예:</p>
+<p>대역| 일반적인 인상
+20–100 Hz| 매우 깊음
+100–300 Hz| 바디감과 풍성함
+300–2000 Hz| 많은 사운드의 명료도에 중요한 부분
+2000–6000 Hz| 디테일과 존재감
+6000–12000 Hz| 밝음과 날카로운 디테일
+12000 Hz 이상| 공기감과 고역 디테일</p>
+<p>이러한 구분은 대략적인 것이며 모든 사운드에 적용되는 고정된 경계는 아닙니다.</p>
+<p>UI 이펙트에서는 중간 및 높은 주파수가 디테일을 표현하는 데 중요할 수 있습니다. 반면 낮은 주파수는 특히 작은 휴대폰 스피커로 들을 때 항상 유용한 것은 아닙니다.</p>
+<p>3.2 Amplitude — 진폭</p>
+<p>진폭은 사운드 신호의 세기와 관련이 있습니다.</p>
+<p>진폭이 높아지면 신호 레벨이 올라가지만, 레벨이 높아진다고 사운드가 반드시 더 좋아지는 것은 아닙니다.</p>
+<p>사운드가 너무 크면 거슬릴 수 있고 Clipping이 발생할 수도 있습니다.</p>
+<p>3.3 Decibel — 데시벨</p>
+<p>dB 단위는 사운드 레벨이나 레벨 변화를 나타낼 때 사용합니다.</p>
+<p>디지털 오디오 프로그램에서는 디지털 최대치에 대한 신호 레벨을 나타내는 dBFS를 자주 볼 수 있습니다.</p>
+<ul>
+<li>0 dBFS는 최대치입니다.</li>
+<li>음수 값은 더 낮은 레벨을 뜻합니다.</li>
+<li>디지털 최대치를 넘으면 Clipping이 발생합니다.</li>
+</ul>
+<p>3.4 Waveform — 파형</p>
+<p>파형은 시간에 따른 사운드 신호의 변화를 시각적으로 나타낸 것입니다.</p>
+<p>기본적인 파형은 다음과 같습니다.</p>
+<ul>
+<li>Sine Wave: 부드럽고 단순한 파형.</li>
+<li>Square Wave: 배음이 풍부하고 디지털하거나 날카로운 느낌을 줍니다.</li>
+<li>Sawtooth Wave: 배음이 풍부한 파형.</li>
+<li>Triangle Wave: 사인파와 비슷하지만 배음 구성이 다릅니다.</li>
+<li>Noise: 넓은 주파수 성분을 포함하는 비주기적 신호.</li>
+</ul>
+<p>이 파형들은 전자 사운드를 생성할 때 중요합니다.</p>
+<p>3.5 Envelope — 사운드 엔벌로프</p>
+<p>엔벌로프는 시간에 따라 사운드 레벨이 어떻게 변하는지 설명합니다.</p>
+<p>잘 알려진 모델 중 하나는 ADSR입니다.</p>
+<ul>
+<li>Attack: 사운드가 피크 레벨에 도달하는 데 걸리는 시간.</li>
+<li>Decay: 피크에서 서스테인 레벨까지 감소하는 구간.</li>
+<li>Sustain: 이벤트가 지속되는 동안의 사운드 레벨.</li>
+<li>Release: 이벤트가 끝난 뒤 사운드가 사라지는 데 걸리는 시간.</li>
+</ul>
+<p>예:</p>
+<p>짧은 Click은 Attack이 매우 빠르고 Release가 짧을 수 있습니다.</p>
+<p>반면 전자적인 창 사운드는 Attack이 빠르고 Release가 조금 더 길 수 있습니다.</p>
+<p>3.6 Transient — 어택</p>
+<p>Transient는 사운드의 빠른 시작 부분으로, 이벤트가 발생하는 순간을 식별하는 데 도움이 되는 경우가 많습니다.</p>
+<p>예를 들면 다음과 같습니다.</p>
+<ul>
+<li>클릭의 시작.</li>
+<li>가벼운 타격.</li>
+<li>작은 충돌.</li>
+<li>키 입력 사운드의 시작.</li>
+</ul>
+<p>사운드가 너무 부드럽고 Transient가 뚜렷하지 않으면 발생 시점을 알아차리기 어려울 수 있습니다.</p>
+<p>반대로 너무 날카로우면 거슬릴 수 있습니다.</p>
+<p>3.7 Timbre — 음색</p>
+<p>주파수와 레벨이 거의 같아도 두 사운드를 다르게 들리게 하는 요소입니다.</p>
+<p>사운드는 다음과 같은 느낌을 줄 수 있습니다.</p>
+<ul>
+<li>금속성.</li>
+<li>유리성.</li>
+<li>플라스틱성.</li>
+<li>부드러움.</li>
+<li>디지털.</li>
+<li>공기감.</li>
+<li>나무 느낌.</li>
+<li>기계적.</li>
+</ul>
+<p>음색의 선택은 제품의 아이덴티티를 구축하는 가장 중요한 요소 중 하나입니다.</p>
+<p>3.8 Pitch — 음높이</p>
+<p>Pitch는 사운드의 높낮이를 느끼는 감각입니다.</p>
+<p>Pitch를 높이면 사운드가 더 작고 가볍거나 날카롭게 느껴질 수 있으며, 낮추면 더 깊거나 무거워질 수 있습니다.</p>
+<p>하지만 효과는 원본 소재와 처리 방식에 따라 달라집니다.</p>
+<p>3.9 Duration — 길이</p>
+<p>길이는 이펙트의 아이덴티티를 결정하는 핵심 요소입니다.</p>
+<p>같은 사운드라도 다음과 같이 들릴 수 있습니다.</p>
+<ul>
+<li>짧으면 빠르고 직접적입니다.</li>
+<li>조금 길게 늘이면 부드럽습니다.</li>
+<li>더 긴 꼬리가 있으면 무겁습니다.</li>
+<li>점점 올라가다가 끊기면 긴장감이 있습니다.</li>
+</ul>
+<p>모든 이펙트에 통용되는 하나의 길이는 없습니다.</p>
+<hr>
+<ol start="4">
+<li>사운드 이펙트의 유형</li>
+</ol>
+<p>이 유형들은 소프트웨어, 앱, 모션 그래픽 광고에서 필요로 하는 주요 사운드 계열입니다.</p>
+<p>4.1 Click / Tap / Tick</p>
+<p>상호작용이나 접촉을 나타내는 매우 짧은 사운드입니다.</p>
+<p>사용 예:</p>
+<ul>
+<li>버튼 누르기.</li>
+<li>요소 클릭하기.</li>
+<li>옵션 활성화하기.</li>
+<li>요소 선택하기.</li>
+<li>작은 선택 사항 확인하기.</li>
+</ul>
+<p>가능한 특징:</p>
+<ul>
+<li>짧은 길이.</li>
+<li>명확한 어택.</li>
+<li>작은 바디감.</li>
+<li>제한적이거나 없는 꼬리.</li>
+</ul>
+<p>대략적인 차이:</p>
+<ul>
+<li>Click: 클릭 소리.</li>
+<li>Tap: 더 부드러운 터치 소리.</li>
+<li>Tick: 작은 기계 움직임을 연상시키는 정교한 소리.</li>
+</ul>
+<p>4.2 Pop</p>
+<p>무언가 나타나거나 커지는 느낌을 주는 짧은 사운드입니다.</p>
+<p>사용 예:</p>
+<ul>
+<li>카드 등장.</li>
+<li>창 등장.</li>
+<li>버튼에서 요소가 튀어나옴.</li>
+<li>알림 등장.</li>
+<li>요소가 제자리에 도착함.</li>
+</ul>
+<p>Pop은 다음과 같은 느낌으로 만들 수 있습니다.</p>
+<ul>
+<li>부드러움.</li>
+<li>플라스틱성.</li>
+<li>디지털.</li>
+<li>공기감.</li>
+<li>약간 깊음.</li>
+</ul>
+<p>4.3 Confirmation Sounds</p>
+<p>이벤트의 성공이나 완료를 확인하는 사운드입니다.</p>
+<p>사용 예:</p>
+<ul>
+<li>작업 성공.</li>
+<li>파일 저장.</li>
+<li>업로드 완료.</li>
+<li>설정 활성화.</li>
+<li>로그인 성공.</li>
+</ul>
+<p>사운드는 단일 음이거나 짧은 두 개의 음일 수 있습니다.</p>
+<p>중요한 것은 일반적인 이동 사운드와 명확히 구분되는 것입니다.</p>
+<p>4.4 Whoosh / Sweep</p>
+<p>움직임과 전환을 나타내는 사운드입니다.</p>
+<p>사용 예:</p>
+<ul>
+<li>장면 전환.</li>
+<li>카드 움직임.</li>
+<li>화면 한쪽에서 요소가 들어옴.</li>
+<li>요소가 나감.</li>
+<li>카메라 이동.</li>
+<li>제목의 빠른 움직임.</li>
+</ul>
+<p>사운드는 다음과 같은 유형일 수 있습니다.</p>
+<ul>
+<li>Air Whoosh.</li>
+<li>Digital Sweep.</li>
+<li>Soft Sweep.</li>
+<li>Reverse Sweep.</li>
+<li>Short Transition.</li>
+</ul>
+<p>4.5 Mechanical / Detent / Latch</p>
+<p>기계 장치가 있다는 느낌을 주는 사운드입니다.</p>
+<p>사용 예:</p>
+<ul>
+<li>Toggle.</li>
+<li>Slider.</li>
+<li>Switch.</li>
+<li>카드 고정.</li>
+<li>요소 잠그기 또는 열기.</li>
+<li>기술적인 느낌의 인터페이스 움직임.</li>
+</ul>
+<p>녹음한 사운드나 합성 레이어로 만들 수 있습니다.</p>
+<p>4.6 Digital Blips</p>
+<p>짧은 전자 사운드입니다.</p>
+<p>사용 예:</p>
+<ul>
+<li>숫자 변경.</li>
+<li>데이터.</li>
+<li>통계.</li>
+<li>정보 등장.</li>
+<li>인공지능 인터페이스.</li>
+<li>로딩.</li>
+<li>표시기 움직임.</li>
+</ul>
+<p>짧은 음 하나 또는 연속적인 음들의 조합일 수 있습니다.</p>
+<p>4.7 Data / Count-up</p>
+<p>숫자가 바뀌는 동작을 동반하는 사운드입니다.</p>
+<p>예:</p>
+<p>카운터가 0에서 1000까지 움직입니다.</p>
+<p>속도나 음높이가 바뀌는 Ticks 또는 Blips를 사용할 수 있습니다.</p>
+<p>숫자가 바뀔 때마다 반드시 사운드를 낼 필요는 없습니다. 그러면 소음처럼 들릴 수 있습니다.</p>
+<p>4.8 Air / Texture</p>
+<p>움직임이나 공간감을 더하는 가벼운 사운드 레이어입니다.</p>
+<p>예:</p>
+<ul>
+<li>Air.</li>
+<li>Soft Hiss.</li>
+<li>Subtle Noise.</li>
+<li>Texture.</li>
+<li>Light Rumble.</li>
+</ul>
+<p>매우 조심스럽게 사용하며, 대체로 낮은 레벨로 설정합니다.</p>
+<p>4.9 Reverse Sounds</p>
+<p>특정 순간을 향해 움직임을 끌어당기는 듯한 사운드입니다.</p>
+<p>다음 이벤트 전에 사용하는 경우가 있습니다.</p>
+<ul>
+<li>로고 등장.</li>
+<li>중요한 전환.</li>
+<li>요소 공개.</li>
+<li>시각적 충돌.</li>
+<li>장면 시작.</li>
+</ul>
+<p>다른 사운드를 뒤집거나 Noise와 Volume Envelope를 사용해 만들 수 있습니다.</p>
+<p>4.10 Logo Stings</p>
+<p>브랜드를 나타내는 짧은 사운드입니다.</p>
+<p>단순히 강하게 치는 사운드가 아니라, 알아볼 수 있는 사운드 시그니처입니다.</p>
+<p>다음 요소로 구성할 수 있습니다.</p>
+<ul>
+<li>음.</li>
+<li>Pop.</li>
+<li>Digital Blip.</li>
+<li>공기감 레이어.</li>
+<li>짧은 주파수 움직임.</li>
+</ul>
+<hr>
+<ol start="5">
+<li>사운드 제작 방법</li>
+</ol>
+<p>배워야 할 주요 방법은 네 가지입니다.</p>
+<p>5.1 Synthesis — 합성</p>
+<p>사운드 생성기를 사용해 전자 사운드를 처음부터 만듭니다.</p>
+<p>다음 사운드에 적합합니다.</p>
+<ul>
+<li>Clicks.</li>
+<li>Blips.</li>
+<li>Tones.</li>
+<li>Digital Pops.</li>
+<li>Sweeps.</li>
+<li>Rises.</li>
+<li>일부 움직임 사운드.
+<a href="https://www.audacityteam.org/manual/generators/">https://www.audacityteam.org/manual/generators/</a> <a href="https://www.audacityteam.org/">https://www.audacityteam.org/</a> <a href="https://www.reaper.fm/">https://www.reaper.fm/</a> <a href="https://www.blackmagicdesign.com/products/davinciresolve">https://www.blackmagicdesign.com/products/davinciresolve</a> <a href="https://github.com/Robj1925/free-sfx-library">https://github.com/Robj1925/free-sfx-library</a> <a href="https://kenney.nl/assets/interface-sounds">https://kenney.nl/assets/interface-sounds</a> <a href="https://kenney.nl/">https://kenney.nl/</a> <a href="https://freesound.org/">https://freesound.org/</a> <a href="https://pixabay.com/sound-effects/">https://pixabay.com/sound-effects/</a> <a href="https://developer.apple.com/videos/play/wwdc2017/803/">https://developer.apple.com/videos/play/wwdc2017/803/</a> <a href="https://www.acoustics.asn.au/conference_proceedings/AAS2025/papers/p125.pdf">https://www.acoustics.asn.au/conference_proceedings/AAS2025/papers/p125.pdf</a> <a href="https://onlinelibrary.wiley.com/doi/10.1155/hbe2/5925146">https://onlinelibrary.wiley.com/doi/10.1155/hbe2/5925146</a> <a href="https://pub.dega-akustik.de/ICA2019/data/articles/000354.pdf">https://pub.dega-akustik.de/ICA2019/data/articles/000354.pdf</a> <a href="https://m2.material.io/design/sound/about-sound.html">https://m2.material.io/design/sound/about-sound.html</a> <a href="https://design.samsung.com/global/contents/one-ui/download/oneui_design_guide_eng.pdf">https://design.samsung.com/global/contents/one-ui/download/oneui_design_guide_eng.pdf</a> <a href="https://www.audacityteam.org/manual/generators/">https://www.audacityteam.org/manual/generators/</a> <a href="https://www.audacityteam.org/manual/menu-bar/generate/">https://www.audacityteam.org/manual/menu-bar/generate/</a> <a href="https://www.audacityteam.org/manual/effects/noise-removal-and-repair/noise-reduction/">https://www.audacityteam.org/manual/effects/noise-removal-and-repair/noise-reduction/</a> <a href="https://support.audacityteam.org/audio-editing/reducing-dynamic-range-compressor-limiter">https://support.audacityteam.org/audio-editing/reducing-dynamic-range-compressor-limiter</a> <a href="https://github.com/Robj1925/free-sfx-library">https://github.com/Robj1925/free-sfx-library</a> <a href="https://kenney.nl/assets/interface-sounds">https://kenney.nl/assets/interface-sounds</a> <a href="https://freesound.org/">https://freesound.org/</a> <a href="https://freesound.org/help/faq/">https://freesound.org/help/faq/</a> <a href="https://pixabay.com/sound-effects/">https://pixabay.com/sound-effects/</a></li>
+</ul>
+</div><textarea class="raw" hidden>UI 광고 및 모션 그래픽을 위한 사운드 이펙트 디자인 및 제작 종합 가이드
+
+Modern Product Sound Design · UI Motion Graphics · Audio Production
+
+버전: 1.0
+언어: 아랍어
+목표: 완성된 사운드 이펙트를 다운로드하는 데 그치지 않고, 사운드 이펙트를 처음부터 디자인하고 제작하는 방법을 배웁니다.
+
+---
+
+목차
+
+1. 어떤 분야를 배우는가?
+2. 영상과 사운드의 관계 이해하기
+3. 알아야 할 사운드 기초
+4. 사운드 이펙트의 유형
+5. 사운드 제작 방법
+6. 전자적 생성 Synthesis를 통한 사운드 제작
+7. 녹음 Foley &amp; Field Recording을 통한 사운드 제작
+8. 레이어 Sound Layering로 사운드 구성하기
+9. 사운드 처리 Audio Processing
+10. 사운드 움직임 Whoosh &amp; Sweep 디자인
+11. 사용자 인터페이스 사운드 UI Sound Design 디자인
+12. 제품의 사운드 아이덴티티 디자인
+13. 움직임과 사운드 동기화 Animation Sync
+14. 도구와 프로그램
+15. 무료 사운드 소스
+16. 라이선스 및 사용 권리
+17. 사운드 이펙트 라이브러리 정리
+18. 광고 제작 전체 작업 흐름
+19. 단계별 실습
+20. 믹싱과 내보내기
+21. 흔히 하는 실수
+22. 처음부터 시작하는 연습 계획
+23. 실습 과제
+24. 결과 평가 기준
+25. 용어집
+26. 최종 점검 목록
+27. 참고 자료
+
+---
+
+1. 어떤 분야를 배우는가?
+
+이 가이드가 다루는 분야는 여러 전문 분야가 결합된 것입니다.
+
+- Sound Design: 사운드를 디자인하고 고유한 아이덴티티를 만드는 작업.
+- UI Sound Design: 인터페이스 상호작용 사운드를 디자인하는 작업.
+- Product Sound Design: 디지털 제품의 개성을 표현하는 사운드를 디자인하는 작업.
+- Motion Graphics Sound Design: 움직임, 전환, 애니메이션 요소에 어울리는 사운드를 디자인하는 작업.
+- Foley: 현실의 사운드를 녹음해 새로운 이펙트를 만드는 작업.
+- Sound Synthesis: 전자 사운드를 처음부터 생성하는 작업.
+- Audio Post-production: 최종 영상에 맞춰 사운드를 처리하고 믹싱하며 준비하는 작업.
+
+이 분야들은 서로 같지는 않지만, 전문적인 디지털 광고를 제작할 때 서로 겹치는 부분이 있습니다.
+
+1.1 어떤 결과를 목표로 하는가?
+
+앱 광고를 상상해 보세요.
+
+- 앱 로고가 나타납니다.
+- 카드가 화면 한쪽에서 움직입니다.
+- 사용자가 버튼을 누릅니다.
+- 새 창이 나타납니다.
+- 통계 숫자가 빠르게 바뀝니다.
+- 버튼 상태가 OFF에서 ON으로 바뀝니다.
+- 성공 메시지가 나타납니다.
+- 광고가 끝나면서 로고가 나타납니다.
+
+이 모든 이벤트에 사운드 하나씩을 추가하는 것이 목표가 아닙니다.
+
+각 사운드에 기능과 개성, 적절한 타이밍이 있는 일관된 사운드 세트를 디자인하는 것이 목표입니다.
+
+예를 들면 다음과 같습니다.
+
+시각적 이벤트| 사운드 아이디어
+로고 등장| 브랜드를 나타내는 짧고 독특한 사운드
+카드 등장| 움직임이 느껴지는 부드러운 Pop
+버튼 누르기| 정교한 Click 또는 Tap
+Toggle 활성화| Tick 또는 Switch
+창 등장| 가벼운 Whoosh와 Pop
+카운터 움직임| Digital Ticks 또는 Data Blips
+작업 성공| Confirmation Tone
+장면 전환| Sweep 또는 Transition
+요소 사라짐| Reverse 또는 Soft Tail
+
+이는 예시일 뿐입니다. 모든 버튼에서 소리가 나야 한다는 규칙은 없습니다.
+
+1.2 좋은 사운드란 무엇인가?
+
+이 분야에서 좋은 사운드는 다음과 같아야 합니다.
+
+1. 명확함: 볼륨을 크게 높이지 않아도 구별할 수 있습니다.
+2. 적절함: 눈에 보이는 움직임의 성격을 반영합니다.
+3. 일관성: 하나의 사운드 아이덴티티에 속합니다.
+4. 필요할 때 짧음: 장면을 압도하지 않습니다.
+5. 타이밍이 정확함: 올바른 순간에 발생합니다.
+6. 거슬리지 않음: 반복해도 피로감을 주지 않습니다.
+7. 깨끗함: 노이즈나 의도치 않은 클리핑이 없습니다.
+
+Apple의 사운드 디자인 지침은 사운드가 제품의 미학에 어울리고, 명확하며, 거슬리지 않도록 하고 절제해서 사용하는 것이 중요하다고 강조합니다. 또한 침묵은 단순히 사운드가 없는 상태가 아니라 디자인의 중요한 일부라고 설명합니다.
+
+---
+
+2. 영상과 사운드의 관계 이해하기
+
+사운드를 만들기 전에 먼저 영상에서 무슨 일이 일어나는지 이해해야 합니다.
+
+2.1 사운드는 장식이 아니다
+
+사운드는 다양한 기능을 합니다.
+
+첫 번째 기능: Feedback
+
+이벤트가 발생했음을 시청자에게 알립니다.
+
+예: 버튼을 누른 뒤 Click이 재생됩니다.
+
+두 번째 기능: Emphasis
+
+중요한 시각적 이벤트를 강조합니다.
+
+예: 주요 카드가 나타난 뒤 가벼운 Pop이 재생됩니다.
+
+세 번째 기능: Movement
+
+움직임에 속도나 방향감을 부여합니다.
+
+예: 창이 왼쪽에서 오른쪽으로 이동할 때 짧은 Sweep이 재생됩니다.
+
+네 번째 기능: Personality
+
+제품에 사운드상의 개성을 부여합니다.
+
+예: 금융 앱은 깨끗하고 정교한 사운드를 사용할 수 있고, 창작 앱은 더 경쾌한 사운드를 사용할 수 있습니다.
+
+다섯 번째 기능: Hierarchy
+
+요소의 중요도를 구분합니다.
+
+작은 버튼이 나타나는 사운드와 회사 로고가 나타나는 사운드의 중요도가 같을 수는 없습니다.
+
+2.2 움직임 분석부터 시작하기
+
+광고를 보면서 다음과 같이 질문하세요.
+
+- 어떤 요소가 움직였는가?
+- 갑자기 나타났는가, 점진적으로 나타났는가?
+- 빠르게 움직였는가, 느리게 움직였는가?
+- 갑자기 멈췄는가, 점진적으로 멈췄는가?
+- 충돌하거나 접촉했는가?
+- 요소는 무거운가, 가벼운가?
+- 움직임은 중요한가, 부차적인가?
+- 정말 사운드가 필요한가?
+
+예:
+
+카드가 화면 아래에서 나타나 화면 중앙에서 멈춥니다.
+
+분석:
+
+1. 움직임의 시작: 출발하는 느낌이 필요합니다.
+2. 움직이는 동안: 부드러운 Whoosh가 필요할 수 있습니다.
+3. 멈추는 순간: Pop이나 가벼운 Tap이 필요할 수 있습니다.
+4. 멈춘 뒤: 매우 짧은 Tail을 추가할 수 있습니다.
+
+항상 네 가지 레이어를 모두 사용할 필요는 없습니다.
+
+2.3 Sound Map
+
+사운드 맵은 시각적 이벤트와 사운드를 연결하는 표입니다.
+
+예:
+
+타이밍| 이벤트| 사운드| 우선순위
+00:00| 로고 등장| Logo Sound| 높음
+00:01| 제목 등장| Soft Pop| 보통
+00:02| 화면 전환| Whoosh| 보통
+00:03| 버튼 누르기| Click| 높음
+00:04| 카드 등장| Pop + Tick| 보통
+00:06| 숫자 움직임| Data Blips| 낮음
+00:08| 성공 메시지| Confirmation| 높음
+00:10| 광고 종료| Logo Sound| 높음
+
+이 맵은 무작위로 사운드를 넣는 일을 방지하고 사운드를 배치하는 데 도움을 줍니다.
+
+---
+
+3. 알아야 할 사운드 기초
+
+시작하기 전에 음향 공학을 학술적으로 공부할 필요는 없지만, 작업의 품질에 직접적인 영향을 주는 기본 개념은 알아야 합니다.
+
+3.1 Frequency — 주파수
+
+주파수는 1초 동안 음파가 진동하는 횟수이며, Hertz 또는 Hz 단위로 측정합니다.
+
+간단히 설명하면 다음과 같습니다.
+
+- 낮은 주파수: 깊은 사운드.
+- 중간 주파수: 더 선명하고 두드러지는 사운드.
+- 높은 주파수: 날카롭거나 밝은 사운드.
+
+대략적인 예:
+
+대역| 일반적인 인상
+20–100 Hz| 매우 깊음
+100–300 Hz| 바디감과 풍성함
+300–2000 Hz| 많은 사운드의 명료도에 중요한 부분
+2000–6000 Hz| 디테일과 존재감
+6000–12000 Hz| 밝음과 날카로운 디테일
+12000 Hz 이상| 공기감과 고역 디테일
+
+이러한 구분은 대략적인 것이며 모든 사운드에 적용되는 고정된 경계는 아닙니다.
+
+UI 이펙트에서는 중간 및 높은 주파수가 디테일을 표현하는 데 중요할 수 있습니다. 반면 낮은 주파수는 특히 작은 휴대폰 스피커로 들을 때 항상 유용한 것은 아닙니다.
+
+3.2 Amplitude — 진폭
+
+진폭은 사운드 신호의 세기와 관련이 있습니다.
+
+진폭이 높아지면 신호 레벨이 올라가지만, 레벨이 높아진다고 사운드가 반드시 더 좋아지는 것은 아닙니다.
+
+사운드가 너무 크면 거슬릴 수 있고 Clipping이 발생할 수도 있습니다.
+
+3.3 Decibel — 데시벨
+
+dB 단위는 사운드 레벨이나 레벨 변화를 나타낼 때 사용합니다.
+
+디지털 오디오 프로그램에서는 디지털 최대치에 대한 신호 레벨을 나타내는 dBFS를 자주 볼 수 있습니다.
+
+- 0 dBFS는 최대치입니다.
+- 음수 값은 더 낮은 레벨을 뜻합니다.
+- 디지털 최대치를 넘으면 Clipping이 발생합니다.
+
+3.4 Waveform — 파형
+
+파형은 시간에 따른 사운드 신호의 변화를 시각적으로 나타낸 것입니다.
+
+기본적인 파형은 다음과 같습니다.
+
+- Sine Wave: 부드럽고 단순한 파형.
+- Square Wave: 배음이 풍부하고 디지털하거나 날카로운 느낌을 줍니다.
+- Sawtooth Wave: 배음이 풍부한 파형.
+- Triangle Wave: 사인파와 비슷하지만 배음 구성이 다릅니다.
+- Noise: 넓은 주파수 성분을 포함하는 비주기적 신호.
+
+이 파형들은 전자 사운드를 생성할 때 중요합니다.
+
+3.5 Envelope — 사운드 엔벌로프
+
+엔벌로프는 시간에 따라 사운드 레벨이 어떻게 변하는지 설명합니다.
+
+잘 알려진 모델 중 하나는 ADSR입니다.
+
+- Attack: 사운드가 피크 레벨에 도달하는 데 걸리는 시간.
+- Decay: 피크에서 서스테인 레벨까지 감소하는 구간.
+- Sustain: 이벤트가 지속되는 동안의 사운드 레벨.
+- Release: 이벤트가 끝난 뒤 사운드가 사라지는 데 걸리는 시간.
+
+예:
+
+짧은 Click은 Attack이 매우 빠르고 Release가 짧을 수 있습니다.
+
+반면 전자적인 창 사운드는 Attack이 빠르고 Release가 조금 더 길 수 있습니다.
+
+3.6 Transient — 어택
+
+Transient는 사운드의 빠른 시작 부분으로, 이벤트가 발생하는 순간을 식별하는 데 도움이 되는 경우가 많습니다.
+
+예를 들면 다음과 같습니다.
+
+- 클릭의 시작.
+- 가벼운 타격.
+- 작은 충돌.
+- 키 입력 사운드의 시작.
+
+사운드가 너무 부드럽고 Transient가 뚜렷하지 않으면 발생 시점을 알아차리기 어려울 수 있습니다.
+
+반대로 너무 날카로우면 거슬릴 수 있습니다.
+
+3.7 Timbre — 음색
+
+주파수와 레벨이 거의 같아도 두 사운드를 다르게 들리게 하는 요소입니다.
+
+사운드는 다음과 같은 느낌을 줄 수 있습니다.
+
+- 금속성.
+- 유리성.
+- 플라스틱성.
+- 부드러움.
+- 디지털.
+- 공기감.
+- 나무 느낌.
+- 기계적.
+
+음색의 선택은 제품의 아이덴티티를 구축하는 가장 중요한 요소 중 하나입니다.
+
+3.8 Pitch — 음높이
+
+Pitch는 사운드의 높낮이를 느끼는 감각입니다.
+
+Pitch를 높이면 사운드가 더 작고 가볍거나 날카롭게 느껴질 수 있으며, 낮추면 더 깊거나 무거워질 수 있습니다.
+
+하지만 효과는 원본 소재와 처리 방식에 따라 달라집니다.
+
+3.9 Duration — 길이
+
+길이는 이펙트의 아이덴티티를 결정하는 핵심 요소입니다.
+
+같은 사운드라도 다음과 같이 들릴 수 있습니다.
+
+- 짧으면 빠르고 직접적입니다.
+- 조금 길게 늘이면 부드럽습니다.
+- 더 긴 꼬리가 있으면 무겁습니다.
+- 점점 올라가다가 끊기면 긴장감이 있습니다.
+
+모든 이펙트에 통용되는 하나의 길이는 없습니다.
+
+---
+
+4. 사운드 이펙트의 유형
+
+이 유형들은 소프트웨어, 앱, 모션 그래픽 광고에서 필요로 하는 주요 사운드 계열입니다.
+
+4.1 Click / Tap / Tick
+
+상호작용이나 접촉을 나타내는 매우 짧은 사운드입니다.
+
+사용 예:
+
+- 버튼 누르기.
+- 요소 클릭하기.
+- 옵션 활성화하기.
+- 요소 선택하기.
+- 작은 선택 사항 확인하기.
+
+가능한 특징:
+
+- 짧은 길이.
+- 명확한 어택.
+- 작은 바디감.
+- 제한적이거나 없는 꼬리.
+
+대략적인 차이:
+
+- Click: 클릭 소리.
+- Tap: 더 부드러운 터치 소리.
+- Tick: 작은 기계 움직임을 연상시키는 정교한 소리.
+
+4.2 Pop
+
+무언가 나타나거나 커지는 느낌을 주는 짧은 사운드입니다.
+
+사용 예:
+
+- 카드 등장.
+- 창 등장.
+- 버튼에서 요소가 튀어나옴.
+- 알림 등장.
+- 요소가 제자리에 도착함.
+
+Pop은 다음과 같은 느낌으로 만들 수 있습니다.
+
+- 부드러움.
+- 플라스틱성.
+- 디지털.
+- 공기감.
+- 약간 깊음.
+
+4.3 Confirmation Sounds
+
+이벤트의 성공이나 완료를 확인하는 사운드입니다.
+
+사용 예:
+
+- 작업 성공.
+- 파일 저장.
+- 업로드 완료.
+- 설정 활성화.
+- 로그인 성공.
+
+사운드는 단일 음이거나 짧은 두 개의 음일 수 있습니다.
+
+중요한 것은 일반적인 이동 사운드와 명확히 구분되는 것입니다.
+
+4.4 Whoosh / Sweep
+
+움직임과 전환을 나타내는 사운드입니다.
+
+사용 예:
+
+- 장면 전환.
+- 카드 움직임.
+- 화면 한쪽에서 요소가 들어옴.
+- 요소가 나감.
+- 카메라 이동.
+- 제목의 빠른 움직임.
+
+사운드는 다음과 같은 유형일 수 있습니다.
+
+- Air Whoosh.
+- Digital Sweep.
+- Soft Sweep.
+- Reverse Sweep.
+- Short Transition.
+
+4.5 Mechanical / Detent / Latch
+
+기계 장치가 있다는 느낌을 주는 사운드입니다.
+
+사용 예:
+
+- Toggle.
+- Slider.
+- Switch.
+- 카드 고정.
+- 요소 잠그기 또는 열기.
+- 기술적인 느낌의 인터페이스 움직임.
+
+녹음한 사운드나 합성 레이어로 만들 수 있습니다.
+
+4.6 Digital Blips
+
+짧은 전자 사운드입니다.
+
+사용 예:
+
+- 숫자 변경.
+- 데이터.
+- 통계.
+- 정보 등장.
+- 인공지능 인터페이스.
+- 로딩.
+- 표시기 움직임.
+
+짧은 음 하나 또는 연속적인 음들의 조합일 수 있습니다.
+
+4.7 Data / Count-up
+
+숫자가 바뀌는 동작을 동반하는 사운드입니다.
+
+예:
+
+카운터가 0에서 1000까지 움직입니다.
+
+속도나 음높이가 바뀌는 Ticks 또는 Blips를 사용할 수 있습니다.
+
+숫자가 바뀔 때마다 반드시 사운드를 낼 필요는 없습니다. 그러면 소음처럼 들릴 수 있습니다.
+
+4.8 Air / Texture
+
+움직임이나 공간감을 더하는 가벼운 사운드 레이어입니다.
+
+예:
+
+- Air.
+- Soft Hiss.
+- Subtle Noise.
+- Texture.
+- Light Rumble.
+
+매우 조심스럽게 사용하며, 대체로 낮은 레벨로 설정합니다.
+
+4.9 Reverse Sounds
+
+특정 순간을 향해 움직임을 끌어당기는 듯한 사운드입니다.
+
+다음 이벤트 전에 사용하는 경우가 있습니다.
+
+- 로고 등장.
+- 중요한 전환.
+- 요소 공개.
+- 시각적 충돌.
+- 장면 시작.
+
+다른 사운드를 뒤집거나 Noise와 Volume Envelope를 사용해 만들 수 있습니다.
+
+4.10 Logo Stings
+
+브랜드를 나타내는 짧은 사운드입니다.
+
+단순히 강하게 치는 사운드가 아니라, 알아볼 수 있는 사운드 시그니처입니다.
+
+다음 요소로 구성할 수 있습니다.
+
+- 음.
+- Pop.
+- Digital Blip.
+- 공기감 레이어.
+- 짧은 주파수 움직임.
+
+---
+
+5. 사운드 제작 방법
+
+배워야 할 주요 방법은 네 가지입니다.
+
+5.1 Synthesis — 합성
+
+사운드 생성기를 사용해 전자 사운드를 처음부터 만듭니다.
+
+다음 사운드에 적합합니다.
+
+- Clicks.
+- Blips.
+- Tones.
+- Digital Pops.
+- Sweeps.
+- Rises.
+- 일부 움직임 사운드.
+https://www.audacityteam.org/manual/generators/ https://www.audacityteam.org/ https://www.reaper.fm/ https://www.blackmagicdesign.com/products/davinciresolve https://github.com/Robj1925/free-sfx-library https://kenney.nl/assets/interface-sounds https://kenney.nl/ https://freesound.org/ https://pixabay.com/sound-effects/ https://developer.apple.com/videos/play/wwdc2017/803/ https://www.acoustics.asn.au/conference_proceedings/AAS2025/papers/p125.pdf https://onlinelibrary.wiley.com/doi/10.1155/hbe2/5925146 https://pub.dega-akustik.de/ICA2019/data/articles/000354.pdf https://m2.material.io/design/sound/about-sound.html https://design.samsung.com/global/contents/one-ui/download/oneui_design_guide_eng.pdf https://www.audacityteam.org/manual/generators/ https://www.audacityteam.org/manual/menu-bar/generate/ https://www.audacityteam.org/manual/effects/noise-removal-and-repair/noise-reduction/ https://support.audacityteam.org/audio-editing/reducing-dynamic-range-compressor-limiter https://github.com/Robj1925/free-sfx-library https://kenney.nl/assets/interface-sounds https://freesound.org/ https://freesound.org/help/faq/ https://pixabay.com/sound-effects/</textarea></article></div></main>
+<footer>Resolui, MIT License</footer>
+
+</body></html>

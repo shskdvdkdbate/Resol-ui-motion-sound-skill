@@ -1,0 +1,712 @@
+<!doctype html><html lang="zh-CN" dir="ltr" data-theme="dark"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>AI 操作手册 | Resolui</title><meta name="description" content="AI 技能：生成柔和、逐帧同步的音效，全部合成。">
+<link rel="canonical" href="https://www.resolui.of.to/zh-CN/docs/skill/">
+<meta property="og:type" content="website"><meta property="og:url" content="https://www.resolui.of.to/zh-CN/docs/skill/"><meta property="og:title" content="Resolui | 让无声视频发声"><meta property="og:description" content="AI 技能：生成柔和、逐帧同步的音效，全部合成。"><meta property="og:image" content="https://raw.githubusercontent.com/Aymendjmax/resolui-social-cover/main/cover.png"><meta property="og:image:width" content="1280"><meta property="og:image:height" content="640"><meta name="twitter:card" content="summary_large_image">
+<script>try{var t=localStorage.getItem('t');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+<link rel="icon" href="../../../assets/icon.svg"><link rel="preload" href="../../../assets/fonts/sora-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../../assets/app.css"><script src="../../../assets/app.js" defer></script></head>
+<body>
+<div class="bg" aria-hidden="true"><i></i><i></i><i></i></div>
+<header class="glass"><a class="brand" href="../../../zh-CN/"><img class="logo-d" src="../../../assets/logo-dark.svg" alt="Resolui" width="112" height="32"><img class="logo-l" src="../../../assets/logo-light.svg" alt="Resolui" width="112" height="32"></a>
+<a class="tool" href="../../../zh-CN/docs/overview/" aria-label="文档"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 7v14" />
+  <path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z" />
+</svg><span class="wide">文档</span></a>
+<a class="tool" href="https://github.com/Aymendjmax/Resol-ui-motion-sound-skill" target="_blank" rel="noopener" aria-label="GitHub"><svg class="i" aria-hidden="true" fill="currentColor" fill-rule="evenodd" style="flex:none;line-height:1" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><title>Github</title><path d="M12 0c6.63 0 12 5.276 12 11.79-.001 5.067-3.29 9.567-8.175 11.187-.6.118-.825-.25-.825-.56 0-.398.015-1.665.015-3.242 0-1.105-.375-1.813-.81-2.181 2.67-.295 5.475-1.297 5.475-5.822 0-1.297-.465-2.344-1.23-3.169.12-.295.54-1.503-.12-3.125 0 0-1.005-.324-3.3 1.209a11.32 11.32 0 00-3-.398c-1.02 0-2.04.133-3 .398-2.295-1.518-3.3-1.209-3.3-1.209-.66 1.622-.24 2.83-.12 3.125-.765.825-1.23 1.887-1.23 3.169 0 4.51 2.79 5.527 5.46 5.822-.345.294-.66.81-.765 1.577-.69.31-2.415.81-3.495-.973-.225-.354-.9-1.223-1.845-1.209-1.005.015-.405.56.015.781.51.28 1.095 1.327 1.23 1.666.24.663 1.02 1.93 4.035 1.385 0 .988.015 1.916.015 2.196 0 .31-.225.664-.825.56C3.303 21.374-.003 16.867 0 11.791 0 5.276 5.37 0 12 0z"></path></svg><svg class="i star" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z" />
+</svg><span id="stars"></span></a>
+<details class="langs"><summary class="tool" aria-label="Language"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m5 8 6 6" />
+  <path d="m4 14 6-6 2-3" />
+  <path d="M2 5h12" />
+  <path d="M7 2h1" />
+  <path d="m22 22-5-10-5 10" />
+  <path d="M14 18h6" />
+</svg><span>ZH</span></summary><div class="menu"><a href="../../../en/docs/skill/" data-lang="en" lang="en">English</a><a href="../../../docs/skill/" data-lang="ar" lang="ar">العربية</a><a href="../../../es/docs/skill/" data-lang="es" lang="es">Español</a><a href="../../../fr/docs/skill/" data-lang="fr" lang="fr">Français</a><a href="../../../de/docs/skill/" data-lang="de" lang="de">Deutsch</a><a href="../../../pt-BR/docs/skill/" data-lang="pt-BR" lang="pt-BR">Português (BR)</a><a href="../../../ru/docs/skill/" data-lang="ru" lang="ru">Русский</a><a href="../../../zh-CN/docs/skill/" data-lang="zh-CN" lang="zh-CN" class="on">简体中文</a><a href="../../../ja/docs/skill/" data-lang="ja" lang="ja">日本語</a><a href="../../../ko/docs/skill/" data-lang="ko" lang="ko">한국어</a><a href="../../../tr/docs/skill/" data-lang="tr" lang="tr">Türkçe</a><a href="../../../hi/docs/skill/" data-lang="hi" lang="hi">हिन्दी</a><a href="../../../id/docs/skill/" data-lang="id" lang="id">Bahasa Indonesia</a></div></details>
+<button class="tool" id="theme" type="button" aria-label="Theme"><span class="sun"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <circle cx="12" cy="12" r="4" />
+  <path d="M12 2v2" />
+  <path d="M12 20v2" />
+  <path d="m4.93 4.93 1.41 1.41" />
+  <path d="m17.66 17.66 1.41 1.41" />
+  <path d="M2 12h2" />
+  <path d="M20 12h2" />
+  <path d="m6.34 17.66-1.41 1.41" />
+  <path d="m19.07 4.93-1.41 1.41" />
+</svg></span><span class="moon"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
+</svg></span></button></header>
+<main data-copied="已复制"><div class="docs"><details class="side glass" open><summary><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M3 12h.01" />
+  <path d="M3 18h.01" />
+  <path d="M3 6h.01" />
+  <path d="M8 12h13" />
+  <path d="M8 18h13" />
+  <path d="M8 6h13" />
+</svg>AI 操作手册</summary><nav><div class="group"><h4>从这里开始</h4><a href="../../../zh-CN/docs/overview/">概览</a><a href="../../../zh-CN/docs/start/">快速上手</a></div><div class="group"><h4>技能</h4><a href="../../../zh-CN/docs/skill/" aria-current="page">AI 操作手册</a><a href="../../../zh-CN/docs/events/">事件目录</a><a href="../../../zh-CN/docs/identity/">品牌声音配方</a><a href="../../../zh-CN/docs/interview/">访谈问题库</a><a href="../../../zh-CN/docs/craft/">技艺指南</a><a href="../../../zh-CN/docs/sources/">资料来源</a></div><div class="group"><h4>指南</h4><a href="../../../zh-CN/docs/guide/">声音设计理论指南（阿拉伯语）</a><a href="../../../zh-CN/docs/story/">示例是如何做成的</a><a href="../../../zh-CN/docs/soundmap/">Clyro 声音图</a></div><div class="group"><h4>项目</h4><a href="../../../zh-CN/docs/arch/">架构</a><a href="../../../zh-CN/docs/brand/">品牌指南</a><a href="../../../zh-CN/docs/contrib/">参与贡献</a><a href="../../../zh-CN/docs/changes/">更新日志</a></div></nav></details>
+<article class="glass"><button class="copymd" type="button"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <rect width="14" height="14" x="8" y="8" rx="2" ry="2" />
+  <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" />
+</svg><span>复制为 Markdown</span></button><div class="md" lang="zh-CN" dir="ltr"><h1>Resolui · motion-sound — AI 操作手册</h1>
+<p>你是声音设计师，而不是采样挑选者。所有声音均由 <code>scripts/soundkit</code> 合成，并由<strong>事件表</strong>（<code>events.json</code>）驱动：表中列出“在 T 秒时，以 Y 音量播放声音 X”这样的条目；你需要<em>观看视频</em>后编写这份表。参考成品见 <a href="https://github.com/Aymendjmax/Resol-ui-motion-sound-skill/raw/main/examples/clyro/result_v2_with_sound.mp4%EF%BC%88%E8%BE%93%E5%85%A5%EF%BC%9Ahttps://github.com/Aymendjmax/Resol-ui-motion-sound-skill/raw/main/examples/clyro/source_silent.mp4%EF%BC%89">https://github.com/Aymendjmax/Resol-ui-motion-sound-skill/raw/main/examples/clyro/result_v2_with_sound.mp4（输入：https://github.com/Aymendjmax/Resol-ui-motion-sound-skill/raw/main/examples/clyro/source_silent.mp4）</a>
+（17 s 产品广告；声音映射见 <code>examples/clyro/sound_map.md</code>，完整事件表见 <code>examples/clyro/events.json</code>）。</p>
+<blockquote>
+<p>音质并非来自合成器，而是来自：(1) 理解品牌以及用户想象的隐喻，(2) 帧级精准的时序，(3) 克制：柔和的起音、低音量、一个调性、一层层重叠的余音。</p>
+</blockquote>
+<p>面试前和交付前都要阅读 <code>references/craft.md</code>（了解客户、完成声音设计）。
+更深入的参考资料：<code>references/sources.md</code>、<code>references/interview-question-bank.md</code>、<code>references/identity-recipes.md</code>、<code>references/event-catalog.md</code>。</p>
+<hr>
+<h2>0. 设置（每个环境仅需一次）</h2>
+<div class="code" dir="ltr"><div class="bar"><span>bash</span><button class="cp" type="button"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <rect width="14" height="14" x="8" y="8" rx="2" ry="2" />
+  <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" />
+</svg><span>复制</span></button></div><pre><code class="hljs">pip install -r requirements.txt          <span class="hljs-comment"># numpy scipy matplotlib</span>
+ffmpeg -version &amp;&amp; ffprobe -version      <span class="hljs-comment"># both required</span></code></pre></div><p>在临时文件夹（<code>work/</code>）中工作，切勿在 <code>scripts/</code> 内工作。最终交付物应放入用户的输出文件夹。</p>
+<h1>1. 流水线概览</h1>
+<p>|
+|---|------|------|--------|
+| 0 | 访谈（仅询问缺失的信息） | 询问用户 | 简要说明 |
+| 1 | 检查视频 | <code>scripts/analyze_video.py</code> | analysis.json + 联系表 |
+| 2 | 查看每张联系表，然后放大 | 查看图像，<code>--at t1,t2,...</code> | 带精确时间的场景列表 |
+| 3 | 确定身份 + 隐喻 + 调色板 | <code>palettes/*.json</code> | 选择 |
+| 4 | 编写声音地图（表格） | 你 | 时间线表格 |
+| 5 | 编写 <code>events.json</code> | 你（可选 <code>draft_events.py</code>） | 事件表 |
+| 6 | 渲染 | <code>scripts/render.py</code> | raw.wav |
+| 7 | QA + 修复 | <code>scripts/verify.py</code> | 标记、频谱图 |
+| 8 | 母带处理 + 混流 | <code>scripts/master_mux.py</code> | final.wav + video.mp4 |
+| 9 | 迭代（更深沉、更柔和、更明亮……） | 编辑表 / 调色板 | v2、v3 |</p>
+<p>绝不跳过步骤 2 和 7。绝不交付未经测量的渲染结果。</p>
+<hr>
+<h2>2. 步骤 0 — 询问用户（“感觉如何？”这一步）</h2>
+<p>人们无法用音频术语描述声音；他们会用<strong>比喻</strong>来形容（“像转动一个崭新、完美的齿轮，轻柔而轻盈”）。这一句话就足以定义 Clyro 的整体声音。用户没有提供这句话时，你的任务就是引导他们说出来。</p>
+<p><strong>规则</strong></p>
+<ol>
+<li>如果用户已经给出了比喻 / 形容词 / 参考 → 不要追问。用一行复述，然后继续。</li>
+<li>否则，<strong>最多问 3 个问题，一条消息中问完</strong>，每题提供 2–4 个可点击选项（如果有主机的多选工具，就使用它，例如 <code>ask_user_input_v0</code>；否则使用简短的编号列表）。用用户的语言提问。</li>
+<li>始终提供一个自由文本选项（“或者用你自己的话描述 / 说一种你喜欢的声音”）。</li>
+<li>绝不询问技术问题（LUFS、Hz、调性）。这些由你决定。</li>
+<li>绝不询问视频中你能看到的内容（颜色、UI、节奏）。先看视频。</li>
+</ol>
+<p>提问前，先弄清楚 <code>references/craft.md</code> 第 1 节列出了什么（本质、情绪、美学、角色、目的地）。</p>
+<p><strong>3 个核心问题</strong>（完整选项库 + 阿拉伯语表述：<code>references/interview-question-bank.md</code>）</p>
+<ol>
+<li><em>感受</em> — “如果声音是一件实体物品，它会是什么？” → 玻璃 / 木质齿轮 / 水 / 纸 / 金属科技 / 糖果流行乐。</li>
+<li><em>能量与密度</em> — 平静且稀疏 / 流畅且绵延 / 活泼且丰富。</li>
+<li><em>深度</em> — 仅轻盈通透 / 增添温暖感与低频饱满度 / 深沉且电影感。</li>
+</ol>
+<p>可选第 4 个问题（仅在相关时询问）：播放平台及场景（手机扬声器、reels、网站主视觉区、活动屏幕），以及是否需要与旁白 / 音乐共存。</p>
+<p>用下表<strong>转换答案</strong>，然后用一段话向用户复述简报（“柔和的木质齿轮卡点、玻璃铃声、D 大调、温暖的低频层、约 -16.5 LUFS——这样可以吗？”），但仅在选择含糊不清时才这样做。</p>
+<div class="table"><table><thead>
+<tr>
+<th>答案</th>
+<th>音色方案</th>
+<th>调整</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>柔和齿轮 / 木质 / 机械感但温和</td>
+<td><code>soft_gear</code></td>
+<td>默认</td>
+</tr>
+<tr>
+<td>玻璃 / 水 / 通透 / Apple 风格</td>
+<td><code>glass_minimal</code></td>
+<td>增加铃声，延长尾音</td>
+</tr>
+<tr>
+<td>糖果 / 弹跳感 / 有趣 / 儿童风格</td>
+<td><code>playful_pop</code></td>
+<td>升高调性，缩短尾音</td>
+</tr>
+<tr>
+<td>奢华 / 电影感 / 严肃 / 暗沉</td>
+<td><code>premium_dark</code></td>
+<td>低沉、尾音长、层次感强</td>
+</tr>
+<tr>
+<td>精准 / 硬件 / 开发工具 / 数字感</td>
+<td><code>mechanical_tech</code></td>
+<td>触感敲击，干燥空间感</td>
+</tr>
+<tr>
+<td>“更柔和”</td>
+<td><code>main_gain_db -3</code>, <code>master.lp</code> ↓</td>
+<td>减少声音事件</td>
+</tr>
+<tr>
+<td>“更有深度 / 更温暖”</td>
+<td><code>depth_gain_db +2</code>, 添加深度事件</td>
+<td>绝不低于约 90 Hz</td>
+</tr>
+<tr>
+<td>“更高级”</td>
+<td>减少声音事件，延长混响，移调 -2..-5</td>
+<td></td>
+</tr>
+</tbody>
+</table></div><hr>
+<h2>3. 步骤 1–2 — 检查并理解视频</h2>
+<div class="code" dir="ltr"><div class="bar"><span>bash</span><button class="cp" type="button"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <rect width="14" height="14" x="8" y="8" rx="2" ry="2" />
+  <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" />
+</svg><span>复制</span></button></div><pre><code class="hljs">python scripts/analyze_video.py input.mp4 --out work/analysis</code></pre></div><p>输出：时长、fps、尺寸、文件是否带有音频（音频会被<strong>替换</strong>——请注明）、<strong>运动峰值</strong>列表
+（<code>{t, energy}</code>；帧精确，30 fps 网格）和 <code>sheet_N.png</code> 联系表（每张 12 帧，带时间戳，默认 2 fps）。</p>
+<p><strong>你必须查看每张表</strong>，并按顺序写下：出现、移动、变化、消失的内容——以及 <em>发生时间</em>。
+然后，在时序重要的地方（打字、点击、剪切）放大查看，并截取该时刻前后各 10 帧：</p>
+<div class="code" dir="ltr"><div class="bar"><span>bash</span><button class="cp" type="button"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <rect width="14" height="14" x="8" y="8" rx="2" ry="2" />
+  <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" />
+</svg><span>复制</span></button></div><pre><code class="hljs">python scripts/analyze_video.py input.mp4 --out work/analysis --at 2.4,2.5,2.6,2.7,2.8,2.9   <span class="hljs-comment"># -&gt; work/analysis/zoom.png</span></code></pre></div><p><strong>读取动作能量</strong>（数值来自 Clyro 广告，1276×718）：</p>
+<ul>
+<li><code>&gt; 25</code> 硬切 / 全屏转场（例如 37、106）→ 以呼啸声<em>进入</em>转场 + 柔和冲击声。</li>
+<li><code>5–25</code> 元素落位 / UI 状态改变（点击、卡入、场景物体出现）→ 啵声/卡位声 + 和弦。</li>
+<li><code>1.5–5</code> 轻微停稳、文本切换、滑动 → 轻微滴答声，或不加声音。</li>
+<li><code>~1–4</code> 持续一段时间 → 打字、计数器或滚动 → 滴答声 / 棘轮声（见下文的声音语法）。
+峰值标记的是<em>动作峰值</em>；可听到的撞击声通常应落在<strong>到达时刻</strong>，即峰值时或之后 1–3 帧。
+模糊的交叉溶解会掩盖准确时刻——请通过缩放蒙太奇进行确认。</li>
+</ul>
+<p><strong>提取品牌特征（选声音前先记下来）：</strong></p>
+<ul>
+<li>品牌：名称、产品、承诺（阅读屏幕文字）、吉祥物/Logo 角色。</li>
+<li>调色板：主色（奶油色 + 电光蓝 → 简洁/友好/现代）、对比度、渐变。</li>
+<li>字体：几何圆润 = 柔和；窄体/锐利 = 科技/编辑风；衬线体 = 奢华/编辑风。</li>
+<li>动作语言：缓动（平滑缓动 → 柔和呼啸声）、弹跳/过冲（→ 啵声/清脆声）、模糊（→ 轻盈感）、硬切（→ 冲击声）。</li>
+<li>节奏：每秒切换次数 → 事件密度。快 = 每个事件使用更少的音层；慢 = 允许尾音充分延展。</li>
+<li>受众与渠道：B2B SaaS、消费级、儿童、奢侈品、开发者工具；手机扬声器还是影院。</li>
+</ul>
+<h1>4. 步骤 3–4 — 声音设计语法（画面 → 声音）</h1>
+<p>每个视频选择一个调性（默认 D 大调五声音阶：D E F
+移调通过调色板完成（<code>transpose</code> 个半音）。</p>
+<div class="table"><table><thead>
+<tr>
+<th>画面内容</th>
+<th>声音</th>
+<th>备注</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>视频开始，文字淡入</td>
+<td>柔和的 <code>whoosh</code> 呼吸声 + 一个低音 <code>bell</code>（主音）</td>
+<td>-34 / -23 dB</td>
+</tr>
+<tr>
+<td>一个词/胶囊/元素出现</td>
+<td><code>pop</code> + <code>detent</code>（同音），微弱的高音 <code>bell</code> 闪光声</td>
+<td>音符在视频中逐步升高</td>
+</tr>
+<tr>
+<td>吉祥物 / logo 图标出现</td>
+<td><code>pop</code> + <code>bell</code> + 高出 4/5 度的闪光声</td>
+<td></td>
+</tr>
+<tr>
+<td>穿越缩放 / 全屏擦除</td>
+<td><code>whoosh</code>（上升，峰值 ≈ 80 %），在切换点结束；<code>reverse:true</code> 和弦在切换点 <em>结束</em>；<code>thump</code> + <code>detent</code> 在切换点触发；<code>chord</code> 紧接着绽放</td>
+<td>这 3 部分组成转场</td>
+</tr>
+<tr>
+<td>打字</td>
+<td><code>typed</code>（单词）或 <code>text_burst</code>（句子）：轻柔的按键声 + 末尾字母处上升的“锁定”卡位声和铃声</td>
+<td>每个单词升高一个音级 →“齿轮逐级上升”</td>
+</tr>
+<tr>
+<td>列表/单词滚动</td>
+<td>短促的 <code>whoosh</code>（≈0.3 s，1.5→3.5 kHz），在内容切换前 100 ms 触发</td>
+<td>-35 dB</td>
+</tr>
+<tr>
+<td>多个小项弹出（图标、图块）</td>
+<td><code>plink</code> 系列沿音阶递升，并按屏幕位置左右声像分布</td>
+<td>N 个项目 = N 次叮声（“七个应用” → 7）</td>
+</tr>
+<tr>
+<td>光标移动</td>
+<td>安静的 <code>whoosh</code>/<code>gliss</code> 沿路径进行声像移动；点击时发出 <code>detent</code>；抓取时发出较低的 <code>detent</code>；放下时发出 <code>detent</code>+<code>chord</code></td>
+<td></td>
+</tr>
+<tr>
+<td>进度 / 计数器 0→100 %</td>
+<td><code>progress</code>（随实际百分比曲线加速的棘轮声），最后以 2 声上升铃音收尾</td>
+<td>使用实际的 <code>[t, pct]</code> 点</td>
+</tr>
+<tr>
+<td>logo 揭晓</td>
+<td><code>ratchet_decel</code>（逐渐减速的咔嗒声）→ <code>LOCK</code> 卡位声恰好落在揭晓时刻 + 温暖的 <code>chord</code>（add9）+ 闪光声</td>
+<td>品牌标识音</td>
+</tr>
+<tr>
+<td>旧方法 / 负面 /“之前”</td>
+<td>较低音区、更干燥，使用 <code>paper</code>、<code>tock</code> 代替铃声</td>
+<td>对比能让解决方案显得更明亮</td>
+</tr>
+<tr>
+<td>结束卡 / 致谢名单</td>
+<td>一个 <code>pop</code> + 微弱的 <code>bell</code>，不要其他声音</td>
+<td></td>
+</tr>
+</tbody>
+</table></div><p>**密度规则：**每个<em>有意义的</em>变化对应 1 个主要事件，而不是每个像素都对应一个。如果两件事在 80 ms 内发生，就为声音较响的一件添加声音，另一件则用轻微的滴答声表现。静音也是设计元素——重要的重击后留出 0.3–0.8 s 仅有尾音的空间。</p>
+<p><strong>深度层</strong>（<code>&quot;layer&quot;:&quot;depth&quot;</code>）：在重要的重击下方铺垫温暖的低音 <code>tock</code>/<code>bloom</code>/<code>pulses</code>（≥ 90 Hz）。这能让同一个声音听起来“深沉”，而不是“玩具般”。在 v2 中加入，或在用户要求增强深度/厚重感时加入。</p>
+<h2>5. 步骤 5 — 编写 <code>events.json</code></h2>
+<p>骨架：<code>{&quot;meta&quot;:{&quot;duration&quot;:..., &quot;palette&quot;:&quot;soft_gear&quot;,&quot;seed&quot;:2026}, &quot;pad&quot;:{...}, &quot;events&quot;:[...]}</code>。
+复制 <code>examples/clyro/events.json</code> 并编辑——其中展示了所有正在使用的事件类型。根据动作峰值生成的最简草稿：
+<code>python scripts/draft_events.py work/analysis/analysis.json --out work/events.json</code>（仅包含时间信息；<strong>你</strong>随后必须
+重写每个事件，使其符合你看到的内容——草稿无法分辨点击和剪切）。</p>
+<p>常用字段：<code>t</code>（秒）、<code>fx</code>、<code>db</code>、<code>pan</code>（-1..1 或 <code>[from,to]</code> 扫频）、<code>rv</code>/<code>rs</code>（长/短混响发送量 0..1），
+<code>layer</code>（<code>main</code>/<code>depth</code>）、<code>reverse</code>（然后 <code>t</code> = 结束时间）、<code>skip</code>、<code>_c</code>（注释）。
+包含参数和电平范围的完整列表 → <code>references/event-catalog.md</code>。</p>
+<p><strong>电平映射（母带处理前的 db；之后提升至目标 LUFS）：</strong>
+闪烁音 -36..-30 · 按键滴答声 -29..-24 · 定位卡点声 -29..-18 · 啵声 -27..-19 · 铃声 -34..-22 · 和弦 -29..-22 ·
+呼啸声 -36..-17（大型转场 -18）· 低沉撞击声 -25..-17 · 深沉的滴答声 -37..-25 · 铺底垫音 <code>pad_db</code> -23。
+最重要的时刻（转场、云朵吞没、标志定格）应比滴答声高约 <strong>6–10 dB</strong>，而非 20。</p>
+<p><strong>铺底垫音</strong>（<code>pad.chords</code> + <code>pad.level</code>）：3–4 个持续音符，每个部分改变音色（例如 Dadd9 → Bm7 对应
+“旧方式”→ Gadd9 → 标志处回到 Dadd9）。<code>gate</code> 点处让和弦交叉淡化；<code>level</code> 随着故事起伏
+（在转场和标志处达到峰值，在停顿期间保持较低）。它是让一切听起来彼此“交叠”的黏合剂。</p>
+<h2>6. 步骤 6–8 — 渲染、质量检查、母版</h2>
+<div class="code" dir="ltr"><div class="bar"><span>bash</span><button class="cp" type="button"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <rect width="14" height="14" x="8" y="8" rx="2" ry="2" />
+  <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" />
+</svg><span>复制</span></button></div><pre><code class="hljs">python scripts/render.py --project work/events.json --palette soft_gear --out work/raw.wav
+python scripts/master_mux.py --raw work/raw.wav --out-wav work/final.wav --palette soft_gear   <span class="hljs-comment"># measure first, no video</span>
+python scripts/verify.py work/final.wav --analysis work/analysis/analysis.json --png work/qa.png
+<span class="hljs-comment"># when happy:</span>
+python scripts/master_mux.py --raw work/raw.wav --video input.mp4 --out-wav out/final.wav --out-video out/video_with_sound.mp4</code></pre></div><p><code>master_mux.py</code> 测量综合 LUFS，将增益应用于调色板的 <code>master.lufs</code>（传入 <code>--palette &lt;name&gt;</code>；
+不传入时目标为 <strong>-16.5 LUFS</strong>），在调色板的 <code>master.limit</code> 处应用真峰值安全限制器（-1.5 dBFS），写入
+24-bit/48 kHz WAV，并复用 AAC 256k，同时<strong>复制视频流</strong>。<code>--lufs</code> 会覆盖目标值。
+只有在用户希望社交平台版本更响时才使用 <code>--lufs -14</code>（这是惯例，不是规则）。</p>
+<p><strong>QA 检查清单（<a href="http://verify.py">verify.py</a> 会打印标记；也要查看 <code>qa.png</code>）：</strong></p>
+<ul>
+<li>响度与目标值相差不超过 ±1 LU；真峰值 ≤ -1.5 dBFS；LRA ≤ ~8 LU。</li>
+<li>频段平衡：80–300 Hz 约为 -5 dB，300–1k 为 -4，1–4k 为 -7，4–12k ≤ -18（要柔和！）。如果 4–12k &gt; -12，听感会刺耳。</li>
+<li>80 Hz 以下几乎不应有声音（手机无法播放；只会占用余量）。</li>
+<li>强音不超过平均节拍电平约 10 dB（不要有任何瞬间“跳出来”）。</li>
+<li>音频与动作的偏移大多在 ±50 ms 以内。刻意例外：“锁定”音效安排在打字之后。</li>
+<li>最后 0.9 s 平滑淡出至静音（自动完成）。
+然后运行 <code>references/craft.md</code> 第 3 节中的自我审查。</li>
+</ul>
+<p>通过编辑表格（电平、时序）或调色板进行修正，重新渲染并再次验证。完整渲染约需 3 s，因此可以放心迭代。</p>
+<p><strong>经验教训（不要重犯这些错误）：</strong></p>
+<ol>
+<li>混响可能在不知不觉间比干声更响（首次 Clyro 渲染：湿声 −20 dB RMS，干声 −33 dB → 声音浑浊且过响）。
+控制好 <code>long_wet ≈ 1.0</code>、<code>short_wet ≈ 0.75</code> 并检查频谱图；尾音应让人感受到，而不是听成一片混响。</li>
+<li>7 个明亮的点音加上和弦与混响，产生了一个响亮的尖峰（+9 dB）。当多个事件聚集时，将每个事件降低 3 dB。</li>
+<li>Pad 太轻就毫无用处（曾为 −47 dBFS）；在 <code>pad_db -23</code> 处，它能起到黏合作用，又不会听起来像音乐。</li>
+<li>限制器是安全网：如果 <code>verify</code> 显示限制量超过 2 dB，就应降低最响的事件。</li>
+<li>高音区的点音听起来比测量值更响——将其保持在 ≤ -26 dB。</li>
+</ol>
+<h1>7. 第 9 步——迭代用语（用户怎么说 → 你如何修改）</h1>
+<div class="table"><table><thead>
+<tr>
+<th>用户说</th>
+<th>操作</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>&quot;更柔和 / 更平静&quot;</td>
+<td><code>main_gain_db -2..-3</code>，减少 20 % 的滴答声，<code>master.lp</code> 12–13 kHz</td>
+</tr>
+<tr>
+<td>&quot;高音少一些 / 不那么闪亮 / 不那么幼稚&quot;</td>
+<td>移调 −2..−5，<code>bright</code> 0.7，移除闪光音效</td>
+</tr>
+<tr>
+<td>&quot;更有深度 / 质感 / 温暖感&quot;</td>
+<td>添加深度层事件（参见 Clyro <code>layer:&quot;depth&quot;</code>），<code>depth_gain_db +2</code></td>
+</tr>
+<tr>
+<td>&quot;更高端 / 更具电影感&quot;</td>
+<td>更长的 <code>long_rt</code>，减少事件数量，在关键时刻增强绽放效果，<code>premium_dark</code></td>
+</tr>
+<tr>
+<td>&quot;细节更多 / 更丰富&quot;</td>
+<td>每次文本显现都添加关键滴答声，每个项目都添加轻叮声，再加一层闪光音效</td>
+</tr>
+<tr>
+<td>&quot;更有机械感 / 触感&quot;</td>
+<td><code>mechanical_tech</code>，<code>wood</code> ↑</td>
+</tr>
+<tr>
+<td>&quot;太响 / 太轻&quot;</td>
+<td><code>--lufs</code>；绝不要通过将单个事件提高到 QA 规则限制以上来修正</td>
+</tr>
+<tr>
+<td>&quot;这个时刻不对&quot;</td>
+<td>缩放查看该时间点的蒙太奇，移动该事件，重新渲染</td>
+</tr>
+<tr>
+<td>将每个版本保存为 <code>vN</code>（保留旧文件），并准确告知用户具体更改了什么以及测得的响度。</td>
+<td></td>
+</tr>
+</tbody>
+</table></div><h2>8. 边界情况</h2>
+<ul>
+<li><strong>视频已有音频：<strong>替换音频（混流步骤会完成），并告知用户。如果其中包含</strong>旁白</strong>，请用户提供干净的旁白音轨；将旁白混在上层，并把音效降低 −4 dB，尽可能避免音效占用 1–4 kHz 频段（或对其进行闪避）。如果用户想保留视频中的音乐，请他们提供分轨；不要猜测。</li>
+<li>**长视频（&gt; 60 s）：**使用较低的 <code>--sheet-fps</code>（0.5–1）进行分析，分段处理，保留一个关键音效，每个片段使用不同的铺底音，并为相同的重复动作重复使用相同的声音（每次点击听起来都像点击声）。时长不占用内存（运动分析过程会流式处理帧，无论时长多长，占用都只有几十 MB）；<code>--sheet-fps</code> 决定你需要查看多少张联系表。</li>
+<li>**竖屏 / 社交媒体（9:16）：**剪辑越密集 → 每个事件使用的音效层越少；目标为 -14..-16 LUFS；确保前 0.5 s 有事件发生（吸引观众）。</li>
+<li>**无 UI、电影感 / 产品镜头：**使用 <code>whoosh</code>+<code>thump</code>+<code>chord</code> 和 <code>premium_dark</code>；避免关键音符提示音。</li>
+<li>**非常快的剪辑（&gt; 3/s）：**只有最强烈的剪辑使用转场音效；其余使用轻微的提示音或静音。</li>
+<li>**循环视频：**在 <code>meta</code> 中设置 <code>&quot;end_fade&quot;: false</code>（不淡出），让铺底音以开始时的同一和弦结束，并确保最后 0.3 s 没有敲击声。</li>
+<li>**用户想要不同的调性 / 氛围：**更改音色配置中的 <code>transpose</code>，切勿手动编辑每个音符。</li>
+<li>**自定义音色配置：**在 <code>palettes/</code> 中复制一个文件，更改字段（说明见 <code>references/identity-recipes.md</code>），并将其路径传递给 <code>--palette</code>。</li>
+</ul>
+<h2>9. 最后要告诉用户什么（简短一些，使用用户的语言）</h2>
+<ol>
+<li>你理解的身份（1 行）以及你构建的声音隐喻（1 行）。</li>
+<li>3–5 个关键时刻，以及它们听起来是什么样。</li>
+<li>测量所得的事实：响度、峰值、你刻意避开的内容（&lt;90 Hz）。</li>
+<li>交付的文件（带声音的视频 + WAV），并提出一个具体的后续微调建议。
+不要声称你“听过”。你是通过测量和时间分析进行验证的——如果有人问起，就这么说。</li>
+</ol>
+<h2>10. 安全与许可</h2>
+<p>所有声音均由数学方式生成（不使用采样）——无需追踪第三方许可证。不要将用户的品牌宣传语嵌入
+声音名称中。切勿将令牌/凭据写入事件、调色板或文档。</p>
+</div><textarea class="raw" hidden>---
+name: resolui-motion-sound
+description: Turn ANY silent (or badly-scored) UI / product / motion-graphics video into a soft, premium, perfectly-synced sound design - procedurally synthesized (no samples, no licensing). Use when the user has a video and wants sound effects / SFX / sound design / &quot;make it feel soft, smooth, premium&quot; / &quot;add sounds to my ad / promo / UI animation / app demo / reel&quot;, in any language (Arabic triggers - &quot;صوتيات&quot;, &quot;مؤثرات صوتية&quot;, &quot;ساوند ديزاين&quot;, &quot;اعمل صوت للفيديو&quot;). Includes an interview protocol to discover the sound the user imagines, a motion analyzer, an event-sheet renderer with 5 identity palettes, mastering and QA tools. Do NOT use for music composition, voice-over/TTS, or restoring noisy speech.
+---
+
+# Resolui · motion-sound — AI 操作手册
+
+你是声音设计师，而不是采样挑选者。所有声音均由 `scripts/soundkit` 合成，并由**事件表**（`events.json`）驱动：表中列出“在 T 秒时，以 Y 音量播放声音 X”这样的条目；你需要*观看视频*后编写这份表。参考成品见 https://github.com/Aymendjmax/Resol-ui-motion-sound-skill/raw/main/examples/clyro/result_v2_with_sound.mp4（输入：https://github.com/Aymendjmax/Resol-ui-motion-sound-skill/raw/main/examples/clyro/source_silent.mp4）
+（17 s 产品广告；声音映射见 `examples/clyro/sound_map.md`，完整事件表见 `examples/clyro/events.json`）。
+
+&gt; 音质并非来自合成器，而是来自：(1) 理解品牌以及用户想象的隐喻，(2) 帧级精准的时序，(3) 克制：柔和的起音、低音量、一个调性、一层层重叠的余音。
+
+面试前和交付前都要阅读 `references/craft.md`（了解客户、完成声音设计）。
+更深入的参考资料：`references/sources.md`、`references/interview-question-bank.md`、`references/identity-recipes.md`、`references/event-catalog.md`。
+
+---------------------------------------------------------------------------------------------------
+
+## 0. 设置（每个环境仅需一次）
+
+```bash
+pip install -r requirements.txt          # numpy scipy matplotlib
+ffmpeg -version &amp;&amp; ffprobe -version      # both required
+```
+在临时文件夹（`work/`）中工作，切勿在 `scripts/` 内工作。最终交付物应放入用户的输出文件夹。
+
+# 1. 流水线概览
+
+| 
+|---|------|------|--------|
+| 0 | 访谈（仅询问缺失的信息） | 询问用户 | 简要说明 |
+| 1 | 检查视频 | `scripts/analyze_video.py` | analysis.json + 联系表 |
+| 2 | 查看每张联系表，然后放大 | 查看图像，`--at t1,t2,...` | 带精确时间的场景列表 |
+| 3 | 确定身份 + 隐喻 + 调色板 | `palettes/*.json` | 选择 |
+| 4 | 编写声音地图（表格） | 你 | 时间线表格 |
+| 5 | 编写 `events.json` | 你（可选 `draft_events.py`） | 事件表 |
+| 6 | 渲染 | `scripts/render.py` | raw.wav |
+| 7 | QA + 修复 | `scripts/verify.py` | 标记、频谱图 |
+| 8 | 母带处理 + 混流 | `scripts/master_mux.py` | final.wav + video.mp4 |
+| 9 | 迭代（更深沉、更柔和、更明亮……） | 编辑表 / 调色板 | v2、v3 |
+
+绝不跳过步骤 2 和 7。绝不交付未经测量的渲染结果。
+
+---------------------------------------------------------------------------------------------------
+
+## 2. 步骤 0 — 询问用户（“感觉如何？”这一步）
+
+人们无法用音频术语描述声音；他们会用**比喻**来形容（“像转动一个崭新、完美的齿轮，轻柔而轻盈”）。这一句话就足以定义 Clyro 的整体声音。用户没有提供这句话时，你的任务就是引导他们说出来。
+ 
+**规则**
+1. 如果用户已经给出了比喻 / 形容词 / 参考 → 不要追问。用一行复述，然后继续。
+2. 否则，**最多问 3 个问题，一条消息中问完**，每题提供 2–4 个可点击选项（如果有主机的多选工具，就使用它，例如 `ask_user_input_v0`；否则使用简短的编号列表）。用用户的语言提问。
+3. 始终提供一个自由文本选项（“或者用你自己的话描述 / 说一种你喜欢的声音”）。
+4. 绝不询问技术问题（LUFS、Hz、调性）。这些由你决定。
+5. 绝不询问视频中你能看到的内容（颜色、UI、节奏）。先看视频。
+ 
+提问前，先弄清楚 `references/craft.md` 第 1 节列出了什么（本质、情绪、美学、角色、目的地）。
+ 
+**3 个核心问题**（完整选项库 + 阿拉伯语表述：`references/interview-question-bank.md`）
+1. *感受* — “如果声音是一件实体物品，它会是什么？” → 玻璃 / 木质齿轮 / 水 / 纸 / 金属科技 / 糖果流行乐。
+2. *能量与密度* — 平静且稀疏 / 流畅且绵延 / 活泼且丰富。
+3. *深度* — 仅轻盈通透 / 增添温暖感与低频饱满度 / 深沉且电影感。
+ 
+可选第 4 个问题（仅在相关时询问）：播放平台及场景（手机扬声器、reels、网站主视觉区、活动屏幕），以及是否需要与旁白 / 音乐共存。
+ 
+用下表**转换答案**，然后用一段话向用户复述简报（“柔和的木质齿轮卡点、玻璃铃声、D 大调、温暖的低频层、约 -16.5 LUFS——这样可以吗？”），但仅在选择含糊不清时才这样做。
+ 
+| 答案 | 音色方案 | 调整 |
+|--------|---------|--------|
+| 柔和齿轮 / 木质 / 机械感但温和 | `soft_gear` | 默认 |
+| 玻璃 / 水 / 通透 / Apple 风格 | `glass_minimal` | 增加铃声，延长尾音 |
+| 糖果 / 弹跳感 / 有趣 / 儿童风格 | `playful_pop` | 升高调性，缩短尾音 |
+| 奢华 / 电影感 / 严肃 / 暗沉 | `premium_dark` | 低沉、尾音长、层次感强 |
+| 精准 / 硬件 / 开发工具 / 数字感 | `mechanical_tech` | 触感敲击，干燥空间感 |
+| “更柔和” | `main_gain_db -3`, `master.lp` ↓ | 减少声音事件 |
+| “更有深度 / 更温暖” | `depth_gain_db +2`, 添加深度事件 | 绝不低于约 90 Hz |
+| “更高级” | 减少声音事件，延长混响，移调 -2..-5 | |
+ 
+---------------------------------------------------------------------------------------------------
+
+## 3. 步骤 1–2 — 检查并理解视频
+
+```bash
+python scripts/analyze_video.py input.mp4 --out work/analysis
+```
+输出：时长、fps、尺寸、文件是否带有音频（音频会被**替换**——请注明）、**运动峰值**列表
+（`{t, energy}`；帧精确，30 fps 网格）和 `sheet_N.png` 联系表（每张 12 帧，带时间戳，默认 2 fps）。
+
+**你必须查看每张表**，并按顺序写下：出现、移动、变化、消失的内容——以及 *发生时间*。
+然后，在时序重要的地方（打字、点击、剪切）放大查看，并截取该时刻前后各 10 帧：
+
+```bash
+python scripts/analyze_video.py input.mp4 --out work/analysis --at 2.4,2.5,2.6,2.7,2.8,2.9   # -&gt; work/analysis/zoom.png
+```
+
+**读取动作能量**（数值来自 Clyro 广告，1276×718）：
+- `&gt; 25` 硬切 / 全屏转场（例如 37、106）→ 以呼啸声*进入*转场 + 柔和冲击声。
+- `5–25` 元素落位 / UI 状态改变（点击、卡入、场景物体出现）→ 啵声/卡位声 + 和弦。
+- `1.5–5` 轻微停稳、文本切换、滑动 → 轻微滴答声，或不加声音。
+- `~1–4` 持续一段时间 → 打字、计数器或滚动 → 滴答声 / 棘轮声（见下文的声音语法）。
+峰值标记的是*动作峰值*；可听到的撞击声通常应落在**到达时刻**，即峰值时或之后 1–3 帧。
+模糊的交叉溶解会掩盖准确时刻——请通过缩放蒙太奇进行确认。
+
+**提取品牌特征（选声音前先记下来）：**
+- 品牌：名称、产品、承诺（阅读屏幕文字）、吉祥物/Logo 角色。
+- 调色板：主色（奶油色 + 电光蓝 → 简洁/友好/现代）、对比度、渐变。
+- 字体：几何圆润 = 柔和；窄体/锐利 = 科技/编辑风；衬线体 = 奢华/编辑风。
+- 动作语言：缓动（平滑缓动 → 柔和呼啸声）、弹跳/过冲（→ 啵声/清脆声）、模糊（→ 轻盈感）、硬切（→ 冲击声）。
+- 节奏：每秒切换次数 → 事件密度。快 = 每个事件使用更少的音层；慢 = 允许尾音充分延展。
+- 受众与渠道：B2B SaaS、消费级、儿童、奢侈品、开发者工具；手机扬声器还是影院。
+
+# 4. 步骤 3–4 — 声音设计语法（画面 → 声音）
+
+每个视频选择一个调性（默认 D 大调五声音阶：D E F
+移调通过调色板完成（`transpose` 个半音）。
+
+| 画面内容 | 声音 | 备注 |
+|----------------------|-------|-------|
+| 视频开始，文字淡入 | 柔和的 `whoosh` 呼吸声 + 一个低音 `bell`（主音） | -34 / -23 dB |
+| 一个词/胶囊/元素出现 | `pop` + `detent`（同音），微弱的高音 `bell` 闪光声 | 音符在视频中逐步升高 |
+| 吉祥物 / logo 图标出现 | `pop` + `bell` + 高出 4/5 度的闪光声 | |
+| 穿越缩放 / 全屏擦除 | `whoosh`（上升，峰值 ≈ 80 %），在切换点结束；`reverse:true` 和弦在切换点 *结束*；`thump` + `detent` 在切换点触发；`chord` 紧接着绽放 | 这 3 部分组成转场 |
+| 打字 | `typed`（单词）或 `text_burst`（句子）：轻柔的按键声 + 末尾字母处上升的“锁定”卡位声和铃声 | 每个单词升高一个音级 →“齿轮逐级上升” |
+| 列表/单词滚动 | 短促的 `whoosh`（≈0.3 s，1.5→3.5 kHz），在内容切换前 100 ms 触发 | -35 dB |
+| 多个小项弹出（图标、图块） | `plink` 系列沿音阶递升，并按屏幕位置左右声像分布 | N 个项目 = N 次叮声（“七个应用” → 7） |
+| 光标移动 | 安静的 `whoosh`/`gliss` 沿路径进行声像移动；点击时发出 `detent`；抓取时发出较低的 `detent`；放下时发出 `detent`+`chord` | |
+| 进度 / 计数器 0→100 % | `progress`（随实际百分比曲线加速的棘轮声），最后以 2 声上升铃音收尾 | 使用实际的 `[t, pct]` 点 |
+| logo 揭晓 | `ratchet_decel`（逐渐减速的咔嗒声）→ `LOCK` 卡位声恰好落在揭晓时刻 + 温暖的 `chord`（add9）+ 闪光声 | 品牌标识音 |
+| 旧方法 / 负面 /“之前” | 较低音区、更干燥，使用 `paper`、`tock` 代替铃声 | 对比能让解决方案显得更明亮 |
+| 结束卡 / 致谢名单 | 一个 `pop` + 微弱的 `bell`，不要其他声音 | |
+
+**密度规则：**每个*有意义的*变化对应 1 个主要事件，而不是每个像素都对应一个。如果两件事在 80 ms 内发生，就为声音较响的一件添加声音，另一件则用轻微的滴答声表现。静音也是设计元素——重要的重击后留出 0.3–0.8 s 仅有尾音的空间。
+
+**深度层**（`&quot;layer&quot;:&quot;depth&quot;`）：在重要的重击下方铺垫温暖的低音 `tock`/`bloom`/`pulses`（≥ 90 Hz）。这能让同一个声音听起来“深沉”，而不是“玩具般”。在 v2 中加入，或在用户要求增强深度/厚重感时加入。
+
+## 5. 步骤 5 — 编写 `events.json`
+
+骨架：`{&quot;meta&quot;:{&quot;duration&quot;:..., &quot;palette&quot;:&quot;soft_gear&quot;,&quot;seed&quot;:2026}, &quot;pad&quot;:{...}, &quot;events&quot;:[...]}`。
+复制 `examples/clyro/events.json` 并编辑——其中展示了所有正在使用的事件类型。根据动作峰值生成的最简草稿：
+`python scripts/draft_events.py work/analysis/analysis.json --out work/events.json`（仅包含时间信息；**你**随后必须
+重写每个事件，使其符合你看到的内容——草稿无法分辨点击和剪切）。
+
+常用字段：`t`（秒）、`fx`、`db`、`pan`（-1..1 或 `[from,to]` 扫频）、`rv`/`rs`（长/短混响发送量 0..1），
+`layer`（`main`/`depth`）、`reverse`（然后 `t` = 结束时间）、`skip`、`_c`（注释）。
+包含参数和电平范围的完整列表 → `references/event-catalog.md`。
+
+**电平映射（母带处理前的 db；之后提升至目标 LUFS）：**
+闪烁音 -36..-30 · 按键滴答声 -29..-24 · 定位卡点声 -29..-18 · 啵声 -27..-19 · 铃声 -34..-22 · 和弦 -29..-22 ·
+呼啸声 -36..-17（大型转场 -18）· 低沉撞击声 -25..-17 · 深沉的滴答声 -37..-25 · 铺底垫音 `pad_db` -23。
+最重要的时刻（转场、云朵吞没、标志定格）应比滴答声高约 **6–10 dB**，而非 20。
+
+**铺底垫音**（`pad.chords` + `pad.level`）：3–4 个持续音符，每个部分改变音色（例如 Dadd9 → Bm7 对应
+“旧方式”→ Gadd9 → 标志处回到 Dadd9）。`gate` 点处让和弦交叉淡化；`level` 随着故事起伏
+（在转场和标志处达到峰值，在停顿期间保持较低）。它是让一切听起来彼此“交叠”的黏合剂。
+
+## 6. 步骤 6–8 — 渲染、质量检查、母版
+
+```bash
+python scripts/render.py --project work/events.json --palette soft_gear --out work/raw.wav
+python scripts/master_mux.py --raw work/raw.wav --out-wav work/final.wav --palette soft_gear   # measure first, no video
+python scripts/verify.py work/final.wav --analysis work/analysis/analysis.json --png work/qa.png
+# when happy:
+python scripts/master_mux.py --raw work/raw.wav --video input.mp4 --out-wav out/final.wav --out-video out/video_with_sound.mp4
+```
+`master_mux.py` 测量综合 LUFS，将增益应用于调色板的 `master.lufs`（传入 `--palette &lt;name&gt;`；
+不传入时目标为 **-16.5 LUFS**），在调色板的 `master.limit` 处应用真峰值安全限制器（-1.5 dBFS），写入
+24-bit/48 kHz WAV，并复用 AAC 256k，同时**复制视频流**。`--lufs` 会覆盖目标值。
+只有在用户希望社交平台版本更响时才使用 `--lufs -14`（这是惯例，不是规则）。
+
+**QA 检查清单（verify.py 会打印标记；也要查看 `qa.png`）：**
+- 响度与目标值相差不超过 ±1 LU；真峰值 ≤ -1.5 dBFS；LRA ≤ ~8 LU。
+- 频段平衡：80–300 Hz 约为 -5 dB，300–1k 为 -4，1–4k 为 -7，4–12k ≤ -18（要柔和！）。如果 4–12k &gt; -12，听感会刺耳。
+- 80 Hz 以下几乎不应有声音（手机无法播放；只会占用余量）。
+- 强音不超过平均节拍电平约 10 dB（不要有任何瞬间“跳出来”）。
+- 音频与动作的偏移大多在 ±50 ms 以内。刻意例外：“锁定”音效安排在打字之后。
+- 最后 0.9 s 平滑淡出至静音（自动完成）。
+然后运行 `references/craft.md` 第 3 节中的自我审查。
+
+通过编辑表格（电平、时序）或调色板进行修正，重新渲染并再次验证。完整渲染约需 3 s，因此可以放心迭代。
+
+**经验教训（不要重犯这些错误）：**
+1. 混响可能在不知不觉间比干声更响（首次 Clyro 渲染：湿声 −20 dB RMS，干声 −33 dB → 声音浑浊且过响）。
+   控制好 `long_wet ≈ 1.0`、`short_wet ≈ 0.75` 并检查频谱图；尾音应让人感受到，而不是听成一片混响。
+2. 7 个明亮的点音加上和弦与混响，产生了一个响亮的尖峰（+9 dB）。当多个事件聚集时，将每个事件降低 3 dB。
+3. Pad 太轻就毫无用处（曾为 −47 dBFS）；在 `pad_db -23` 处，它能起到黏合作用，又不会听起来像音乐。
+4. 限制器是安全网：如果 `verify` 显示限制量超过 2 dB，就应降低最响的事件。
+5. 高音区的点音听起来比测量值更响——将其保持在 ≤ -26 dB。
+
+# 7. 第 9 步——迭代用语（用户怎么说 → 你如何修改）
+
+| 用户说 | 操作 |
+|-----------|----|
+| &quot;更柔和 / 更平静&quot; | `main_gain_db -2..-3`，减少 20 % 的滴答声，`master.lp` 12–13 kHz |
+| &quot;高音少一些 / 不那么闪亮 / 不那么幼稚&quot; | 移调 −2..−5，`bright` 0.7，移除闪光音效 |
+| &quot;更有深度 / 质感 / 温暖感&quot; | 添加深度层事件（参见 Clyro `layer:&quot;depth&quot;`），`depth_gain_db +2` |
+| &quot;更高端 / 更具电影感&quot; | 更长的 `long_rt`，减少事件数量，在关键时刻增强绽放效果，`premium_dark` |
+| &quot;细节更多 / 更丰富&quot; | 每次文本显现都添加关键滴答声，每个项目都添加轻叮声，再加一层闪光音效 |
+| &quot;更有机械感 / 触感&quot; | `mechanical_tech`，`wood` ↑ |
+| &quot;太响 / 太轻&quot; | `--lufs`；绝不要通过将单个事件提高到 QA 规则限制以上来修正 |
+| &quot;这个时刻不对&quot; | 缩放查看该时间点的蒙太奇，移动该事件，重新渲染 |
+将每个版本保存为 `vN`（保留旧文件），并准确告知用户具体更改了什么以及测得的响度。
+
+## 8. 边界情况
+
+- **视频已有音频：**替换音频（混流步骤会完成），并告知用户。如果其中包含**旁白**，请用户提供干净的旁白音轨；将旁白混在上层，并把音效降低 −4 dB，尽可能避免音效占用 1–4 kHz 频段（或对其进行闪避）。如果用户想保留视频中的音乐，请他们提供分轨；不要猜测。
+- **长视频（&gt; 60 s）：**使用较低的 `--sheet-fps`（0.5–1）进行分析，分段处理，保留一个关键音效，每个片段使用不同的铺底音，并为相同的重复动作重复使用相同的声音（每次点击听起来都像点击声）。时长不占用内存（运动分析过程会流式处理帧，无论时长多长，占用都只有几十 MB）；`--sheet-fps` 决定你需要查看多少张联系表。
+- **竖屏 / 社交媒体（9:16）：**剪辑越密集 → 每个事件使用的音效层越少；目标为 -14..-16 LUFS；确保前 0.5 s 有事件发生（吸引观众）。
+- **无 UI、电影感 / 产品镜头：**使用 `whoosh`+`thump`+`chord` 和 `premium_dark`；避免关键音符提示音。
+- **非常快的剪辑（&gt; 3/s）：**只有最强烈的剪辑使用转场音效；其余使用轻微的提示音或静音。
+- **循环视频：**在 `meta` 中设置 `&quot;end_fade&quot;: false`（不淡出），让铺底音以开始时的同一和弦结束，并确保最后 0.3 s 没有敲击声。
+- **用户想要不同的调性 / 氛围：**更改音色配置中的 `transpose`，切勿手动编辑每个音符。
+- **自定义音色配置：**在 `palettes/` 中复制一个文件，更改字段（说明见 `references/identity-recipes.md`），并将其路径传递给 `--palette`。
+
+## 9. 最后要告诉用户什么（简短一些，使用用户的语言）
+1. 你理解的身份（1 行）以及你构建的声音隐喻（1 行）。
+2. 3–5 个关键时刻，以及它们听起来是什么样。
+3. 测量所得的事实：响度、峰值、你刻意避开的内容（&lt;90 Hz）。
+4. 交付的文件（带声音的视频 + WAV），并提出一个具体的后续微调建议。
+不要声称你“听过”。你是通过测量和时间分析进行验证的——如果有人问起，就这么说。
+
+## 10. 安全与许可
+所有声音均由数学方式生成（不使用采样）——无需追踪第三方许可证。不要将用户的品牌宣传语嵌入
+声音名称中。切勿将令牌/凭据写入事件、调色板或文档。
+</textarea></article></div></main>
+<footer>Resolui, MIT License</footer>
+
+</body></html>

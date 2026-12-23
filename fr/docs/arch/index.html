@@ -1,0 +1,206 @@
+<!doctype html><html lang="fr" dir="ltr" data-theme="dark"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Architecture | Resolui</title><meta name="description" content="Une compétence IA pour un son doux et synchronisé, entièrement synthétisé.">
+<link rel="canonical" href="https://www.resolui.of.to/fr/docs/arch/">
+<meta property="og:type" content="website"><meta property="og:url" content="https://www.resolui.of.to/fr/docs/arch/"><meta property="og:title" content="Resolui | Donnez une voix aux vidéos muettes"><meta property="og:description" content="Une compétence IA pour un son doux et synchronisé, entièrement synthétisé."><meta property="og:image" content="https://raw.githubusercontent.com/Aymendjmax/resolui-social-cover/main/cover.png"><meta property="og:image:width" content="1280"><meta property="og:image:height" content="640"><meta name="twitter:card" content="summary_large_image">
+<script>try{var t=localStorage.getItem('t');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+<link rel="icon" href="../../../assets/icon.svg"><link rel="preload" href="../../../assets/fonts/sora-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../../assets/app.css"><script src="../../../assets/app.js" defer></script></head>
+<body>
+<div class="bg" aria-hidden="true"><i></i><i></i><i></i></div>
+<header class="glass"><a class="brand" href="../../../fr/"><img class="logo-d" src="../../../assets/logo-dark.svg" alt="Resolui" width="112" height="32"><img class="logo-l" src="../../../assets/logo-light.svg" alt="Resolui" width="112" height="32"></a>
+<a class="tool" href="../../../fr/docs/overview/" aria-label="Docs"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 7v14" />
+  <path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z" />
+</svg><span class="wide">Docs</span></a>
+<a class="tool" href="https://github.com/Aymendjmax/Resol-ui-motion-sound-skill" target="_blank" rel="noopener" aria-label="GitHub"><svg class="i" aria-hidden="true" fill="currentColor" fill-rule="evenodd" style="flex:none;line-height:1" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><title>Github</title><path d="M12 0c6.63 0 12 5.276 12 11.79-.001 5.067-3.29 9.567-8.175 11.187-.6.118-.825-.25-.825-.56 0-.398.015-1.665.015-3.242 0-1.105-.375-1.813-.81-2.181 2.67-.295 5.475-1.297 5.475-5.822 0-1.297-.465-2.344-1.23-3.169.12-.295.54-1.503-.12-3.125 0 0-1.005-.324-3.3 1.209a11.32 11.32 0 00-3-.398c-1.02 0-2.04.133-3 .398-2.295-1.518-3.3-1.209-3.3-1.209-.66 1.622-.24 2.83-.12 3.125-.765.825-1.23 1.887-1.23 3.169 0 4.51 2.79 5.527 5.46 5.822-.345.294-.66.81-.765 1.577-.69.31-2.415.81-3.495-.973-.225-.354-.9-1.223-1.845-1.209-1.005.015-.405.56.015.781.51.28 1.095 1.327 1.23 1.666.24.663 1.02 1.93 4.035 1.385 0 .988.015 1.916.015 2.196 0 .31-.225.664-.825.56C3.303 21.374-.003 16.867 0 11.791 0 5.276 5.37 0 12 0z"></path></svg><svg class="i star" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z" />
+</svg><span id="stars"></span></a>
+<details class="langs"><summary class="tool" aria-label="Language"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m5 8 6 6" />
+  <path d="m4 14 6-6 2-3" />
+  <path d="M2 5h12" />
+  <path d="M7 2h1" />
+  <path d="m22 22-5-10-5 10" />
+  <path d="M14 18h6" />
+</svg><span>FR</span></summary><div class="menu"><a href="../../../en/docs/arch/" data-lang="en" lang="en">English</a><a href="../../../docs/arch/" data-lang="ar" lang="ar">العربية</a><a href="../../../es/docs/arch/" data-lang="es" lang="es">Español</a><a href="../../../fr/docs/arch/" data-lang="fr" lang="fr" class="on">Français</a><a href="../../../de/docs/arch/" data-lang="de" lang="de">Deutsch</a><a href="../../../pt-BR/docs/arch/" data-lang="pt-BR" lang="pt-BR">Português (BR)</a><a href="../../../ru/docs/arch/" data-lang="ru" lang="ru">Русский</a><a href="../../../zh-CN/docs/arch/" data-lang="zh-CN" lang="zh-CN">简体中文</a><a href="../../../ja/docs/arch/" data-lang="ja" lang="ja">日本語</a><a href="../../../ko/docs/arch/" data-lang="ko" lang="ko">한국어</a><a href="../../../tr/docs/arch/" data-lang="tr" lang="tr">Türkçe</a><a href="../../../hi/docs/arch/" data-lang="hi" lang="hi">हिन्दी</a><a href="../../../id/docs/arch/" data-lang="id" lang="id">Bahasa Indonesia</a></div></details>
+<button class="tool" id="theme" type="button" aria-label="Theme"><span class="sun"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <circle cx="12" cy="12" r="4" />
+  <path d="M12 2v2" />
+  <path d="M12 20v2" />
+  <path d="m4.93 4.93 1.41 1.41" />
+  <path d="m17.66 17.66 1.41 1.41" />
+  <path d="M2 12h2" />
+  <path d="M20 12h2" />
+  <path d="m6.34 17.66-1.41 1.41" />
+  <path d="m19.07 4.93-1.41 1.41" />
+</svg></span><span class="moon"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
+</svg></span></button></header>
+<main data-copied="Copié"><div class="docs"><details class="side glass" open><summary><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M3 12h.01" />
+  <path d="M3 18h.01" />
+  <path d="M3 6h.01" />
+  <path d="M8 12h13" />
+  <path d="M8 18h13" />
+  <path d="M8 6h13" />
+</svg>Architecture</summary><nav><div class="group"><h4>Commencer</h4><a href="../../../fr/docs/overview/">Aperçu</a><a href="../../../fr/docs/start/">Prise en main</a></div><div class="group"><h4>La compétence</h4><a href="../../../fr/docs/skill/">Manuel d'exploitation pour l'IA</a><a href="../../../fr/docs/events/">Catalogue d'événements</a><a href="../../../fr/docs/identity/">Recettes d'identité</a><a href="../../../fr/docs/interview/">Banque de questions d'entretien</a><a href="../../../fr/docs/craft/">Guide du métier</a><a href="../../../fr/docs/sources/">Sources</a></div><div class="group"><h4>Guides</h4><a href="../../../fr/docs/guide/">Guide théorique du sound design (arabe)</a><a href="../../../fr/docs/story/">Comment l'exemple a été fait</a><a href="../../../fr/docs/soundmap/">Carte sonore Clyro</a></div><div class="group"><h4>Projet</h4><a href="../../../fr/docs/arch/" aria-current="page">Architecture</a><a href="../../../fr/docs/brand/">Charte de marque</a><a href="../../../fr/docs/contrib/">Contribuer</a><a href="../../../fr/docs/changes/">Journal</a></div></nav></details>
+<article class="glass"><button class="copymd" type="button"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <rect width="14" height="14" x="8" y="8" rx="2" ry="2" />
+  <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" />
+</svg><span>Copier en Markdown</span></button><div class="md" lang="fr" dir="ltr"><h1>Architecture</h1>
+<pre class="mermaid" dir="ltr">flowchart LR
+  V[silent video] --&gt; A[analyze_video.py&lt;br/&gt;motion energy · peaks · contact sheets]
+  A --&gt; L[AI looks at frames&lt;br/&gt;identity + scene list]
+  I[interview&lt;br/&gt;metaphor · density · depth] --&gt; P[palette JSON]
+  L --&gt; E[events.json&lt;br/&gt;what happens when]
+  P --&gt; R
+  E --&gt; R[render.py&lt;br/&gt;soundkit engine]
+  R --&gt; M[master_mux.py&lt;br/&gt;LUFS · limiter · mux]
+  M --&gt; Q[verify.py&lt;br/&gt;spectrum · offsets · flags]
+  Q -- fix --&gt; E
+  Q --&gt; O[video with sound + WAV]
+</pre><div class="table"><table><thead>
+<tr>
+<th>Module</th>
+<th>Rôle</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>soundkit/voices.py</code></td>
+<td>toutes les sources sonores : <code>detent</code>, <code>bell</code>, <code>chord</code>, <code>plink</code>, <code>pop</code>, <code>keytick</code>, <code>paper</code>, <code>whoosh</code>, <code>gliss</code>, <code>thump</code>, <code>tock</code>, <code>bloom</code></td>
+</tr>
+<tr>
+<td><code>soundkit/render.py</code></td>
+<td><code>Mixer</code> (bus, panoramique, envois de réverbération), répartition des événements, générateurs (<code>typed</code>, <code>text_burst</code>, <code>ratchet_decel</code>, <code>progress</code>, <code>pulses</code>), nappe, filtres de master</td>
+</tr>
+<tr>
+<td><code>soundkit/notes.py</code></td>
+<td>nom de note → Hz avec transposition en demi-tons</td>
+</tr>
+<tr>
+<td><code>palettes/*.json</code></td>
+<td>identité : transposition, timbre, réverbération, nappe, cibles de master</td>
+</tr>
+<tr>
+<td><code>scripts/*.py</code></td>
+<td>outils en ligne de commande autour du moteur</td>
+</tr>
+</tbody>
+</table></div><p><strong>Choix de conception</strong></p>
+<ul>
+<li><em>Les feuilles d’événements sont des données.</em> Une IA (ou un humain) modifie du JSON ; le moteur est déterministe (<code>meta.seed</code>).</li>
+<li><em>Tout est procédural.</em> Aucun échantillon : pas de licences, dépôt léger, chaque paramètre s’explique.</li>
+<li><em>Deux couches.</em> <code>main</code> (accordée, registre haut) et <code>depth</code> (chaude, ≥ 90 Hz), activables par palette.</li>
+<li><em>Mesurer, pas deviner.</em> <code>master_mux.py</code> et <code>verify.py</code> rendent explicites volume, équilibre et synchro.</li>
+</ul>
+</div><textarea class="raw" hidden># Architecture
+
+```mermaid
+flowchart LR
+  V[silent video] --&gt; A[analyze_video.py&lt;br/&gt;motion energy · peaks · contact sheets]
+  A --&gt; L[AI looks at frames&lt;br/&gt;identity + scene list]
+  I[interview&lt;br/&gt;metaphor · density · depth] --&gt; P[palette JSON]
+  L --&gt; E[events.json&lt;br/&gt;what happens when]
+  P --&gt; R
+  E --&gt; R[render.py&lt;br/&gt;soundkit engine]
+  R --&gt; M[master_mux.py&lt;br/&gt;LUFS · limiter · mux]
+  M --&gt; Q[verify.py&lt;br/&gt;spectrum · offsets · flags]
+  Q -- fix --&gt; E
+  Q --&gt; O[video with sound + WAV]
+```
+
+| Module | Rôle |
+|---|---|
+| `soundkit/voices.py` | toutes les sources sonores : `detent`, `bell`, `chord`, `plink`, `pop`, `keytick`, `paper`, `whoosh`, `gliss`, `thump`, `tock`, `bloom` |
+| `soundkit/render.py` | `Mixer` (bus, panoramique, envois de réverbération), répartition des événements, générateurs (`typed`, `text_burst`, `ratchet_decel`, `progress`, `pulses`), nappe, filtres de master |
+| `soundkit/notes.py` | nom de note → Hz avec transposition en demi-tons |
+| `palettes/*.json` | identité : transposition, timbre, réverbération, nappe, cibles de master |
+| `scripts/*.py` | outils en ligne de commande autour du moteur |
+
+**Choix de conception**
+- *Les feuilles d’événements sont des données.* Une IA (ou un humain) modifie du JSON ; le moteur est déterministe (`meta.seed`).
+- *Tout est procédural.* Aucun échantillon : pas de licences, dépôt léger, chaque paramètre s’explique.
+- *Deux couches.* `main` (accordée, registre haut) et `depth` (chaude, ≥ 90 Hz), activables par palette.
+- *Mesurer, pas deviner.* `master_mux.py` et `verify.py` rendent explicites volume, équilibre et synchro.
+</textarea></article></div></main>
+<footer>Resolui, MIT License</footer>
+<script src="https://cdn.jsdelivr.net/npm/mermaid@11.4.1/dist/mermaid.min.js" defer></script>
+</body></html>

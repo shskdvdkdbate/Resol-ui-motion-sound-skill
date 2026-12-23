@@ -1,0 +1,726 @@
+<!doctype html><html lang="pt-BR" dir="ltr" data-theme="dark"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Manual de operação para a IA | Resolui</title><meta name="description" content="Uma skill de IA que cria som suave e sincronizado, todo sintetizado.">
+<link rel="canonical" href="https://www.resolui.of.to/pt-BR/docs/skill/">
+<meta property="og:type" content="website"><meta property="og:url" content="https://www.resolui.of.to/pt-BR/docs/skill/"><meta property="og:title" content="Resolui | Dê voz a vídeos mudos"><meta property="og:description" content="Uma skill de IA que cria som suave e sincronizado, todo sintetizado."><meta property="og:image" content="https://raw.githubusercontent.com/Aymendjmax/resolui-social-cover/main/cover.png"><meta property="og:image:width" content="1280"><meta property="og:image:height" content="640"><meta name="twitter:card" content="summary_large_image">
+<script>try{var t=localStorage.getItem('t');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+<link rel="icon" href="../../../assets/icon.svg"><link rel="preload" href="../../../assets/fonts/sora-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../../assets/app.css"><script src="../../../assets/app.js" defer></script></head>
+<body>
+<div class="bg" aria-hidden="true"><i></i><i></i><i></i></div>
+<header class="glass"><a class="brand" href="../../../pt-BR/"><img class="logo-d" src="../../../assets/logo-dark.svg" alt="Resolui" width="112" height="32"><img class="logo-l" src="../../../assets/logo-light.svg" alt="Resolui" width="112" height="32"></a>
+<a class="tool" href="../../../pt-BR/docs/overview/" aria-label="Docs"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 7v14" />
+  <path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z" />
+</svg><span class="wide">Docs</span></a>
+<a class="tool" href="https://github.com/Aymendjmax/Resol-ui-motion-sound-skill" target="_blank" rel="noopener" aria-label="GitHub"><svg class="i" aria-hidden="true" fill="currentColor" fill-rule="evenodd" style="flex:none;line-height:1" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><title>Github</title><path d="M12 0c6.63 0 12 5.276 12 11.79-.001 5.067-3.29 9.567-8.175 11.187-.6.118-.825-.25-.825-.56 0-.398.015-1.665.015-3.242 0-1.105-.375-1.813-.81-2.181 2.67-.295 5.475-1.297 5.475-5.822 0-1.297-.465-2.344-1.23-3.169.12-.295.54-1.503-.12-3.125 0 0-1.005-.324-3.3 1.209a11.32 11.32 0 00-3-.398c-1.02 0-2.04.133-3 .398-2.295-1.518-3.3-1.209-3.3-1.209-.66 1.622-.24 2.83-.12 3.125-.765.825-1.23 1.887-1.23 3.169 0 4.51 2.79 5.527 5.46 5.822-.345.294-.66.81-.765 1.577-.69.31-2.415.81-3.495-.973-.225-.354-.9-1.223-1.845-1.209-1.005.015-.405.56.015.781.51.28 1.095 1.327 1.23 1.666.24.663 1.02 1.93 4.035 1.385 0 .988.015 1.916.015 2.196 0 .31-.225.664-.825.56C3.303 21.374-.003 16.867 0 11.791 0 5.276 5.37 0 12 0z"></path></svg><svg class="i star" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z" />
+</svg><span id="stars"></span></a>
+<details class="langs"><summary class="tool" aria-label="Language"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m5 8 6 6" />
+  <path d="m4 14 6-6 2-3" />
+  <path d="M2 5h12" />
+  <path d="M7 2h1" />
+  <path d="m22 22-5-10-5 10" />
+  <path d="M14 18h6" />
+</svg><span>PT</span></summary><div class="menu"><a href="../../../en/docs/skill/" data-lang="en" lang="en">English</a><a href="../../../docs/skill/" data-lang="ar" lang="ar">العربية</a><a href="../../../es/docs/skill/" data-lang="es" lang="es">Español</a><a href="../../../fr/docs/skill/" data-lang="fr" lang="fr">Français</a><a href="../../../de/docs/skill/" data-lang="de" lang="de">Deutsch</a><a href="../../../pt-BR/docs/skill/" data-lang="pt-BR" lang="pt-BR" class="on">Português (BR)</a><a href="../../../ru/docs/skill/" data-lang="ru" lang="ru">Русский</a><a href="../../../zh-CN/docs/skill/" data-lang="zh-CN" lang="zh-CN">简体中文</a><a href="../../../ja/docs/skill/" data-lang="ja" lang="ja">日本語</a><a href="../../../ko/docs/skill/" data-lang="ko" lang="ko">한국어</a><a href="../../../tr/docs/skill/" data-lang="tr" lang="tr">Türkçe</a><a href="../../../hi/docs/skill/" data-lang="hi" lang="hi">हिन्दी</a><a href="../../../id/docs/skill/" data-lang="id" lang="id">Bahasa Indonesia</a></div></details>
+<button class="tool" id="theme" type="button" aria-label="Theme"><span class="sun"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <circle cx="12" cy="12" r="4" />
+  <path d="M12 2v2" />
+  <path d="M12 20v2" />
+  <path d="m4.93 4.93 1.41 1.41" />
+  <path d="m17.66 17.66 1.41 1.41" />
+  <path d="M2 12h2" />
+  <path d="M20 12h2" />
+  <path d="m6.34 17.66-1.41 1.41" />
+  <path d="m19.07 4.93-1.41 1.41" />
+</svg></span><span class="moon"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
+</svg></span></button></header>
+<main data-copied="Copiado"><div class="docs"><details class="side glass" open><summary><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M3 12h.01" />
+  <path d="M3 18h.01" />
+  <path d="M3 6h.01" />
+  <path d="M8 12h13" />
+  <path d="M8 18h13" />
+  <path d="M8 6h13" />
+</svg>Manual de operação para a IA</summary><nav><div class="group"><h4>Comece aqui</h4><a href="../../../pt-BR/docs/overview/">Visão geral</a><a href="../../../pt-BR/docs/start/">Primeiros passos</a></div><div class="group"><h4>A skill</h4><a href="../../../pt-BR/docs/skill/" aria-current="page">Manual de operação para a IA</a><a href="../../../pt-BR/docs/events/">Catálogo de eventos</a><a href="../../../pt-BR/docs/identity/">Receitas de identidade</a><a href="../../../pt-BR/docs/interview/">Banco de perguntas da entrevista</a><a href="../../../pt-BR/docs/craft/">Guia do ofício</a><a href="../../../pt-BR/docs/sources/">Fontes</a></div><div class="group"><h4>Guias</h4><a href="../../../pt-BR/docs/guide/">Guia teórico de design de som (árabe)</a><a href="../../../pt-BR/docs/story/">Como o exemplo foi feito</a><a href="../../../pt-BR/docs/soundmap/">Mapa sonoro Clyro</a></div><div class="group"><h4>Projeto</h4><a href="../../../pt-BR/docs/arch/">Arquitetura</a><a href="../../../pt-BR/docs/brand/">Guia da marca</a><a href="../../../pt-BR/docs/contrib/">Contribuir</a><a href="../../../pt-BR/docs/changes/">Mudanças</a></div></nav></details>
+<article class="glass"><button class="copymd" type="button"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <rect width="14" height="14" x="8" y="8" rx="2" ry="2" />
+  <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" />
+</svg><span>Copiar como Markdown</span></button><div class="md" lang="pt-BR" dir="ltr"><h1>Resolui · motion-sound — manual de operação de IA</h1>
+<p>Você é um designer de som, não alguém que escolhe samples. Tudo é sintetizado por <code>scripts/soundkit</code>, com base em uma
+<strong>folha de eventos</strong> (<code>events.json</code>): uma lista de linhas no formato &quot;no segundo T, reproduza o som X no nível Y&quot; que você escreve depois de
+<em>assistir ao vídeo</em>. O resultado de referência está em <a href="https://github.com/Aymendjmax/Resol-ui-motion-sound-skill/raw/main/examples/clyro/result_v2_with_sound.mp4">https://github.com/Aymendjmax/Resol-ui-motion-sound-skill/raw/main/examples/clyro/result_v2_with_sound.mp4</a> (entrada: <a href="https://github.com/Aymendjmax/Resol-ui-motion-sound-skill/raw/main/examples/clyro/source_silent.mp4">https://github.com/Aymendjmax/Resol-ui-motion-sound-skill/raw/main/examples/clyro/source_silent.mp4</a>)
+(anúncio de produto de 17 s; mapa de som em <code>examples/clyro/sound_map.md</code>, folha completa em <code>examples/clyro/events.json</code>).</p>
+<blockquote>
+<p>A qualidade não vem do sintetizador. Vem de (1) entender a marca e a metáfora que o usuário
+imagina, (2) sincronizar com precisão de quadro, (3) ter parcimônia: ataques suaves, níveis baixos, uma única tonalidade, caudas sobrepostas.</p>
+</blockquote>
+<p>Leia <code>references/craft.md</code> antes da entrevista e novamente antes da entrega (entender o cliente, finalizar o som).
+Referências mais aprofundadas: <code>references/sources.md</code>, <code>references/interview-question-bank.md</code>, <code>references/identity-recipes.md</code>, <code>references/event-catalog.md</code>.</p>
+<hr>
+<h2>0. Configuração (uma vez por ambiente)</h2>
+<div class="code" dir="ltr"><div class="bar"><span>bash</span><button class="cp" type="button"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <rect width="14" height="14" x="8" y="8" rx="2" ry="2" />
+  <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" />
+</svg><span>Copiar</span></button></div><pre><code class="hljs">pip install -r requirements.txt          <span class="hljs-comment"># numpy scipy matplotlib</span>
+ffmpeg -version &amp;&amp; ffprobe -version      <span class="hljs-comment"># both required</span></code></pre></div><p>Trabalhe em uma pasta temporária (<code>work/</code>), nunca dentro de <code>scripts/</code>. Os arquivos finais devem ser colocados na pasta de saída do usuário.</p>
+<h1>Visão geral do pipeline</h1>
+<p>|
+|---|------|------|--------|
+| 0 | Entrevista (somente o que estiver faltando) | perguntar ao usuário | breve |
+| 1 | Inspecionar o vídeo | <code>scripts/analyze_video.py</code> | analysis.json + contact sheets |
+| 2 | OBSERVE cada folha, depois amplie | visualizar imagens, <code>--at t1,t2,...</code> | lista de cenas com horários exatos |
+| 3 | Decidir identidade + metáfora + paleta | <code>palettes/*.json</code> | escolha |
+| 4 | Escrever o mapa de som (tabela) | você | tabela da linha do tempo |
+| 5 | Escrever <code>events.json</code> | você (opcionalmente <code>draft_events.py</code>) | folha de eventos |
+| 6 | Renderizar | <code>scripts/render.py</code> | raw.wav |
+| 7 | QA + corrigir | <code>scripts/verify.py</code> | sinalizações, espectrograma |
+| 8 | Masterizar + muxar | <code>scripts/master_mux.py</code> | final.wav + video.mp4 |
+| 9 | Iterar (profundidade, mais suave, mais brilhante...) | editar a folha / paleta | v2, v3 |</p>
+<p>Nunca pule as etapas 2 e 7. Nunca entregue uma renderização que não tenha sido medida.</p>
+<hr>
+<h2>2. Etapa 0 — Entreviste o usuário (a etapa “como é a sensação?”)</h2>
+<p>As pessoas não conseguem descrever sons usando vocabulário de áudio; descrevem-nos com <strong>metáforas</strong> (&quot;como girar uma engrenagem nova e perfeita, suave e leve&quot;). Essa única frase foi suficiente para definir todo o som do Clyro. Seu trabalho é conseguir essa frase se o usuário não a forneceu.</p>
+<p><strong>Regras</strong></p>
+<ol>
+<li>Se o usuário já forneceu uma metáfora / adjetivos / referência → NÃO faça perguntas. Reformule em uma linha e siga em frente.</li>
+<li>Caso contrário, faça <strong>no máximo 3 perguntas, em uma única mensagem</strong>, com 2–4 opções selecionáveis em cada uma (use a ferramenta de múltipla escolha do host, se disponível — por exemplo, <code>ask_user_input_v0</code> — caso contrário, uma lista numerada curta). Faça as perguntas no idioma do usuário.</li>
+<li>Sempre inclua uma opção de resposta livre (&quot;ou descreva com suas próprias palavras / um som de que você gosta&quot;).</li>
+<li>Nunca faça perguntas técnicas (LUFS, Hz, tonalidades). Você decide esses detalhes.</li>
+<li>Nunca pergunte o que você consegue ver no vídeo (cores, interface, ritmo). Observe primeiro.</li>
+</ol>
+<p>Antes de perguntar, descubra o que a seção 1 de <code>references/craft.md</code> lista (essência, emoção, estética, papel, destino).</p>
+<p><strong>As 3 perguntas principais</strong> (banco completo + formulação em árabe: <code>references/interview-question-bank.md</code>)</p>
+<ol>
+<li><em>Sensação</em> — &quot;Se o som fosse um objeto físico, o que seria?&quot; → vidro / engrenagem de madeira / água / papel / metal tecnológico / pop açucarado.</li>
+<li><em>Energia e densidade</em> — calma e esparsa / suave e fluida / animada e rica.</li>
+<li><em>Profundidade</em> — apenas leve e etérea / adicionar calor e corpo nos graves / profunda e cinematográfica.</li>
+</ol>
+<p>4ª pergunta opcional (somente se relevante): plataforma e onde será reproduzido (alto-falante de celular, reels, destaque da página inicial, tela de evento) e se haverá narração/música com a qual o som precisará coexistir.</p>
+<p><strong>Traduza as respostas</strong> com esta tabela e, em seguida, escreva o briefing em um parágrafo para o usuário
+(&quot;Detentes suaves de engrenagem de madeira, sinos de vidro, Ré maior, camada grave quente, ~-16.5 LUFS — pode ser?&quot;) somente se a escolha for ambígua.</p>
+<div class="table"><table><thead>
+<tr>
+<th>Resposta</th>
+<th>Paleta</th>
+<th>Ajustes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>engrenagem suave / madeira / mecânico, mas delicado</td>
+<td><code>soft_gear</code></td>
+<td>padrão</td>
+</tr>
+<tr>
+<td>vidro / água / etéreo / como a Apple</td>
+<td><code>glass_minimal</code></td>
+<td>mais sinos, cauda longa</td>
+</tr>
+<tr>
+<td>açucarado / saltitante / divertido / infantil</td>
+<td><code>playful_pop</code></td>
+<td>transpor para cima, cauda curta</td>
+</tr>
+<tr>
+<td>luxuoso / cinematográfico / sério / sombrio</td>
+<td><code>premium_dark</code></td>
+<td>grave, cauda longa, muita profundidade</td>
+</tr>
+<tr>
+<td>preciso / hardware / ferramenta de desenvolvimento / digital</td>
+<td><code>mechanical_tech</code></td>
+<td>batida tátil, ambiente seco</td>
+</tr>
+<tr>
+<td>&quot;mais suave&quot;</td>
+<td><code>main_gain_db -3</code>, <code>master.lp</code> ↓</td>
+<td>menos eventos</td>
+</tr>
+<tr>
+<td>&quot;mais profundo / mais quente&quot;</td>
+<td><code>depth_gain_db +2</code>, adicionar eventos de profundidade</td>
+<td>nunca abaixo de ~90 Hz</td>
+</tr>
+<tr>
+<td>&quot;mais sofisticado&quot;</td>
+<td>menos eventos, reverberação mais longa, transpor -2..-5</td>
+<td></td>
+</tr>
+</tbody>
+</table></div><hr>
+<h2>3. Etapas 1–2 — Inspecione e compreenda o vídeo</h2>
+<div class="code" dir="ltr"><div class="bar"><span>bash</span><button class="cp" type="button"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <rect width="14" height="14" x="8" y="8" rx="2" ry="2" />
+  <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" />
+</svg><span>Copiar</span></button></div><pre><code class="hljs">python scripts/analyze_video.py input.mp4 --out work/analysis</code></pre></div><p>Saídas: duração, fps, tamanho, se o arquivo tem áudio (ele será <strong>substituído</strong> — informe isso), uma lista de <strong>picos de movimento</strong>
+(<code>{t, energy}</code>; grade precisa por quadro, 30 fps) e folhas de contato <code>sheet_N.png</code> (12 quadros cada, com marcações de tempo, padrão de 2 fps).</p>
+<p><strong>Você deve visualizar cada folha</strong> e anotar, em ordem: o que aparece, se move, muda, desaparece — e <em>quando</em>.
+Em seguida, amplie onde o tempo for importante (digitação, cliques, cortes), com 10 quadros ao redor do momento:</p>
+<div class="code" dir="ltr"><div class="bar"><span>bash</span><button class="cp" type="button"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <rect width="14" height="14" x="8" y="8" rx="2" ry="2" />
+  <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" />
+</svg><span>Copiar</span></button></div><pre><code class="hljs">python scripts/analyze_video.py input.mp4 --out work/analysis --at 2.4,2.5,2.6,2.7,2.8,2.9   <span class="hljs-comment"># -&gt; work/analysis/zoom.png</span></code></pre></div><p><strong>Leitura da energia do movimento</strong> (valores do anúncio da Clyro, 1276×718):</p>
+<ul>
+<li><code>&gt; 25</code> corte seco / transição em tela cheia (por exemplo, 37, 106) → whoosh <em>para dentro</em> dela + impacto suave sobre ela.</li>
+<li><code>5–25</code> um elemento aterrissa / o estado da UI muda (clique, encaixe, objeto de cena chega) → pop/detente + acorde.</li>
+<li><code>1.5–5</code> pequeno ajuste, troca de texto, deslize → toque leve ou nada.</li>
+<li><code>~1–4</code> contínuo por um trecho → digitação, contadores ou rolagem → toques / catraca (veja a gramática abaixo).
+Os picos marcam o <em>pico do movimento</em>; o impacto audível geralmente deve ocorrer na <strong>chegada</strong>, ou seja, no pico ou 1–3 quadros depois.
+As transições dissolvidas desfocadas ocultam o momento exato — verifique com a montagem ampliada.</li>
+</ul>
+<p><strong>Extração da identidade (anote isto antes de escolher o som):</strong></p>
+<ul>
+<li>Marca: nome, produto, promessa (leia o texto na tela), mascote/personagem do logotipo.</li>
+<li>Paleta: cores dominantes (creme + azul elétrico → limpo/amigável/moderno), contraste, gradientes.</li>
+<li>Tipografia: geométrica arredondada = suave; condensada/angulosa = tecnológica/editorial; com serifa = luxo/editorial.</li>
+<li>Linguagem do movimento: easing (transição suave → whooshes suaves), quique/excesso de deslocamento (→ pops/plinks), desfoque (→ etéreo), cortes secos (→ impactos).</li>
+<li>Ritmo: cortes por segundo → densidade de eventos. Rápido = menos camadas por evento; lento = permita que as caudas se expandam.</li>
+<li>Público e canal: SaaS B2B, consumidor, infantil, luxo, ferramenta para desenvolvedores; alto-falante de celular vs. cinema.</li>
+</ul>
+<h1>4. Etapas 3–4 — Gramática de design de som (imagem → som)</h1>
+<p>Escolha UMA tonalidade por vídeo (padrão: pentatônica de D maior: D E F
+A transposição é feita pela paleta (<code>transpose</code> em semitons).</p>
+<div class="table"><table><thead>
+<tr>
+<th>O que acontece na imagem</th>
+<th>Som</th>
+<th>Notas</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>O vídeo começa, o texto aparece em fade-in</td>
+<td>sopro suave <code>whoosh</code> + um <code>bell</code> grave (tônica)</td>
+<td>-34 / -23 dB</td>
+</tr>
+<tr>
+<td>Uma palavra/cápsula/elemento aparece</td>
+<td><code>pop</code> + <code>detent</code> (mesma nota), pequeno brilho agudo <code>bell</code></td>
+<td>as notas sobem pela escala ao longo do vídeo</td>
+</tr>
+<tr>
+<td>Ícone do mascote/logotipo aparece</td>
+<td><code>pop</code> + <code>bell</code> + brilho uma 4ª/5ª acima</td>
+<td></td>
+</tr>
+<tr>
+<td>Zoom-through / transição de tela inteira</td>
+<td><code>whoosh</code> (ascendente, pico ≈ 80 %) terminando no corte, acorde <code>reverse:true</code> <em>terminando</em> no corte, <code>thump</code> + <code>detent</code> NO corte, florescimento <code>chord</code> logo depois</td>
+<td>a transição em 3 partes</td>
+</tr>
+<tr>
+<td>Digitação</td>
+<td><code>typed</code> (palavra) ou <code>text_burst</code> (frase): toques de tecla suaves + detente de &quot;travamento&quot; ascendente e sino na última letra</td>
+<td>um grau acima na escala por palavra → &quot;indexação ascendente de engrenagens&quot;</td>
+</tr>
+<tr>
+<td>Rolagem de lista/palavras</td>
+<td><code>whoosh</code> curto (≈0,3 s, 1,5→3,5 kHz) 100 ms antes da troca</td>
+<td>-35 dB</td>
+</tr>
+<tr>
+<td>Vários itens pequenos surgem (ícones, blocos)</td>
+<td>série <code>plink</code> subindo pela escala, distribuída entre L/R conforme a posição na tela</td>
+<td>N itens = N plinks (&quot;sete apps&quot; → 7)</td>
+</tr>
+<tr>
+<td>Cursor se desloca</td>
+<td><code>whoosh</code>/<code>gliss</code> discreto, panoramizado ao longo do trajeto; <code>detent</code> no clique; <code>detent</code> mais grave ao segurar; <code>detent</code>+<code>chord</code> ao soltar</td>
+<td></td>
+</tr>
+<tr>
+<td>Progresso / contador de 0→100 %</td>
+<td><code>progress</code> (chocalho que acelera conforme a curva percentual real), termina com 2 sinos ascendentes</td>
+<td>use os pontos reais de <code>[t, pct]</code></td>
+</tr>
+<tr>
+<td>Revelação do logotipo</td>
+<td><code>ratchet_decel</code> (cliques desacelerando) → detente <code>LOCK</code> exatamente na revelação + <code>chord</code> quente (add9) + brilhos</td>
+<td>a assinatura sonora da marca</td>
+</tr>
+<tr>
+<td>Jeito antigo / negativo / &quot;antes&quot;</td>
+<td>registro mais grave, mais seco, <code>paper</code>, <code>tock</code> em vez de sinos</td>
+<td>o contraste faz a solução parecer mais luminosa</td>
+</tr>
+<tr>
+<td>Cartela final / créditos</td>
+<td>um <code>pop</code> + pequeno <code>bell</code>, nada mais</td>
+<td></td>
+</tr>
+</tbody>
+</table></div><p><strong>Regra de densidade:</strong> 1 evento principal por mudança <em>significativa</em>, não por pixel. Se duas coisas acontecerem em até 80 ms, dê o som à
+mais alta e faça da outra um toque discreto. O silêncio é um elemento de design — deixe 0,3–0,8 s apenas com a cauda
+após impactos fortes.</p>
+<p><strong>Camada de profundidade</strong> (<code>&quot;layer&quot;:&quot;depth&quot;</code>): <code>tock</code>/<code>bloom</code>/<code>pulses</code> graves e quentes (≥ 90 Hz) sob os impactos importantes. É isso que
+faz o mesmo som parecer &quot;profundo&quot;, em vez de &quot;de brinquedo&quot;. Adicione-a na v2 ou sempre que o usuário pedir profundidade/corpo.</p>
+<h2>5. Etapa 5 — Escrevendo <code>events.json</code></h2>
+<p>Esqueleto: <code>{&quot;meta&quot;:{&quot;duration&quot;:..., &quot;palette&quot;:&quot;soft_gear&quot;,&quot;seed&quot;:2026}, &quot;pad&quot;:{...}, &quot;events&quot;:[...]}</code>.
+Copie <code>examples/clyro/events.json</code> e edite — ele mostra todos os tipos de evento em uso. Rascunho mínimo a partir dos picos de movimento:
+<code>python scripts/draft_events.py work/analysis/analysis.json --out work/events.json</code> (somente temporização; <strong>você</strong> precisa então
+reescrever cada evento para corresponder ao que viu — o rascunho não consegue distinguir um clique de um corte).</p>
+<p>Campos comuns: <code>t</code> (segundos), <code>fx</code>, <code>db</code>, <code>pan</code> (-1..1 ou varredura <code>[from,to]</code>), <code>rv</code>/<code>rs</code> (envio de reverberação longa/curta 0..1),
+<code>layer</code> (<code>main</code>/<code>depth</code>), <code>reverse</code> (então <code>t</code> = o tempo de FIM), <code>skip</code>, <code>_c</code> (comentário).
+Lista completa com parâmetros e faixas de nível → <code>references/event-catalog.md</code>.</p>
+<p><strong>Mapa de níveis (dB antes da masterização; depois, elevados até o LUFS-alvo):</strong>
+brilhos -36..-30 · tiques de tecla -29..-24 · cliques de encaixe -29..-18 · estalos -27..-19 · sinos -34..-22 · acordes -29..-22 ·
+passagens de vento -36..-17 (a grande transição -18) · batida grave -25..-17 · toques profundos -37..-25 · base de pad <code>pad_db</code> -23.
+Os momentos mais marcantes (transição, engolida pela nuvem, travamento do logo) ficam cerca de <strong>6–10 dB acima</strong> dos tiques, não 20.</p>
+<p><strong>Base de pad</strong> (<code>pad.chords</code> + <code>pad.level</code>): 3–4 notas sustentadas que mudam de cor a cada seção (por exemplo, Dadd9 → Bm7 para
+o &quot;jeito antigo&quot; → Gadd9 → de volta a Dadd9 para o logo). <code>gate</code> faz a transição gradual entre os acordes; <code>level</code> cresce junto com a história
+(com picos nas transições e no logo, baixo durante as pausas). É a cola que faz tudo parecer &quot;sobreposto&quot;.</p>
+<h2>6. Etapas 6–8 — Renderização, controle de qualidade, master</h2>
+<div class="code" dir="ltr"><div class="bar"><span>bash</span><button class="cp" type="button"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <rect width="14" height="14" x="8" y="8" rx="2" ry="2" />
+  <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" />
+</svg><span>Copiar</span></button></div><pre><code class="hljs">python scripts/render.py --project work/events.json --palette soft_gear --out work/raw.wav
+python scripts/master_mux.py --raw work/raw.wav --out-wav work/final.wav --palette soft_gear   <span class="hljs-comment"># measure first, no video</span>
+python scripts/verify.py work/final.wav --analysis work/analysis/analysis.json --png work/qa.png
+<span class="hljs-comment"># when happy:</span>
+python scripts/master_mux.py --raw work/raw.wav --video input.mp4 --out-wav out/final.wav --out-video out/video_with_sound.mp4</code></pre></div><p><code>master_mux.py</code> mede a sonoridade integrada em LUFS, aplica o ganho ao <code>master.lufs</code> da paleta (passe <code>--palette &lt;name&gt;</code>;
+sem ele, o alvo é <strong>-16.5 LUFS</strong>), um limitador com proteção contra picos verdadeiros no <code>master.limit</code> da paleta (-1.5 dBFS), grava
+em WAV de 24-bit/48 kHz e multiplexa AAC 256k enquanto <strong>copia o fluxo de vídeo</strong>. <code>--lufs</code> substitui o alvo.
+Use <code>--lufs -14</code> somente se o usuário quiser um volume mais alto para plataformas sociais (convenção, não regra).</p>
+<p><strong>Lista de verificação de QA (<a href="http://verify.py">verify.py</a> imprime sinalizações; também OLHE para <code>qa.png</code>):</strong></p>
+<ul>
+<li>sonoridade dentro de ±1 LU do alvo; pico verdadeiro ≤ -1.5 dBFS; LRA ≤ ~8 LU.</li>
+<li>equilíbrio entre bandas: 80–300 Hz em torno de -5 dB, 300–1k -4, 1–4k -7, 4–12k ≤ -18 (suave!). Se 4–12k &gt; -12, o som parecerá áspero.</li>
+<li>quase nada abaixo de 80 Hz (celulares não conseguem reproduzir; isso só consome margem).</li>
+<li>impactos fortes ≤ ~10 dB acima do nível médio dos tiques (nenhum momento isolado &quot;salta aos ouvidos&quot;).</li>
+<li>defasagens entre áudio e movimento, em sua maioria, dentro de ±50 ms. Exceções intencionais: sons de &quot;bloqueio&quot; posicionados após a digitação.</li>
+<li>os últimos 0.9 s desaparecem suavemente até o silêncio (feito automaticamente).
+Em seguida, execute a autoavaliação na seção 3 de <code>references/craft.md</code>.</li>
+</ul>
+<p>Corrija editando a planilha (níveis, tempos) ou a paleta, renderize novamente e verifique de novo. Uma renderização completa leva ~3 s, então faça quantas iterações quiser.</p>
+<p><strong>Lições aprendidas (não repita estes erros):</strong></p>
+<ol>
+<li>A reverberação pode ficar mais alta que o som seco sem que isso seja percebido (primeira renderização do Clyro: úmido −20 dB RMS vs. seco −33 dB → abafado e alto).
+Mantenha <code>long_wet ≈ 1.0</code>, <code>short_wet ≈ 0.75</code> e confira o espectrograma; as caudas devem ser percebidas, não ouvidas como uma massa sonora.</li>
+<li>Uma sequência de 7 plinks brilhantes + acorde + reverberação produziu um único pico alto (+9 dB). Quando muitos eventos se agruparem, reduza cada um em 3 dB.</li>
+<li>Pad muito baixo = inútil (estava em −47 dBFS); em <code>pad_db -23</code> ele dá coesão sem ser audível como música.</li>
+<li>O limitador é uma rede de segurança: se <code>verify</code> mostrar que ele está atuando em &gt; 2 dB, reduza o volume dos eventos mais altos.</li>
+<li>Plinks no registro agudo parecem mais altos do que indicam as medições — mantenha-os em ≤ -26 dB.</li>
+</ol>
+<h1>7. Etapa 9 — Vocabulário de iteração (o que os usuários dizem → o que você muda)</h1>
+<div class="table"><table><thead>
+<tr>
+<th>Usuário diz</th>
+<th>Faça</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>&quot;mais suave / mais calmo&quot;</td>
+<td><code>main_gain_db -2..-3</code>, remova 20 % dos ticks, <code>master.lp</code> 12–13 kHz</td>
+</tr>
+<tr>
+<td>&quot;menos agudo / menos brilhante / menos infantil&quot;</td>
+<td>transponha −2..−5, <code>bright</code> 0.7, remova os brilhos</td>
+</tr>
+<tr>
+<td>&quot;mais profundidade / corpo / calor&quot;</td>
+<td>adicione eventos de camada de profundidade (veja Clyro <code>layer:&quot;depth&quot;</code>), <code>depth_gain_db +2</code></td>
+</tr>
+<tr>
+<td>&quot;mais premium / cinematográfico&quot;</td>
+<td><code>long_rt</code> mais longo, menos eventos, bloom mais amplo nos momentos-chave, <code>premium_dark</code></td>
+</tr>
+<tr>
+<td>&quot;mais detalhes / mais riqueza&quot;</td>
+<td>adicione ticks-chave a cada revelação de texto, plinks a cada item, 2ª camada de brilhos</td>
+</tr>
+<tr>
+<td>&quot;mais mecânico / tátil&quot;</td>
+<td><code>mechanical_tech</code>, <code>wood</code> ↑</td>
+</tr>
+<tr>
+<td>&quot;alto demais / baixo demais&quot;</td>
+<td><code>--lufs</code>; nunca corrija aumentando eventos individuais além das regras de QA</td>
+</tr>
+<tr>
+<td>&quot;este momento está estranho&quot;</td>
+<td>amplie a montagem nesse momento, mova o evento, renderize novamente</td>
+</tr>
+<tr>
+<td>Salve cada versão como <code>vN</code> (mantenha os arquivos antigos) e diga ao usuário exatamente o que mudou e a intensidade sonora medida.</td>
+<td></td>
+</tr>
+</tbody>
+</table></div><h2>8. Casos de borda</h2>
+<ul>
+<li><strong>O vídeo já tem áudio:</strong> substitua-o (a etapa de mux faz isso) e avise o usuário. Se ele contiver uma <strong>narração em off</strong>, peça a faixa de VO limpa; mixe a VO por cima e reduza os SFX em −4 dB, mantendo os SFX fora da faixa de 1–4 kHz sempre que possível (ou use ducking). Se houver música que queiram manter, peça a faixa separada; não tente adivinhar.</li>
+<li><strong>Vídeos longos (&gt; 60 s):</strong> analise com um <code>--sheet-fps</code> menor (0.5–1), trabalhe seção por seção, mantenha UMA tonalidade, varie o pad por seção e reutilize o mesmo som para a mesma ação recorrente (cada clique deve soar como um clique). A duração não consome memória (a etapa de análise de movimento transmite os quadros, algumas dezenas de MB, qualquer que seja a duração); <code>--sheet-fps</code> é o que determina quantas folhas de contato você precisa analisar.</li>
+<li><strong>Vertical / redes sociais (9:16):</strong> cortes mais densos → menos camadas por evento; mire em -14..-16 LUFS; mantenha os primeiros 0.5 s movimentados (gancho).</li>
+<li><strong>Sem interface do usuário, imagens cinematográficas/de produto:</strong> use <code>whoosh</code>+<code>thump</code>+<code>chord</code> e <code>premium_dark</code>; evite tiques de tonalidade.</li>
+<li><strong>Cortes muito rápidos (&gt; 3/s):</strong> apenas o corte mais forte recebe um som de transição; os demais recebem um tique discreto ou silêncio.</li>
+<li><strong>Vídeo em loop:</strong> defina <code>&quot;end_fade&quot;: false</code> em <code>meta</code> (sem fade-out), termine o pad no mesmo acorde em que começa e mantenha os últimos 0.3 s sem impactos.</li>
+<li><strong>O usuário quer outra tonalidade/atmosfera:</strong> altere <code>transpose</code> na paleta; nunca edite manualmente cada nota.</li>
+<li><strong>Paleta personalizada:</strong> copie um arquivo para <code>palettes/</code>, altere os campos (explicados em <code>references/identity-recipes.md</code>) e passe o caminho para <code>--palette</code>.</li>
+</ul>
+<h2>9. O que dizer ao usuário no final (seja breve, no idioma dele)</h2>
+<ol>
+<li>A identidade que você compreendeu (1 linha) e a metáfora sonora que criou (1 linha).</li>
+<li>Os 3–5 momentos principais e como eles soam.</li>
+<li>Fatos medidos: volume, pico, o que você evitou deliberadamente (&lt;90 Hz).</li>
+<li>Arquivos entregues (vídeo com som + WAV) e uma oferta para um ajuste específico.
+Não afirme que você “ouviu”. Você verificou por meio de medições e análise de sincronização — diga isso se perguntarem.</li>
+</ol>
+<h2>10. Segurança e licenciamento</h2>
+<p>Todos os sons são gerados matematicamente (sem amostras) — não há licenças de terceiros a monitorar. Não incorpore alegações sobre a marca do usuário
+aos nomes dos sons. Nunca grave tokens/credenciais em eventos, paletas ou documentos.</p>
+</div><textarea class="raw" hidden>---
+name: resolui-motion-sound
+description: Turn ANY silent (or badly-scored) UI / product / motion-graphics video into a soft, premium, perfectly-synced sound design - procedurally synthesized (no samples, no licensing). Use when the user has a video and wants sound effects / SFX / sound design / &quot;make it feel soft, smooth, premium&quot; / &quot;add sounds to my ad / promo / UI animation / app demo / reel&quot;, in any language (Arabic triggers - &quot;صوتيات&quot;, &quot;مؤثرات صوتية&quot;, &quot;ساوند ديزاين&quot;, &quot;اعمل صوت للفيديو&quot;). Includes an interview protocol to discover the sound the user imagines, a motion analyzer, an event-sheet renderer with 5 identity palettes, mastering and QA tools. Do NOT use for music composition, voice-over/TTS, or restoring noisy speech.
+---
+
+# Resolui · motion-sound — manual de operação de IA
+
+Você é um designer de som, não alguém que escolhe samples. Tudo é sintetizado por `scripts/soundkit`, com base em uma
+**folha de eventos** (`events.json`): uma lista de linhas no formato &quot;no segundo T, reproduza o som X no nível Y&quot; que você escreve depois de
+*assistir ao vídeo*. O resultado de referência está em https://github.com/Aymendjmax/Resol-ui-motion-sound-skill/raw/main/examples/clyro/result_v2_with_sound.mp4 (entrada: https://github.com/Aymendjmax/Resol-ui-motion-sound-skill/raw/main/examples/clyro/source_silent.mp4)
+(anúncio de produto de 17 s; mapa de som em `examples/clyro/sound_map.md`, folha completa em `examples/clyro/events.json`).
+
+&gt; A qualidade não vem do sintetizador. Vem de (1) entender a marca e a metáfora que o usuário
+&gt; imagina, (2) sincronizar com precisão de quadro, (3) ter parcimônia: ataques suaves, níveis baixos, uma única tonalidade, caudas sobrepostas.
+
+Leia `references/craft.md` antes da entrevista e novamente antes da entrega (entender o cliente, finalizar o som).
+Referências mais aprofundadas: `references/sources.md`, `references/interview-question-bank.md`, `references/identity-recipes.md`, `references/event-catalog.md`.
+
+---------------------------------------------------------------------------------------------------
+
+## 0. Configuração (uma vez por ambiente)
+
+```bash
+pip install -r requirements.txt          # numpy scipy matplotlib
+ffmpeg -version &amp;&amp; ffprobe -version      # both required
+```
+Trabalhe em uma pasta temporária (`work/`), nunca dentro de `scripts/`. Os arquivos finais devem ser colocados na pasta de saída do usuário.
+
+# Visão geral do pipeline
+
+| 
+|---|------|------|--------|
+| 0 | Entrevista (somente o que estiver faltando) | perguntar ao usuário | breve |
+| 1 | Inspecionar o vídeo | `scripts/analyze_video.py` | analysis.json + contact sheets |
+| 2 | OBSERVE cada folha, depois amplie | visualizar imagens, `--at t1,t2,...` | lista de cenas com horários exatos |
+| 3 | Decidir identidade + metáfora + paleta | `palettes/*.json` | escolha |
+| 4 | Escrever o mapa de som (tabela) | você | tabela da linha do tempo |
+| 5 | Escrever `events.json` | você (opcionalmente `draft_events.py`) | folha de eventos |
+| 6 | Renderizar | `scripts/render.py` | raw.wav |
+| 7 | QA + corrigir | `scripts/verify.py` | sinalizações, espectrograma |
+| 8 | Masterizar + muxar | `scripts/master_mux.py` | final.wav + video.mp4 |
+| 9 | Iterar (profundidade, mais suave, mais brilhante...) | editar a folha / paleta | v2, v3 |
+
+Nunca pule as etapas 2 e 7. Nunca entregue uma renderização que não tenha sido medida.
+
+---------------------------------------------------------------------------------------------------
+
+## 2. Etapa 0 — Entreviste o usuário (a etapa “como é a sensação?”)
+
+As pessoas não conseguem descrever sons usando vocabulário de áudio; descrevem-nos com **metáforas** (&quot;como girar uma engrenagem nova e perfeita, suave e leve&quot;). Essa única frase foi suficiente para definir todo o som do Clyro. Seu trabalho é conseguir essa frase se o usuário não a forneceu.
+
+**Regras**
+1. Se o usuário já forneceu uma metáfora / adjetivos / referência → NÃO faça perguntas. Reformule em uma linha e siga em frente.
+2. Caso contrário, faça **no máximo 3 perguntas, em uma única mensagem**, com 2–4 opções selecionáveis em cada uma (use a ferramenta de múltipla escolha do host, se disponível — por exemplo, `ask_user_input_v0` — caso contrário, uma lista numerada curta). Faça as perguntas no idioma do usuário.
+3. Sempre inclua uma opção de resposta livre (&quot;ou descreva com suas próprias palavras / um som de que você gosta&quot;).
+4. Nunca faça perguntas técnicas (LUFS, Hz, tonalidades). Você decide esses detalhes.
+5. Nunca pergunte o que você consegue ver no vídeo (cores, interface, ritmo). Observe primeiro.
+
+Antes de perguntar, descubra o que a seção 1 de `references/craft.md` lista (essência, emoção, estética, papel, destino).
+
+**As 3 perguntas principais** (banco completo + formulação em árabe: `references/interview-question-bank.md`)
+1. *Sensação* — &quot;Se o som fosse um objeto físico, o que seria?&quot; → vidro / engrenagem de madeira / água / papel / metal tecnológico / pop açucarado.
+2. *Energia e densidade* — calma e esparsa / suave e fluida / animada e rica.
+3. *Profundidade* — apenas leve e etérea / adicionar calor e corpo nos graves / profunda e cinematográfica.
+
+4ª pergunta opcional (somente se relevante): plataforma e onde será reproduzido (alto-falante de celular, reels, destaque da página inicial, tela de evento) e se haverá narração/música com a qual o som precisará coexistir.
+
+**Traduza as respostas** com esta tabela e, em seguida, escreva o briefing em um parágrafo para o usuário
+(&quot;Detentes suaves de engrenagem de madeira, sinos de vidro, Ré maior, camada grave quente, ~-16.5 LUFS — pode ser?&quot;) somente se a escolha for ambígua.
+
+| Resposta | Paleta | Ajustes |
+|--------|---------|--------|
+| engrenagem suave / madeira / mecânico, mas delicado | `soft_gear` | padrão |
+| vidro / água / etéreo / como a Apple | `glass_minimal` | mais sinos, cauda longa |
+| açucarado / saltitante / divertido / infantil | `playful_pop` | transpor para cima, cauda curta |
+| luxuoso / cinematográfico / sério / sombrio | `premium_dark` | grave, cauda longa, muita profundidade |
+| preciso / hardware / ferramenta de desenvolvimento / digital | `mechanical_tech` | batida tátil, ambiente seco |
+| &quot;mais suave&quot; | `main_gain_db -3`, `master.lp` ↓ | menos eventos |
+| &quot;mais profundo / mais quente&quot; | `depth_gain_db +2`, adicionar eventos de profundidade | nunca abaixo de ~90 Hz |
+| &quot;mais sofisticado&quot; | menos eventos, reverberação mais longa, transpor -2..-5 | |
+
+---------------------------------------------------------------------------------------------------
+
+## 3. Etapas 1–2 — Inspecione e compreenda o vídeo
+
+```bash
+python scripts/analyze_video.py input.mp4 --out work/analysis
+```
+Saídas: duração, fps, tamanho, se o arquivo tem áudio (ele será **substituído** — informe isso), uma lista de **picos de movimento**
+(`{t, energy}`; grade precisa por quadro, 30 fps) e folhas de contato `sheet_N.png` (12 quadros cada, com marcações de tempo, padrão de 2 fps).
+
+**Você deve visualizar cada folha** e anotar, em ordem: o que aparece, se move, muda, desaparece — e *quando*.
+Em seguida, amplie onde o tempo for importante (digitação, cliques, cortes), com 10 quadros ao redor do momento:
+
+```bash
+python scripts/analyze_video.py input.mp4 --out work/analysis --at 2.4,2.5,2.6,2.7,2.8,2.9   # -&gt; work/analysis/zoom.png
+```
+
+**Leitura da energia do movimento** (valores do anúncio da Clyro, 1276×718):
+- `&gt; 25` corte seco / transição em tela cheia (por exemplo, 37, 106) → whoosh *para dentro* dela + impacto suave sobre ela.
+- `5–25` um elemento aterrissa / o estado da UI muda (clique, encaixe, objeto de cena chega) → pop/detente + acorde.
+- `1.5–5` pequeno ajuste, troca de texto, deslize → toque leve ou nada.
+- `~1–4` contínuo por um trecho → digitação, contadores ou rolagem → toques / catraca (veja a gramática abaixo).
+Os picos marcam o *pico do movimento*; o impacto audível geralmente deve ocorrer na **chegada**, ou seja, no pico ou 1–3 quadros depois.
+As transições dissolvidas desfocadas ocultam o momento exato — verifique com a montagem ampliada.
+
+**Extração da identidade (anote isto antes de escolher o som):**
+- Marca: nome, produto, promessa (leia o texto na tela), mascote/personagem do logotipo.
+- Paleta: cores dominantes (creme + azul elétrico → limpo/amigável/moderno), contraste, gradientes.
+- Tipografia: geométrica arredondada = suave; condensada/angulosa = tecnológica/editorial; com serifa = luxo/editorial.
+- Linguagem do movimento: easing (transição suave → whooshes suaves), quique/excesso de deslocamento (→ pops/plinks), desfoque (→ etéreo), cortes secos (→ impactos).
+- Ritmo: cortes por segundo → densidade de eventos. Rápido = menos camadas por evento; lento = permita que as caudas se expandam.
+- Público e canal: SaaS B2B, consumidor, infantil, luxo, ferramenta para desenvolvedores; alto-falante de celular vs. cinema.
+
+# 4. Etapas 3–4 — Gramática de design de som (imagem → som)
+
+Escolha UMA tonalidade por vídeo (padrão: pentatônica de D maior: D E F
+A transposição é feita pela paleta (`transpose` em semitons).
+
+| O que acontece na imagem | Som | Notas |
+|--------------------------|-----|-------|
+| O vídeo começa, o texto aparece em fade-in | sopro suave `whoosh` + um `bell` grave (tônica) | -34 / -23 dB |
+| Uma palavra/cápsula/elemento aparece | `pop` + `detent` (mesma nota), pequeno brilho agudo `bell` | as notas sobem pela escala ao longo do vídeo |
+| Ícone do mascote/logotipo aparece | `pop` + `bell` + brilho uma 4ª/5ª acima | |
+| Zoom-through / transição de tela inteira | `whoosh` (ascendente, pico ≈ 80 %) terminando no corte, acorde `reverse:true` *terminando* no corte, `thump` + `detent` NO corte, florescimento `chord` logo depois | a transição em 3 partes |
+| Digitação | `typed` (palavra) ou `text_burst` (frase): toques de tecla suaves + detente de &quot;travamento&quot; ascendente e sino na última letra | um grau acima na escala por palavra → &quot;indexação ascendente de engrenagens&quot; |
+| Rolagem de lista/palavras | `whoosh` curto (≈0,3 s, 1,5→3,5 kHz) 100 ms antes da troca | -35 dB |
+| Vários itens pequenos surgem (ícones, blocos) | série `plink` subindo pela escala, distribuída entre L/R conforme a posição na tela | N itens = N plinks (&quot;sete apps&quot; → 7) |
+| Cursor se desloca | `whoosh`/`gliss` discreto, panoramizado ao longo do trajeto; `detent` no clique; `detent` mais grave ao segurar; `detent`+`chord` ao soltar | |
+| Progresso / contador de 0→100 % | `progress` (chocalho que acelera conforme a curva percentual real), termina com 2 sinos ascendentes | use os pontos reais de `[t, pct]` |
+| Revelação do logotipo | `ratchet_decel` (cliques desacelerando) → detente `LOCK` exatamente na revelação + `chord` quente (add9) + brilhos | a assinatura sonora da marca |
+| Jeito antigo / negativo / &quot;antes&quot; | registro mais grave, mais seco, `paper`, `tock` em vez de sinos | o contraste faz a solução parecer mais luminosa |
+| Cartela final / créditos | um `pop` + pequeno `bell`, nada mais | |
+
+**Regra de densidade:** 1 evento principal por mudança *significativa*, não por pixel. Se duas coisas acontecerem em até 80 ms, dê o som à
+mais alta e faça da outra um toque discreto. O silêncio é um elemento de design — deixe 0,3–0,8 s apenas com a cauda
+após impactos fortes.
+
+**Camada de profundidade** (`&quot;layer&quot;:&quot;depth&quot;`): `tock`/`bloom`/`pulses` graves e quentes (≥ 90 Hz) sob os impactos importantes. É isso que
+faz o mesmo som parecer &quot;profundo&quot;, em vez de &quot;de brinquedo&quot;. Adicione-a na v2 ou sempre que o usuário pedir profundidade/corpo.
+
+## 5. Etapa 5 — Escrevendo `events.json`
+
+Esqueleto: `{&quot;meta&quot;:{&quot;duration&quot;:..., &quot;palette&quot;:&quot;soft_gear&quot;,&quot;seed&quot;:2026}, &quot;pad&quot;:{...}, &quot;events&quot;:[...]}`.
+Copie `examples/clyro/events.json` e edite — ele mostra todos os tipos de evento em uso. Rascunho mínimo a partir dos picos de movimento:
+`python scripts/draft_events.py work/analysis/analysis.json --out work/events.json` (somente temporização; **você** precisa então
+reescrever cada evento para corresponder ao que viu — o rascunho não consegue distinguir um clique de um corte).
+
+Campos comuns: `t` (segundos), `fx`, `db`, `pan` (-1..1 ou varredura `[from,to]`), `rv`/`rs` (envio de reverberação longa/curta 0..1),
+`layer` (`main`/`depth`), `reverse` (então `t` = o tempo de FIM), `skip`, `_c` (comentário).
+Lista completa com parâmetros e faixas de nível → `references/event-catalog.md`.
+
+**Mapa de níveis (dB antes da masterização; depois, elevados até o LUFS-alvo):**
+brilhos -36..-30 · tiques de tecla -29..-24 · cliques de encaixe -29..-18 · estalos -27..-19 · sinos -34..-22 · acordes -29..-22 ·
+passagens de vento -36..-17 (a grande transição -18) · batida grave -25..-17 · toques profundos -37..-25 · base de pad `pad_db` -23.
+Os momentos mais marcantes (transição, engolida pela nuvem, travamento do logo) ficam cerca de **6–10 dB acima** dos tiques, não 20.
+
+**Base de pad** (`pad.chords` + `pad.level`): 3–4 notas sustentadas que mudam de cor a cada seção (por exemplo, Dadd9 → Bm7 para
+o &quot;jeito antigo&quot; → Gadd9 → de volta a Dadd9 para o logo). `gate` faz a transição gradual entre os acordes; `level` cresce junto com a história
+(com picos nas transições e no logo, baixo durante as pausas). É a cola que faz tudo parecer &quot;sobreposto&quot;.
+
+## 6. Etapas 6–8 — Renderização, controle de qualidade, master
+
+```bash
+python scripts/render.py --project work/events.json --palette soft_gear --out work/raw.wav
+python scripts/master_mux.py --raw work/raw.wav --out-wav work/final.wav --palette soft_gear   # measure first, no video
+python scripts/verify.py work/final.wav --analysis work/analysis/analysis.json --png work/qa.png
+# when happy:
+python scripts/master_mux.py --raw work/raw.wav --video input.mp4 --out-wav out/final.wav --out-video out/video_with_sound.mp4
+```
+`master_mux.py` mede a sonoridade integrada em LUFS, aplica o ganho ao `master.lufs` da paleta (passe `--palette &lt;name&gt;`;
+sem ele, o alvo é **-16.5 LUFS**), um limitador com proteção contra picos verdadeiros no `master.limit` da paleta (-1.5 dBFS), grava
+em WAV de 24-bit/48 kHz e multiplexa AAC 256k enquanto **copia o fluxo de vídeo**. `--lufs` substitui o alvo.
+Use `--lufs -14` somente se o usuário quiser um volume mais alto para plataformas sociais (convenção, não regra).
+
+**Lista de verificação de QA (verify.py imprime sinalizações; também OLHE para `qa.png`):**
+- sonoridade dentro de ±1 LU do alvo; pico verdadeiro ≤ -1.5 dBFS; LRA ≤ ~8 LU.
+- equilíbrio entre bandas: 80–300 Hz em torno de -5 dB, 300–1k -4, 1–4k -7, 4–12k ≤ -18 (suave!). Se 4–12k &gt; -12, o som parecerá áspero.
+- quase nada abaixo de 80 Hz (celulares não conseguem reproduzir; isso só consome margem).
+- impactos fortes ≤ ~10 dB acima do nível médio dos tiques (nenhum momento isolado &quot;salta aos ouvidos&quot;).
+- defasagens entre áudio e movimento, em sua maioria, dentro de ±50 ms. Exceções intencionais: sons de &quot;bloqueio&quot; posicionados após a digitação.
+- os últimos 0.9 s desaparecem suavemente até o silêncio (feito automaticamente).
+Em seguida, execute a autoavaliação na seção 3 de `references/craft.md`.
+
+Corrija editando a planilha (níveis, tempos) ou a paleta, renderize novamente e verifique de novo. Uma renderização completa leva ~3 s, então faça quantas iterações quiser.
+
+**Lições aprendidas (não repita estes erros):**
+1. A reverberação pode ficar mais alta que o som seco sem que isso seja percebido (primeira renderização do Clyro: úmido −20 dB RMS vs. seco −33 dB → abafado e alto).
+   Mantenha `long_wet ≈ 1.0`, `short_wet ≈ 0.75` e confira o espectrograma; as caudas devem ser percebidas, não ouvidas como uma massa sonora.
+2. Uma sequência de 7 plinks brilhantes + acorde + reverberação produziu um único pico alto (+9 dB). Quando muitos eventos se agruparem, reduza cada um em 3 dB.
+3. Pad muito baixo = inútil (estava em −47 dBFS); em `pad_db -23` ele dá coesão sem ser audível como música.
+4. O limitador é uma rede de segurança: se `verify` mostrar que ele está atuando em &gt; 2 dB, reduza o volume dos eventos mais altos.
+5. Plinks no registro agudo parecem mais altos do que indicam as medições — mantenha-os em ≤ -26 dB.
+
+# 7. Etapa 9 — Vocabulário de iteração (o que os usuários dizem → o que você muda)
+
+| Usuário diz | Faça |
+|-----------|----|
+| &quot;mais suave / mais calmo&quot; | `main_gain_db -2..-3`, remova 20 % dos ticks, `master.lp` 12–13 kHz |
+| &quot;menos agudo / menos brilhante / menos infantil&quot; | transponha −2..−5, `bright` 0.7, remova os brilhos |
+| &quot;mais profundidade / corpo / calor&quot; | adicione eventos de camada de profundidade (veja Clyro `layer:&quot;depth&quot;`), `depth_gain_db +2` |
+| &quot;mais premium / cinematográfico&quot; | `long_rt` mais longo, menos eventos, bloom mais amplo nos momentos-chave, `premium_dark` |
+| &quot;mais detalhes / mais riqueza&quot; | adicione ticks-chave a cada revelação de texto, plinks a cada item, 2ª camada de brilhos |
+| &quot;mais mecânico / tátil&quot; | `mechanical_tech`, `wood` ↑ |
+| &quot;alto demais / baixo demais&quot; | `--lufs`; nunca corrija aumentando eventos individuais além das regras de QA |
+| &quot;este momento está estranho&quot; | amplie a montagem nesse momento, mova o evento, renderize novamente |
+Salve cada versão como `vN` (mantenha os arquivos antigos) e diga ao usuário exatamente o que mudou e a intensidade sonora medida.
+
+## 8. Casos de borda
+
+- **O vídeo já tem áudio:** substitua-o (a etapa de mux faz isso) e avise o usuário. Se ele contiver uma **narração em off**, peça a faixa de VO limpa; mixe a VO por cima e reduza os SFX em −4 dB, mantendo os SFX fora da faixa de 1–4 kHz sempre que possível (ou use ducking). Se houver música que queiram manter, peça a faixa separada; não tente adivinhar.
+- **Vídeos longos (&gt; 60 s):** analise com um `--sheet-fps` menor (0.5–1), trabalhe seção por seção, mantenha UMA tonalidade, varie o pad por seção e reutilize o mesmo som para a mesma ação recorrente (cada clique deve soar como um clique). A duração não consome memória (a etapa de análise de movimento transmite os quadros, algumas dezenas de MB, qualquer que seja a duração); `--sheet-fps` é o que determina quantas folhas de contato você precisa analisar.
+- **Vertical / redes sociais (9:16):** cortes mais densos → menos camadas por evento; mire em -14..-16 LUFS; mantenha os primeiros 0.5 s movimentados (gancho).
+- **Sem interface do usuário, imagens cinematográficas/de produto:** use `whoosh`+`thump`+`chord` e `premium_dark`; evite tiques de tonalidade.
+- **Cortes muito rápidos (&gt; 3/s):** apenas o corte mais forte recebe um som de transição; os demais recebem um tique discreto ou silêncio.
+- **Vídeo em loop:** defina `&quot;end_fade&quot;: false` em `meta` (sem fade-out), termine o pad no mesmo acorde em que começa e mantenha os últimos 0.3 s sem impactos.
+- **O usuário quer outra tonalidade/atmosfera:** altere `transpose` na paleta; nunca edite manualmente cada nota.
+- **Paleta personalizada:** copie um arquivo para `palettes/`, altere os campos (explicados em `references/identity-recipes.md`) e passe o caminho para `--palette`.
+
+## 9. O que dizer ao usuário no final (seja breve, no idioma dele)
+1. A identidade que você compreendeu (1 linha) e a metáfora sonora que criou (1 linha).
+2. Os 3–5 momentos principais e como eles soam.
+3. Fatos medidos: volume, pico, o que você evitou deliberadamente (&lt;90 Hz).
+4. Arquivos entregues (vídeo com som + WAV) e uma oferta para um ajuste específico.
+Não afirme que você “ouviu”. Você verificou por meio de medições e análise de sincronização — diga isso se perguntarem.
+
+## 10. Segurança e licenciamento
+Todos os sons são gerados matematicamente (sem amostras) — não há licenças de terceiros a monitorar. Não incorpore alegações sobre a marca do usuário
+aos nomes dos sons. Nunca grave tokens/credenciais em eventos, paletas ou documentos.
+</textarea></article></div></main>
+<footer>Resolui, MIT License</footer>
+
+</body></html>

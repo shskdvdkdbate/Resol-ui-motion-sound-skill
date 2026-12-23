@@ -1,0 +1,1140 @@
+<!doctype html><html lang="de" dir="ltr" data-theme="dark"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Sounddesign-Theorieleitfaden (Arabisch) | Resolui</title><meta name="description" content="Ein KI-Skill für weiches, bildgenaues Sounddesign, vollständig synthetisiert.">
+<link rel="canonical" href="https://www.resolui.of.to/de/docs/guide/">
+<meta property="og:type" content="website"><meta property="og:url" content="https://www.resolui.of.to/de/docs/guide/"><meta property="og:title" content="Resolui | Gib stummen Videos eine Stimme"><meta property="og:description" content="Ein KI-Skill für weiches, bildgenaues Sounddesign, vollständig synthetisiert."><meta property="og:image" content="https://raw.githubusercontent.com/Aymendjmax/resolui-social-cover/main/cover.png"><meta property="og:image:width" content="1280"><meta property="og:image:height" content="640"><meta name="twitter:card" content="summary_large_image">
+<script>try{var t=localStorage.getItem('t');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+<link rel="icon" href="../../../assets/icon.svg"><link rel="preload" href="../../../assets/fonts/sora-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../../assets/app.css"><script src="../../../assets/app.js" defer></script></head>
+<body>
+<div class="bg" aria-hidden="true"><i></i><i></i><i></i></div>
+<header class="glass"><a class="brand" href="../../../de/"><img class="logo-d" src="../../../assets/logo-dark.svg" alt="Resolui" width="112" height="32"><img class="logo-l" src="../../../assets/logo-light.svg" alt="Resolui" width="112" height="32"></a>
+<a class="tool" href="../../../de/docs/overview/" aria-label="Doku"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 7v14" />
+  <path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z" />
+</svg><span class="wide">Doku</span></a>
+<a class="tool" href="https://github.com/Aymendjmax/Resol-ui-motion-sound-skill" target="_blank" rel="noopener" aria-label="GitHub"><svg class="i" aria-hidden="true" fill="currentColor" fill-rule="evenodd" style="flex:none;line-height:1" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><title>Github</title><path d="M12 0c6.63 0 12 5.276 12 11.79-.001 5.067-3.29 9.567-8.175 11.187-.6.118-.825-.25-.825-.56 0-.398.015-1.665.015-3.242 0-1.105-.375-1.813-.81-2.181 2.67-.295 5.475-1.297 5.475-5.822 0-1.297-.465-2.344-1.23-3.169.12-.295.54-1.503-.12-3.125 0 0-1.005-.324-3.3 1.209a11.32 11.32 0 00-3-.398c-1.02 0-2.04.133-3 .398-2.295-1.518-3.3-1.209-3.3-1.209-.66 1.622-.24 2.83-.12 3.125-.765.825-1.23 1.887-1.23 3.169 0 4.51 2.79 5.527 5.46 5.822-.345.294-.66.81-.765 1.577-.69.31-2.415.81-3.495-.973-.225-.354-.9-1.223-1.845-1.209-1.005.015-.405.56.015.781.51.28 1.095 1.327 1.23 1.666.24.663 1.02 1.93 4.035 1.385 0 .988.015 1.916.015 2.196 0 .31-.225.664-.825.56C3.303 21.374-.003 16.867 0 11.791 0 5.276 5.37 0 12 0z"></path></svg><svg class="i star" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z" />
+</svg><span id="stars"></span></a>
+<details class="langs"><summary class="tool" aria-label="Language"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m5 8 6 6" />
+  <path d="m4 14 6-6 2-3" />
+  <path d="M2 5h12" />
+  <path d="M7 2h1" />
+  <path d="m22 22-5-10-5 10" />
+  <path d="M14 18h6" />
+</svg><span>DE</span></summary><div class="menu"><a href="../../../en/docs/guide/" data-lang="en" lang="en">English</a><a href="../../../docs/guide/" data-lang="ar" lang="ar">العربية</a><a href="../../../es/docs/guide/" data-lang="es" lang="es">Español</a><a href="../../../fr/docs/guide/" data-lang="fr" lang="fr">Français</a><a href="../../../de/docs/guide/" data-lang="de" lang="de" class="on">Deutsch</a><a href="../../../pt-BR/docs/guide/" data-lang="pt-BR" lang="pt-BR">Português (BR)</a><a href="../../../ru/docs/guide/" data-lang="ru" lang="ru">Русский</a><a href="../../../zh-CN/docs/guide/" data-lang="zh-CN" lang="zh-CN">简体中文</a><a href="../../../ja/docs/guide/" data-lang="ja" lang="ja">日本語</a><a href="../../../ko/docs/guide/" data-lang="ko" lang="ko">한국어</a><a href="../../../tr/docs/guide/" data-lang="tr" lang="tr">Türkçe</a><a href="../../../hi/docs/guide/" data-lang="hi" lang="hi">हिन्दी</a><a href="../../../id/docs/guide/" data-lang="id" lang="id">Bahasa Indonesia</a></div></details>
+<button class="tool" id="theme" type="button" aria-label="Theme"><span class="sun"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <circle cx="12" cy="12" r="4" />
+  <path d="M12 2v2" />
+  <path d="M12 20v2" />
+  <path d="m4.93 4.93 1.41 1.41" />
+  <path d="m17.66 17.66 1.41 1.41" />
+  <path d="M2 12h2" />
+  <path d="M20 12h2" />
+  <path d="m6.34 17.66-1.41 1.41" />
+  <path d="m19.07 4.93-1.41 1.41" />
+</svg></span><span class="moon"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
+</svg></span></button></header>
+<main data-copied="Kopiert"><div class="docs"><details class="side glass" open><summary><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M3 12h.01" />
+  <path d="M3 18h.01" />
+  <path d="M3 6h.01" />
+  <path d="M8 12h13" />
+  <path d="M8 18h13" />
+  <path d="M8 6h13" />
+</svg>Sounddesign-Theorieleitfaden (Arabisch)</summary><nav><div class="group"><h4>Einstieg</h4><a href="../../../de/docs/overview/">Überblick</a><a href="../../../de/docs/start/">Erste Schritte</a></div><div class="group"><h4>Der Skill</h4><a href="../../../de/docs/skill/">Betriebshandbuch für die KI</a><a href="../../../de/docs/events/">Event-Katalog</a><a href="../../../de/docs/identity/">Identitäts-Rezepte</a><a href="../../../de/docs/interview/">Interviewfragen-Katalog</a><a href="../../../de/docs/craft/">Handwerk</a><a href="../../../de/docs/sources/">Quellen</a></div><div class="group"><h4>Anleitungen</h4><a href="../../../de/docs/guide/" aria-current="page">Sounddesign-Theorieleitfaden (Arabisch)</a><a href="../../../de/docs/story/">Wie das Beispiel entstand</a><a href="../../../de/docs/soundmap/">Clyro-Soundmap</a></div><div class="group"><h4>Projekt</h4><a href="../../../de/docs/arch/">Architektur</a><a href="../../../de/docs/brand/">Markenrichtlinien</a><a href="../../../de/docs/contrib/">Mitwirken</a><a href="../../../de/docs/changes/">Änderungen</a></div></nav></details>
+<article class="glass"><button class="copymd" type="button"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <rect width="14" height="14" x="8" y="8" rx="2" ry="2" />
+  <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" />
+</svg><span>Als Markdown kopieren</span></button><div class="md" lang="de" dir="ltr"><p>Der umfassende Leitfaden für das Design und die Erstellung von Soundeffekten für UI-Werbung und Motion Graphics</p>
+<p>Modern Product Sound Design · UI Motion Graphics · Audio Production</p>
+<p>Version: 1.0
+Sprache: Arabisch
+Ziel: Das Design und die Erzeugung von Soundeffekten von Grund auf lernen, statt sich darauf zu beschränken, fertige Effekte herunterzuladen.</p>
+<hr>
+<p>Inhaltsverzeichnis</p>
+<ol>
+<li>Welches Fachgebiet lernen wir?</li>
+<li>Die Beziehung zwischen Bild und Ton verstehen</li>
+<li>Grundlagen des Tons, die man verstehen sollte</li>
+<li>Familien von Soundeffekten</li>
+<li>Methoden zur Klangerzeugung</li>
+<li>Klangerzeugung durch elektronische Synthese</li>
+<li>Klangerzeugung durch Aufnahmen Foley &amp; Field Recording</li>
+<li>Aufbau von Sounds aus Ebenen Sound Layering</li>
+<li>Audiobearbeitung Audio Processing</li>
+<li>Gestaltung von Klangbewegungen Whoosh &amp; Sweep</li>
+<li>Gestaltung von Benutzeroberflächenklängen UI Sound Design</li>
+<li>Gestaltung der Klangidentität eines Produkts</li>
+<li>Synchronisierung von Ton und Bewegung Animation Sync</li>
+<li>Werkzeuge und Programme</li>
+<li>Kostenlose Klangquellen</li>
+<li>Lizenzen und Nutzungsrechte</li>
+<li>Organisation einer Soundeffekt-Bibliothek</li>
+<li>Vollständiger Produktionsablauf für einen Werbespot</li>
+<li>Praktische Anwendungen Schritt für Schritt</li>
+<li>Abmischung und Export</li>
+<li>Häufige Fehler</li>
+<li>Trainingsplan von Grund auf</li>
+<li>Praktische Übungen</li>
+<li>Kriterien zur Bewertung des Ergebnisses</li>
+<li>Glossar</li>
+<li>Abschließende Checkliste</li>
+<li>Referenzen</li>
+</ol>
+<hr>
+<ol>
+<li>Welches Fachgebiet lernen wir?</li>
+</ol>
+<p>Das Fachgebiet, auf das dieser Leitfaden abzielt, ist eine Kombination aus mehreren Disziplinen:</p>
+<ul>
+<li>Sound Design: Gestaltung und Entwicklung der Identität von Klängen.</li>
+<li>UI Sound Design: Gestaltung der Klänge für Interaktionen mit Benutzeroberflächen.</li>
+<li>Product Sound Design: Gestaltung von Klängen, die den Charakter eines digitalen Produkts zum Ausdruck bringen.</li>
+<li>Motion Graphics Sound Design: Gestaltung von Klängen, die Bewegungen, Übergänge und bewegte Elemente begleiten.</li>
+<li>Foley: Aufnahme realer Geräusche und ihre Verwendung zur Erzeugung neuer Effekte.</li>
+<li>Sound Synthesis: Elektronische Klangerzeugung von Grund auf.</li>
+<li>Audio Post-production: Bearbeitung und Abmischung des Tons sowie dessen Vorbereitung für das fertige Video.</li>
+</ul>
+<p>Diese Disziplinen sind nicht identisch, überschneiden sich aber bei der Produktion eines professionellen digitalen Werbespots.</p>
+<p>1.1 Welches Ergebnis wollen wir erreichen?</p>
+<p>Stellen Sie sich einen Werbespot für eine App vor:</p>
+<ul>
+<li>Das App-Logo erscheint.</li>
+<li>Eine Karte bewegt sich von der Seite in den Bildschirm.</li>
+<li>Der Nutzer drückt eine Schaltfläche.</li>
+<li>Ein neues Fenster erscheint.</li>
+<li>Statistikwerte ändern sich schnell.</li>
+<li>Der Status einer Schaltfläche wechselt von OFF zu ON.</li>
+<li>Eine Erfolgsmeldung erscheint.</li>
+<li>Der Werbespot endet mit dem Erscheinen des Logos.</li>
+</ul>
+<p>Die Aufgabe besteht nicht darin, jedem dieser Ereignisse einen einzelnen Sound hinzuzufügen.</p>
+<p>Die Aufgabe besteht darin, eine stimmige Gruppe von Klängen zu gestalten, von denen jeder eine Funktion, einen Charakter und einen passenden Zeitpunkt hat.</p>
+<p>Zum Beispiel:</p>
+<p>Visuelles Ereignis| Klangidee
+Erscheinen des Logos| Kurzer, markanter Klang für die Marke
+Erscheinen einer Karte| Sanftes Pop mit Bewegungsgefühl
+Drücken einer Schaltfläche| Präzises Click oder Tap
+Aktivieren eines Toggles| Tick oder Switch
+Erscheinen eines Fensters| Leichtes Whoosh mit Pop
+Animierter Zähler| Digital Ticks oder Data Blips
+Erfolgreicher Vorgang| Confirmation Tone
+Übergang zwischen Szenen| Sweep oder Transition
+Verschwinden eines Elements| Reverse oder Soft Tail</p>
+<p>Dies sind nur Beispiele; es gibt keine Regel, nach der jede Schaltfläche einen Ton erzeugen muss.</p>
+<p>1.2 Was macht einen Klang gut?</p>
+<p>Ein guter Klang in diesem Bereich sollte:</p>
+<ol>
+<li>Klar sein: Er lässt sich erkennen, ohne die Lautstärke stark erhöhen zu müssen.</li>
+<li>Passend sein: Er spiegelt die Art der Bewegung wider, die wir sehen.</li>
+<li>Stimmig sein: Er gehört zur selben Klangidentität.</li>
+<li>Bei Bedarf kurz sein: Er soll die Szene nicht überlagern.</li>
+<li>Zeitlich präzise sein: Er tritt im richtigen Moment auf.</li>
+<li>Nicht störend sein: Bei wiederholtem Hören soll er nicht ermüdend werden.</li>
+<li>Sauber sein: Er enthält weder Störgeräusche noch unbeabsichtigtes Clipping.</li>
+</ol>
+<p>Apples Richtlinien für Sounddesign betonen, dass der Klang zur Ästhetik des Produkts passen, klar und nicht störend sein und sparsam eingesetzt werden sollte. Sie weisen außerdem darauf hin, dass Stille ein wichtiger Teil des Designs ist und nicht einfach nur die Abwesenheit von Klang.</p>
+<hr>
+<ol start="2">
+<li>Die Beziehung zwischen Bild und Ton verstehen</li>
+</ol>
+<p>Bevor Sie einen Klang erzeugen, müssen Sie verstehen, was visuell geschieht.</p>
+<p>2.1 Klang ist keine Dekoration</p>
+<p>Klang erfüllt verschiedene Funktionen:</p>
+<p>Erste Funktion: Feedback</p>
+<p>Dem Betrachter mitteilen, dass ein Ereignis stattgefunden hat.</p>
+<p>Beispiel: Auf das Drücken einer Schaltfläche folgt ein Click.</p>
+<p>Zweite Funktion: Emphasis</p>
+<p>Ein wichtiges visuelles Ereignis hervorheben.</p>
+<p>Beispiel: Auf das Erscheinen einer Hauptkarte folgt ein leichtes Pop.</p>
+<p>Dritte Funktion: Movement</p>
+<p>Der Bewegung ein Gefühl von Geschwindigkeit oder Richtung verleihen.</p>
+<p>Beispiel: Auf den Übergang eines Fensters von links nach rechts folgt ein kurzer Sweep.</p>
+<p>Vierte Funktion: Personality</p>
+<p>Dem Produkt eine Klangpersönlichkeit verleihen.</p>
+<p>Beispiel: Eine Finanz-App kann klare, präzise Klänge verwenden, während eine kreative App eher verspielte Klänge nutzen kann.</p>
+<p>Fünfte Funktion: Hierarchy</p>
+<p>Die Wichtigkeit von Elementen bestimmen.</p>
+<p>Es ist nicht sinnvoll, dass der Klang beim Erscheinen einer kleinen Schaltfläche genauso wichtig ist wie der Klang beim Erscheinen des Firmenlogos.</p>
+<p>2.2 Beginnen Sie mit der Analyse der Bewegung</p>
+<p>Wenn Sie sich den Werbespot ansehen, fragen Sie sich:</p>
+<ul>
+<li>Welches Element hat sich bewegt?</li>
+<li>Ist es plötzlich oder allmählich erschienen?</li>
+<li>Hat es sich schnell oder langsam bewegt?</li>
+<li>Ist es abrupt oder allmählich zum Stillstand gekommen?</li>
+<li>Gab es einen Aufprall oder eine Berührung?</li>
+<li>Ist das Element schwer oder leicht?</li>
+<li>Ist die Bewegung wesentlich oder nebensächlich?</li>
+<li>Brauchen wir überhaupt einen Klang?</li>
+</ul>
+<p>Beispiel:</p>
+<p>Eine Karte erscheint von unten und hält in der Mitte des Bildschirms an.</p>
+<p>Analyse:</p>
+<ol>
+<li>Beginn der Bewegung: Es braucht ein Gefühl des Losgehens.</li>
+<li>Während der Bewegung: Ein sanftes Whoosh könnte passen.</li>
+<li>Moment des Anhaltens: Ein leichtes Pop oder Tap könnte passen.</li>
+<li>Nach dem Anhalten: Ein sehr kurzer Tail kann hinzugefügt werden.</li>
+</ol>
+<p>Es müssen nicht immer alle vier Ebenen verwendet werden.</p>
+<p>2.3 Sound Map</p>
+<p>Eine Klangkarte ist eine Tabelle, die visuelle Ereignisse mit Klängen verknüpft.</p>
+<p>Beispiel:</p>
+<p>Zeitpunkt| Ereignis| Klang| Priorität
+00:00| Erscheinen des Logos| Logo Sound| Hoch
+00:01| Erscheinen der Überschrift| Soft Pop| Mittel
+00:02| Bildschirmübergang| Whoosh| Mittel
+00:03| Drücken einer Schaltfläche| Click| Hoch
+00:04| Erscheinen der Karte| Pop + Tick| Mittel
+00:06| Bewegung der Zahlen| Data Blips| Niedrig
+00:08| Erfolgsmeldung| Confirmation| Hoch
+00:10| Ende des Werbespots| Logo Sound| Hoch</p>
+<p>Diese Karte verhindert Zufälligkeit und hilft dabei, die Klänge sinnvoll zu verteilen.</p>
+<hr>
+<ol start="3">
+<li>Grundlagen des Tons, die man verstehen sollte</li>
+</ol>
+<p>Sie müssen vor dem Einstieg kein akademisches Studium der Tontechnik absolvieren, aber es gibt grundlegende Konzepte, die sich direkt auf die Qualität Ihrer Arbeit auswirken.</p>
+<p>3.1 Frequency — Frequenz</p>
+<p>Die Frequenz ist die Anzahl der Schwingungen einer Schallwelle pro Sekunde und wird in Hertz oder Hz gemessen.</p>
+<p>Vereinfacht gesagt:</p>
+<ul>
+<li>Niedrige Frequenz: tiefer Klang.</li>
+<li>Mittlere Frequenz: klarerer und präsenterer Klang.</li>
+<li>Hohe Frequenz: scharfer oder brillanter Klang.</li>
+</ul>
+<p>Ungefähre Beispiele:</p>
+<p>Bereich| Üblicher Eindruck
+20–100 Hz| Sehr tief
+100–300 Hz| Körper und Fülle
+300–2000 Hz| Wichtiger Bereich für die Klarheit vieler Klänge
+2000–6000 Hz| Details und Präsenz
+6000–12000 Hz| Brillanz und scharfe Details
+12000 Hz und darüber| Luftigkeit und hohe Details</p>
+<p>Diese Einteilungen sind ungefähre Angaben und keine festen Grenzen für jeden Klang.</p>
+<p>Bei UI-Soundeffekten können die mittleren und hohen Frequenzen wichtig sein, um Details hervorzuheben, während niedrige Frequenzen nicht immer hilfreich sind, besonders beim Hören über kleine Smartphone-Lautsprecher.</p>
+<p>3.2 Amplitude — Amplitude</p>
+<p>Die Amplitude hängt mit der Stärke des Audiosignals zusammen.</p>
+<p>Je höher die Amplitude, desto höher der Signalpegel. Ein höherer Pegel bedeutet aber nicht zwangsläufig, dass der Klang schöner ist.</p>
+<p>Ein zu lauter Klang kann störend sein oder Clipping verursachen.</p>
+<p>3.3 Decibel — Dezibel</p>
+<p>Die Einheit dB wird verwendet, um Schallpegel oder deren Veränderungen auszudrücken.</p>
+<p>In digitalen Programmen wird Ihnen oft dBFS begegnen, eine Maßeinheit für den Signalpegel im Verhältnis zum höchsten digitalen Pegel.</p>
+<ul>
+<li>0 dBFS ist die Obergrenze.</li>
+<li>Negative Werte bedeuten einen niedrigeren Pegel.</li>
+<li>Eine Überschreitung der digitalen Obergrenze führt zu Clipping.</li>
+</ul>
+<p>3.4 Waveform — Wellenform</p>
+<p>Die Wellenform ist eine visuelle Darstellung der zeitlichen Veränderung des Audiosignals.</p>
+<p>Zu den grundlegenden Formen gehören:</p>
+<ul>
+<li>Sine Wave: eine sanfte, einfache Welle.</li>
+<li>Square Wave: eine obertonreiche Welle, die einen digitalen oder scharfen Charakter verleiht.</li>
+<li>Sawtooth Wave: eine obertonreiche Welle.</li>
+<li>Triangle Wave: ähnelt der Sinuswelle, hat aber einen anderen Obertongehalt.</li>
+<li>Noise: ein nicht periodisches Signal mit einem breiten Frequenzspektrum.</li>
+</ul>
+<p>Diese Formen sind bei der Erzeugung elektronischer Klänge wichtig.</p>
+<p>3.5 Envelope — Klanghüllkurve</p>
+<p>Die Hüllkurve beschreibt, wie sich der Pegel des Klangs im Zeitverlauf verändert.</p>
+<p>Ein bekanntes Modell ist ADSR:</p>
+<ul>
+<li>Attack: Die Zeit, die der Klang benötigt, um seinen Spitzenpegel zu erreichen.</li>
+<li>Decay: Der Abfall vom Spitzenpegel auf den Sustain-Pegel.</li>
+<li>Sustain: Der Pegel des Klangs, solange das Ereignis andauert.</li>
+<li>Release: Die Zeit, die der Klang benötigt, um nach Ende des Ereignisses auszuklingen.</li>
+</ul>
+<p>Beispiel:</p>
+<p>Ein kurzes Click kann einen sehr schnellen Attack und einen kurzen Release haben.</p>
+<p>Ein elektronischer Fensterklang kann dagegen einen schnellen Attack und einen etwas längeren Release haben.</p>
+<p>3.6 Transient — Transiente</p>
+<p>Die Transiente ist der schnelle erste Teil eines Klangs und hilft oft dabei, den Zeitpunkt seines Auftretens zu bestimmen.</p>
+<p>Zum Beispiel:</p>
+<ul>
+<li>Beginn eines Klicks.</li>
+<li>Leichter Schlag.</li>
+<li>Kleiner Aufprall.</li>
+<li>Beginn eines Tastentons.</li>
+</ul>
+<p>Ist der Klang ohne klar erkennbare Transiente zu weich, kann er undefiniert wirken.</p>
+<p>Ist sie zu scharf, kann der Klang störend werden.</p>
+<p>3.7 Timbre — Klangfarbe</p>
+<p>Die Klangfarbe sorgt dafür, dass zwei Klänge unterschiedlich klingen, selbst wenn sie ungefähr dieselbe Frequenz und denselben Pegel haben.</p>
+<p>Ein Klang kann sein:</p>
+<ul>
+<li>metallisch.</li>
+<li>glasig.</li>
+<li>plastisch.</li>
+<li>weich.</li>
+<li>digital.</li>
+<li>luftig.</li>
+<li>holzig.</li>
+<li>mechanisch.</li>
+</ul>
+<p>Die Wahl der Klangfarbe gehört zu den wichtigsten Elementen beim Aufbau der Identität eines Produkts.</p>
+<p>3.8 Pitch — Tonhöhe</p>
+<p>Pitch ist die wahrgenommene Höhe oder Tiefe eines Klangs.</p>
+<p>Eine Anhebung der Tonhöhe kann den Klang kleiner, leichter oder schärfer wirken lassen; eine Absenkung kann ihn tiefer oder schwerer wirken lassen.</p>
+<p>Die Wirkung hängt jedoch vom Ausgangsmaterial und der Bearbeitungsmethode ab.</p>
+<p>3.9 Duration — Dauer</p>
+<p>Die Dauer ist ein grundlegendes Element der Identität eines Effekts.</p>
+<p>Derselbe Klang kann:</p>
+<ul>
+<li>schnell und direkt wirken, wenn er kurz ist.</li>
+<li>weich wirken, wenn er etwas länger anhält.</li>
+<li>schwer wirken, wenn er einen längeren Nachklang hat.</li>
+<li>angespannt wirken, wenn er allmählich ansteigt und dann abbricht.</li>
+</ul>
+<p>Es gibt keine einheitliche Dauer für alle Soundeffekte.</p>
+<hr>
+<ol start="4">
+<li>Familien von Soundeffekten</li>
+</ol>
+<p>Dies sind die wichtigsten Klangfamilien, die Sie für Werbung zu Software und Apps sowie für Motion Graphics benötigen.</p>
+<p>4.1 Click / Tap / Tick</p>
+<p>Sehr kurze Klänge, die Interaktion oder Berührung anzeigen.</p>
+<p>Verwendung:</p>
+<ul>
+<li>Drücken einer Schaltfläche.</li>
+<li>Anklicken eines Elements.</li>
+<li>Aktivieren einer Option.</li>
+<li>Auswählen eines Elements.</li>
+<li>Bestätigen einer kleinen Auswahl.</li>
+</ul>
+<p>Mögliche Eigenschaften:</p>
+<ul>
+<li>Kurze Dauer.</li>
+<li>Klarer Anfang.</li>
+<li>Kleiner Klangkörper.</li>
+<li>Kurzer oder fehlender Nachklang.</li>
+</ul>
+<p>Ungefähre Unterschiede:</p>
+<ul>
+<li>Click: ein Klick.</li>
+<li>Tap: eine weichere Berührung.</li>
+<li>Tick: ein präziser Klang, der an eine kleine mechanische Bewegung erinnert.</li>
+</ul>
+<p>4.2 Pop</p>
+<p>Ein kurzer Klang, der das Gefühl vermittelt, dass etwas erscheint oder sich ausdehnt.</p>
+<p>Verwendung:</p>
+<ul>
+<li>Erscheinen einer Karte.</li>
+<li>Erscheinen eines Fensters.</li>
+<li>Hervortreten eines Elements aus einer Schaltfläche.</li>
+<li>Erscheinen einer Benachrichtigung.</li>
+<li>Bewegung eines Elements an seine Position.</li>
+</ul>
+<p>Ein Pop kann sein:</p>
+<ul>
+<li>weich.</li>
+<li>plastisch.</li>
+<li>digital.</li>
+<li>luftig.</li>
+<li>leicht tief.</li>
+</ul>
+<p>4.3 Confirmation Sounds</p>
+<p>Klänge, die den Erfolg oder Abschluss eines Ereignisses bestätigen.</p>
+<p>Verwendung:</p>
+<ul>
+<li>Erfolgreicher Vorgang.</li>
+<li>Speichern einer Datei.</li>
+<li>Abschluss eines Uploads.</li>
+<li>Aktivieren einer Einstellung.</li>
+<li>Erfolgreiche Anmeldung.</li>
+</ul>
+<p>Der Klang kann aus einem einzelnen Ton oder zwei kurzen Tönen bestehen.</p>
+<p>Wichtig ist, dass er klar und von normalen Navigationsklängen unterscheidbar ist.</p>
+<p>4.4 Whoosh / Sweep</p>
+<p>Klänge für Bewegung und Übergänge.</p>
+<p>Verwendung:</p>
+<ul>
+<li>Szenenübergang.</li>
+<li>Bewegung einer Karte.</li>
+<li>Erscheinen eines Elements von einer Bildschirmseite.</li>
+<li>Verschwinden eines Elements.</li>
+<li>Kamerabewegung.</li>
+<li>Schnelle Bewegung einer Überschrift.</li>
+</ul>
+<p>Der Klang kann sein:</p>
+<ul>
+<li>Air Whoosh.</li>
+<li>Digital Sweep.</li>
+<li>Soft Sweep.</li>
+<li>Reverse Sweep.</li>
+<li>Short Transition.</li>
+</ul>
+<p>4.5 Mechanical / Detent / Latch</p>
+<p>Klänge, die den Eindruck eines mechanischen Vorgangs vermitteln.</p>
+<p>Verwendung:</p>
+<ul>
+<li>Toggle.</li>
+<li>Slider.</li>
+<li>Switch.</li>
+<li>Einrasten einer Karte.</li>
+<li>Sperren oder Entsperren eines Elements.</li>
+<li>Bewegung einer Oberfläche mit technischem Charakter.</li>
+</ul>
+<p>Sie können aus Aufnahmen oder synthetischen Ebenen aufgebaut werden.</p>
+<p>4.6 Digital Blips</p>
+<p>Kurze elektronische Klänge.</p>
+<p>Verwendung:</p>
+<ul>
+<li>Ändern von Zahlen.</li>
+<li>Daten.</li>
+<li>Statistiken.</li>
+<li>Erscheinen von Informationen.</li>
+<li>Oberflächen für künstliche Intelligenz.</li>
+<li>Laden.</li>
+<li>Bewegung von Anzeigen.</li>
+</ul>
+<p>Sie können aus einem kurzen Ton oder einer Folge mehrerer Töne bestehen.</p>
+<p>4.7 Data / Count-up</p>
+<p>Klänge, die die Änderung von Zahlen begleiten.</p>
+<p>Beispiel:</p>
+<p>Ein Zähler bewegt sich von 0 auf 1000.</p>
+<p>Dazu kann eine Reihe von Ticks oder Blips verwendet werden, deren Geschwindigkeit oder Tonhöhe sich während der Bewegung verändert.</p>
+<p>Lassen Sie nicht unbedingt jede Zahl einen Klang erzeugen; das kann zu Lärm werden.</p>
+<p>4.8 Air / Texture</p>
+<p>Leichte Klangebenen, die ein Gefühl von Bewegung oder Raum hinzufügen.</p>
+<p>Zum Beispiel:</p>
+<ul>
+<li>Air.</li>
+<li>Soft Hiss.</li>
+<li>Subtle Noise.</li>
+<li>Texture.</li>
+<li>Light Rumble.</li>
+</ul>
+<p>Sie sollten sehr vorsichtig und in der Regel mit niedrigem Pegel eingesetzt werden.</p>
+<p>4.9 Reverse Sounds</p>
+<p>Klänge, die so wirken, als würden sie die Bewegung auf einen bestimmten Moment hinziehen.</p>
+<p>Sie werden manchmal verwendet vor:</p>
+<ul>
+<li>dem Erscheinen eines Logos.</li>
+<li>einem wichtigen Übergang.</li>
+<li>dem Enthüllen eines Elements.</li>
+<li>einem visuellen Aufprall.</li>
+<li>dem Beginn einer Szene.</li>
+</ul>
+<p>Sie können erzeugt werden, indem ein anderer Klang rückwärts abgespielt wird, oder durch Noise und eine Volume Envelope.</p>
+<p>4.10 Logo Stings</p>
+<p>Ein kurzer Klang, der die Marke repräsentiert.</p>
+<p>Er ist nicht einfach nur ein kräftiger Schlag, sondern eine Klangsignatur, die wiedererkennbar sein kann.</p>
+<p>Er kann bestehen aus:</p>
+<ul>
+<li>einem Ton.</li>
+<li>einem Pop.</li>
+<li>einem Digital Blip.</li>
+<li>einer luftigen Ebene.</li>
+<li>einer kurzen Frequenzbewegung.</li>
+</ul>
+<hr>
+<ol start="5">
+<li>Methoden zur Klangerzeugung</li>
+</ol>
+<p>Es gibt vier Hauptmethoden, die Sie lernen sollten.</p>
+<p>5.1 Synthesis — Synthese</p>
+<p>Erzeugen eines elektronischen Klangs von Grund auf mit Klanggeneratoren.</p>
+<p>Geeignet für:</p>
+<ul>
+<li>Clicks.</li>
+<li>Blips.</li>
+<li>Tones.</li>
+<li>Digital Pops.</li>
+<li>Sweeps.</li>
+<li>Rises.</li>
+<li>einige Arten von Bewegungsgeräuschen.</li>
+</ul>
+<p>5.2 Foley — Realaufnahmen</p>
+<p>Aufnehmen realer Gegenstände und anschließendes Bearbeiten.</p>
+<p>Zum Beispiel:</p>
+<ul>
+<li>Tasten drücken.</li>
+<li>Kunststoff berühren.</li>
+<li>Eine Dose öffnen.</li>
+<li>Papier bewegen.</li>
+<li>Einen leichten Gegenstand anstoßen.</li>
+<li>Glas berühren.</li>
+<li>Einen Schlüssel bewegen.</li>
+</ul>
+<p>Eine gewöhnliche Aufnahme mag zunächst ungeeignet klingen. Nach dem Schneiden, Bearbeiten und Verarbeiten kann sie jedoch zu einem ausgezeichneten digitalen Effekt werden.</p>
+<p>5.3 Sampling — Samples verwenden</p>
+<p>Verwendung einer bereits vorhandenen Aufnahme und anschließende Bearbeitung.</p>
+<p>Die Quelle kann sein:</p>
+<ul>
+<li>eine kostenlose Bibliothek.</li>
+<li>eine eigene Aufnahme.</li>
+<li>ein lizenziertes Sample.</li>
+<li>ein zuvor erzeugter Klang.</li>
+</ul>
+<p>5.4 Layering — Ebenen kombinieren</p>
+<p>Mehrere Klänge miteinander kombinieren, um einen neuen Klang zu bilden.</p>
+<p>Zum Beispiel:</p>
+<p>Click + Plastic Tap + Digital Tone = zusammengesetzter UI Click.</p>
+<p>Diese Methode ist sehr wichtig, denn sie ermöglicht es, einen eigenen Klang zu gestalten, anstatt eine fertige Datei unverändert zu verwenden.</p>
+<hr>
+<ol start="6">
+<li>Klangerzeugung durch elektronische Synthese</li>
+</ol>
+<p>In diesem Abschnitt lernen Sie, wie Sie Klänge erzeugen können, auch wenn Sie keine fertige Audiodatei besitzen.</p>
+<p>6.1 Grundlegende Werkzeuge</p>
+<p>Mit Audacity lassen sich folgende Klänge erzeugen:</p>
+<ul>
+<li>Tone.</li>
+<li>Noise.</li>
+<li>Chirp.</li>
+<li>Silence.</li>
+<li>Rhythm.</li>
+<li>Pluck.</li>
+<li></li>
+</ul>
+<p><a href="https://www.audacityteam.org/manual/generators/">https://www.audacityteam.org/manual/generators/</a> <a href="https://www.audacityteam.org/">https://www.audacityteam.org/</a> <a href="https://www.reaper.fm/">https://www.reaper.fm/</a> <a href="https://www.blackmagicdesign.com/products/davinciresolve">https://www.blackmagicdesign.com/products/davinciresolve</a> <a href="https://github.com/Robj1925/free-sfx-library">https://github.com/Robj1925/free-sfx-library</a> <a href="https://kenney.nl/assets/interface-sounds">https://kenney.nl/assets/interface-sounds</a> <a href="https://kenney.nl/">https://kenney.nl/</a> <a href="https://freesound.org/">https://freesound.org/</a> <a href="https://pixabay.com/sound-effects/">https://pixabay.com/sound-effects/</a> <a href="https://developer.apple.com/videos/play/wwdc2017/803/">https://developer.apple.com/videos/play/wwdc2017/803/</a> <a href="https://www.acoustics.asn.au/conference_proceedings/AAS2025/papers/p125.pdf">https://www.acoustics.asn.au/conference_proceedings/AAS2025/papers/p125.pdf</a> <a href="https://onlinelibrary.wiley.com/doi/10.1155/hbe2/5925146">https://onlinelibrary.wiley.com/doi/10.1155/hbe2/5925146</a> <a href="https://pub.dega-akustik.de/ICA2019/data/articles/000354.pdf">https://pub.dega-akustik.de/ICA2019/data/articles/000354.pdf</a> <a href="https://m2.material.io/design/sound/about-sound.html">https://m2.material.io/design/sound/about-sound.html</a> <a href="https://design.samsung.com/global/contents/one-ui/download/oneui_design_guide_eng.pdf">https://design.samsung.com/global/contents/one-ui/download/oneui_design_guide_eng.pdf</a> <a href="https://www.audacityteam.org/manual/generators/">https://www.audacityteam.org/manual/generators/</a> <a href="https://www.audacityteam.org/manual/menu-bar/generate/">https://www.audacityteam.org/manual/menu-bar/generate/</a> <a href="https://www.audacityteam.org/manual/effects/noise-removal-and-repair/noise-reduction/">https://www.audacityteam.org/manual/effects/noise-removal-and-repair/noise-reduction/</a> <a href="https://support.audacityteam.org/audio-editing/reducing-dynamic-range-compressor-limiter">https://support.audacityteam.org/audio-editing/reducing-dynamic-range-compressor-limiter</a> <a href="https://github.com/Robj1925/free-sfx-library">https://github.com/Robj1925/free-sfx-library</a> <a href="https://kenney.nl/assets/interface-sounds">https://kenney.nl/assets/interface-sounds</a> <a href="https://freesound.org/">https://freesound.org/</a> <a href="https://freesound.org/help/faq/">https://freesound.org/help/faq/</a> <a href="https://pixabay.com/sound-effects/">https://pixabay.com/sound-effects/</a></p>
+</div><textarea class="raw" hidden>Der umfassende Leitfaden für das Design und die Erstellung von Soundeffekten für UI-Werbung und Motion Graphics
+
+Modern Product Sound Design · UI Motion Graphics · Audio Production
+
+Version: 1.0
+Sprache: Arabisch
+Ziel: Das Design und die Erzeugung von Soundeffekten von Grund auf lernen, statt sich darauf zu beschränken, fertige Effekte herunterzuladen.
+
+---
+
+Inhaltsverzeichnis
+
+1. Welches Fachgebiet lernen wir?
+2. Die Beziehung zwischen Bild und Ton verstehen
+3. Grundlagen des Tons, die man verstehen sollte
+4. Familien von Soundeffekten
+5. Methoden zur Klangerzeugung
+6. Klangerzeugung durch elektronische Synthese
+7. Klangerzeugung durch Aufnahmen Foley &amp; Field Recording
+8. Aufbau von Sounds aus Ebenen Sound Layering
+9. Audiobearbeitung Audio Processing
+10. Gestaltung von Klangbewegungen Whoosh &amp; Sweep
+11. Gestaltung von Benutzeroberflächenklängen UI Sound Design
+12. Gestaltung der Klangidentität eines Produkts
+13. Synchronisierung von Ton und Bewegung Animation Sync
+14. Werkzeuge und Programme
+15. Kostenlose Klangquellen
+16. Lizenzen und Nutzungsrechte
+17. Organisation einer Soundeffekt-Bibliothek
+18. Vollständiger Produktionsablauf für einen Werbespot
+19. Praktische Anwendungen Schritt für Schritt
+20. Abmischung und Export
+21. Häufige Fehler
+22. Trainingsplan von Grund auf
+23. Praktische Übungen
+24. Kriterien zur Bewertung des Ergebnisses
+25. Glossar
+26. Abschließende Checkliste
+27. Referenzen
+
+---
+
+1. Welches Fachgebiet lernen wir?
+
+Das Fachgebiet, auf das dieser Leitfaden abzielt, ist eine Kombination aus mehreren Disziplinen:
+
+- Sound Design: Gestaltung und Entwicklung der Identität von Klängen.
+- UI Sound Design: Gestaltung der Klänge für Interaktionen mit Benutzeroberflächen.
+- Product Sound Design: Gestaltung von Klängen, die den Charakter eines digitalen Produkts zum Ausdruck bringen.
+- Motion Graphics Sound Design: Gestaltung von Klängen, die Bewegungen, Übergänge und bewegte Elemente begleiten.
+- Foley: Aufnahme realer Geräusche und ihre Verwendung zur Erzeugung neuer Effekte.
+- Sound Synthesis: Elektronische Klangerzeugung von Grund auf.
+- Audio Post-production: Bearbeitung und Abmischung des Tons sowie dessen Vorbereitung für das fertige Video.
+
+Diese Disziplinen sind nicht identisch, überschneiden sich aber bei der Produktion eines professionellen digitalen Werbespots.
+
+1.1 Welches Ergebnis wollen wir erreichen?
+
+Stellen Sie sich einen Werbespot für eine App vor:
+
+- Das App-Logo erscheint.
+- Eine Karte bewegt sich von der Seite in den Bildschirm.
+- Der Nutzer drückt eine Schaltfläche.
+- Ein neues Fenster erscheint.
+- Statistikwerte ändern sich schnell.
+- Der Status einer Schaltfläche wechselt von OFF zu ON.
+- Eine Erfolgsmeldung erscheint.
+- Der Werbespot endet mit dem Erscheinen des Logos.
+
+Die Aufgabe besteht nicht darin, jedem dieser Ereignisse einen einzelnen Sound hinzuzufügen.
+
+Die Aufgabe besteht darin, eine stimmige Gruppe von Klängen zu gestalten, von denen jeder eine Funktion, einen Charakter und einen passenden Zeitpunkt hat.
+
+Zum Beispiel:
+
+Visuelles Ereignis| Klangidee
+Erscheinen des Logos| Kurzer, markanter Klang für die Marke
+Erscheinen einer Karte| Sanftes Pop mit Bewegungsgefühl
+Drücken einer Schaltfläche| Präzises Click oder Tap
+Aktivieren eines Toggles| Tick oder Switch
+Erscheinen eines Fensters| Leichtes Whoosh mit Pop
+Animierter Zähler| Digital Ticks oder Data Blips
+Erfolgreicher Vorgang| Confirmation Tone
+Übergang zwischen Szenen| Sweep oder Transition
+Verschwinden eines Elements| Reverse oder Soft Tail
+
+Dies sind nur Beispiele; es gibt keine Regel, nach der jede Schaltfläche einen Ton erzeugen muss.
+
+1.2 Was macht einen Klang gut?
+
+Ein guter Klang in diesem Bereich sollte:
+
+1. Klar sein: Er lässt sich erkennen, ohne die Lautstärke stark erhöhen zu müssen.
+2. Passend sein: Er spiegelt die Art der Bewegung wider, die wir sehen.
+3. Stimmig sein: Er gehört zur selben Klangidentität.
+4. Bei Bedarf kurz sein: Er soll die Szene nicht überlagern.
+5. Zeitlich präzise sein: Er tritt im richtigen Moment auf.
+6. Nicht störend sein: Bei wiederholtem Hören soll er nicht ermüdend werden.
+7. Sauber sein: Er enthält weder Störgeräusche noch unbeabsichtigtes Clipping.
+
+Apples Richtlinien für Sounddesign betonen, dass der Klang zur Ästhetik des Produkts passen, klar und nicht störend sein und sparsam eingesetzt werden sollte. Sie weisen außerdem darauf hin, dass Stille ein wichtiger Teil des Designs ist und nicht einfach nur die Abwesenheit von Klang.
+
+---
+
+2. Die Beziehung zwischen Bild und Ton verstehen
+
+Bevor Sie einen Klang erzeugen, müssen Sie verstehen, was visuell geschieht.
+
+2.1 Klang ist keine Dekoration
+
+Klang erfüllt verschiedene Funktionen:
+
+Erste Funktion: Feedback
+
+Dem Betrachter mitteilen, dass ein Ereignis stattgefunden hat.
+
+Beispiel: Auf das Drücken einer Schaltfläche folgt ein Click.
+
+Zweite Funktion: Emphasis
+
+Ein wichtiges visuelles Ereignis hervorheben.
+
+Beispiel: Auf das Erscheinen einer Hauptkarte folgt ein leichtes Pop.
+
+Dritte Funktion: Movement
+
+Der Bewegung ein Gefühl von Geschwindigkeit oder Richtung verleihen.
+
+Beispiel: Auf den Übergang eines Fensters von links nach rechts folgt ein kurzer Sweep.
+
+Vierte Funktion: Personality
+
+Dem Produkt eine Klangpersönlichkeit verleihen.
+
+Beispiel: Eine Finanz-App kann klare, präzise Klänge verwenden, während eine kreative App eher verspielte Klänge nutzen kann.
+
+Fünfte Funktion: Hierarchy
+
+Die Wichtigkeit von Elementen bestimmen.
+
+Es ist nicht sinnvoll, dass der Klang beim Erscheinen einer kleinen Schaltfläche genauso wichtig ist wie der Klang beim Erscheinen des Firmenlogos.
+
+2.2 Beginnen Sie mit der Analyse der Bewegung
+
+Wenn Sie sich den Werbespot ansehen, fragen Sie sich:
+
+- Welches Element hat sich bewegt?
+- Ist es plötzlich oder allmählich erschienen?
+- Hat es sich schnell oder langsam bewegt?
+- Ist es abrupt oder allmählich zum Stillstand gekommen?
+- Gab es einen Aufprall oder eine Berührung?
+- Ist das Element schwer oder leicht?
+- Ist die Bewegung wesentlich oder nebensächlich?
+- Brauchen wir überhaupt einen Klang?
+
+Beispiel:
+
+Eine Karte erscheint von unten und hält in der Mitte des Bildschirms an.
+
+Analyse:
+
+1. Beginn der Bewegung: Es braucht ein Gefühl des Losgehens.
+2. Während der Bewegung: Ein sanftes Whoosh könnte passen.
+3. Moment des Anhaltens: Ein leichtes Pop oder Tap könnte passen.
+4. Nach dem Anhalten: Ein sehr kurzer Tail kann hinzugefügt werden.
+
+Es müssen nicht immer alle vier Ebenen verwendet werden.
+
+2.3 Sound Map
+
+Eine Klangkarte ist eine Tabelle, die visuelle Ereignisse mit Klängen verknüpft.
+
+Beispiel:
+
+Zeitpunkt| Ereignis| Klang| Priorität
+00:00| Erscheinen des Logos| Logo Sound| Hoch
+00:01| Erscheinen der Überschrift| Soft Pop| Mittel
+00:02| Bildschirmübergang| Whoosh| Mittel
+00:03| Drücken einer Schaltfläche| Click| Hoch
+00:04| Erscheinen der Karte| Pop + Tick| Mittel
+00:06| Bewegung der Zahlen| Data Blips| Niedrig
+00:08| Erfolgsmeldung| Confirmation| Hoch
+00:10| Ende des Werbespots| Logo Sound| Hoch
+
+Diese Karte verhindert Zufälligkeit und hilft dabei, die Klänge sinnvoll zu verteilen.
+
+---
+
+3. Grundlagen des Tons, die man verstehen sollte
+
+Sie müssen vor dem Einstieg kein akademisches Studium der Tontechnik absolvieren, aber es gibt grundlegende Konzepte, die sich direkt auf die Qualität Ihrer Arbeit auswirken.
+
+3.1 Frequency — Frequenz
+
+Die Frequenz ist die Anzahl der Schwingungen einer Schallwelle pro Sekunde und wird in Hertz oder Hz gemessen.
+
+Vereinfacht gesagt:
+
+- Niedrige Frequenz: tiefer Klang.
+- Mittlere Frequenz: klarerer und präsenterer Klang.
+- Hohe Frequenz: scharfer oder brillanter Klang.
+
+Ungefähre Beispiele:
+
+Bereich| Üblicher Eindruck
+20–100 Hz| Sehr tief
+100–300 Hz| Körper und Fülle
+300–2000 Hz| Wichtiger Bereich für die Klarheit vieler Klänge
+2000–6000 Hz| Details und Präsenz
+6000–12000 Hz| Brillanz und scharfe Details
+12000 Hz und darüber| Luftigkeit und hohe Details
+
+Diese Einteilungen sind ungefähre Angaben und keine festen Grenzen für jeden Klang.
+
+Bei UI-Soundeffekten können die mittleren und hohen Frequenzen wichtig sein, um Details hervorzuheben, während niedrige Frequenzen nicht immer hilfreich sind, besonders beim Hören über kleine Smartphone-Lautsprecher.
+
+3.2 Amplitude — Amplitude
+
+Die Amplitude hängt mit der Stärke des Audiosignals zusammen.
+
+Je höher die Amplitude, desto höher der Signalpegel. Ein höherer Pegel bedeutet aber nicht zwangsläufig, dass der Klang schöner ist.
+
+Ein zu lauter Klang kann störend sein oder Clipping verursachen.
+
+3.3 Decibel — Dezibel
+
+Die Einheit dB wird verwendet, um Schallpegel oder deren Veränderungen auszudrücken.
+
+In digitalen Programmen wird Ihnen oft dBFS begegnen, eine Maßeinheit für den Signalpegel im Verhältnis zum höchsten digitalen Pegel.
+
+- 0 dBFS ist die Obergrenze.
+- Negative Werte bedeuten einen niedrigeren Pegel.
+- Eine Überschreitung der digitalen Obergrenze führt zu Clipping.
+
+3.4 Waveform — Wellenform
+
+Die Wellenform ist eine visuelle Darstellung der zeitlichen Veränderung des Audiosignals.
+
+Zu den grundlegenden Formen gehören:
+
+- Sine Wave: eine sanfte, einfache Welle.
+- Square Wave: eine obertonreiche Welle, die einen digitalen oder scharfen Charakter verleiht.
+- Sawtooth Wave: eine obertonreiche Welle.
+- Triangle Wave: ähnelt der Sinuswelle, hat aber einen anderen Obertongehalt.
+- Noise: ein nicht periodisches Signal mit einem breiten Frequenzspektrum.
+
+Diese Formen sind bei der Erzeugung elektronischer Klänge wichtig.
+
+3.5 Envelope — Klanghüllkurve
+
+Die Hüllkurve beschreibt, wie sich der Pegel des Klangs im Zeitverlauf verändert.
+
+Ein bekanntes Modell ist ADSR:
+
+- Attack: Die Zeit, die der Klang benötigt, um seinen Spitzenpegel zu erreichen.
+- Decay: Der Abfall vom Spitzenpegel auf den Sustain-Pegel.
+- Sustain: Der Pegel des Klangs, solange das Ereignis andauert.
+- Release: Die Zeit, die der Klang benötigt, um nach Ende des Ereignisses auszuklingen.
+
+Beispiel:
+
+Ein kurzes Click kann einen sehr schnellen Attack und einen kurzen Release haben.
+
+Ein elektronischer Fensterklang kann dagegen einen schnellen Attack und einen etwas längeren Release haben.
+
+3.6 Transient — Transiente
+
+Die Transiente ist der schnelle erste Teil eines Klangs und hilft oft dabei, den Zeitpunkt seines Auftretens zu bestimmen.
+
+Zum Beispiel:
+
+- Beginn eines Klicks.
+- Leichter Schlag.
+- Kleiner Aufprall.
+- Beginn eines Tastentons.
+
+Ist der Klang ohne klar erkennbare Transiente zu weich, kann er undefiniert wirken.
+
+Ist sie zu scharf, kann der Klang störend werden.
+
+3.7 Timbre — Klangfarbe
+
+Die Klangfarbe sorgt dafür, dass zwei Klänge unterschiedlich klingen, selbst wenn sie ungefähr dieselbe Frequenz und denselben Pegel haben.
+
+Ein Klang kann sein:
+
+- metallisch.
+- glasig.
+- plastisch.
+- weich.
+- digital.
+- luftig.
+- holzig.
+- mechanisch.
+
+Die Wahl der Klangfarbe gehört zu den wichtigsten Elementen beim Aufbau der Identität eines Produkts.
+
+3.8 Pitch — Tonhöhe
+
+Pitch ist die wahrgenommene Höhe oder Tiefe eines Klangs.
+
+Eine Anhebung der Tonhöhe kann den Klang kleiner, leichter oder schärfer wirken lassen; eine Absenkung kann ihn tiefer oder schwerer wirken lassen.
+
+Die Wirkung hängt jedoch vom Ausgangsmaterial und der Bearbeitungsmethode ab.
+
+3.9 Duration — Dauer
+
+Die Dauer ist ein grundlegendes Element der Identität eines Effekts.
+
+Derselbe Klang kann:
+
+- schnell und direkt wirken, wenn er kurz ist.
+- weich wirken, wenn er etwas länger anhält.
+- schwer wirken, wenn er einen längeren Nachklang hat.
+- angespannt wirken, wenn er allmählich ansteigt und dann abbricht.
+
+Es gibt keine einheitliche Dauer für alle Soundeffekte.
+
+---
+
+4. Familien von Soundeffekten
+
+Dies sind die wichtigsten Klangfamilien, die Sie für Werbung zu Software und Apps sowie für Motion Graphics benötigen.
+
+4.1 Click / Tap / Tick
+
+Sehr kurze Klänge, die Interaktion oder Berührung anzeigen.
+
+Verwendung:
+
+- Drücken einer Schaltfläche.
+- Anklicken eines Elements.
+- Aktivieren einer Option.
+- Auswählen eines Elements.
+- Bestätigen einer kleinen Auswahl.
+
+Mögliche Eigenschaften:
+
+- Kurze Dauer.
+- Klarer Anfang.
+- Kleiner Klangkörper.
+- Kurzer oder fehlender Nachklang.
+
+Ungefähre Unterschiede:
+
+- Click: ein Klick.
+- Tap: eine weichere Berührung.
+- Tick: ein präziser Klang, der an eine kleine mechanische Bewegung erinnert.
+
+4.2 Pop
+
+Ein kurzer Klang, der das Gefühl vermittelt, dass etwas erscheint oder sich ausdehnt.
+
+Verwendung:
+
+- Erscheinen einer Karte.
+- Erscheinen eines Fensters.
+- Hervortreten eines Elements aus einer Schaltfläche.
+- Erscheinen einer Benachrichtigung.
+- Bewegung eines Elements an seine Position.
+
+Ein Pop kann sein:
+
+- weich.
+- plastisch.
+- digital.
+- luftig.
+- leicht tief.
+
+4.3 Confirmation Sounds
+
+Klänge, die den Erfolg oder Abschluss eines Ereignisses bestätigen.
+
+Verwendung:
+
+- Erfolgreicher Vorgang.
+- Speichern einer Datei.
+- Abschluss eines Uploads.
+- Aktivieren einer Einstellung.
+- Erfolgreiche Anmeldung.
+
+Der Klang kann aus einem einzelnen Ton oder zwei kurzen Tönen bestehen.
+
+Wichtig ist, dass er klar und von normalen Navigationsklängen unterscheidbar ist.
+
+4.4 Whoosh / Sweep
+
+Klänge für Bewegung und Übergänge.
+
+Verwendung:
+
+- Szenenübergang.
+- Bewegung einer Karte.
+- Erscheinen eines Elements von einer Bildschirmseite.
+- Verschwinden eines Elements.
+- Kamerabewegung.
+- Schnelle Bewegung einer Überschrift.
+
+Der Klang kann sein:
+
+- Air Whoosh.
+- Digital Sweep.
+- Soft Sweep.
+- Reverse Sweep.
+- Short Transition.
+
+4.5 Mechanical / Detent / Latch
+
+Klänge, die den Eindruck eines mechanischen Vorgangs vermitteln.
+
+Verwendung:
+
+- Toggle.
+- Slider.
+- Switch.
+- Einrasten einer Karte.
+- Sperren oder Entsperren eines Elements.
+- Bewegung einer Oberfläche mit technischem Charakter.
+
+Sie können aus Aufnahmen oder synthetischen Ebenen aufgebaut werden.
+
+4.6 Digital Blips
+
+Kurze elektronische Klänge.
+
+Verwendung:
+
+- Ändern von Zahlen.
+- Daten.
+- Statistiken.
+- Erscheinen von Informationen.
+- Oberflächen für künstliche Intelligenz.
+- Laden.
+- Bewegung von Anzeigen.
+
+Sie können aus einem kurzen Ton oder einer Folge mehrerer Töne bestehen.
+
+4.7 Data / Count-up
+
+Klänge, die die Änderung von Zahlen begleiten.
+
+Beispiel:
+
+Ein Zähler bewegt sich von 0 auf 1000.
+
+Dazu kann eine Reihe von Ticks oder Blips verwendet werden, deren Geschwindigkeit oder Tonhöhe sich während der Bewegung verändert.
+
+Lassen Sie nicht unbedingt jede Zahl einen Klang erzeugen; das kann zu Lärm werden.
+
+4.8 Air / Texture
+
+Leichte Klangebenen, die ein Gefühl von Bewegung oder Raum hinzufügen.
+
+Zum Beispiel:
+
+- Air.
+- Soft Hiss.
+- Subtle Noise.
+- Texture.
+- Light Rumble.
+
+Sie sollten sehr vorsichtig und in der Regel mit niedrigem Pegel eingesetzt werden.
+
+4.9 Reverse Sounds
+
+Klänge, die so wirken, als würden sie die Bewegung auf einen bestimmten Moment hinziehen.
+
+Sie werden manchmal verwendet vor:
+
+- dem Erscheinen eines Logos.
+- einem wichtigen Übergang.
+- dem Enthüllen eines Elements.
+- einem visuellen Aufprall.
+- dem Beginn einer Szene.
+
+Sie können erzeugt werden, indem ein anderer Klang rückwärts abgespielt wird, oder durch Noise und eine Volume Envelope.
+
+4.10 Logo Stings
+
+Ein kurzer Klang, der die Marke repräsentiert.
+
+Er ist nicht einfach nur ein kräftiger Schlag, sondern eine Klangsignatur, die wiedererkennbar sein kann.
+
+Er kann bestehen aus:
+
+- einem Ton.
+- einem Pop.
+- einem Digital Blip.
+- einer luftigen Ebene.
+- einer kurzen Frequenzbewegung.
+
+---
+
+5. Methoden zur Klangerzeugung
+
+Es gibt vier Hauptmethoden, die Sie lernen sollten.
+
+5.1 Synthesis — Synthese
+
+Erzeugen eines elektronischen Klangs von Grund auf mit Klanggeneratoren.
+
+Geeignet für:
+
+- Clicks.
+- Blips.
+- Tones.
+- Digital Pops.
+- Sweeps.
+- Rises.
+- einige Arten von Bewegungsgeräuschen.
+
+5.2 Foley — Realaufnahmen
+
+Aufnehmen realer Gegenstände und anschließendes Bearbeiten.
+
+Zum Beispiel:
+
+- Tasten drücken.
+- Kunststoff berühren.
+- Eine Dose öffnen.
+- Papier bewegen.
+- Einen leichten Gegenstand anstoßen.
+- Glas berühren.
+- Einen Schlüssel bewegen.
+
+Eine gewöhnliche Aufnahme mag zunächst ungeeignet klingen. Nach dem Schneiden, Bearbeiten und Verarbeiten kann sie jedoch zu einem ausgezeichneten digitalen Effekt werden.
+
+5.3 Sampling — Samples verwenden
+
+Verwendung einer bereits vorhandenen Aufnahme und anschließende Bearbeitung.
+
+Die Quelle kann sein:
+
+- eine kostenlose Bibliothek.
+- eine eigene Aufnahme.
+- ein lizenziertes Sample.
+- ein zuvor erzeugter Klang.
+
+5.4 Layering — Ebenen kombinieren
+
+Mehrere Klänge miteinander kombinieren, um einen neuen Klang zu bilden.
+
+Zum Beispiel:
+
+Click + Plastic Tap + Digital Tone = zusammengesetzter UI Click.
+
+Diese Methode ist sehr wichtig, denn sie ermöglicht es, einen eigenen Klang zu gestalten, anstatt eine fertige Datei unverändert zu verwenden.
+
+---
+
+6. Klangerzeugung durch elektronische Synthese
+
+In diesem Abschnitt lernen Sie, wie Sie Klänge erzeugen können, auch wenn Sie keine fertige Audiodatei besitzen.
+
+6.1 Grundlegende Werkzeuge
+
+Mit Audacity lassen sich folgende Klänge erzeugen:
+
+- Tone.
+- Noise.
+- Chirp.
+- Silence.
+- Rhythm.
+- Pluck.
+-
+https://www.audacityteam.org/manual/generators/ https://www.audacityteam.org/ https://www.reaper.fm/ https://www.blackmagicdesign.com/products/davinciresolve https://github.com/Robj1925/free-sfx-library https://kenney.nl/assets/interface-sounds https://kenney.nl/ https://freesound.org/ https://pixabay.com/sound-effects/ https://developer.apple.com/videos/play/wwdc2017/803/ https://www.acoustics.asn.au/conference_proceedings/AAS2025/papers/p125.pdf https://onlinelibrary.wiley.com/doi/10.1155/hbe2/5925146 https://pub.dega-akustik.de/ICA2019/data/articles/000354.pdf https://m2.material.io/design/sound/about-sound.html https://design.samsung.com/global/contents/one-ui/download/oneui_design_guide_eng.pdf https://www.audacityteam.org/manual/generators/ https://www.audacityteam.org/manual/menu-bar/generate/ https://www.audacityteam.org/manual/effects/noise-removal-and-repair/noise-reduction/ https://support.audacityteam.org/audio-editing/reducing-dynamic-range-compressor-limiter https://github.com/Robj1925/free-sfx-library https://kenney.nl/assets/interface-sounds https://freesound.org/ https://freesound.org/help/faq/ https://pixabay.com/sound-effects/</textarea></article></div></main>
+<footer>Resolui, MIT License</footer>
+
+</body></html>

@@ -1,0 +1,1273 @@
+<!doctype html><html lang="zh-CN" dir="ltr" data-theme="dark"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>声音设计理论指南（阿拉伯语） | Resolui</title><meta name="description" content="AI 技能：生成柔和、逐帧同步的音效，全部合成。">
+<link rel="canonical" href="https://www.resolui.of.to/zh-CN/docs/guide/">
+<meta property="og:type" content="website"><meta property="og:url" content="https://www.resolui.of.to/zh-CN/docs/guide/"><meta property="og:title" content="Resolui | 让无声视频发声"><meta property="og:description" content="AI 技能：生成柔和、逐帧同步的音效，全部合成。"><meta property="og:image" content="https://raw.githubusercontent.com/Aymendjmax/resolui-social-cover/main/cover.png"><meta property="og:image:width" content="1280"><meta property="og:image:height" content="640"><meta name="twitter:card" content="summary_large_image">
+<script>try{var t=localStorage.getItem('t');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+<link rel="icon" href="../../../assets/icon.svg"><link rel="preload" href="../../../assets/fonts/sora-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../../assets/app.css"><script src="../../../assets/app.js" defer></script></head>
+<body>
+<div class="bg" aria-hidden="true"><i></i><i></i><i></i></div>
+<header class="glass"><a class="brand" href="../../../zh-CN/"><img class="logo-d" src="../../../assets/logo-dark.svg" alt="Resolui" width="112" height="32"><img class="logo-l" src="../../../assets/logo-light.svg" alt="Resolui" width="112" height="32"></a>
+<a class="tool" href="../../../zh-CN/docs/overview/" aria-label="文档"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 7v14" />
+  <path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z" />
+</svg><span class="wide">文档</span></a>
+<a class="tool" href="https://github.com/Aymendjmax/Resol-ui-motion-sound-skill" target="_blank" rel="noopener" aria-label="GitHub"><svg class="i" aria-hidden="true" fill="currentColor" fill-rule="evenodd" style="flex:none;line-height:1" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><title>Github</title><path d="M12 0c6.63 0 12 5.276 12 11.79-.001 5.067-3.29 9.567-8.175 11.187-.6.118-.825-.25-.825-.56 0-.398.015-1.665.015-3.242 0-1.105-.375-1.813-.81-2.181 2.67-.295 5.475-1.297 5.475-5.822 0-1.297-.465-2.344-1.23-3.169.12-.295.54-1.503-.12-3.125 0 0-1.005-.324-3.3 1.209a11.32 11.32 0 00-3-.398c-1.02 0-2.04.133-3 .398-2.295-1.518-3.3-1.209-3.3-1.209-.66 1.622-.24 2.83-.12 3.125-.765.825-1.23 1.887-1.23 3.169 0 4.51 2.79 5.527 5.46 5.822-.345.294-.66.81-.765 1.577-.69.31-2.415.81-3.495-.973-.225-.354-.9-1.223-1.845-1.209-1.005.015-.405.56.015.781.51.28 1.095 1.327 1.23 1.666.24.663 1.02 1.93 4.035 1.385 0 .988.015 1.916.015 2.196 0 .31-.225.664-.825.56C3.303 21.374-.003 16.867 0 11.791 0 5.276 5.37 0 12 0z"></path></svg><svg class="i star" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z" />
+</svg><span id="stars"></span></a>
+<details class="langs"><summary class="tool" aria-label="Language"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m5 8 6 6" />
+  <path d="m4 14 6-6 2-3" />
+  <path d="M2 5h12" />
+  <path d="M7 2h1" />
+  <path d="m22 22-5-10-5 10" />
+  <path d="M14 18h6" />
+</svg><span>ZH</span></summary><div class="menu"><a href="../../../en/docs/guide/" data-lang="en" lang="en">English</a><a href="../../../docs/guide/" data-lang="ar" lang="ar">العربية</a><a href="../../../es/docs/guide/" data-lang="es" lang="es">Español</a><a href="../../../fr/docs/guide/" data-lang="fr" lang="fr">Français</a><a href="../../../de/docs/guide/" data-lang="de" lang="de">Deutsch</a><a href="../../../pt-BR/docs/guide/" data-lang="pt-BR" lang="pt-BR">Português (BR)</a><a href="../../../ru/docs/guide/" data-lang="ru" lang="ru">Русский</a><a href="../../../zh-CN/docs/guide/" data-lang="zh-CN" lang="zh-CN" class="on">简体中文</a><a href="../../../ja/docs/guide/" data-lang="ja" lang="ja">日本語</a><a href="../../../ko/docs/guide/" data-lang="ko" lang="ko">한국어</a><a href="../../../tr/docs/guide/" data-lang="tr" lang="tr">Türkçe</a><a href="../../../hi/docs/guide/" data-lang="hi" lang="hi">हिन्दी</a><a href="../../../id/docs/guide/" data-lang="id" lang="id">Bahasa Indonesia</a></div></details>
+<button class="tool" id="theme" type="button" aria-label="Theme"><span class="sun"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <circle cx="12" cy="12" r="4" />
+  <path d="M12 2v2" />
+  <path d="M12 20v2" />
+  <path d="m4.93 4.93 1.41 1.41" />
+  <path d="m17.66 17.66 1.41 1.41" />
+  <path d="M2 12h2" />
+  <path d="M20 12h2" />
+  <path d="m6.34 17.66-1.41 1.41" />
+  <path d="m19.07 4.93-1.41 1.41" />
+</svg></span><span class="moon"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
+</svg></span></button></header>
+<main data-copied="已复制"><div class="docs"><details class="side glass" open><summary><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M3 12h.01" />
+  <path d="M3 18h.01" />
+  <path d="M3 6h.01" />
+  <path d="M8 12h13" />
+  <path d="M8 18h13" />
+  <path d="M8 6h13" />
+</svg>声音设计理论指南（阿拉伯语）</summary><nav><div class="group"><h4>从这里开始</h4><a href="../../../zh-CN/docs/overview/">概览</a><a href="../../../zh-CN/docs/start/">快速上手</a></div><div class="group"><h4>技能</h4><a href="../../../zh-CN/docs/skill/">AI 操作手册</a><a href="../../../zh-CN/docs/events/">事件目录</a><a href="../../../zh-CN/docs/identity/">品牌声音配方</a><a href="../../../zh-CN/docs/interview/">访谈问题库</a><a href="../../../zh-CN/docs/craft/">技艺指南</a><a href="../../../zh-CN/docs/sources/">资料来源</a></div><div class="group"><h4>指南</h4><a href="../../../zh-CN/docs/guide/" aria-current="page">声音设计理论指南（阿拉伯语）</a><a href="../../../zh-CN/docs/story/">示例是如何做成的</a><a href="../../../zh-CN/docs/soundmap/">Clyro 声音图</a></div><div class="group"><h4>项目</h4><a href="../../../zh-CN/docs/arch/">架构</a><a href="../../../zh-CN/docs/brand/">品牌指南</a><a href="../../../zh-CN/docs/contrib/">参与贡献</a><a href="../../../zh-CN/docs/changes/">更新日志</a></div></nav></details>
+<article class="glass"><button class="copymd" type="button"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <rect width="14" height="14" x="8" y="8" rx="2" ry="2" />
+  <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" />
+</svg><span>复制为 Markdown</span></button><div class="md" lang="zh-CN" dir="ltr"><p>综合指南：UI 广告与动态图形音效设计及制作</p>
+<p>现代产品音效设计 · UI 动态图形 · 音频制作</p>
+<p>版本：1.0
+语言：阿拉伯语
+目标：从零开始学习音效设计与制作，而不是只下载现成音效。</p>
+<hr>
+<p>目录</p>
+<ol>
+<li>我们要学习什么领域？</li>
+<li>理解画面与声音之间的关系</li>
+<li>必须理解的声音基础知识</li>
+<li>音效类别</li>
+<li>声音制作方法</li>
+<li>通过电子合成 Synthesis 制作声音</li>
+<li>通过 Foley 与 Field Recording 录制制作声音</li>
+<li>通过 Sound Layering 分层构建声音</li>
+<li>Audio Processing 音频处理</li>
+<li>Whoosh &amp; Sweep 动态音效设计</li>
+<li>UI Sound Design 用户界面音效设计</li>
+<li>产品声音标识设计</li>
+<li>Animation Sync 动画同步</li>
+<li>工具与软件</li>
+<li>免费音源</li>
+<li>许可与使用权</li>
+<li>音效库管理</li>
+<li>广告制作完整工作流程</li>
+<li>分步实操</li>
+<li>混音与导出</li>
+<li>常见错误</li>
+<li>从零开始的训练计划</li>
+<li>实践练习</li>
+<li>结果评估标准</li>
+<li>术语表</li>
+<li>最终检查清单</li>
+<li>参考资料</li>
+</ol>
+<hr>
+<ol>
+<li>我们要学习什么领域？</li>
+</ol>
+<p>本指南涉及的领域融合了多个专业方向：</p>
+<ul>
+<li>Sound Design：声音设计与声音标识塑造。</li>
+<li>UI Sound Design：界面交互音效设计。</li>
+<li>Product Sound Design：设计能够体现数字产品个性的声音。</li>
+<li>Motion Graphics Sound Design：设计伴随运动、转场和动画元素的声音。</li>
+<li>Foley：录制真实声音，并将其用于制作新的音效。</li>
+<li>Sound Synthesis：从零生成电子声音。</li>
+<li>Audio Post-production：处理、混合声音，并将其制作成最终视频所需的格式。</li>
+</ul>
+<p>这些专业方向并不完全相同，但在专业数字广告的制作过程中会彼此交叉。</p>
+<p>1.1 我们希望达到什么效果？</p>
+<p>想象一则应用广告：</p>
+<ul>
+<li>应用图标出现。</li>
+<li>一张卡片从屏幕一侧滑入。</li>
+<li>用户按下一个按钮。</li>
+<li>一个新窗口出现。</li>
+<li>统计数字快速变化。</li>
+<li>按钮状态从 OFF 变为 ON。</li>
+<li>成功消息出现。</li>
+<li>广告最后显示图标。</li>
+</ul>
+<p>要求并不是为所有这些事件各添加一个声音。</p>
+<p>要求是设计一组协调一致的声音，每个声音都有自己的作用、个性和合适的时机。</p>
+<p>例如：</p>
+<p>可见事件| 音效构想
+图标出现| 独特的品牌短音效
+卡片出现| 带有运动感的柔和 Pop
+按下按钮| 精确的 Click 或 Tap
+Toggle 激活| Tick 或 Switch
+窗口出现| 轻柔的 Whoosh 加 Pop
+计数器滚动| Digital Ticks 或 Data Blips
+操作成功| Confirmation Tone
+场景切换| Sweep 或 Transition
+元素消失| Reverse 或 Soft Tail</p>
+<p>这些只是示例；没有规定说每个按钮都必须发出声音。</p>
+<p>1.2 什么样的声音才算好？</p>
+<p>在这一领域，好的声音应该：</p>
+<ol>
+<li>清晰：无需大幅提高音量就能辨认。</li>
+<li>合适：能反映我们看到的动作性质。</li>
+<li>协调：属于同一种声音标识。</li>
+<li>需要时足够短：不会喧宾夺主。</li>
+<li>时机准确：在正确的时刻发生。</li>
+<li>不刺耳：重复播放时不会令人疲倦。</li>
+<li>干净：没有杂音或意外削波。</li>
+</ol>
+<p>Apple 的音效设计指南强调，声音应符合产品美学、清晰且不刺耳，并且应适度使用。指南还指出，静默是设计的重要组成部分，而不只是声音的缺失。</p>
+<hr>
+<ol start="2">
+<li>理解画面与声音之间的关系</li>
+</ol>
+<p>在制作任何声音之前，必须理解画面中发生了什么。</p>
+<p>2.1 声音不是装饰</p>
+<p>声音可以发挥不同作用：</p>
+<p>作用一：Feedback</p>
+<p>告知观众某个事件已经发生。</p>
+<p>示例：按下按钮后出现 Click 声。</p>
+<p>作用二：Emphasis</p>
+<p>强调重要的视觉事件。</p>
+<p>示例：主要卡片出现后跟随一个轻柔的 Pop。</p>
+<p>作用三：Movement</p>
+<p>让运动呈现速度感或方向感。</p>
+<p>示例：窗口从左向右移动时，跟随一个短促的 Sweep。</p>
+<p>作用四：Personality</p>
+<p>赋予产品声音个性。</p>
+<p>示例：金融应用可能使用干净、精准的声音，而创意应用可能使用更活泼的声音。</p>
+<p>作用五：Hierarchy</p>
+<p>体现元素的重要性。</p>
+<p>小按钮出现的声音不应与公司图标出现的声音一样突出。</p>
+<p>2.2 从分析运动开始</p>
+<p>观看广告时，问问自己：</p>
+<ul>
+<li>哪个元素在运动？</li>
+<li>它是突然出现还是逐渐出现？</li>
+<li>它移动得快还是慢？</li>
+<li>它是突然停止还是逐渐停下？</li>
+<li>是否发生碰撞或接触？</li>
+<li>元素是沉重还是轻盈？</li>
+<li>这个运动是主要的还是次要的？</li>
+<li>我们真的需要声音吗？</li>
+</ul>
+<p>示例：</p>
+<p>一张卡片从下方出现，并停在屏幕中央。</p>
+<p>分析：</p>
+<ol>
+<li>动作开始：需要体现启动感。</li>
+<li>动作过程中：可能需要柔和的 Whoosh。</li>
+<li>停止瞬间：可能需要轻微的 Pop 或 Tap。</li>
+<li>停止之后：可以添加一个极短的 Tail。</li>
+</ol>
+<p>不必总是使用这四个音层。</p>
+<p>2.3 Sound Map</p>
+<p>声音地图是一张将可见事件与声音联系起来的表格。</p>
+<p>示例：</p>
+<p>时间| 事件| 声音| 优先级
+00:00| 图标出现| Logo Sound| 高
+00:01| 标题出现| Soft Pop| 中
+00:02| 屏幕转场| Whoosh| 中
+00:03| 按下按钮| Click| 高
+00:04| 卡片出现| Pop + Tick| 中
+00:06| 数字变化| Data Blips| 低
+00:08| 成功消息| Confirmation| 高
+00:10| 广告结束| Logo Sound| 高</p>
+<p>这张地图能避免随意添加声音，并帮助合理分配音效。</p>
+<hr>
+<ol start="3">
+<li>必须理解的声音基础知识</li>
+</ol>
+<p>开始之前，你不需要学习学术性的声学工程，但有一些基础概念会直接影响作品质量。</p>
+<p>3.1 Frequency — 频率</p>
+<p>频率是声波每秒振动的次数，单位为 Hertz 或 Hz。</p>
+<p>简单来说：</p>
+<ul>
+<li>低频：声音低沉。</li>
+<li>中频：声音更清晰、更突出。</li>
+<li>高频：声音尖锐或明亮。</li>
+</ul>
+<p>大致示例：</p>
+<p>范围| 常见听感
+20–100 Hz| 极低沉
+100–300 Hz| 厚实、饱满
+300–2000 Hz| 许多声音清晰度的重要组成部分
+2000–6000 Hz| 细节与存在感
+6000–12000 Hz| 明亮感与尖锐细节
+12000 Hz 以上| 空气感与高频细节</p>
+<p>这些划分只是大致范围，并非适用于所有声音的固定界限。</p>
+<p>在 UI 音效中，中高频可能对呈现细节很重要，而低频不一定总有用，尤其是通过小型手机扬声器收听时。</p>
+<p>3.2 Amplitude — 振幅</p>
+<p>振幅与音频信号的强度有关。</p>
+<p>振幅越高，信号电平越高，但这并不意味着声音一定更好听。</p>
+<p>声音过响可能令人不适，或导致 Clipping。</p>
+<p>3.3 Decibel — 分贝</p>
+<p>dB 用于表示音量或音量变化。</p>
+<p>在数字音频软件中，你通常会看到 dBFS，它是相对于数字上限的信号电平度量。</p>
+<ul>
+<li>0 dBFS 是上限。</li>
+<li>负值表示较低的电平。</li>
+<li>超过数字上限会导致 Clipping。</li>
+</ul>
+<p>3.4 Waveform — 波形</p>
+<p>波形是信号随时间变化的视觉表示。</p>
+<p>基本波形包括：</p>
+<ul>
+<li>Sine Wave：平滑而简单的波形。</li>
+<li>Square Wave：富含谐波，呈现数字感或尖锐感。</li>
+<li>Sawtooth Wave：富含谐波。</li>
+<li>Triangle Wave：类似正弦波，但谐波成分不同。</li>
+<li>Noise：非周期性信号，包含宽广的频率成分。</li>
+</ul>
+<p>这些波形在生成电子声音时很重要。</p>
+<p>3.5 Envelope — 音量包络</p>
+<p>包络描述声音电平如何随时间变化。</p>
+<p>其中最著名的模型是 ADSR：</p>
+<ul>
+<li>Attack：声音达到峰值所需的时间。</li>
+<li>Decay：从峰值下降到持续电平的过程。</li>
+<li>Sustain：事件持续期间的声音电平。</li>
+<li>Release：事件结束后声音消失所需的时间。</li>
+</ul>
+<p>示例：</p>
+<p>短促的 Click 可能具有极快的 Attack 和较短的 Release。</p>
+<p>电子窗口音效则可能具有快速的 Attack 和略长一些的 Release。</p>
+<p>3.6 Transient — 瞬态</p>
+<p>Transient 是声音开头快速出现的部分，通常有助于确定声音发生的时刻。</p>
+<p>例如：</p>
+<ul>
+<li>点击的开头。</li>
+<li>轻微敲击。</li>
+<li>轻微碰撞。</li>
+<li>按键声的开头。</li>
+</ul>
+<p>如果声音太柔和，没有明显的 Transient，听起来可能会缺乏明确感。</p>
+<p>如果声音过于尖锐，则可能令人不适。</p>
+<p>3.7 Timbre — 音色</p>
+<p>音色能让两个声音即使频率和电平大致相同，听起来仍然不同。</p>
+<p>声音可以是：</p>
+<ul>
+<li>金属质感。</li>
+<li>玻璃质感。</li>
+<li>塑料质感。</li>
+<li>柔和。</li>
+<li>数字感。</li>
+<li>空气感。</li>
+<li>木质感。</li>
+<li>机械感。</li>
+</ul>
+<p>音色选择是塑造产品声音标识最重要的要素之一。</p>
+<p>3.8 Pitch — 音高</p>
+<p>Pitch 是声音高低的听觉感受。</p>
+<p>提高 Pitch 可能让声音更小巧、更轻或更尖锐；降低 Pitch 则可能让声音更低沉或更厚重。</p>
+<p>不过，具体效果取决于原始素材和处理方式。</p>
+<p>3.9 Duration — 时长</p>
+<p>时长是音效标识的关键要素。</p>
+<p>同一个声音可能听起来：</p>
+<ul>
+<li>短促时显得快速直接。</li>
+<li>稍长时显得柔和。</li>
+<li>带有较长尾音时显得厚重。</li>
+<li>逐渐升高后突然中断时显得紧张。</li>
+</ul>
+<p>没有适用于所有音效的统一时长。</p>
+<hr>
+<ol start="4">
+<li>音效类别</li>
+</ol>
+<p>以下是软件、应用和动态图形广告中最常用的音效类别。</p>
+<p>4.1 Click / Tap / Tick</p>
+<p>非常短促的声音，用来表示交互或接触。</p>
+<p>用途：</p>
+<ul>
+<li>按下按钮。</li>
+<li>点击元素。</li>
+<li>激活选项。</li>
+<li>选择元素。</li>
+<li>确认较小的选择。</li>
+</ul>
+<p>可能的特征：</p>
+<ul>
+<li>时长短。</li>
+<li>开头清晰。</li>
+<li>声音主体小。</li>
+<li>尾音很短或没有尾音。</li>
+</ul>
+<p>大致区别：</p>
+<ul>
+<li>Click：点击声。</li>
+<li>Tap：更柔和的触碰声。</li>
+<li>Tick：类似细小机械运动的精准声音。</li>
+</ul>
+<p>4.2 Pop</p>
+<p>短促的声音，带来某物出现或展开的感觉。</p>
+<p>用途：</p>
+<ul>
+<li>卡片出现。</li>
+<li>窗口出现。</li>
+<li>元素从按钮中弹出。</li>
+<li>通知出现。</li>
+<li>元素移动到位。</li>
+</ul>
+<p>Pop 可以是：</p>
+<ul>
+<li>柔和的。</li>
+<li>塑料质感的。</li>
+<li>数字感的。</li>
+<li>空气感的。</li>
+<li>略带低沉感的。</li>
+</ul>
+<p>4.3 Confirmation Sounds</p>
+<p>用于确认事件成功或完成的声音。</p>
+<p>用途：</p>
+<ul>
+<li>操作成功。</li>
+<li>文件已保存。</li>
+<li>上传完成。</li>
+<li>设置已激活。</li>
+<li>登录成功。</li>
+</ul>
+<p>声音可以是一个音符，也可以是两个短音符。</p>
+<p>重要的是要让它足够清晰，并与常规导航声音有所区别。</p>
+<p>4.4 Whoosh / Sweep</p>
+<p>表现运动和转场的声音。</p>
+<p>用途：</p>
+<ul>
+<li>场景转场。</li>
+<li>卡片移动。</li>
+<li>元素从屏幕侧边进入。</li>
+<li>元素离开。</li>
+<li>镜头移动。</li>
+<li>标题快速移动。</li>
+</ul>
+<p>声音可以是：</p>
+<ul>
+<li>Air Whoosh。</li>
+<li>Digital Sweep。</li>
+<li>Soft Sweep。</li>
+<li>Reverse Sweep。</li>
+<li>Short Transition。</li>
+</ul>
+<p>4.5 Mechanical / Detent / Latch</p>
+<p>营造机械结构存在感的声音。</p>
+<p>用途：</p>
+<ul>
+<li>Toggle。</li>
+<li>Slider。</li>
+<li>Switch。</li>
+<li>卡片卡入到位。</li>
+<li>元素锁定或解锁。</li>
+<li>具有科技感的界面运动。</li>
+</ul>
+<p>可以使用录制的声音或合成音层来制作。</p>
+<p>4.6 Digital Blips</p>
+<p>短促的电子声音。</p>
+<p>用途：</p>
+<ul>
+<li>数字变化。</li>
+<li>数据。</li>
+<li>统计信息。</li>
+<li>信息出现。</li>
+<li>人工智能界面。</li>
+<li>加载。</li>
+<li>指示器运动。</li>
+</ul>
+<p>可以是一个短音，也可以是一组连续音符。</p>
+<p>4.7 Data / Count-up</p>
+<p>伴随数字变化的声音。</p>
+<p>示例：</p>
+<p>计数器从 0 变化到 1000。</p>
+<p>可以使用一组 Ticks 或 Blips，并在运动过程中改变其速度或音高。</p>
+<p>不必让每个数字都发出声音，否则可能变成噪声。</p>
+<p>4.8 Air / Texture</p>
+<p>增添运动感或空间感的轻柔音层。</p>
+<p>例如：</p>
+<ul>
+<li>Air。</li>
+<li>Soft Hiss。</li>
+<li>Subtle Noise。</li>
+<li>Texture。</li>
+<li>Light Rumble。</li>
+</ul>
+<p>应非常谨慎地使用，通常音量较低。</p>
+<p>4.9 Reverse Sounds</p>
+<p>听起来像是将动作拉向某个特定时刻的声音。</p>
+<p>有时用于以下事件之前：</p>
+<ul>
+<li>图标出现。</li>
+<li>重要转场。</li>
+<li>元素揭示。</li>
+<li>视觉碰撞。</li>
+<li>场景开始。</li>
+</ul>
+<p>可以通过反转其他声音来制作，也可以用 Noise 和 Volume Envelope 生成。</p>
+<p>4.10 Logo Stings</p>
+<p>代表品牌的短音效。</p>
+<p>它不只是一次强烈的声音冲击，而是可以被辨认出来的声音标识。</p>
+<p>可能由以下元素组成：</p>
+<ul>
+<li>音符。</li>
+<li>Pop。</li>
+<li>Digital Blip。</li>
+<li>空气感音层。</li>
+<li>短促的频率变化。</li>
+</ul>
+<hr>
+<ol start="5">
+<li>声音制作方法</li>
+</ol>
+<p>有四种主要方法需要学习。</p>
+<p>5.1 Synthesis — 合成</p>
+<p>使用声音合成器从零创建电子声音。</p>
+<p>适用于：</p>
+<ul>
+<li>Clicks。</li>
+<li>Blips。</li>
+<li>Tones。</li>
+<li>Digital Pops。</li>
+<li>Sweeps。</li>
+<li>Rises。</li>
+<li>某些运动音效。</li>
+</ul>
+<p>5.2 Foley — 实录</p>
+<p>录制真实物体发出的声音，然后进行修改。</p>
+<p>例如：</p>
+<ul>
+<li>按下按钮。</li>
+<li>触摸塑料。</li>
+<li>打开盒子。</li>
+<li>移动纸张。</li>
+<li>轻微撞击物体。</li>
+<li>触摸玻璃。</li>
+<li>移动钥匙。</li>
+</ul>
+<p>一开始，普通物体的录音可能听起来不合适，但经过剪辑、修改和处理后，它们可以成为非常出色的数字音效。</p>
+<p>5.3 Sampling — 采样</p>
+<p>使用已有录音，然后进行修改。</p>
+<p>音源可能来自：</p>
+<ul>
+<li>免费音效库。</li>
+<li>你自己的录音。</li>
+<li>获得许可的采样。</li>
+<li>之前生成的声音。</li>
+</ul>
+<p>5.4 Layering — 分层</p>
+<p>将多个声音融合，构成新的声音。</p>
+<p>例如：</p>
+<p>Click + Plastic Tap + Digital Tone = 复合 UI Click。</p>
+<p>这种方法非常重要，因为它可以让你制作定制声音，而不是原样使用现成音频文件。</p>
+<hr>
+<ol start="6">
+<li>通过电子合成 Synthesis 制作声音</li>
+</ol>
+<p>本阶段将教你在没有现成音频文件的情况下制作声音。</p>
+<p>6.1 基础工具</p>
+<p>可以使用 Audacity 生成：</p>
+<ul>
+<li>Tone。</li>
+<li>Noise。</li>
+<li>Chirp。</li>
+<li>Silence。</li>
+<li>Rhythm。</li>
+<li>Pluck。</li>
+<li>通过 Plugins 生成某些类型的附加效果。</li>
+</ul>
+<p>请参阅 Audacity 官方生成器列表：</p>
+<p><a href="https://www.audacityteam.org/manual/generators/">https://www.audacityteam.org/manual/generators/</a></p>
+<p>6.2 制作 Digital Blip</p>
+<p>目标：短促的数字音调。</p>
+<p>步骤：</p>
+<ol>
+<li>打开 Audacity。</li>
+<li>新建项目。</li>
+<li>打开 Generate，然后选择 Tone。</li>
+<li>先选择 Sine。</li>
+<li>选择合适的频率。</li>
+<li>将时长设得较短。</li>
+<li>生成声音。</li>
+<li>如有需要，剪掉开头和结尾。</li>
+<li>使用较短的 Fade Out。</li>
+<li>尝试改变频率，直到找到合适的个性。</li>
+</ol>
+<p>你也可以使用 Square 或 Triangle，但它们可能更尖锐。</p>
+<p>不要把某一个频率值当作固定配方；以听觉判断为准。</p>
+<p>6.3 制作电子 Click</p>
+<p>目标：数字点击声。</p>
+<p>简易方法：</p>
+<ol>
+<li>生成一段非常短的 Noise。</li>
+<li>缩短时长。</li>
+<li>让开头快速出现。</li>
+<li>使用快速 Fade Out。</li>
+<li>尝试使用 High-pass Filter 去除不需要的低频部分。</li>
+<li>如果想要数字感，可以添加一个极短的音调。</li>
+<li>降低电平，避免声音过于尖锐。</li>
+</ol>
+<p>最终效果取决于时长、频谱和包络形状。</p>
+<p>6.4 制作 Pop</p>
+<p>可以从两个音层开始：</p>
+<p>第一层：Body</p>
+<ul>
+<li>短促的低频或中频音调。</li>
+<li>为声音提供主体。</li>
+</ul>
+<p>第二层：Transient</p>
+<ul>
+<li>短促的 Click 或 Noise。</li>
+<li>清晰呈现元素出现的瞬间。</li>
+</ul>
+<p>然后：</p>
+<ol>
+<li>让尖锐的音层先开始。</li>
+<li>让主体紧随其后或与其同时出现。</li>
+<li>剪短尾音。</li>
+<li>调整 Pitch。</li>
+<li>使用 EQ。</li>
+<li>尝试改变各音层的电平。</li>
+</ol>
+<p>6.5 制作 Sweep</p>
+<p>可以通过 Noise 或频率变化的 Tone 来构建 Sweep。</p>
+<p>一般方法：</p>
+<ol>
+<li>生成 Noise 或 Tone。</li>
+<li>如果可以使用 Change Frequency �
+<a href="https://www.audacityteam.org/">https://www.audacityteam.org/</a> <a href="https://www.reaper.fm/">https://www.reaper.fm/</a> <a href="https://www.blackmagicdesign.com/products/davinciresolve">https://www.blackmagicdesign.com/products/davinciresolve</a> <a href="https://github.com/Robj1925/free-sfx-library">https://github.com/Robj1925/free-sfx-library</a> <a href="https://kenney.nl/assets/interface-sounds">https://kenney.nl/assets/interface-sounds</a> <a href="https://kenney.nl/">https://kenney.nl/</a> <a href="https://freesound.org/">https://freesound.org/</a> <a href="https://pixabay.com/sound-effects/">https://pixabay.com/sound-effects/</a> <a href="https://developer.apple.com/videos/play/wwdc2017/803/">https://developer.apple.com/videos/play/wwdc2017/803/</a> <a href="https://www.acoustics.asn.au/conference_proceedings/AAS2025/papers/p125.pdf">https://www.acoustics.asn.au/conference_proceedings/AAS2025/papers/p125.pdf</a> <a href="https://onlinelibrary.wiley.com/doi/10.1155/hbe2/5925146">https://onlinelibrary.wiley.com/doi/10.1155/hbe2/5925146</a> <a href="https://pub.dega-akustik.de/ICA2019/data/articles/000354.pdf">https://pub.dega-akustik.de/ICA2019/data/articles/000354.pdf</a> <a href="https://m2.material.io/design/sound/about-sound.html">https://m2.material.io/design/sound/about-sound.html</a> <a href="https://design.samsung.com/global/contents/one-ui/download/oneui_design_guide_eng.pdf">https://design.samsung.com/global/contents/one-ui/download/oneui_design_guide_eng.pdf</a> <a href="https://www.audacityteam.org/manual/generators/">https://www.audacityteam.org/manual/generators/</a> <a href="https://www.audacityteam.org/manual/menu-bar/generate/">https://www.audacityteam.org/manual/menu-bar/generate/</a> <a href="https://www.audacityteam.org/manual/effects/noise-removal-and-repair/noise-reduction/">https://www.audacityteam.org/manual/effects/noise-removal-and-repair/noise-reduction/</a> <a href="https://support.audacityteam.org/audio-editing/reducing-dynamic-range-compressor-limiter">https://support.audacityteam.org/audio-editing/reducing-dynamic-range-compressor-limiter</a> <a href="https://github.com/Robj1925/free-sfx-library">https://github.com/Robj1925/free-sfx-library</a> <a href="https://kenney.nl/assets/interface-sounds">https://kenney.nl/assets/interface-sounds</a> <a href="https://freesound.org/">https://freesound.org/</a> <a href="https://freesound.org/help/faq/">https://freesound.org/help/faq/</a> <a href="https://pixabay.com/sound-effects/">https://pixabay.com/sound-effects/</a></li>
+</ol>
+</div><textarea class="raw" hidden>综合指南：UI 广告与动态图形音效设计及制作
+
+现代产品音效设计 · UI 动态图形 · 音频制作
+
+版本：1.0
+语言：阿拉伯语
+目标：从零开始学习音效设计与制作，而不是只下载现成音效。
+
+---
+
+目录
+
+1. 我们要学习什么领域？
+2. 理解画面与声音之间的关系
+3. 必须理解的声音基础知识
+4. 音效类别
+5. 声音制作方法
+6. 通过电子合成 Synthesis 制作声音
+7. 通过 Foley 与 Field Recording 录制制作声音
+8. 通过 Sound Layering 分层构建声音
+9. Audio Processing 音频处理
+10. Whoosh &amp; Sweep 动态音效设计
+11. UI Sound Design 用户界面音效设计
+12. 产品声音标识设计
+13. Animation Sync 动画同步
+14. 工具与软件
+15. 免费音源
+16. 许可与使用权
+17. 音效库管理
+18. 广告制作完整工作流程
+19. 分步实操
+20. 混音与导出
+21. 常见错误
+22. 从零开始的训练计划
+23. 实践练习
+24. 结果评估标准
+25. 术语表
+26. 最终检查清单
+27. 参考资料
+
+---
+
+1. 我们要学习什么领域？
+
+本指南涉及的领域融合了多个专业方向：
+
+- Sound Design：声音设计与声音标识塑造。
+- UI Sound Design：界面交互音效设计。
+- Product Sound Design：设计能够体现数字产品个性的声音。
+- Motion Graphics Sound Design：设计伴随运动、转场和动画元素的声音。
+- Foley：录制真实声音，并将其用于制作新的音效。
+- Sound Synthesis：从零生成电子声音。
+- Audio Post-production：处理、混合声音，并将其制作成最终视频所需的格式。
+
+这些专业方向并不完全相同，但在专业数字广告的制作过程中会彼此交叉。
+
+1.1 我们希望达到什么效果？
+
+想象一则应用广告：
+
+- 应用图标出现。
+- 一张卡片从屏幕一侧滑入。
+- 用户按下一个按钮。
+- 一个新窗口出现。
+- 统计数字快速变化。
+- 按钮状态从 OFF 变为 ON。
+- 成功消息出现。
+- 广告最后显示图标。
+
+要求并不是为所有这些事件各添加一个声音。
+
+要求是设计一组协调一致的声音，每个声音都有自己的作用、个性和合适的时机。
+
+例如：
+
+可见事件| 音效构想
+图标出现| 独特的品牌短音效
+卡片出现| 带有运动感的柔和 Pop
+按下按钮| 精确的 Click 或 Tap
+Toggle 激活| Tick 或 Switch
+窗口出现| 轻柔的 Whoosh 加 Pop
+计数器滚动| Digital Ticks 或 Data Blips
+操作成功| Confirmation Tone
+场景切换| Sweep 或 Transition
+元素消失| Reverse 或 Soft Tail
+
+这些只是示例；没有规定说每个按钮都必须发出声音。
+
+1.2 什么样的声音才算好？
+
+在这一领域，好的声音应该：
+
+1. 清晰：无需大幅提高音量就能辨认。
+2. 合适：能反映我们看到的动作性质。
+3. 协调：属于同一种声音标识。
+4. 需要时足够短：不会喧宾夺主。
+5. 时机准确：在正确的时刻发生。
+6. 不刺耳：重复播放时不会令人疲倦。
+7. 干净：没有杂音或意外削波。
+
+Apple 的音效设计指南强调，声音应符合产品美学、清晰且不刺耳，并且应适度使用。指南还指出，静默是设计的重要组成部分，而不只是声音的缺失。
+
+---
+
+2. 理解画面与声音之间的关系
+
+在制作任何声音之前，必须理解画面中发生了什么。
+
+2.1 声音不是装饰
+
+声音可以发挥不同作用：
+
+作用一：Feedback
+
+告知观众某个事件已经发生。
+
+示例：按下按钮后出现 Click 声。
+
+作用二：Emphasis
+
+强调重要的视觉事件。
+
+示例：主要卡片出现后跟随一个轻柔的 Pop。
+
+作用三：Movement
+
+让运动呈现速度感或方向感。
+
+示例：窗口从左向右移动时，跟随一个短促的 Sweep。
+
+作用四：Personality
+
+赋予产品声音个性。
+
+示例：金融应用可能使用干净、精准的声音，而创意应用可能使用更活泼的声音。
+
+作用五：Hierarchy
+
+体现元素的重要性。
+
+小按钮出现的声音不应与公司图标出现的声音一样突出。
+
+2.2 从分析运动开始
+
+观看广告时，问问自己：
+
+- 哪个元素在运动？
+- 它是突然出现还是逐渐出现？
+- 它移动得快还是慢？
+- 它是突然停止还是逐渐停下？
+- 是否发生碰撞或接触？
+- 元素是沉重还是轻盈？
+- 这个运动是主要的还是次要的？
+- 我们真的需要声音吗？
+
+示例：
+
+一张卡片从下方出现，并停在屏幕中央。
+
+分析：
+
+1. 动作开始：需要体现启动感。
+2. 动作过程中：可能需要柔和的 Whoosh。
+3. 停止瞬间：可能需要轻微的 Pop 或 Tap。
+4. 停止之后：可以添加一个极短的 Tail。
+
+不必总是使用这四个音层。
+
+2.3 Sound Map
+
+声音地图是一张将可见事件与声音联系起来的表格。
+
+示例：
+
+时间| 事件| 声音| 优先级
+00:00| 图标出现| Logo Sound| 高
+00:01| 标题出现| Soft Pop| 中
+00:02| 屏幕转场| Whoosh| 中
+00:03| 按下按钮| Click| 高
+00:04| 卡片出现| Pop + Tick| 中
+00:06| 数字变化| Data Blips| 低
+00:08| 成功消息| Confirmation| 高
+00:10| 广告结束| Logo Sound| 高
+
+这张地图能避免随意添加声音，并帮助合理分配音效。
+
+---
+
+3. 必须理解的声音基础知识
+
+开始之前，你不需要学习学术性的声学工程，但有一些基础概念会直接影响作品质量。
+
+3.1 Frequency — 频率
+
+频率是声波每秒振动的次数，单位为 Hertz 或 Hz。
+
+简单来说：
+
+- 低频：声音低沉。
+- 中频：声音更清晰、更突出。
+- 高频：声音尖锐或明亮。
+
+大致示例：
+
+范围| 常见听感
+20–100 Hz| 极低沉
+100–300 Hz| 厚实、饱满
+300–2000 Hz| 许多声音清晰度的重要组成部分
+2000–6000 Hz| 细节与存在感
+6000–12000 Hz| 明亮感与尖锐细节
+12000 Hz 以上| 空气感与高频细节
+
+这些划分只是大致范围，并非适用于所有声音的固定界限。
+
+在 UI 音效中，中高频可能对呈现细节很重要，而低频不一定总有用，尤其是通过小型手机扬声器收听时。
+
+3.2 Amplitude — 振幅
+
+振幅与音频信号的强度有关。
+
+振幅越高，信号电平越高，但这并不意味着声音一定更好听。
+
+声音过响可能令人不适，或导致 Clipping。
+
+3.3 Decibel — 分贝
+
+dB 用于表示音量或音量变化。
+
+在数字音频软件中，你通常会看到 dBFS，它是相对于数字上限的信号电平度量。
+
+- 0 dBFS 是上限。
+- 负值表示较低的电平。
+- 超过数字上限会导致 Clipping。
+
+3.4 Waveform — 波形
+
+波形是信号随时间变化的视觉表示。
+
+基本波形包括：
+
+- Sine Wave：平滑而简单的波形。
+- Square Wave：富含谐波，呈现数字感或尖锐感。
+- Sawtooth Wave：富含谐波。
+- Triangle Wave：类似正弦波，但谐波成分不同。
+- Noise：非周期性信号，包含宽广的频率成分。
+
+这些波形在生成电子声音时很重要。
+
+3.5 Envelope — 音量包络
+
+包络描述声音电平如何随时间变化。
+
+其中最著名的模型是 ADSR：
+
+- Attack：声音达到峰值所需的时间。
+- Decay：从峰值下降到持续电平的过程。
+- Sustain：事件持续期间的声音电平。
+- Release：事件结束后声音消失所需的时间。
+
+示例：
+
+短促的 Click 可能具有极快的 Attack 和较短的 Release。
+
+电子窗口音效则可能具有快速的 Attack 和略长一些的 Release。
+
+3.6 Transient — 瞬态
+
+Transient 是声音开头快速出现的部分，通常有助于确定声音发生的时刻。
+
+例如：
+
+- 点击的开头。
+- 轻微敲击。
+- 轻微碰撞。
+- 按键声的开头。
+
+如果声音太柔和，没有明显的 Transient，听起来可能会缺乏明确感。
+
+如果声音过于尖锐，则可能令人不适。
+
+3.7 Timbre — 音色
+
+音色能让两个声音即使频率和电平大致相同，听起来仍然不同。
+
+声音可以是：
+
+- 金属质感。
+- 玻璃质感。
+- 塑料质感。
+- 柔和。
+- 数字感。
+- 空气感。
+- 木质感。
+- 机械感。
+
+音色选择是塑造产品声音标识最重要的要素之一。
+
+3.8 Pitch — 音高
+
+Pitch 是声音高低的听觉感受。
+
+提高 Pitch 可能让声音更小巧、更轻或更尖锐；降低 Pitch 则可能让声音更低沉或更厚重。
+
+不过，具体效果取决于原始素材和处理方式。
+
+3.9 Duration — 时长
+
+时长是音效标识的关键要素。
+
+同一个声音可能听起来：
+
+- 短促时显得快速直接。
+- 稍长时显得柔和。
+- 带有较长尾音时显得厚重。
+- 逐渐升高后突然中断时显得紧张。
+
+没有适用于所有音效的统一时长。
+
+---
+
+4. 音效类别
+
+以下是软件、应用和动态图形广告中最常用的音效类别。
+
+4.1 Click / Tap / Tick
+
+非常短促的声音，用来表示交互或接触。
+
+用途：
+
+- 按下按钮。
+- 点击元素。
+- 激活选项。
+- 选择元素。
+- 确认较小的选择。
+
+可能的特征：
+
+- 时长短。
+- 开头清晰。
+- 声音主体小。
+- 尾音很短或没有尾音。
+
+大致区别：
+
+- Click：点击声。
+- Tap：更柔和的触碰声。
+- Tick：类似细小机械运动的精准声音。
+
+4.2 Pop
+
+短促的声音，带来某物出现或展开的感觉。
+
+用途：
+
+- 卡片出现。
+- 窗口出现。
+- 元素从按钮中弹出。
+- 通知出现。
+- 元素移动到位。
+
+Pop 可以是：
+
+- 柔和的。
+- 塑料质感的。
+- 数字感的。
+- 空气感的。
+- 略带低沉感的。
+
+4.3 Confirmation Sounds
+
+用于确认事件成功或完成的声音。
+
+用途：
+
+- 操作成功。
+- 文件已保存。
+- 上传完成。
+- 设置已激活。
+- 登录成功。
+
+声音可以是一个音符，也可以是两个短音符。
+
+重要的是要让它足够清晰，并与常规导航声音有所区别。
+
+4.4 Whoosh / Sweep
+
+表现运动和转场的声音。
+
+用途：
+
+- 场景转场。
+- 卡片移动。
+- 元素从屏幕侧边进入。
+- 元素离开。
+- 镜头移动。
+- 标题快速移动。
+
+声音可以是：
+
+- Air Whoosh。
+- Digital Sweep。
+- Soft Sweep。
+- Reverse Sweep。
+- Short Transition。
+
+4.5 Mechanical / Detent / Latch
+
+营造机械结构存在感的声音。
+
+用途：
+
+- Toggle。
+- Slider。
+- Switch。
+- 卡片卡入到位。
+- 元素锁定或解锁。
+- 具有科技感的界面运动。
+
+可以使用录制的声音或合成音层来制作。
+
+4.6 Digital Blips
+
+短促的电子声音。
+
+用途：
+
+- 数字变化。
+- 数据。
+- 统计信息。
+- 信息出现。
+- 人工智能界面。
+- 加载。
+- 指示器运动。
+
+可以是一个短音，也可以是一组连续音符。
+
+4.7 Data / Count-up
+
+伴随数字变化的声音。
+
+示例：
+
+计数器从 0 变化到 1000。
+
+可以使用一组 Ticks 或 Blips，并在运动过程中改变其速度或音高。
+
+不必让每个数字都发出声音，否则可能变成噪声。
+
+4.8 Air / Texture
+
+增添运动感或空间感的轻柔音层。
+
+例如：
+
+- Air。
+- Soft Hiss。
+- Subtle Noise。
+- Texture。
+- Light Rumble。
+
+应非常谨慎地使用，通常音量较低。
+
+4.9 Reverse Sounds
+
+听起来像是将动作拉向某个特定时刻的声音。
+
+有时用于以下事件之前：
+
+- 图标出现。
+- 重要转场。
+- 元素揭示。
+- 视觉碰撞。
+- 场景开始。
+
+可以通过反转其他声音来制作，也可以用 Noise 和 Volume Envelope 生成。
+
+4.10 Logo Stings
+
+代表品牌的短音效。
+
+它不只是一次强烈的声音冲击，而是可以被辨认出来的声音标识。
+
+可能由以下元素组成：
+
+- 音符。
+- Pop。
+- Digital Blip。
+- 空气感音层。
+- 短促的频率变化。
+
+---
+
+5. 声音制作方法
+
+有四种主要方法需要学习。
+
+5.1 Synthesis — 合成
+
+使用声音合成器从零创建电子声音。
+
+适用于：
+
+- Clicks。
+- Blips。
+- Tones。
+- Digital Pops。
+- Sweeps。
+- Rises。
+- 某些运动音效。
+
+5.2 Foley — 实录
+
+录制真实物体发出的声音，然后进行修改。
+
+例如：
+
+- 按下按钮。
+- 触摸塑料。
+- 打开盒子。
+- 移动纸张。
+- 轻微撞击物体。
+- 触摸玻璃。
+- 移动钥匙。
+
+一开始，普通物体的录音可能听起来不合适，但经过剪辑、修改和处理后，它们可以成为非常出色的数字音效。
+
+5.3 Sampling — 采样
+
+使用已有录音，然后进行修改。
+
+音源可能来自：
+
+- 免费音效库。
+- 你自己的录音。
+- 获得许可的采样。
+- 之前生成的声音。
+
+5.4 Layering — 分层
+
+将多个声音融合，构成新的声音。
+
+例如：
+
+Click + Plastic Tap + Digital Tone = 复合 UI Click。
+
+这种方法非常重要，因为它可以让你制作定制声音，而不是原样使用现成音频文件。
+
+---
+
+6. 通过电子合成 Synthesis 制作声音
+
+本阶段将教你在没有现成音频文件的情况下制作声音。
+
+6.1 基础工具
+
+可以使用 Audacity 生成：
+
+- Tone。
+- Noise。
+- Chirp。
+- Silence。
+- Rhythm。
+- Pluck。
+- 通过 Plugins 生成某些类型的附加效果。
+
+请参阅 Audacity 官方生成器列表：
+
+https://www.audacityteam.org/manual/generators/
+
+6.2 制作 Digital Blip
+
+目标：短促的数字音调。
+
+步骤：
+
+1. 打开 Audacity。
+2. 新建项目。
+3. 打开 Generate，然后选择 Tone。
+4. 先选择 Sine。
+5. 选择合适的频率。
+6. 将时长设得较短。
+7. 生成声音。
+8. 如有需要，剪掉开头和结尾。
+9. 使用较短的 Fade Out。
+10. 尝试改变频率，直到找到合适的个性。
+
+你也可以使用 Square 或 Triangle，但它们可能更尖锐。
+
+不要把某一个频率值当作固定配方；以听觉判断为准。
+
+6.3 制作电子 Click
+
+目标：数字点击声。
+
+简易方法：
+
+1. 生成一段非常短的 Noise。
+2. 缩短时长。
+3. 让开头快速出现。
+4. 使用快速 Fade Out。
+5. 尝试使用 High-pass Filter 去除不需要的低频部分。
+6. 如果想要数字感，可以添加一个极短的音调。
+7. 降低电平，避免声音过于尖锐。
+
+最终效果取决于时长、频谱和包络形状。
+
+6.4 制作 Pop
+
+可以从两个音层开始：
+
+第一层：Body
+
+- 短促的低频或中频音调。
+- 为声音提供主体。
+
+第二层：Transient
+
+- 短促的 Click 或 Noise。
+- 清晰呈现元素出现的瞬间。
+
+然后：
+
+1. 让尖锐的音层先开始。
+2. 让主体紧随其后或与其同时出现。
+3. 剪短尾音。
+4. 调整 Pitch。
+5. 使用 EQ。
+6. 尝试改变各音层的电平。
+
+6.5 制作 Sweep
+
+可以通过 Noise 或频率变化的 Tone 来构建 Sweep。
+
+一般方法：
+
+1. 生成 Noise 或 Tone。
+2. 如果可以使用 Change Frequency �
+https://www.audacityteam.org/ https://www.reaper.fm/ https://www.blackmagicdesign.com/products/davinciresolve https://github.com/Robj1925/free-sfx-library https://kenney.nl/assets/interface-sounds https://kenney.nl/ https://freesound.org/ https://pixabay.com/sound-effects/ https://developer.apple.com/videos/play/wwdc2017/803/ https://www.acoustics.asn.au/conference_proceedings/AAS2025/papers/p125.pdf https://onlinelibrary.wiley.com/doi/10.1155/hbe2/5925146 https://pub.dega-akustik.de/ICA2019/data/articles/000354.pdf https://m2.material.io/design/sound/about-sound.html https://design.samsung.com/global/contents/one-ui/download/oneui_design_guide_eng.pdf https://www.audacityteam.org/manual/generators/ https://www.audacityteam.org/manual/menu-bar/generate/ https://www.audacityteam.org/manual/effects/noise-removal-and-repair/noise-reduction/ https://support.audacityteam.org/audio-editing/reducing-dynamic-range-compressor-limiter https://github.com/Robj1925/free-sfx-library https://kenney.nl/assets/interface-sounds https://freesound.org/ https://freesound.org/help/faq/ https://pixabay.com/sound-effects/</textarea></article></div></main>
+<footer>Resolui, MIT License</footer>
+
+</body></html>

@@ -1,0 +1,728 @@
+<!doctype html><html lang="ru" dir="ltr" data-theme="dark"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Руководство по работе для ИИ | Resolui</title><meta name="description" content="ИИ-навык для мягкого звука точно в кадр. Всё синтезируется с нуля.">
+<link rel="canonical" href="https://www.resolui.of.to/ru/docs/skill/">
+<meta property="og:type" content="website"><meta property="og:url" content="https://www.resolui.of.to/ru/docs/skill/"><meta property="og:title" content="Resolui | Озвучьте немое видео"><meta property="og:description" content="ИИ-навык для мягкого звука точно в кадр. Всё синтезируется с нуля."><meta property="og:image" content="https://raw.githubusercontent.com/Aymendjmax/resolui-social-cover/main/cover.png"><meta property="og:image:width" content="1280"><meta property="og:image:height" content="640"><meta name="twitter:card" content="summary_large_image">
+<script>try{var t=localStorage.getItem('t');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+<link rel="icon" href="../../../assets/icon.svg"><link rel="preload" href="../../../assets/fonts/sora-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../../assets/app.css"><script src="../../../assets/app.js" defer></script></head>
+<body>
+<div class="bg" aria-hidden="true"><i></i><i></i><i></i></div>
+<header class="glass"><a class="brand" href="../../../ru/"><img class="logo-d" src="../../../assets/logo-dark.svg" alt="Resolui" width="112" height="32"><img class="logo-l" src="../../../assets/logo-light.svg" alt="Resolui" width="112" height="32"></a>
+<a class="tool" href="../../../ru/docs/overview/" aria-label="Документы"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 7v14" />
+  <path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z" />
+</svg><span class="wide">Документы</span></a>
+<a class="tool" href="https://github.com/Aymendjmax/Resol-ui-motion-sound-skill" target="_blank" rel="noopener" aria-label="GitHub"><svg class="i" aria-hidden="true" fill="currentColor" fill-rule="evenodd" style="flex:none;line-height:1" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><title>Github</title><path d="M12 0c6.63 0 12 5.276 12 11.79-.001 5.067-3.29 9.567-8.175 11.187-.6.118-.825-.25-.825-.56 0-.398.015-1.665.015-3.242 0-1.105-.375-1.813-.81-2.181 2.67-.295 5.475-1.297 5.475-5.822 0-1.297-.465-2.344-1.23-3.169.12-.295.54-1.503-.12-3.125 0 0-1.005-.324-3.3 1.209a11.32 11.32 0 00-3-.398c-1.02 0-2.04.133-3 .398-2.295-1.518-3.3-1.209-3.3-1.209-.66 1.622-.24 2.83-.12 3.125-.765.825-1.23 1.887-1.23 3.169 0 4.51 2.79 5.527 5.46 5.822-.345.294-.66.81-.765 1.577-.69.31-2.415.81-3.495-.973-.225-.354-.9-1.223-1.845-1.209-1.005.015-.405.56.015.781.51.28 1.095 1.327 1.23 1.666.24.663 1.02 1.93 4.035 1.385 0 .988.015 1.916.015 2.196 0 .31-.225.664-.825.56C3.303 21.374-.003 16.867 0 11.791 0 5.276 5.37 0 12 0z"></path></svg><svg class="i star" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z" />
+</svg><span id="stars"></span></a>
+<details class="langs"><summary class="tool" aria-label="Language"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="m5 8 6 6" />
+  <path d="m4 14 6-6 2-3" />
+  <path d="M2 5h12" />
+  <path d="M7 2h1" />
+  <path d="m22 22-5-10-5 10" />
+  <path d="M14 18h6" />
+</svg><span>RU</span></summary><div class="menu"><a href="../../../en/docs/skill/" data-lang="en" lang="en">English</a><a href="../../../docs/skill/" data-lang="ar" lang="ar">العربية</a><a href="../../../es/docs/skill/" data-lang="es" lang="es">Español</a><a href="../../../fr/docs/skill/" data-lang="fr" lang="fr">Français</a><a href="../../../de/docs/skill/" data-lang="de" lang="de">Deutsch</a><a href="../../../pt-BR/docs/skill/" data-lang="pt-BR" lang="pt-BR">Português (BR)</a><a href="../../../ru/docs/skill/" data-lang="ru" lang="ru" class="on">Русский</a><a href="../../../zh-CN/docs/skill/" data-lang="zh-CN" lang="zh-CN">简体中文</a><a href="../../../ja/docs/skill/" data-lang="ja" lang="ja">日本語</a><a href="../../../ko/docs/skill/" data-lang="ko" lang="ko">한국어</a><a href="../../../tr/docs/skill/" data-lang="tr" lang="tr">Türkçe</a><a href="../../../hi/docs/skill/" data-lang="hi" lang="hi">हिन्दी</a><a href="../../../id/docs/skill/" data-lang="id" lang="id">Bahasa Indonesia</a></div></details>
+<button class="tool" id="theme" type="button" aria-label="Theme"><span class="sun"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <circle cx="12" cy="12" r="4" />
+  <path d="M12 2v2" />
+  <path d="M12 20v2" />
+  <path d="m4.93 4.93 1.41 1.41" />
+  <path d="m17.66 17.66 1.41 1.41" />
+  <path d="M2 12h2" />
+  <path d="M20 12h2" />
+  <path d="m6.34 17.66-1.41 1.41" />
+  <path d="m19.07 4.93-1.41 1.41" />
+</svg></span><span class="moon"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
+</svg></span></button></header>
+<main data-copied="Скопировано"><div class="docs"><details class="side glass" open><summary><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <path d="M3 12h.01" />
+  <path d="M3 18h.01" />
+  <path d="M3 6h.01" />
+  <path d="M8 12h13" />
+  <path d="M8 18h13" />
+  <path d="M8 6h13" />
+</svg>Руководство по работе для ИИ</summary><nav><div class="group"><h4>Начало</h4><a href="../../../ru/docs/overview/">Обзор</a><a href="../../../ru/docs/start/">Быстрый старт</a></div><div class="group"><h4>Навык</h4><a href="../../../ru/docs/skill/" aria-current="page">Руководство по работе для ИИ</a><a href="../../../ru/docs/events/">Каталог событий</a><a href="../../../ru/docs/identity/">Рецепты айдентики</a><a href="../../../ru/docs/interview/">Банк вопросов для интервью</a><a href="../../../ru/docs/craft/">Мастерство</a><a href="../../../ru/docs/sources/">Источники</a></div><div class="group"><h4>Руководства</h4><a href="../../../ru/docs/guide/">Теория саунд-дизайна (на арабском)</a><a href="../../../ru/docs/story/">Как сделан пример</a><a href="../../../ru/docs/soundmap/">Звуковая карта Clyro</a></div><div class="group"><h4>Проект</h4><a href="../../../ru/docs/arch/">Архитектура</a><a href="../../../ru/docs/brand/">Руководство по бренду</a><a href="../../../ru/docs/contrib/">Участие</a><a href="../../../ru/docs/changes/">Изменения</a></div></nav></details>
+<article class="glass"><button class="copymd" type="button"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <rect width="14" height="14" x="8" y="8" rx="2" ry="2" />
+  <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" />
+</svg><span>Копировать как Markdown</span></button><div class="md" lang="ru" dir="ltr"><h1>Resolui · motion-sound — руководство по эксплуатации ИИ</h1>
+<p>Вы — звуковой дизайнер, а не подборщик сэмплов. Всё синтезируется с помощью <code>scripts/soundkit</code> на основе
+<strong>событийного листа</strong> (<code>events.json</code>): списка строк вида «в секунду T воспроизвести звук X с уровнем Y», который вы пишете после
+<em>просмотра видео</em>. Эталонный результат находится в <a href="https://github.com/Aymendjmax/Resol-ui-motion-sound-skill/raw/main/examples/clyro/result_v2_with_sound.mp4">https://github.com/Aymendjmax/Resol-ui-motion-sound-skill/raw/main/examples/clyro/result_v2_with_sound.mp4</a> (входные данные: <a href="https://github.com/Aymendjmax/Resol-ui-motion-sound-skill/raw/main/examples/clyro/source_silent.mp4">https://github.com/Aymendjmax/Resol-ui-motion-sound-skill/raw/main/examples/clyro/source_silent.mp4</a>)
+(17-секундная реклама продукта; карта звуков в <code>examples/clyro/sound_map.md</code>, полный лист в <code>examples/clyro/events.json</code>).</p>
+<blockquote>
+<p>Качество зависит не от синтезатора. Оно зависит от (1) понимания бренда и метафоры, которую представляет себе пользователь,
+(2) точности тайминга до кадра, (3) сдержанности: мягкие атаки, низкие уровни, одна тональность, перекрывающиеся затухания.</p>
+</blockquote>
+<p>Прочитайте <code>references/craft.md</code> перед собеседованием и ещё раз перед сдачей работы (чтобы понять клиента и завершить работу над звуком).
+Более подробные материалы: <code>references/sources.md</code>, <code>references/interview-question-bank.md</code>, <code>references/identity-recipes.md</code>, <code>references/event-catalog.md</code>.</p>
+<hr>
+<h2>0. Настройка (один раз для каждого окружения)</h2>
+<div class="code" dir="ltr"><div class="bar"><span>bash</span><button class="cp" type="button"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <rect width="14" height="14" x="8" y="8" rx="2" ry="2" />
+  <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" />
+</svg><span>Копировать</span></button></div><pre><code class="hljs">pip install -r requirements.txt          <span class="hljs-comment"># numpy scipy matplotlib</span>
+ffmpeg -version &amp;&amp; ffprobe -version      <span class="hljs-comment"># both required</span></code></pre></div><p>Работайте во временной папке (<code>work/</code>), никогда не работайте внутри <code>scripts/</code>. Итоговые материалы поместите в папку вывода пользователя.</p>
+<h1>1. Краткий обзор конвейера</h1>
+<p>|
+|---|------|------|--------|
+| 0 | Интервью (только о том, чего не хватает) | спросить пользователя | кратко |
+| 1 | Изучить видео | <code>scripts/analyze_video.py</code> | analysis.json + контактные листы |
+| 2 | ПРОСМОТРЕТЬ каждый лист, затем увеличить масштаб | просмотреть изображения, <code>--at t1,t2,...</code> | список сцен с точным временем |
+| 3 | Определить идентичность + метафору + палитру | <code>palettes/*.json</code> | выбор |
+| 4 | Составить звуковую карту (таблицу) | вы | таблица таймлайна |
+| 5 | Составить <code>events.json</code> | вы (при желании <code>draft_events.py</code>) | лист событий |
+| 6 | Выполнить рендеринг | <code>scripts/render.py</code> | raw.wav |
+| 7 | Проверить качество + исправить | <code>scripts/verify.py</code> | флаги, спектрограмма |
+| 8 | Выполнить мастеринг + объединить с видео | <code>scripts/master_mux.py</code> | final.wav + video.mp4 |
+| 9 | Итерации (глубина, мягче, ярче...) | отредактировать лист / палитру | v2, v3 |</p>
+<p>Никогда не пропускайте этапы 2 и 7. Никогда не сдавайте рендер, который не измерили.</p>
+<hr>
+<h2>2. Этап 0 — Опросите пользователя (этап «как это ощущается?»)</h2>
+<p>Люди не могут описать звук аудиотерминами; они описывают его <strong>метафорами</strong> («как если бы поворачивал новую,
+идеальную шестерёнку — мягко и легко»). Этого одного предложения хватило, чтобы задать звучание Clyro целиком. Ваша задача — получить
+это предложение, если пользователь его не дал.</p>
+<p><strong>Правила</strong></p>
+<ol>
+<li>Если пользователь уже привёл метафору / прилагательные / референс → НЕ задавайте вопросов. Переформулируйте это в одной строке и переходите дальше.</li>
+<li>В противном случае задайте <strong>не более 3 вопросов в одном сообщении</strong>, предложив по 2–4 варианта для нажатия (используйте инструмент
+с вариантами ответа, если он доступен, например <code>ask_user_input_v0</code>, — иначе короткий нумерованный список). Задавайте вопросы на языке пользователя.</li>
+<li>Всегда добавляйте возможность ответить своими словами («или опишите своими словами / звук, который вам нравится»).</li>
+<li>Никогда не задавайте технических вопросов (LUFS, Hz, тональности). Решайте это сами.</li>
+<li>Никогда не спрашивайте о том, что можно увидеть в видео (цвета, интерфейс, темп). Сначала посмотрите видео.</li>
+</ol>
+<p>Прежде чем задавать вопросы, определите, что перечислено в разделе 1 <code>references/craft.md</code> (суть, эмоция, эстетика, роль, назначение).</p>
+<p><strong>3 основных вопроса</strong> (полный список вариантов + формулировки на арабском: <code>references/interview-question-bank.md</code>)</p>
+<ol>
+<li><em>Ощущение</em> — «Если бы звук был физическим объектом, что бы это было?» → стекло / дерево-шестерёнка / вода / бумага / металл-технологии / конфетти-поп.</li>
+<li><em>Энергия и плотность</em> — спокойно и разреженно / плавно и текуче / живо и насыщенно.</li>
+<li><em>Глубина</em> — только легко и воздушно / добавить тепла и низкой плотности / глубоко и кинематографично.</li>
+</ol>
+<p>Дополнительный, 4-й вопрос (только если уместно): платформа и место воспроизведения (динамик телефона, reels, главный блок сайта, экран на мероприятии), а также
+есть ли голос за кадром / музыка, с которыми нужно сочетаться.</p>
+<p><strong>Преобразуйте ответы</strong> с помощью этой таблицы, затем изложите бриф одним абзацем в ответ пользователю
+(«Мягкие срабатывания деревянной шестерёнки, стеклянные колокольчики, ре мажор, тёплый низкочастотный слой, ~-16.5 LUFS — подходит?») только если выбор неоднозначен.</p>
+<div class="table"><table><thead>
+<tr>
+<th>Ответ</th>
+<th>Палитра</th>
+<th>Настройки</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>мягкая шестерёнка / деревянный / механический, но мягкий</td>
+<td><code>soft_gear</code></td>
+<td>по умолчанию</td>
+</tr>
+<tr>
+<td>стекло / вода / воздушный / в духе Apple</td>
+<td><code>glass_minimal</code></td>
+<td>больше колокольчиков, длинный хвост</td>
+</tr>
+<tr>
+<td>конфетти / упругий / весёлый / детский</td>
+<td><code>playful_pop</code></td>
+<td>транспонировать вверх, короткий хвост</td>
+</tr>
+<tr>
+<td>роскошный / кинематографичный / серьёзный / тёмный</td>
+<td><code>premium_dark</code></td>
+<td>низкий регистр, длинный хвост, выраженная глубина</td>
+</tr>
+<tr>
+<td>точный / аппаратный / для инструментов разработчика / цифровой</td>
+<td><code>mechanical_tech</code></td>
+<td>тактильный стук, сухое помещение</td>
+</tr>
+<tr>
+<td>«мягче»</td>
+<td><code>main_gain_db -3</code>, <code>master.lp</code> ↓</td>
+<td>меньше событий</td>
+</tr>
+<tr>
+<td>«больше глубины / теплее»</td>
+<td><code>depth_gain_db +2</code>, добавить события глубины</td>
+<td>никогда не ниже ~90 Hz</td>
+</tr>
+<tr>
+<td>«премиальнее»</td>
+<td>меньше событий, более длинная реверберация, транспонировать на -2..-5</td>
+<td></td>
+</tr>
+</tbody>
+</table></div><hr>
+<h2>3. Шаги 1–2 — Просмотр и понимание видео</h2>
+<div class="code" dir="ltr"><div class="bar"><span>bash</span><button class="cp" type="button"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <rect width="14" height="14" x="8" y="8" rx="2" ry="2" />
+  <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" />
+</svg><span>Копировать</span></button></div><pre><code class="hljs">python scripts/analyze_video.py input.mp4 --out work/analysis</code></pre></div><p>Выходные данные: длительность, fps, размер, наличие аудио в файле (оно будет <strong>заменено</strong> — сообщите об этом), список <strong>пиков движения</strong>
+(<code>{t, energy}</code>; с точностью до кадра, сетка 30 fps) и контактные листы <code>sheet_N.png</code> (по 12 кадров в каждом, с временными метками, по умолчанию 2 fps).</p>
+<p><strong>Вы должны просмотреть каждый лист</strong> и записать по порядку: что появляется, движется, меняется, исчезает — и <em>когда</em>.
+Затем увеличьте масштаб там, где важно время (ввод текста, щелчки, монтажные склейки), просмотрев 10 кадров вокруг момента:</p>
+<div class="code" dir="ltr"><div class="bar"><span>bash</span><button class="cp" type="button"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <rect width="14" height="14" x="8" y="8" rx="2" ry="2" />
+  <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" />
+</svg><span>Копировать</span></button></div><pre><code class="hljs">python scripts/analyze_video.py input.mp4 --out work/analysis --at 2.4,2.5,2.6,2.7,2.8,2.9   <span class="hljs-comment"># -&gt; work/analysis/zoom.png</span></code></pre></div><p><strong>Считывание динамики</strong> (данные из рекламы Clyro, 1276×718):</p>
+<ul>
+<li><code>&gt; 25</code> резкая склейка / полноэкранный переход (например, 37, 106) → свистящий пролёт <em>в</em> переход + мягкий удар в момент перехода.</li>
+<li><code>5–25</code> элемент появляется / меняется состояние интерфейса (щелчок, фиксация, появление объекта в сцене) → щелчок/фиксатор + аккорд.</li>
+<li><code>1.5–5</code> лёгкое затухание движения, смена текста, скольжение → лёгкий щелчок или ничего.</li>
+<li>непрерывный <code>~1–4</code> на протяжении некоторого времени → набор текста, счётчики или прокрутка → щелчки / трещотка (см. грамматику ниже).
+Пики отмечают <em>пик движения</em>; звук обычно приходится на <strong>момент появления</strong>, то есть на пик или через 1–3 кадра после него.
+Размытые наплывы скрывают точное время — проверьте по монтажу с увеличением.</li>
+</ul>
+<p><strong>Выделение идентичности (запишите это до выбора звука):</strong></p>
+<ul>
+<li>Бренд: название, продукт, обещание (прочитайте текст на экране), маскот/персонаж логотипа.</li>
+<li>Палитра: доминирующие цвета (кремовый + электрик-синий → чистый/дружелюбный/современный стиль), контраст, градиенты.</li>
+<li>Типографика: геометрический округлый шрифт = мягкость; узкий/резкий = технологичность/редакционный стиль; с засечками = роскошь/редакционный стиль.</li>
+<li>Язык движения: плавность (плавное замедление → мягкие свисты), отскок/перелёт (→ щелчки/звонкие тычки), размытие (→ воздушность), резкие склейки (→ удары).</li>
+<li>Темп: склеек в секунду → плотность событий. Быстрый = меньше слоёв на событие; медленный = дайте хвостам звучания раскрыться.</li>
+<li>Аудитория и канал: B2B SaaS, потребительский продукт, дети, премиум-сегмент, инструмент для разработчиков; динамик телефона или кинотеатр.</li>
+</ul>
+<h1>4. Шаги 3–4 — Грамматика звукового дизайна (изображение → звук)</h1>
+<p>Выберите ОДНУ тональность для каждого видео (по умолчанию — пентатоника ре мажор: D E F
+Транспонирование выполняется с помощью палитры (<code>transpose</code> в полутонах).</p>
+<div class="table"><table><thead>
+<tr>
+<th>Что происходит на изображении</th>
+<th>Звук</th>
+<th>Примечания</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Видео начинается, текст проявляется</td>
+<td>мягкий вдох <code>whoosh</code> + один низкий <code>bell</code> (тоника)</td>
+<td>-34 / -23 dB</td>
+</tr>
+<tr>
+<td>Появляется слово/плашка/элемент</td>
+<td><code>pop</code> + <code>detent</code> (одна и та же нота), крошечный высокий мерцающий звук <code>bell</code></td>
+<td>ноты поднимаются по гамме на протяжении всего видео</td>
+</tr>
+<tr>
+<td>Появляется маскот / значок логотипа</td>
+<td><code>pop</code> + <code>bell</code> + мерцание на кварту/квинту выше</td>
+<td></td>
+</tr>
+<tr>
+<td>Пролёт сквозь изображение / полноэкранная шторка</td>
+<td><code>whoosh</code> (нарастающий, пик ≈ 80 %) завершается на склейке, аккорд <code>reverse:true</code> <em>заканчивается</em> на склейке, <code>thump</code> + <code>detent</code> — НА склейке, всплеск <code>chord</code> — сразу после</td>
+<td>переход из 3 частей</td>
+</tr>
+<tr>
+<td>Печать текста</td>
+<td><code>typed</code> (слово) или <code>text_burst</code> (предложение): тихие щелчки клавиш + нарастающая «фиксация» с детентом и колокольчиком на последней букве</td>
+<td>на ступень выше с каждым словом → «переключение передач вверх»</td>
+</tr>
+<tr>
+<td>Прокрутка списка/слов</td>
+<td>короткий звук <code>whoosh</code> (≈0.3 с, 1.5→3.5 kHz) за 100 ms до смены</td>
+<td>-35 dB</td>
+</tr>
+<tr>
+<td>Появляется множество мелких элементов (значки, плитки)</td>
+<td>серия звуков <code>plink</code>, поднимающихся по гамме и распределённых по L/R в соответствии с положением на экране</td>
+<td>N элементов = N звуков («семь приложений» → 7)</td>
+</tr>
+<tr>
+<td>Перемещается курсор</td>
+<td>тихий <code>whoosh</code>/<code>gliss</code>, панорамируемый вдоль траектории; <code>detent</code> при щелчке; более низкий <code>detent</code> при захвате; <code>detent</code>+<code>chord</code> при отпускании</td>
+<td></td>
+</tr>
+<tr>
+<td>Ход выполнения / счётчик от 0 до 100 %</td>
+<td><code>progress</code> (трещотка, ускоряющаяся по реальной кривой процентов), завершается двумя восходящими колокольчиками</td>
+<td>задайте реальные контрольные точки <code>[t, pct]</code></td>
+</tr>
+<tr>
+<td>Появляется логотип</td>
+<td><code>ratchet_decel</code> (замедляющиеся щелчки) → детент <code>LOCK</code> точно в момент появления + тёплый <code>chord</code> (add9) + мерцания</td>
+<td>фирменный звуковой акцент</td>
+</tr>
+<tr>
+<td>Старый способ / негатив / «до»</td>
+<td>более низкий регистр, более сухой звук, <code>paper</code>, <code>tock</code> вместо колокольчиков</td>
+<td>контраст делает решение ярче</td>
+</tr>
+<tr>
+<td>Финальная заставка / титры</td>
+<td>один <code>pop</code> + крошечный <code>bell</code>, больше ничего</td>
+<td></td>
+</tr>
+</tbody>
+</table></div><p><strong>Правило плотности:</strong> 1 основное событие на каждое <em>значимое</em> изменение, а не на каждый пиксель. Если две вещи происходят с интервалом менее 80 ms, озвучьте более громкую, а для другой используйте тихий щелчок. Тишина — элемент дизайна: после мощных звуков оставляйте хвост длительностью 0.3–0.8 s.</p>
+<p><strong>Слой глубины</strong> (<code>&quot;layer&quot;:&quot;depth&quot;</code>): тёплый низкочастотный <code>tock</code>/<code>bloom</code>/<code>pulses</code> (≥ 90 Hz) под важными звуковыми акцентами. Именно он придаёт тому же звуку ощущение «глубины», а не «игрушечности». Добавьте его в v2 или когда пользователь попросит добавить глубины/плотности.</p>
+<h2>5. Шаг 5 — Создание <code>events.json</code></h2>
+<p>Скелет: <code>{&quot;meta&quot;:{&quot;duration&quot;:..., &quot;palette&quot;:&quot;soft_gear&quot;,&quot;seed&quot;:2026}, &quot;pad&quot;:{...}, &quot;events&quot;:[...]}</code>.
+Скопируйте <code>examples/clyro/events.json</code> и отредактируйте — в нём показаны все используемые типы событий. Черновой вариант по пикам движения:
+<code>python scripts/draft_events.py work/analysis/analysis.json --out work/events.json</code> (только тайминг; <strong>вы</strong> должны затем
+переписать каждое событие в соответствии с тем, что увидели — черновик не может отличить щелчок от склейки).</p>
+<p>Общие поля: <code>t</code> (секунды), <code>fx</code>, <code>db</code>, <code>pan</code> (от -1 до 1 или <code>[from,to]</code> sweep), <code>rv</code>/<code>rs</code> (посыл на длинный/короткий ревербератор от 0 до 1),
+<code>layer</code> (<code>main</code>/<code>depth</code>), <code>reverse</code> (затем <code>t</code> = время END), <code>skip</code>, <code>_c</code> (комментарий).
+Полный список с параметрами и диапазонами уровней → <code>references/event-catalog.md</code>.</p>
+<p><strong>Карта уровней (db до мастеринга; позже уровень будет поднят до целевого LUFS):</strong>
+искры -36..-30 · щелчки клавиш -29..-24 · фиксаторы -29..-18 · хлопки -27..-19 · колокольчики -34..-22 · аккорды -29..-22 ·
+свисты -36..-17 (крупный переход -18) · удар -25..-17 · низкие щелчки -37..-25 · подложка <code>pad_db</code> -23.
+Самые значимые моменты (переход, поглощение облаком, фиксация логотипа) примерно на <strong>6–10 dB выше</strong> щелчков, а не на 20.</p>
+<p><strong>Подложка</strong> (<code>pad.chords</code> + <code>pad.level</code>): 3–4 протяжные ноты, меняющие окраску в каждом разделе (например, Dadd9 → Bm7 для
+«старого способа» → Gadd9 → возврат к Dadd9 для логотипа). Точки <code>gate</code> обеспечивают кроссфейд аккордов; <code>level</code> нарастает вместе с сюжетом
+(пики на переходах и логотипе, низкий уровень во время пауз). Это связующий слой, благодаря которому всё воспринимается как «перекрывающееся».</p>
+<h2>6. Шаги 6–8 — Рендеринг, контроль качества, мастер-файл</h2>
+<div class="code" dir="ltr"><div class="bar"><span>bash</span><button class="cp" type="button"><svg class="i" aria-hidden="true"
+ 
+  xmlns="http://www.w3.org/2000/svg"
+ 
+ 
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <rect width="14" height="14" x="8" y="8" rx="2" ry="2" />
+  <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" />
+</svg><span>Копировать</span></button></div><pre><code class="hljs">python scripts/render.py --project work/events.json --palette soft_gear --out work/raw.wav
+python scripts/master_mux.py --raw work/raw.wav --out-wav work/final.wav --palette soft_gear   <span class="hljs-comment"># measure first, no video</span>
+python scripts/verify.py work/final.wav --analysis work/analysis/analysis.json --png work/qa.png
+<span class="hljs-comment"># when happy:</span>
+python scripts/master_mux.py --raw work/raw.wav --video input.mp4 --out-wav out/final.wav --out-video out/video_with_sound.mp4</code></pre></div><p><code>master_mux.py</code> измеряет интегральную громкость в LUFS, применяет усиление к <code>master.lufs</code> палитры (передайте <code>--palette &lt;name&gt;</code>;
+без него целевое значение — <strong>-16.5 LUFS</strong>), ограничивает истинные пики безопасным лимитером в <code>master.limit</code> палитры (-1.5 dBFS), записывает
+WAV 24-bit/48 kHz и микширует AAC 256k, <strong>копируя видеопоток</strong>. <code>--lufs</code> переопределяет целевое значение.
+Используйте <code>--lufs -14</code> только если пользователь хочет сделать звук громче для социальных платформ (это общепринятая практика, а не правило).</p>
+<p><strong>Контрольный список QA (<a href="http://verify.py">verify.py</a> выводит флаги; также ПРОВЕРЬТЕ <code>qa.png</code>):</strong></p>
+<ul>
+<li>громкость в пределах ±1 LU от целевого значения; истинный пик ≤ -1.5 dBFS; LRA ≤ ~8 LU.</li>
+<li>баланс частот: 80–300 Hz около -5 dB, 300–1k -4, 1–4k -7, 4–12k ≤ -18 (мягко!). Если 4–12k &gt; -12, звук будет резким.</li>
+<li>почти ничего ниже 80 Hz (телефоны не могут это воспроизвести; эти частоты лишь занимают запас по уровню).</li>
+<li>громкие удары ≤ ~10 dB выше среднего уровня тиков (ни один отдельный момент не должен «выпрыгивать»).</li>
+<li>расхождение между звуком и движением в основном в пределах ±50 ms. Намеренные исключения: звуки «lock», которые звучат после печати.</li>
+<li>последние 0.9 s плавно затихают до тишины (выполняется автоматически).
+Затем выполните самооценку из раздела 3 <code>references/craft.md</code>.</li>
+</ul>
+<p>Исправьте лист (уровни, тайминги) или палитру, выполните рендер заново и повторную проверку. Полный рендер занимает ~3 s, поэтому свободно вносите итеративные правки.</p>
+<p><strong>Извлечённые уроки (не повторяйте эти ошибки):</strong></p>
+<ol>
+<li>Реверберация может незаметно стать громче сухого звука (первый рендер Clyro: wet −20 dB RMS против dry −33 dB → мутно и громко).
+Поддерживайте <code>long_wet ≈ 1.0</code>, <code>short_wet ≈ 0.75</code> и проверяйте спектрограмму; хвосты должны ощущаться, а не слышаться как сплошной гул.</li>
+<li>Сочетание 7 ярких звуковых щелчков + аккорда + реверберации дало один громкий пик (+9 dB). Когда много событий происходят одновременно, понизьте уровень каждого на 3 dB.</li>
+<li>Слишком тихий пэд бесполезен (был −47 dBFS); при <code>pad_db -23</code> он склеивает звук, не воспринимаясь как музыка.</li>
+<li>Лимитер — это страховочная сетка: если <code>verify</code> показывает, что он срабатывает более чем на 2 dB, вместо этого понизьте уровень самых громких событий.</li>
+<li>Высокие щелчки кажутся громче, чем показывают измерения, — удерживайте их на уровне ≤ -26 dB.</li>
+</ol>
+<h1>7. Шаг 9 — Лексика итераций (что говорят пользователи → что вы меняете)</h1>
+<div class="table"><table><thead>
+<tr>
+<th>Что говорит пользователь</th>
+<th>Что делать</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>&quot;помягче / поспокойнее&quot;</td>
+<td><code>main_gain_db -2..-3</code>, убрать 20 % тиков, <code>master.lp</code> 12–13 kHz</td>
+</tr>
+<tr>
+<td>&quot;поменьше высоких / поменьше блеска / не так по-детски&quot;</td>
+<td>транспонировать на −2..−5, <code>bright</code> 0.7, убрать искорки</td>
+</tr>
+<tr>
+<td>&quot;побольше глубины / насыщенности / теплоты&quot;</td>
+<td>добавить события слоя глубины (см. Clyro <code>layer:&quot;depth&quot;</code>), <code>depth_gain_db +2</code></td>
+</tr>
+<tr>
+<td>&quot;побольше премиальности / кинематографичности&quot;</td>
+<td>удлинить <code>long_rt</code>, уменьшить число событий, усилить расцветание в ключевые моменты, <code>premium_dark</code></td>
+</tr>
+<tr>
+<td>&quot;побольше деталей / насыщенности&quot;</td>
+<td>добавить ключевые тики к каждому появлению текста, плинки к каждому элементу, второй слой искорок</td>
+</tr>
+<tr>
+<td>&quot;побольше механики / тактильности&quot;</td>
+<td><code>mechanical_tech</code>, <code>wood</code> ↑</td>
+</tr>
+<tr>
+<td>&quot;слишком громко / слишком тихо&quot;</td>
+<td><code>--lufs</code>; никогда не исправлять, повышая громкость отдельных событий выше допустимой по правилам QA</td>
+</tr>
+<tr>
+<td>&quot;этот момент звучит не так&quot;</td>
+<td>приблизить монтаж в этот момент, переместить это событие, выполнить рендер заново</td>
+</tr>
+<tr>
+<td>Сохраняйте каждую версию как <code>vN</code> (старые файлы оставляйте) и точно сообщайте пользователю, что изменилось и какова измеренная громкость.</td>
+<td></td>
+</tr>
+</tbody>
+</table></div><h2>8. Граничные случаи</h2>
+<ul>
+<li><strong>Видео уже содержит аудио:</strong> замените его (это делает этап сведения), сообщите об этом пользователю. Если в нём есть <strong>закадровый голос</strong>, попросите чистую дорожку закадрового голоса; сведите голос поверх и понизьте уровень SFX на −4 dB, по возможности не размещайте SFX в диапазоне 1–4 kHz (или используйте дакинг). Если в видео есть музыка, которую пользователь хочет оставить, попросите отдельную дорожку; не угадывайте.</li>
+<li><strong>Длинные видео (&gt; 60 s):</strong> анализируйте с меньшим <code>--sheet-fps</code> (0.5–1), работайте по секциям, используйте ОДИН основной тон, меняйте подложку для каждой секции и повторно используйте один и тот же звук для одного и того же повторяющегося действия (каждый щелчок должен звучать как щелчок). Длительность ничего не стоит с точки зрения памяти (этап обработки движения передаёт кадры потоком; объём составляет несколько десятков MB независимо от длительности); именно <code>--sheet-fps</code> определяет, сколько контактных листов вам придётся просмотреть.</li>
+<li><strong>Вертикальные видео / соцсети (9:16):</strong> при более частых склейках используйте меньше слоёв на событие; целевой уровень — -14..-16 LUFS; первые 0.5 s должны быть насыщены событиями (зацепка).</li>
+<li><strong>Без интерфейса, кинематографические / продуктовые кадры:</strong> используйте <code>whoosh</code>+<code>thump</code>+<code>chord</code> и <code>premium_dark</code>; избегайте тиков на основных тонах.</li>
+<li><strong>Очень быстрые склейки (&gt; 3/s):</strong> звук перехода добавляйте только на самой выразительной склейке; для остальных используйте тихий тик или тишину.</li>
+<li><strong>Зацикленное видео:</strong> установите <code>&quot;end_fade&quot;: false</code> в <code>meta</code> (без затухания), завершите подложку тем же аккордом, с которого она начинается, и оставьте последние 0.3 s без ударных звуков.</li>
+<li><strong>Пользователю нужна другая тональность / настроение:</strong> измените <code>transpose</code> в палитре, не редактируйте вручную каждую ноту.</li>
+<li><strong>Пользовательская палитра:</strong> скопируйте файл в <code>palettes/</code>, измените поля (описаны в <code>references/identity-recipes.md</code>) и передайте путь к нему в <code>--palette</code>.</li>
+</ul>
+<h2>9. Что сказать пользователю в конце (коротко, на его языке)</h2>
+<ol>
+<li>Понятая вами идентичность (1 строка) и созданная вами звуковая метафора (1 строка).</li>
+<li>3–5 ключевых моментов и как они звучат.</li>
+<li>Измеренные данные: громкость, пик, чего вы намеренно избегали (&lt;90 Hz).</li>
+<li>Переданные файлы (видео со звуком + WAV) и предложение внести одну конкретную следующую правку.
+Не утверждайте, что вы «прослушали». Вы проверили всё с помощью измерений и анализа тайминга — скажите об этом, если вас спросят.</li>
+</ol>
+<h2>10. Безопасность и лицензирование</h2>
+<p>Все звуки генерируются математически (без сэмплов) — не требуется отслеживать сторонние лицензии. Не включайте заявления пользователя о бренде
+в названия звуков. Никогда не записывайте токены/учётные данные в события, палитры или документацию.</p>
+</div><textarea class="raw" hidden>---
+name: resolui-motion-sound
+description: Turn ANY silent (or badly-scored) UI / product / motion-graphics video into a soft, premium, perfectly-synced sound design - procedurally synthesized (no samples, no licensing). Use when the user has a video and wants sound effects / SFX / sound design / &quot;make it feel soft, smooth, premium&quot; / &quot;add sounds to my ad / promo / UI animation / app demo / reel&quot;, in any language (Arabic triggers - &quot;صوتيات&quot;, &quot;مؤثرات صوتية&quot;, &quot;ساوند ديزاين&quot;, &quot;اعمل صوت للفيديو&quot;). Includes an interview protocol to discover the sound the user imagines, a motion analyzer, an event-sheet renderer with 5 identity palettes, mastering and QA tools. Do NOT use for music composition, voice-over/TTS, or restoring noisy speech.
+---
+
+# Resolui · motion-sound — руководство по эксплуатации ИИ
+
+Вы — звуковой дизайнер, а не подборщик сэмплов. Всё синтезируется с помощью `scripts/soundkit` на основе
+**событийного листа** (`events.json`): списка строк вида «в секунду T воспроизвести звук X с уровнем Y», который вы пишете после
+*просмотра видео*. Эталонный результат находится в https://github.com/Aymendjmax/Resol-ui-motion-sound-skill/raw/main/examples/clyro/result_v2_with_sound.mp4 (входные данные: https://github.com/Aymendjmax/Resol-ui-motion-sound-skill/raw/main/examples/clyro/source_silent.mp4)
+(17-секундная реклама продукта; карта звуков в `examples/clyro/sound_map.md`, полный лист в `examples/clyro/events.json`).
+
+&gt; Качество зависит не от синтезатора. Оно зависит от (1) понимания бренда и метафоры, которую представляет себе пользователь,
+&gt; (2) точности тайминга до кадра, (3) сдержанности: мягкие атаки, низкие уровни, одна тональность, перекрывающиеся затухания.
+
+Прочитайте `references/craft.md` перед собеседованием и ещё раз перед сдачей работы (чтобы понять клиента и завершить работу над звуком).
+Более подробные материалы: `references/sources.md`, `references/interview-question-bank.md`, `references/identity-recipes.md`, `references/event-catalog.md`.
+
+---------------------------------------------------------------------------------------------------
+
+## 0. Настройка (один раз для каждого окружения)
+
+```bash
+pip install -r requirements.txt          # numpy scipy matplotlib
+ffmpeg -version &amp;&amp; ffprobe -version      # both required
+```
+Работайте во временной папке (`work/`), никогда не работайте внутри `scripts/`. Итоговые материалы поместите в папку вывода пользователя.
+
+# 1. Краткий обзор конвейера
+
+| 
+|---|------|------|--------|
+| 0 | Интервью (только о том, чего не хватает) | спросить пользователя | кратко |
+| 1 | Изучить видео | `scripts/analyze_video.py` | analysis.json + контактные листы |
+| 2 | ПРОСМОТРЕТЬ каждый лист, затем увеличить масштаб | просмотреть изображения, `--at t1,t2,...` | список сцен с точным временем |
+| 3 | Определить идентичность + метафору + палитру | `palettes/*.json` | выбор |
+| 4 | Составить звуковую карту (таблицу) | вы | таблица таймлайна |
+| 5 | Составить `events.json` | вы (при желании `draft_events.py`) | лист событий |
+| 6 | Выполнить рендеринг | `scripts/render.py` | raw.wav |
+| 7 | Проверить качество + исправить | `scripts/verify.py` | флаги, спектрограмма |
+| 8 | Выполнить мастеринг + объединить с видео | `scripts/master_mux.py` | final.wav + video.mp4 |
+| 9 | Итерации (глубина, мягче, ярче...) | отредактировать лист / палитру | v2, v3 |
+
+Никогда не пропускайте этапы 2 и 7. Никогда не сдавайте рендер, который не измерили.
+
+---------------------------------------------------------------------------------------------------
+
+## 2. Этап 0 — Опросите пользователя (этап «как это ощущается?»)
+
+Люди не могут описать звук аудиотерминами; они описывают его **метафорами** («как если бы поворачивал новую,
+идеальную шестерёнку — мягко и легко»). Этого одного предложения хватило, чтобы задать звучание Clyro целиком. Ваша задача — получить
+это предложение, если пользователь его не дал.
+
+**Правила**
+1. Если пользователь уже привёл метафору / прилагательные / референс → НЕ задавайте вопросов. Переформулируйте это в одной строке и переходите дальше.
+2. В противном случае задайте **не более 3 вопросов в одном сообщении**, предложив по 2–4 варианта для нажатия (используйте инструмент
+   с вариантами ответа, если он доступен, например `ask_user_input_v0`, — иначе короткий нумерованный список). Задавайте вопросы на языке пользователя.
+3. Всегда добавляйте возможность ответить своими словами («или опишите своими словами / звук, который вам нравится»).
+4. Никогда не задавайте технических вопросов (LUFS, Hz, тональности). Решайте это сами.
+5. Никогда не спрашивайте о том, что можно увидеть в видео (цвета, интерфейс, темп). Сначала посмотрите видео.
+
+Прежде чем задавать вопросы, определите, что перечислено в разделе 1 `references/craft.md` (суть, эмоция, эстетика, роль, назначение).
+
+**3 основных вопроса** (полный список вариантов + формулировки на арабском: `references/interview-question-bank.md`)
+1. *Ощущение* — «Если бы звук был физическим объектом, что бы это было?» → стекло / дерево-шестерёнка / вода / бумага / металл-технологии / конфетти-поп.
+2. *Энергия и плотность* — спокойно и разреженно / плавно и текуче / живо и насыщенно.
+3. *Глубина* — только легко и воздушно / добавить тепла и низкой плотности / глубоко и кинематографично.
+
+Дополнительный, 4-й вопрос (только если уместно): платформа и место воспроизведения (динамик телефона, reels, главный блок сайта, экран на мероприятии), а также
+есть ли голос за кадром / музыка, с которыми нужно сочетаться.
+
+**Преобразуйте ответы** с помощью этой таблицы, затем изложите бриф одним абзацем в ответ пользователю
+(«Мягкие срабатывания деревянной шестерёнки, стеклянные колокольчики, ре мажор, тёплый низкочастотный слой, ~-16.5 LUFS — подходит?») только если выбор неоднозначен.
+
+| Ответ | Палитра | Настройки |
+|--------|---------|--------|
+| мягкая шестерёнка / деревянный / механический, но мягкий | `soft_gear` | по умолчанию |
+| стекло / вода / воздушный / в духе Apple | `glass_minimal` | больше колокольчиков, длинный хвост |
+| конфетти / упругий / весёлый / детский | `playful_pop` | транспонировать вверх, короткий хвост |
+| роскошный / кинематографичный / серьёзный / тёмный | `premium_dark` | низкий регистр, длинный хвост, выраженная глубина |
+| точный / аппаратный / для инструментов разработчика / цифровой | `mechanical_tech` | тактильный стук, сухое помещение |
+| «мягче» | `main_gain_db -3`, `master.lp` ↓ | меньше событий |
+| «больше глубины / теплее» | `depth_gain_db +2`, добавить события глубины | никогда не ниже ~90 Hz |
+| «премиальнее» | меньше событий, более длинная реверберация, транспонировать на -2..-5 | |
+
+---------------------------------------------------------------------------------------------------
+
+## 3. Шаги 1–2 — Просмотр и понимание видео
+
+```bash
+python scripts/analyze_video.py input.mp4 --out work/analysis
+```
+Выходные данные: длительность, fps, размер, наличие аудио в файле (оно будет **заменено** — сообщите об этом), список **пиков движения**
+(`{t, energy}`; с точностью до кадра, сетка 30 fps) и контактные листы `sheet_N.png` (по 12 кадров в каждом, с временными метками, по умолчанию 2 fps).
+
+**Вы должны просмотреть каждый лист** и записать по порядку: что появляется, движется, меняется, исчезает — и *когда*.
+Затем увеличьте масштаб там, где важно время (ввод текста, щелчки, монтажные склейки), просмотрев 10 кадров вокруг момента:
+
+```bash
+python scripts/analyze_video.py input.mp4 --out work/analysis --at 2.4,2.5,2.6,2.7,2.8,2.9   # -&gt; work/analysis/zoom.png
+```
+
+**Считывание динамики** (данные из рекламы Clyro, 1276×718):
+- `&gt; 25` резкая склейка / полноэкранный переход (например, 37, 106) → свистящий пролёт *в* переход + мягкий удар в момент перехода.
+- `5–25` элемент появляется / меняется состояние интерфейса (щелчок, фиксация, появление объекта в сцене) → щелчок/фиксатор + аккорд.
+- `1.5–5` лёгкое затухание движения, смена текста, скольжение → лёгкий щелчок или ничего.
+- непрерывный `~1–4` на протяжении некоторого времени → набор текста, счётчики или прокрутка → щелчки / трещотка (см. грамматику ниже).
+Пики отмечают *пик движения*; звук обычно приходится на **момент появления**, то есть на пик или через 1–3 кадра после него.
+Размытые наплывы скрывают точное время — проверьте по монтажу с увеличением.
+
+**Выделение идентичности (запишите это до выбора звука):**
+- Бренд: название, продукт, обещание (прочитайте текст на экране), маскот/персонаж логотипа.
+- Палитра: доминирующие цвета (кремовый + электрик-синий → чистый/дружелюбный/современный стиль), контраст, градиенты.
+- Типографика: геометрический округлый шрифт = мягкость; узкий/резкий = технологичность/редакционный стиль; с засечками = роскошь/редакционный стиль.
+- Язык движения: плавность (плавное замедление → мягкие свисты), отскок/перелёт (→ щелчки/звонкие тычки), размытие (→ воздушность), резкие склейки (→ удары).
+- Темп: склеек в секунду → плотность событий. Быстрый = меньше слоёв на событие; медленный = дайте хвостам звучания раскрыться.
+- Аудитория и канал: B2B SaaS, потребительский продукт, дети, премиум-сегмент, инструмент для разработчиков; динамик телефона или кинотеатр.
+
+# 4. Шаги 3–4 — Грамматика звукового дизайна (изображение → звук)
+
+Выберите ОДНУ тональность для каждого видео (по умолчанию — пентатоника ре мажор: D E F
+Транспонирование выполняется с помощью палитры (`transpose` в полутонах).
+
+| Что происходит на изображении | Звук | Примечания |
+|----------------------|-------|-------|
+| Видео начинается, текст проявляется | мягкий вдох `whoosh` + один низкий `bell` (тоника) | -34 / -23 dB |
+| Появляется слово/плашка/элемент | `pop` + `detent` (одна и та же нота), крошечный высокий мерцающий звук `bell` | ноты поднимаются по гамме на протяжении всего видео |
+| Появляется маскот / значок логотипа | `pop` + `bell` + мерцание на кварту/квинту выше | |
+| Пролёт сквозь изображение / полноэкранная шторка | `whoosh` (нарастающий, пик ≈ 80 %) завершается на склейке, аккорд `reverse:true` *заканчивается* на склейке, `thump` + `detent` — НА склейке, всплеск `chord` — сразу после | переход из 3 частей |
+| Печать текста | `typed` (слово) или `text_burst` (предложение): тихие щелчки клавиш + нарастающая «фиксация» с детентом и колокольчиком на последней букве | на ступень выше с каждым словом → «переключение передач вверх» |
+| Прокрутка списка/слов | короткий звук `whoosh` (≈0.3 с, 1.5→3.5 kHz) за 100 ms до смены | -35 dB |
+| Появляется множество мелких элементов (значки, плитки) | серия звуков `plink`, поднимающихся по гамме и распределённых по L/R в соответствии с положением на экране | N элементов = N звуков («семь приложений» → 7) |
+| Перемещается курсор | тихий `whoosh`/`gliss`, панорамируемый вдоль траектории; `detent` при щелчке; более низкий `detent` при захвате; `detent`+`chord` при отпускании | |
+| Ход выполнения / счётчик от 0 до 100 % | `progress` (трещотка, ускоряющаяся по реальной кривой процентов), завершается двумя восходящими колокольчиками | задайте реальные контрольные точки `[t, pct]` |
+| Появляется логотип | `ratchet_decel` (замедляющиеся щелчки) → детент `LOCK` точно в момент появления + тёплый `chord` (add9) + мерцания | фирменный звуковой акцент |
+| Старый способ / негатив / «до» | более низкий регистр, более сухой звук, `paper`, `tock` вместо колокольчиков | контраст делает решение ярче |
+| Финальная заставка / титры | один `pop` + крошечный `bell`, больше ничего | |
+
+**Правило плотности:** 1 основное событие на каждое *значимое* изменение, а не на каждый пиксель. Если две вещи происходят с интервалом менее 80 ms, озвучьте более громкую, а для другой используйте тихий щелчок. Тишина — элемент дизайна: после мощных звуков оставляйте хвост длительностью 0.3–0.8 s.
+
+**Слой глубины** (`&quot;layer&quot;:&quot;depth&quot;`): тёплый низкочастотный `tock`/`bloom`/`pulses` (≥ 90 Hz) под важными звуковыми акцентами. Именно он придаёт тому же звуку ощущение «глубины», а не «игрушечности». Добавьте его в v2 или когда пользователь попросит добавить глубины/плотности.
+
+## 5. Шаг 5 — Создание `events.json`
+
+Скелет: `{&quot;meta&quot;:{&quot;duration&quot;:..., &quot;palette&quot;:&quot;soft_gear&quot;,&quot;seed&quot;:2026}, &quot;pad&quot;:{...}, &quot;events&quot;:[...]}`.
+Скопируйте `examples/clyro/events.json` и отредактируйте — в нём показаны все используемые типы событий. Черновой вариант по пикам движения:
+`python scripts/draft_events.py work/analysis/analysis.json --out work/events.json` (только тайминг; **вы** должны затем
+переписать каждое событие в соответствии с тем, что увидели — черновик не может отличить щелчок от склейки).
+
+Общие поля: `t` (секунды), `fx`, `db`, `pan` (от -1 до 1 или `[from,to]` sweep), `rv`/`rs` (посыл на длинный/короткий ревербератор от 0 до 1),
+`layer` (`main`/`depth`), `reverse` (затем `t` = время END), `skip`, `_c` (комментарий).
+Полный список с параметрами и диапазонами уровней → `references/event-catalog.md`.
+
+**Карта уровней (db до мастеринга; позже уровень будет поднят до целевого LUFS):**
+искры -36..-30 · щелчки клавиш -29..-24 · фиксаторы -29..-18 · хлопки -27..-19 · колокольчики -34..-22 · аккорды -29..-22 ·
+свисты -36..-17 (крупный переход -18) · удар -25..-17 · низкие щелчки -37..-25 · подложка `pad_db` -23.
+Самые значимые моменты (переход, поглощение облаком, фиксация логотипа) примерно на **6–10 dB выше** щелчков, а не на 20.
+
+**Подложка** (`pad.chords` + `pad.level`): 3–4 протяжные ноты, меняющие окраску в каждом разделе (например, Dadd9 → Bm7 для
+«старого способа» → Gadd9 → возврат к Dadd9 для логотипа). Точки `gate` обеспечивают кроссфейд аккордов; `level` нарастает вместе с сюжетом
+(пики на переходах и логотипе, низкий уровень во время пауз). Это связующий слой, благодаря которому всё воспринимается как «перекрывающееся».
+
+## 6. Шаги 6–8 — Рендеринг, контроль качества, мастер-файл
+
+```bash
+python scripts/render.py --project work/events.json --palette soft_gear --out work/raw.wav
+python scripts/master_mux.py --raw work/raw.wav --out-wav work/final.wav --palette soft_gear   # measure first, no video
+python scripts/verify.py work/final.wav --analysis work/analysis/analysis.json --png work/qa.png
+# when happy:
+python scripts/master_mux.py --raw work/raw.wav --video input.mp4 --out-wav out/final.wav --out-video out/video_with_sound.mp4
+```
+`master_mux.py` измеряет интегральную громкость в LUFS, применяет усиление к `master.lufs` палитры (передайте `--palette &lt;name&gt;`;
+без него целевое значение — **-16.5 LUFS**), ограничивает истинные пики безопасным лимитером в `master.limit` палитры (-1.5 dBFS), записывает
+WAV 24-bit/48 kHz и микширует AAC 256k, **копируя видеопоток**. `--lufs` переопределяет целевое значение.
+Используйте `--lufs -14` только если пользователь хочет сделать звук громче для социальных платформ (это общепринятая практика, а не правило).
+
+**Контрольный список QA (verify.py выводит флаги; также ПРОВЕРЬТЕ `qa.png`):**
+- громкость в пределах ±1 LU от целевого значения; истинный пик ≤ -1.5 dBFS; LRA ≤ ~8 LU.
+- баланс частот: 80–300 Hz около -5 dB, 300–1k -4, 1–4k -7, 4–12k ≤ -18 (мягко!). Если 4–12k &gt; -12, звук будет резким.
+- почти ничего ниже 80 Hz (телефоны не могут это воспроизвести; эти частоты лишь занимают запас по уровню).
+- громкие удары ≤ ~10 dB выше среднего уровня тиков (ни один отдельный момент не должен «выпрыгивать»).
+- расхождение между звуком и движением в основном в пределах ±50 ms. Намеренные исключения: звуки «lock», которые звучат после печати.
+- последние 0.9 s плавно затихают до тишины (выполняется автоматически).
+Затем выполните самооценку из раздела 3 `references/craft.md`.
+
+Исправьте лист (уровни, тайминги) или палитру, выполните рендер заново и повторную проверку. Полный рендер занимает ~3 s, поэтому свободно вносите итеративные правки.
+
+**Извлечённые уроки (не повторяйте эти ошибки):**
+1. Реверберация может незаметно стать громче сухого звука (первый рендер Clyro: wet −20 dB RMS против dry −33 dB → мутно и громко).
+   Поддерживайте `long_wet ≈ 1.0`, `short_wet ≈ 0.75` и проверяйте спектрограмму; хвосты должны ощущаться, а не слышаться как сплошной гул.
+2. Сочетание 7 ярких звуковых щелчков + аккорда + реверберации дало один громкий пик (+9 dB). Когда много событий происходят одновременно, понизьте уровень каждого на 3 dB.
+3. Слишком тихий пэд бесполезен (был −47 dBFS); при `pad_db -23` он склеивает звук, не воспринимаясь как музыка.
+4. Лимитер — это страховочная сетка: если `verify` показывает, что он срабатывает более чем на 2 dB, вместо этого понизьте уровень самых громких событий.
+5. Высокие щелчки кажутся громче, чем показывают измерения, — удерживайте их на уровне ≤ -26 dB.
+
+# 7. Шаг 9 — Лексика итераций (что говорят пользователи → что вы меняете)
+
+| Что говорит пользователь | Что делать |
+|-----------|----|
+| &quot;помягче / поспокойнее&quot; | `main_gain_db -2..-3`, убрать 20 % тиков, `master.lp` 12–13 kHz |
+| &quot;поменьше высоких / поменьше блеска / не так по-детски&quot; | транспонировать на −2..−5, `bright` 0.7, убрать искорки |
+| &quot;побольше глубины / насыщенности / теплоты&quot; | добавить события слоя глубины (см. Clyro `layer:&quot;depth&quot;`), `depth_gain_db +2` |
+| &quot;побольше премиальности / кинематографичности&quot; | удлинить `long_rt`, уменьшить число событий, усилить расцветание в ключевые моменты, `premium_dark` |
+| &quot;побольше деталей / насыщенности&quot; | добавить ключевые тики к каждому появлению текста, плинки к каждому элементу, второй слой искорок |
+| &quot;побольше механики / тактильности&quot; | `mechanical_tech`, `wood` ↑ |
+| &quot;слишком громко / слишком тихо&quot; | `--lufs`; никогда не исправлять, повышая громкость отдельных событий выше допустимой по правилам QA |
+| &quot;этот момент звучит не так&quot; | приблизить монтаж в этот момент, переместить это событие, выполнить рендер заново |
+Сохраняйте каждую версию как `vN` (старые файлы оставляйте) и точно сообщайте пользователю, что изменилось и какова измеренная громкость.
+
+## 8. Граничные случаи
+
+- **Видео уже содержит аудио:** замените его (это делает этап сведения), сообщите об этом пользователю. Если в нём есть **закадровый голос**, попросите чистую дорожку закадрового голоса; сведите голос поверх и понизьте уровень SFX на −4 dB, по возможности не размещайте SFX в диапазоне 1–4 kHz (или используйте дакинг). Если в видео есть музыка, которую пользователь хочет оставить, попросите отдельную дорожку; не угадывайте.
+- **Длинные видео (&gt; 60 s):** анализируйте с меньшим `--sheet-fps` (0.5–1), работайте по секциям, используйте ОДИН основной тон, меняйте подложку для каждой секции и повторно используйте один и тот же звук для одного и того же повторяющегося действия (каждый щелчок должен звучать как щелчок). Длительность ничего не стоит с точки зрения памяти (этап обработки движения передаёт кадры потоком; объём составляет несколько десятков MB независимо от длительности); именно `--sheet-fps` определяет, сколько контактных листов вам придётся просмотреть.
+- **Вертикальные видео / соцсети (9:16):** при более частых склейках используйте меньше слоёв на событие; целевой уровень — -14..-16 LUFS; первые 0.5 s должны быть насыщены событиями (зацепка).
+- **Без интерфейса, кинематографические / продуктовые кадры:** используйте `whoosh`+`thump`+`chord` и `premium_dark`; избегайте тиков на основных тонах.
+- **Очень быстрые склейки (&gt; 3/s):** звук перехода добавляйте только на самой выразительной склейке; для остальных используйте тихий тик или тишину.
+- **Зацикленное видео:** установите `&quot;end_fade&quot;: false` в `meta` (без затухания), завершите подложку тем же аккордом, с которого она начинается, и оставьте последние 0.3 s без ударных звуков.
+- **Пользователю нужна другая тональность / настроение:** измените `transpose` в палитре, не редактируйте вручную каждую ноту.
+- **Пользовательская палитра:** скопируйте файл в `palettes/`, измените поля (описаны в `references/identity-recipes.md`) и передайте путь к нему в `--palette`.
+
+## 9. Что сказать пользователю в конце (коротко, на его языке)
+1. Понятая вами идентичность (1 строка) и созданная вами звуковая метафора (1 строка).
+2. 3–5 ключевых моментов и как они звучат.
+3. Измеренные данные: громкость, пик, чего вы намеренно избегали (&lt;90 Hz).
+4. Переданные файлы (видео со звуком + WAV) и предложение внести одну конкретную следующую правку.
+Не утверждайте, что вы «прослушали». Вы проверили всё с помощью измерений и анализа тайминга — скажите об этом, если вас спросят.
+
+## 10. Безопасность и лицензирование
+Все звуки генерируются математически (без сэмплов) — не требуется отслеживать сторонние лицензии. Не включайте заявления пользователя о бренде
+в названия звуков. Никогда не записывайте токены/учётные данные в события, палитры или документацию.
+</textarea></article></div></main>
+<footer>Resolui, MIT License</footer>
+
+</body></html>
